@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-31T19:40:10.920567Z",
+  "generated_at_utc": "2026-12-31T20:28:17.641877Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 163,
+  "count": 149,
   "events": [
     {
       "id": "hockey_su_ghiaccio:2026-12-31:buffalosabres-floridapanthers",
@@ -16,7 +16,7 @@
       "home": "Florida Panthers",
       "away": "Buffalo Sabres",
       "venue": "Amerant Bank Arena",
-      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio (3 tempi da 20 min) • In Italia su Disney+ • Record: Florida Panthers (24-11-5) vs Buffalo Sabres (20-14-6) • Impianto: Amerant Bank Arena (Sunrise)",
+      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio • In Italia su Disney+ • Record: Florida Panthers (24-11-5) vs Buffalo Sabres (20-14-6) • Impianto: Amerant Bank Arena (Sunrise)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -45,7 +45,7 @@
       "home": "Detroit Pistons",
       "away": "New Orleans Pelicans",
       "venue": "Little Caesars Arena",
-      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare per squadra, 4 quarti da 12 minuti • Record: Detroit Pistons (20-13) vs New Orleans Pelicans (8-27) • Impianto: Little Caesars Arena (Detroit)",
+      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Detroit Pistons (20-13) vs New Orleans Pelicans (8-27) • Impianto: Little Caesars Arena (Detroit)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -80,7 +80,7 @@
       "home": "Utah Utes",
       "away": "Miami Hurricanes",
       "venue": "State Farm Stadium",
-      "note": "Football americano universitario USA • Stagione dei Bowl e Playoff nazionali CFP a eliminazione diretta • Bowl/Playoff: College Football Playoff Quarterfinal at the Vrbo Fiesta Bowl • Record: #2 Utah Utes (14-0) vs #7 Miami Hurricanes (12-3) • Impianto: State Farm Stadium (Glendale)",
+      "note": "Football americano universitario USA • Bowl e Playoff CFP • Bowl/Playoff: College Football Playoff Quarterfinal at the Vrbo Fiesta Bowl • Record: #2 Utah Utes (14-0) vs #7 Miami Hurricanes (12-3) • Impianto: State Farm Stadium (Glendale)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -109,7 +109,7 @@
       "home": "Boston Bruins",
       "away": "Edmonton Oilers",
       "venue": "TD Garden",
-      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio (3 tempi da 20 min) • In Italia su Disney+ • Record: Boston Bruins (21-18-1) vs Edmonton Oilers (29-9-4) • Impianto: TD Garden (Boston)",
+      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio • In Italia su Disney+ • Record: Boston Bruins (21-18-1) vs Edmonton Oilers (29-9-4) • Impianto: TD Garden (Boston)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -156,15 +156,9 @@
       "home": "Toronto Raptors",
       "away": "Washington Wizards",
       "venue": "Scotiabank Arena",
-      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare per squadra, 4 quarti da 12 minuti • Record: Toronto Raptors (14-19) vs Washington Wizards (12-22) • Impianto: Scotiabank Arena (Toronto)",
+      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Toronto Raptors (14-19) vs Washington Wizards (12-22) • Impianto: Scotiabank Arena (Toronto)",
       "validation": "fixture_exact",
       "broadcasts": [
-        {
-          "channel_id": "canada_rds2",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
         {
           "channel_id": "italia_nba_league_pass",
           "tier": "pay",
@@ -191,7 +185,7 @@
       "home": "Chicago Bulls",
       "away": "Boston Celtics",
       "venue": "United Center",
-      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare per squadra, 4 quarti da 12 minuti • Record: Chicago Bulls (13-20) vs Boston Celtics (25-8) • Impianto: United Center (Chicago)",
+      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Chicago Bulls (13-20) vs Boston Celtics (25-8) • Impianto: United Center (Chicago)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -220,7 +214,7 @@
       "home": "Phoenix Suns",
       "away": "Philadelphia 76ers",
       "venue": "Mortgage Matchup Center",
-      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare per squadra, 4 quarti da 12 minuti • Record: Phoenix Suns (17-16) vs Philadelphia 76ers (22-12) • Impianto: Mortgage Matchup Center (Phoenix)",
+      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Phoenix Suns (17-16) vs Philadelphia 76ers (22-12) • Impianto: Mortgage Matchup Center (Phoenix)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -273,7 +267,7 @@
       "home": "Utah Jazz",
       "away": "New York Knicks",
       "venue": "Delta Center",
-      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare per squadra, 4 quarti da 12 minuti • Record: Utah Jazz (9-25) vs New York Knicks (17-16) • Impianto: Delta Center (Salt Lake City)",
+      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Utah Jazz (9-25) vs New York Knicks (17-16) • Impianto: Delta Center (Salt Lake City)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -296,7 +290,7 @@
       "home": "Vancouver Canucks",
       "away": "Seattle Kraken",
       "venue": "Rogers Arena",
-      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio (3 tempi da 20 min) • In Italia su Disney+ • Record: Vancouver Canucks (9-31-2) vs Seattle Kraken (16-15-7) • Impianto: Rogers Arena (Vancouver)",
+      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio • In Italia su Disney+ • Record: Vancouver Canucks (9-31-2) vs Seattle Kraken (16-15-7) • Impianto: Rogers Arena (Vancouver)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -325,7 +319,7 @@
       "home": "Los Angeles Kings",
       "away": "Toronto Maple Leafs",
       "venue": "Crypto.com Arena",
-      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio (3 tempi da 20 min) • In Italia su Disney+ • Record: Los Angeles Kings (18-17-3) vs Toronto Maple Leafs (13-22-7) • Impianto: crypto.com Arena (Los Angeles)",
+      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio • In Italia su Disney+ • Record: Los Angeles Kings (18-17-3) vs Toronto Maple Leafs (13-22-7) • Impianto: crypto.com Arena (Los Angeles)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -360,7 +354,7 @@
       "home": "Golden State Warriors",
       "away": "Houston Rockets",
       "venue": "Chase Center",
-      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare per squadra, 4 quarti da 12 minuti • Record: Golden State Warriors (17-17) vs Houston Rockets (22-11) • Impianto: Chase Center (San Francisco)",
+      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Golden State Warriors (17-17) vs Houston Rockets (22-11) • Impianto: Chase Center (San Francisco)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -407,7 +401,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Principale competizione europea per club di basket • Partecipano Olimpia Milano e Virtus Bologna • Ogni turno è decisivo verso Playoff e Final Four",
+      "note": "Principale competizione europea per club di basket • Partecipano Olimpia Milano e Virtus Bologna",
       "validation": "quorum_live",
       "broadcasts": [
         {
@@ -442,7 +436,7 @@
       "home": "Adelaide Strikers",
       "away": "Melbourne Stars",
       "venue": "Adelaide Oval",
-      "note": "Principale campionato australiano di cricket in formato rapido T20 (20 over per squadra, ~3 ore) • Impianto: Adelaide Oval",
+      "note": "Principale campionato australiano di cricket in formato rapido T20 • Impianto: Adelaide Oval",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -512,7 +506,7 @@
       "home": "Frölunda HC",
       "away": "U.S. Collegiate Selects",
       "venue": "Eisstadion Davos",
-      "note": "98ª edizione del più antico torneo natalizio di hockey al mondo • Eisstadion Davos (Svizzera) • Free in chiaro in Svizzera • 98ª edizione del torneo natalizio di hockey più antico al mondo • Impianto: Eisstadion Davos • Free in Svizzera su RSI La 2 / SRF 2 / RTS 2",
+      "note": "98ª edizione dello storico torneo natalizio di hockey • Eisstadion Davos (Svizzera) • 98ª edizione del torneo natalizio di hockey più antico al mondo • Impianto: Eisstadion Davos • Free in Svizzera su RSI La 2 / SRF 2 / RTS 2",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -672,7 +666,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Storica corsa su strada internazionale di San Silvestro a Bolzano (10 km uomini / 5 km donne)",
+      "note": "Storica corsa su strada di San Silvestro • Bolzano",
       "validation": "editorial_live",
       "broadcasts": [
         {
@@ -701,7 +695,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Storica corsa su strada internazionale di San Silvestro a Bolzano (10 km uomini / 5 km donne)",
+      "note": "Storica corsa su strada di San Silvestro • Bolzano",
       "validation": "editorial_live",
       "broadcasts": [
         {
@@ -813,7 +807,7 @@
       "home": "Al Ettifaq",
       "away": "Al Fayha",
       "venue": "Prince Mohammed Bin Fahd Stadium",
-      "note": "Roshn Saudi League: massima serie saudita di calcio • Gratis in Arabia Saudita su Thmanyah (TV e app) e selezioni in chiaro all'estero • Classifica: Al Ettifaq 6ª (25 pt, -2) vs Al Fayha 13ª (15 pt, -7) • Impianto: Prince Mohammed Bin Fahd Stadium (Dammam)",
+      "note": "Roshn Saudi League: massima serie saudita di calcio • Gratis in Arabia Saudita su Thmanyah • Classifica: Al Ettifaq 6ª (25 pt, -2) vs Al Fayha 13ª (15 pt, -7) • Impianto: Prince Mohammed Bin Fahd Stadium (Dammam)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -836,7 +830,7 @@
       "home": "Al Kholood",
       "away": "Al Hazem",
       "venue": "Al-Hazm Club Stadium",
-      "note": "Roshn Saudi League: massima serie saudita di calcio • Gratis in Arabia Saudita su Thmanyah (TV e app) e selezioni in chiaro all'estero • Classifica: Al Kholood 9ª (23 pt, -7) vs Al Hazem 11ª (16 pt, -7) • Impianto: Al-Hazm Club Stadium (Al-Rass)",
+      "note": "Roshn Saudi League: massima serie saudita di calcio • Gratis in Arabia Saudita su Thmanyah • Classifica: Al Kholood 9ª (23 pt, -7) vs Al Hazem 11ª (16 pt, -7) • Impianto: Al-Hazm Club Stadium (Al-Rass)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -930,7 +924,7 @@
       "home": "Al Ittihad",
       "away": "Al Taawoun",
       "venue": "Prince Abdullah Al-Faisal Stadium",
-      "note": "Roshn Saudi League: massima serie saudita di calcio • Gratis in Arabia Saudita su Thmanyah (TV e app) e selezioni in chiaro all'estero • Classifica: Al Ittihad 5ª (34 pt, +13) vs Al Taawoun 15ª (13 pt, -13) • Impianto: Prince Abdullah Al-Faisal Stadium (Jeddah)",
+      "note": "Roshn Saudi League: massima serie saudita di calcio • Gratis in Arabia Saudita su Thmanyah • Classifica: Al Ittihad 5ª (34 pt, +13) vs Al Taawoun 15ª (13 pt, -13) • Impianto: Prince Abdullah Al-Faisal Stadium (Jeddah)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -965,7 +959,7 @@
       "home": "Nebraska Cornhuskers",
       "away": "Florida Gators",
       "venue": "Raymond James Stadium",
-      "note": "Football americano universitario USA • Stagione dei Bowl e Playoff nazionali CFP a eliminazione diretta • Bowl/Playoff: ReliaQuest Bowl • Record: Nebraska Cornhuskers (7-5) vs #19 Florida Gators (8-4) • Impianto: Raymond James Stadium (Tampa)",
+      "note": "Football americano universitario USA • Bowl e Playoff CFP • Bowl/Playoff: ReliaQuest Bowl • Record: Nebraska Cornhuskers (7-5) vs #19 Florida Gators (8-4) • Impianto: Raymond James Stadium (Tampa)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -1000,7 +994,7 @@
       "home": "Lettonia",
       "away": "Svizzera",
       "venue": "Rogers Place, Edmonton",
-      "note": "Campionato Mondiale IIHF Under 20: il torneo giovanile più importante dell'hockey mondiale • Edizione 2027 in Alberta (Canada) • Impianto: Rogers Place, Edmonton",
+      "note": "Campionato Mondiale IIHF Under 20 • Alberta (Canada) • Impianto: Rogers Place, Edmonton",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -1047,7 +1041,7 @@
       "home": "Charlotte Hornets",
       "away": "San Antonio Spurs",
       "venue": "Spectrum Center",
-      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare per squadra, 4 quarti da 12 minuti • Record: Charlotte Hornets (14-18) vs San Antonio Spurs (29-6) • Impianto: Spectrum Center (Charlotte)",
+      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Charlotte Hornets (14-18) vs San Antonio Spurs (29-6) • Impianto: Spectrum Center (Charlotte)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -1094,7 +1088,7 @@
       "home": "UCLA Bruins",
       "away": "SMU Mustangs",
       "venue": "Sun Bowl",
-      "note": "Football americano universitario USA • Stagione dei Bowl e Playoff nazionali CFP a eliminazione diretta • Bowl/Playoff: Old El Paso Sun Bowl • Record: #15 UCLA Bruins (10-3) vs SMU Mustangs (7-5) • Impianto: Sun Bowl (El Paso)",
+      "note": "Football americano universitario USA • Bowl e Playoff CFP • Bowl/Playoff: Old El Paso Sun Bowl • Record: #15 UCLA Bruins (10-3) vs SMU Mustangs (7-5) • Impianto: Sun Bowl (El Paso)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -1117,7 +1111,7 @@
       "home": "Columbus Blue Jackets",
       "away": "Washington Capitals",
       "venue": "Nationwide Arena",
-      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio (3 tempi da 20 min) • In Italia su Disney+ • Record: Columbus Blue Jackets (19-18-2) vs Washington Capitals (22-15-0) • Impianto: Nationwide Arena (Columbus)",
+      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio • In Italia su Disney+ • Record: Columbus Blue Jackets (19-18-2) vs Washington Capitals (22-15-0) • Impianto: Nationwide Arena (Columbus)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -1146,7 +1140,7 @@
       "home": "Detroit Red Wings",
       "away": "Carolina Hurricanes",
       "venue": "Little Caesars Arena",
-      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio (3 tempi da 20 min) • In Italia su Disney+ • Record: Detroit Red Wings (15-20-5) vs Carolina Hurricanes (30-6-3) • Impianto: Little Caesars Arena (Detroit)",
+      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio • In Italia su Disney+ • Record: Detroit Red Wings (15-20-5) vs Carolina Hurricanes (30-6-3) • Impianto: Little Caesars Arena (Detroit)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -1187,7 +1181,7 @@
       "home": "Ottawa Senators",
       "away": "Pittsburgh Penguins",
       "venue": "Canadian Tire Centre",
-      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio (3 tempi da 20 min) • In Italia su Disney+ • Record: Ottawa Senators (24-11-5) vs Pittsburgh Penguins (15-21-3) • Impianto: Canadian Tire Centre (Ottawa)",
+      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio • In Italia su Disney+ • Record: Ottawa Senators (24-11-5) vs Pittsburgh Penguins (15-21-3) • Impianto: Canadian Tire Centre (Ottawa)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -1228,7 +1222,7 @@
       "home": "Tampa Bay Lightning",
       "away": "Montréal Canadiens",
       "venue": "Benchmark International Arena",
-      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio (3 tempi da 20 min) • In Italia su Disney+ • Record: Tampa Bay Lightning (20-14-6) vs Montreal Canadiens (20-13-8) • Impianto: Benchmark International Arena (Tampa)",
+      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio • In Italia su Disney+ • Record: Tampa Bay Lightning (20-14-6) vs Montreal Canadiens (20-13-8) • Impianto: Benchmark International Arena (Tampa)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -1263,7 +1257,7 @@
       "home": "Vegas Golden Knights",
       "away": "St. Louis Blues",
       "venue": "T-Mobile Arena",
-      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio (3 tempi da 20 min) • In Italia su Disney+ • Record: Vegas Golden Knights (21-9-11) vs St. Louis Blues (21-16-4) • Impianto: T-Mobile Arena (Las Vegas)",
+      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio • In Italia su Disney+ • Record: Vegas Golden Knights (21-9-11) vs St. Louis Blues (21-16-4) • Impianto: T-Mobile Arena (Las Vegas)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -1304,7 +1298,7 @@
       "home": "Atlanta Hawks",
       "away": "Milwaukee Bucks",
       "venue": "State Farm Arena",
-      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare per squadra, 4 quarti da 12 minuti • Record: Atlanta Hawks (19-13) vs Milwaukee Bucks (5-29) • Impianto: State Farm Arena (Atlanta)",
+      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Atlanta Hawks (19-13) vs Milwaukee Bucks (5-29) • Impianto: State Farm Arena (Atlanta)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -1327,7 +1321,7 @@
       "home": "Cleveland Cavaliers",
       "away": "Los Angeles Clippers",
       "venue": "Rocket Arena",
-      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare per squadra, 4 quarti da 12 minuti • Record: Cleveland Cavaliers (15-18) vs Los Angeles Clippers (6-26) • Impianto: Rocket Arena (Cleveland)",
+      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Cleveland Cavaliers (15-18) vs Los Angeles Clippers (6-26) • Impianto: Rocket Arena (Cleveland)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -1350,7 +1344,7 @@
       "home": "Indiana Pacers",
       "away": "Orlando Magic",
       "venue": "Gainbridge Fieldhouse",
-      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare per squadra, 4 quarti da 12 minuti • Record: Indiana Pacers (15-18) vs Orlando Magic (17-15) • Impianto: Gainbridge Fieldhouse (Indianapolis)",
+      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Indiana Pacers (15-18) vs Orlando Magic (17-15) • Impianto: Gainbridge Fieldhouse (Indianapolis)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -1373,7 +1367,7 @@
       "home": "Finlandia",
       "away": "Slovacchia",
       "venue": "Marchant Crane Centrium, Red Deer",
-      "note": "Campionato Mondiale IIHF Under 20: il torneo giovanile più importante dell'hockey mondiale • Edizione 2027 in Alberta (Canada) • Impianto: Marchant Crane Centrium, Red Deer",
+      "note": "Campionato Mondiale IIHF Under 20 • Alberta (Canada) • Impianto: Marchant Crane Centrium, Red Deer",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -1426,7 +1420,7 @@
       "home": "Mississippi",
       "away": "USC",
       "venue": "Allegiant Stadium",
-      "note": "Football americano universitario USA • Stagione dei Bowl e Playoff nazionali CFP a eliminazione diretta • Bowl/Playoff: Las Vegas Bowl Presented by AWM • Record: #21 Mississippi (8-4) vs #12 USC (9-3) • Impianto: Allegiant Stadium (Las Vegas)",
+      "note": "Football americano universitario USA • Bowl e Playoff CFP • Bowl/Playoff: Las Vegas Bowl Presented by AWM • Record: #21 Mississippi (8-4) vs #12 USC (9-3) • Impianto: Allegiant Stadium (Las Vegas)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -1461,7 +1455,7 @@
       "home": "Minnesota Timberwolves",
       "away": "Denver Nuggets",
       "venue": "Target Center",
-      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare per squadra, 4 quarti da 12 minuti • Record: Minnesota Timberwolves (22-12) vs Denver Nuggets (18-13) • Impianto: Target Center (Minneapolis)",
+      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Minnesota Timberwolves (22-12) vs Denver Nuggets (18-13) • Impianto: Target Center (Minneapolis)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -1525,7 +1519,7 @@
       "home": "Repubblica Ceca",
       "away": "Canada",
       "venue": "Rogers Place, Edmonton",
-      "note": "Campionato Mondiale IIHF Under 20: il torneo giovanile più importante dell'hockey mondiale • Edizione 2027 in Alberta (Canada) • Impianto: Rogers Place, Edmonton",
+      "note": "Campionato Mondiale IIHF Under 20 • Alberta (Canada) • Impianto: Rogers Place, Edmonton",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -1578,7 +1572,7 @@
       "home": "Utah Mammoth",
       "away": "Colorado Avalanche",
       "venue": "Rice-Eccles Stadium",
-      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio (3 tempi da 20 min) • In Italia su Disney+ • NHL Winter Classic • Record: Utah Mammoth (21-15-5) vs Colorado Avalanche (23-10-5) • Impianto: Rice-Eccles Stadium (Salt Lake City)",
+      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio • In Italia su Disney+ • NHL Winter Classic • Record: Utah Mammoth (21-15-5) vs Colorado Avalanche (23-10-5) • Impianto: Rice-Eccles Stadium (Salt Lake City)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -1643,7 +1637,7 @@
       "home": "Sacramento Kings",
       "away": "Brooklyn Nets",
       "venue": "Golden 1 Center",
-      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare per squadra, 4 quarti da 12 minuti • Record: Sacramento Kings (4-27) vs Brooklyn Nets (12-21) • Impianto: Golden 1 Center (Sacramento)",
+      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Sacramento Kings (4-27) vs Brooklyn Nets (12-21) • Impianto: Golden 1 Center (Sacramento)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -1666,7 +1660,7 @@
       "home": "Missouri Tigers",
       "away": "Baylor Bears",
       "venue": "Reliant Stadium",
-      "note": "Football americano universitario USA • Stagione dei Bowl e Playoff nazionali CFP a eliminazione diretta • Bowl/Playoff: Kinder's Texas Bowl • Record: Missouri Tigers (7-5) vs Baylor Bears (6-6) • Impianto: Reliant Stadium (Houston)",
+      "note": "Football americano universitario USA • Bowl e Playoff CFP • Bowl/Playoff: Kinder's Texas Bowl • Record: Missouri Tigers (7-5) vs Baylor Bears (6-6) • Impianto: Reliant Stadium (Houston)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -1701,7 +1695,7 @@
       "home": "Calgary Flames",
       "away": "Winnipeg Jets",
       "venue": "Scotiabank Saddledome",
-      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio (3 tempi da 20 min) • In Italia su Disney+ • Record: Calgary Flames (16-20-4) vs Winnipeg Jets (20-16-5) • Impianto: Scotiabank Saddledome (Calgary)",
+      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio • In Italia su Disney+ • Record: Calgary Flames (16-20-4) vs Winnipeg Jets (20-16-5) • Impianto: Scotiabank Saddledome (Calgary)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -1730,7 +1724,7 @@
       "home": "New Orleans Pelicans",
       "away": "Los Angeles Lakers",
       "venue": "Smoothie King Center",
-      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare per squadra, 4 quarti da 12 minuti • Record: New Orleans Pelicans (8-27) vs Los Angeles Lakers (25-8) • Impianto: Smoothie King Center (New Orleans)",
+      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: New Orleans Pelicans (8-27) vs Los Angeles Lakers (25-8) • Impianto: Smoothie King Center (New Orleans)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -1753,7 +1747,7 @@
       "home": "Oklahoma City Thunder",
       "away": "Miami Heat",
       "venue": "Paycom Center",
-      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare per squadra, 4 quarti da 12 minuti • Record: Oklahoma City Thunder (19-14) vs Miami Heat (20-13) • Impianto: Paycom Center (Oklahoma City)",
+      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Oklahoma City Thunder (19-14) vs Miami Heat (20-13) • Impianto: Paycom Center (Oklahoma City)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -1782,7 +1776,7 @@
       "home": "Cincinnati Bengals",
       "away": "Baltimore Ravens",
       "venue": "Paycor Stadium",
-      "note": "Campionato professionistico USA di football americano • Regular Season di 17 gare e Playoff verso il Super Bowl • Record: Cincinnati Bengals (10-5) vs Baltimore Ravens (5-9-1) • Impianto: Paycor Stadium (Cincinnati)",
+      "note": "Campionato professionistico USA di football americano • Record: Cincinnati Bengals (10-5) vs Baltimore Ravens (5-9-1) • Impianto: Paycor Stadium (Cincinnati)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -1853,7 +1847,7 @@
       "home": "Stati Uniti",
       "away": "Svezia",
       "venue": "Marchant Crane Centrium, Red Deer",
-      "note": "Campionato Mondiale IIHF Under 20: il torneo giovanile più importante dell'hockey mondiale • Edizione 2027 in Alberta (Canada) • Impianto: Marchant Crane Centrium, Red Deer",
+      "note": "Campionato Mondiale IIHF Under 20 • Alberta (Canada) • Impianto: Marchant Crane Centrium, Red Deer",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -1900,7 +1894,7 @@
       "home": "Dallas Stars",
       "away": "New York Rangers",
       "venue": "American Airlines Center",
-      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio (3 tempi da 20 min) • In Italia su Disney+ • Record: Dallas Stars (22-13-3) vs New York Rangers (21-16-3) • Impianto: American Airlines Center (Dallas)",
+      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio • In Italia su Disney+ • Record: Dallas Stars (22-13-3) vs New York Rangers (21-16-3) • Impianto: American Airlines Center (Dallas)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -1941,7 +1935,7 @@
       "home": "Phoenix Suns",
       "away": "New York Knicks",
       "venue": "Mortgage Matchup Center",
-      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare per squadra, 4 quarti da 12 minuti • Record: Phoenix Suns (17-16) vs New York Knicks (17-16) • Impianto: Mortgage Matchup Center (Phoenix)",
+      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Phoenix Suns (17-16) vs New York Knicks (17-16) • Impianto: Mortgage Matchup Center (Phoenix)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -1970,7 +1964,7 @@
       "home": "Croazia",
       "away": "Kazakistan",
       "venue": "RAC Arena, Perth",
-      "note": "Torneo misto a squadre ATP/WTA di apertura stagione (singolare maschile, femminile e doppio misto) • Perth & Sydney • Gratis su SuperTennis • Impianto: RAC Arena, Perth • In chiaro in Italia su SuperTennis",
+      "note": "Torneo misto a squadre ATP/WTA di apertura stagione • Perth & Sydney • Gratis su SuperTennis • Impianto: RAC Arena, Perth • In chiaro in Italia su SuperTennis",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -2011,7 +2005,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Principale competizione europea per club di basket • Partecipano Olimpia Milano e Virtus Bologna • Ogni turno è decisivo verso Playoff e Final Four",
+      "note": "Principale competizione europea per club di basket • Partecipano Olimpia Milano e Virtus Bologna",
       "validation": "quorum_live",
       "broadcasts": [
         {
@@ -2046,7 +2040,7 @@
       "home": "Melbourne Renegades",
       "away": "Sydney Sixers",
       "venue": "Melbourne Cricket Ground",
-      "note": "Principale campionato australiano di cricket in formato rapido T20 (20 over per squadra, ~3 ore) • Impianto: Melbourne Cricket Ground",
+      "note": "Principale campionato australiano di cricket in formato rapido T20 • Impianto: Melbourne Cricket Ground",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -2075,7 +2069,7 @@
       "home": "Brisbane Heat",
       "away": "Hobart Hurricanes",
       "venue": "Brisbane Cricket Ground, Woolloongabba, Brisbane",
-      "note": "Principale campionato australiano di cricket in formato rapido T20 (20 over per squadra, ~3 ore) • Impianto: Brisbane Cricket Ground, Woolloongabba, Brisbane",
+      "note": "Principale campionato australiano di cricket in formato rapido T20 • Impianto: Brisbane Cricket Ground, Woolloongabba, Brisbane",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -2110,7 +2104,7 @@
       "home": "Polonia",
       "away": "Svizzera",
       "venue": "RAC Arena, Perth",
-      "note": "Torneo misto a squadre ATP/WTA di apertura stagione (singolare maschile, femminile e doppio misto) • Perth & Sydney • Gratis su SuperTennis • Impianto: RAC Arena, Perth • In chiaro in Italia su SuperTennis",
+      "note": "Torneo misto a squadre ATP/WTA di apertura stagione • Perth & Sydney • Gratis su SuperTennis • Impianto: RAC Arena, Perth • In chiaro in Italia su SuperTennis",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -2157,7 +2151,7 @@
       "home": "Millwall",
       "away": "Wolverhampton",
       "venue": "The Den",
-      "note": "Seconda divisione inglese (24 squadre, 46 giornate + playoff promozione a Wembley) • Celebre per equilibrio e intensità • Classifica: Millwall 16ª (30 pt, -3) vs Wolverhampton 3ª (44 pt, +14) • Impianto: The Den (London)",
+      "note": "Seconda divisione inglese (24 squadre, 46 giornate + playoff promozione a Wembley) • Classifica: Millwall 16ª (30 pt, -3) vs Wolverhampton 3ª (44 pt, +14) • Impianto: The Den (London)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -2300,7 +2294,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Campionato Mondiale PDC di freccette: torneo natalizio a eliminazione diretta all'Alexandra Palace di Londra",
+      "note": "Campionato Mondiale PDC di freccette • Alexandra Palace, Londra",
       "validation": "calendar_venue",
       "broadcasts": [
         {
@@ -2365,7 +2359,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Trofeo belga di ciclocross con classifica basata sul tempo cumulativo • Gare Élite da ~50-60 minuti",
+      "note": "Trofeo belga di ciclocross a tempo cumulativo",
       "validation": "calendar_venue",
       "broadcasts": [
         {
@@ -2460,7 +2454,7 @@
       "home": "Abha",
       "away": "Al-Fateh",
       "venue": "Prince Sultan bin Abdulaziz Sports City Stadium",
-      "note": "Roshn Saudi League: massima serie saudita di calcio • Gratis in Arabia Saudita su Thmanyah (TV e app) e selezioni in chiaro all'estero • Classifica: Abha 18ª (5 pt, -15) vs Al-Fateh 17ª (9 pt, -18) • Scontro salvezza • Impianto: Prince Sultan bin Abdulaziz Sports City Stadium (Abha)",
+      "note": "Roshn Saudi League: massima serie saudita di calcio • Gratis in Arabia Saudita su Thmanyah • Classifica: Abha 18ª (5 pt, -15) vs Al-Fateh 17ª (9 pt, -18) • Scontro salvezza • Impianto: Prince Sultan bin Abdulaziz Sports City Stadium (Abha)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -2489,7 +2483,7 @@
       "home": "Neom SC",
       "away": "Al-Ahli",
       "venue": "King Khalid Sport City Stadium",
-      "note": "Roshn Saudi League: massima serie saudita di calcio • Gratis in Arabia Saudita su Thmanyah (TV e app) e selezioni in chiaro all'estero • Classifica: Neom SC 8ª (23 pt, +3) vs Al-Ahli 4ª (34 pt, +16) • Impianto: King Khalid Sport City Stadium (Tabuk)",
+      "note": "Roshn Saudi League: massima serie saudita di calcio • Gratis in Arabia Saudita su Thmanyah • Classifica: Neom SC 8ª (23 pt, +3) vs Al-Ahli 4ª (34 pt, +16) • Impianto: King Khalid Sport City Stadium (Tabuk)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -2560,7 +2554,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Trofeo belga di ciclocross con classifica basata sul tempo cumulativo • Gare Élite da ~50-60 minuti",
+      "note": "Trofeo belga di ciclocross a tempo cumulativo",
       "validation": "calendar_venue",
       "broadcasts": [
         {
@@ -2661,7 +2655,7 @@
       "home": "Birmingham City",
       "away": "Portsmouth",
       "venue": "St. Andrew's Stadium",
-      "note": "Seconda divisione inglese (24 squadre, 46 giornate + playoff promozione a Wembley) • Celebre per equilibrio e intensità • Classifica: Birmingham City 5ª (39 pt, +12) vs Portsmouth 17ª (30 pt, -3) • Impianto: St. Andrew's Stadium (Birmingham)",
+      "note": "Seconda divisione inglese (24 squadre, 46 giornate + playoff promozione a Wembley) • Classifica: Birmingham City 5ª (39 pt, +12) vs Portsmouth 17ª (30 pt, -3) • Impianto: St. Andrew's Stadium (Birmingham)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -2690,7 +2684,7 @@
       "home": "Bristol City",
       "away": "West Ham United",
       "venue": "Ashton Gate",
-      "note": "Seconda divisione inglese (24 squadre, 46 giornate + playoff promozione a Wembley) • Celebre per equilibrio e intensità • Classifica: Bristol City 23ª (20 pt, -24) vs West Ham United 6ª (38 pt, +19) • Impianto: Ashton Gate (Bristol)",
+      "note": "Seconda divisione inglese (24 squadre, 46 giornate + playoff promozione a Wembley) • Classifica: Bristol City 23ª (20 pt, -24) vs West Ham United 6ª (38 pt, +19) • Impianto: Ashton Gate (Bristol)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -2743,7 +2737,7 @@
       "home": "Derby County",
       "away": "Blackburn Rovers",
       "venue": "Pride Park",
-      "note": "Seconda divisione inglese (24 squadre, 46 giornate + playoff promozione a Wembley) • Celebre per equilibrio e intensità • Classifica: Derby County 21ª (21 pt, -17) vs Blackburn Rovers 14ª (32 pt, -4) • Impianto: Pride Park (Derby)",
+      "note": "Seconda divisione inglese (24 squadre, 46 giornate + playoff promozione a Wembley) • Classifica: Derby County 21ª (21 pt, -17) vs Blackburn Rovers 14ª (32 pt, -4) • Impianto: Pride Park (Derby)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -2772,7 +2766,7 @@
       "home": "Middlesbrough",
       "away": "Preston North End",
       "venue": "Riverside Stadium",
-      "note": "Seconda divisione inglese (24 squadre, 46 giornate + playoff promozione a Wembley) • Celebre per equilibrio e intensità • Classifica: Middlesbrough 1ª (48 pt, +17) vs Preston North End 24ª (19 pt, -10) • Impianto: Riverside Stadium (Middlesbrough)",
+      "note": "Seconda divisione inglese (24 squadre, 46 giornate + playoff promozione a Wembley) • Classifica: Middlesbrough 1ª (48 pt, +17) vs Preston North End 24ª (19 pt, -10) • Impianto: Riverside Stadium (Middlesbrough)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -2813,7 +2807,7 @@
       "home": "Norwich City",
       "away": "Lincoln City",
       "venue": "Carrow Road",
-      "note": "Seconda divisione inglese (24 squadre, 46 giornate + playoff promozione a Wembley) • Celebre per equilibrio e intensità • Classifica: Norwich City 8ª (36 pt, +12) vs Lincoln City 20ª (22 pt, -16) • Impianto: Carrow Road (Norwich)",
+      "note": "Seconda divisione inglese (24 squadre, 46 giornate + playoff promozione a Wembley) • Classifica: Norwich City 8ª (36 pt, +12) vs Lincoln City 20ª (22 pt, -16) • Impianto: Carrow Road (Norwich)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -2842,7 +2836,7 @@
       "home": "Southampton",
       "away": "Cardiff City",
       "venue": "St. Mary's Stadium",
-      "note": "Seconda divisione inglese (24 squadre, 46 giornate + playoff promozione a Wembley) • Celebre per equilibrio e intensità • Classifica: Southampton 10ª (35 pt, +9) vs Cardiff City 15ª (31 pt, -1) • Impianto: St. Mary's Stadium (Southampton)",
+      "note": "Seconda divisione inglese (24 squadre, 46 giornate + playoff promozione a Wembley) • Classifica: Southampton 10ª (35 pt, +9) vs Cardiff City 15ª (31 pt, -1) • Impianto: St. Mary's Stadium (Southampton)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -2871,7 +2865,7 @@
       "home": "Swansea City",
       "away": "Charlton Athletic",
       "venue": "Swansea.com Stadium",
-      "note": "Seconda divisione inglese (24 squadre, 46 giornate + playoff promozione a Wembley) • Celebre per equilibrio e intensità • Classifica: Swansea City 7ª (37 pt, +7) vs Charlton Athletic 18ª (28 pt, -9) • Impianto: Swansea.com Stadium",
+      "note": "Seconda divisione inglese (24 squadre, 46 giornate + playoff promozione a Wembley) • Classifica: Swansea City 7ª (37 pt, +7) vs Charlton Athletic 18ª (28 pt, -9) • Impianto: Swansea.com Stadium",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -2900,7 +2894,7 @@
       "home": "Watford",
       "away": "Queens Park Rangers",
       "venue": "Vicarage Road",
-      "note": "Seconda divisione inglese (24 squadre, 46 giornate + playoff promozione a Wembley) • Celebre per equilibrio e intensità • Classifica: Watford 19ª (22 pt, -16) vs Queens Park Rangers 12ª (34 pt, +5) • Impianto: Vicarage Road (Watford)",
+      "note": "Seconda divisione inglese (24 squadre, 46 giornate + playoff promozione a Wembley) • Classifica: Watford 19ª (22 pt, -16) vs Queens Park Rangers 12ª (34 pt, +5) • Impianto: Vicarage Road (Watford)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -2935,7 +2929,7 @@
       "home": "West Bromwich Albion",
       "away": "Stoke City",
       "venue": "The Hawthorns",
-      "note": "Seconda divisione inglese (24 squadre, 46 giornate + playoff promozione a Wembley) • Celebre per equilibrio e intensità • Classifica: West Bromwich Albion 4ª (43 pt, +8) vs Stoke City 2ª (45 pt, +9) • Sfida di vertice • Impianto: The Hawthorns (West Bromwich)",
+      "note": "Seconda divisione inglese (24 squadre, 46 giornate + playoff promozione a Wembley) • Classifica: West Bromwich Albion 4ª (43 pt, +8) vs Stoke City 2ª (45 pt, +9) • Sfida di vertice • Impianto: The Hawthorns (West Bromwich)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -2976,7 +2970,7 @@
       "home": "Wrexham",
       "away": "Bolton Wanderers",
       "venue": "STōK Cae Ras",
-      "note": "Seconda divisione inglese (24 squadre, 46 giornate + playoff promozione a Wembley) • Celebre per equilibrio e intensità • Classifica: Wrexham 11ª (35 pt, +2) vs Bolton Wanderers 13ª (33 pt, -6) • Scontro diretto • Impianto: STōK Cae Ras (Wrexham)",
+      "note": "Seconda divisione inglese (24 squadre, 46 giornate + playoff promozione a Wembley) • Classifica: Wrexham 11ª (35 pt, +2) vs Bolton Wanderers 13ª (33 pt, -6) • Scontro diretto • Impianto: STōK Cae Ras (Wrexham)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -3196,7 +3190,7 @@
       "home": "Al Nassr",
       "away": "Al Hilal",
       "venue": "Al-Awwal Park",
-      "note": "Roshn Saudi League: massima serie saudita di calcio • Gratis in Arabia Saudita su Thmanyah (TV e app) e selezioni in chiaro all'estero • Derby di Riyadh: la rivalità principale del calcio saudita. • Classifica: Al Nassr 2ª (40 pt, +20) vs Al Hilal 1ª (43 pt, +33) • Sfida di vertice • Impianto: Al-Awwal Park (King Fahd International Stadium)",
+      "note": "Roshn Saudi League: massima serie saudita di calcio • Gratis in Arabia Saudita su Thmanyah • Derby di Riyadh: la rivalità principale del calcio saudita. • Classifica: Al Nassr 2ª (40 pt, +20) vs Al Hilal 1ª (43 pt, +33) • Sfida di vertice • Impianto: Al-Awwal Park (King Fahd International Stadium)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -3303,7 +3297,7 @@
       "home": "Notre Dame Fighting Irish",
       "away": "Iowa Hawkeyes",
       "venue": "AT&T Stadium",
-      "note": "Football americano universitario USA • Stagione dei Bowl e Playoff nazionali CFP a eliminazione diretta • Bowl/Playoff: College Football Playoff Quarterfinal at the Goodyear Cotton Bowl Classic • Record: #3 Notre Dame Fighting Irish (11-1) vs #11 Iowa Hawkeyes (11-2) • Impianto: AT&T Stadium (Arlington)",
+      "note": "Football americano universitario USA • Bowl e Playoff CFP • Bowl/Playoff: College Football Playoff Quarterfinal at the Goodyear Cotton Bowl Classic • Record: #3 Notre Dame Fighting Irish (11-1) vs #11 Iowa Hawkeyes (11-2) • Impianto: AT&T Stadium (Arlington)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -3332,7 +3326,7 @@
       "home": "Burnley",
       "away": "Sheffield United",
       "venue": "Turf Moor",
-      "note": "Seconda divisione inglese (24 squadre, 46 giornate + playoff promozione a Wembley) • Celebre per equilibrio e intensità • Classifica: Burnley 22ª (20 pt, -13) vs Sheffield United 9ª (36 pt, +8) • Impianto: Turf Moor (Burnley)",
+      "note": "Seconda divisione inglese (24 squadre, 46 giornate + playoff promozione a Wembley) • Classifica: Burnley 22ª (20 pt, -13) vs Sheffield United 9ª (36 pt, +8) • Impianto: Turf Moor (Burnley)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -3499,7 +3493,7 @@
       "home": "Nashville Predators",
       "away": "Florida Panthers",
       "venue": "Bridgestone Arena",
-      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio (3 tempi da 20 min) • In Italia su Disney+ • Record: Nashville Predators (21-10-9) vs Florida Panthers (24-11-5) • Impianto: Bridgestone Arena (Nashville)",
+      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio • In Italia su Disney+ • Record: Nashville Predators (21-10-9) vs Florida Panthers (24-11-5) • Impianto: Bridgestone Arena (Nashville)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -3552,7 +3546,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Campionato Mondiale PDC di freccette: torneo natalizio a eliminazione diretta all'Alexandra Palace di Londra",
+      "note": "Campionato Mondiale PDC di freccette • Alexandra Palace, Londra",
       "validation": "calendar_venue",
       "broadcasts": [
         {
@@ -3617,7 +3611,7 @@
       "home": "Leeds United",
       "away": "Everton",
       "venue": "Elland Road",
-      "note": "Massimo campionato inglese di calcio (20 squadre), il più seguito al mondo • In Italia su Sky Sport / NOW • Classifica: Leeds United 5ª (30 pt, +13) vs Everton 14ª (19 pt, -7) • Impianto: Elland Road (Leeds)",
+      "note": "Massimo campionato inglese di calcio (20 squadre) • In Italia su Sky Sport / NOW • Classifica: Leeds United 5ª (30 pt, +13) vs Everton 14ª (19 pt, -7) • Impianto: Elland Road (Leeds)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -3832,7 +3826,7 @@
       "home": "Chicago Blackhawks",
       "away": "Boston Bruins",
       "venue": "United Center",
-      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio (3 tempi da 20 min) • In Italia su Disney+ • Record: Chicago Blackhawks (14-22-2) vs Boston Bruins (21-18-1) • Impianto: United Center (Chicago)",
+      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio • In Italia su Disney+ • Record: Chicago Blackhawks (14-22-2) vs Boston Bruins (21-18-1) • Impianto: United Center (Chicago)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -3868,29 +3862,6 @@
       ]
     },
     {
-      "id": "nba:2027-01-01:osceolamagic-westchesterknicks",
-      "start_utc": "2027-01-01T20:00:00Z",
-      "end_utc_est": "2027-01-01T22:35:00Z",
-      "date_rome": "2027-01-01",
-      "time_rome": "21:00",
-      "sport": "NBA",
-      "competition": "NBA G League",
-      "title": "Osceola Magic - Westchester Knicks",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Lega di sviluppo ufficiale della NBA nordamericana",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "usa_nba_tv",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        }
-      ]
-    },
-    {
       "id": "football_americano:2027-01-01:byucougars-georgiabulldogs",
       "start_utc": "2027-01-01T21:00:00Z",
       "end_utc_est": "2027-01-02T00:20:00Z",
@@ -3902,7 +3873,7 @@
       "home": "Georgia Bulldogs",
       "away": "BYU Cougars",
       "venue": "Mercedes-Benz Stadium",
-      "note": "Football americano universitario USA • Stagione dei Bowl e Playoff nazionali CFP a eliminazione diretta • Bowl/Playoff: College Football Playoff Quarterfinal at the Chick-fil-A Peach Bowl • Record: #1 Georgia Bulldogs (12-1) vs #8 BYU Cougars (11-2) • Impianto: Mercedes-Benz Stadium (Atlanta)",
+      "note": "Football americano universitario USA • Bowl e Playoff CFP • Bowl/Playoff: College Football Playoff Quarterfinal at the Chick-fil-A Peach Bowl • Record: #1 Georgia Bulldogs (12-1) vs #8 BYU Cougars (11-2) • Impianto: Mercedes-Benz Stadium (Atlanta)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -3943,7 +3914,7 @@
       "home": "Anaheim Ducks",
       "away": "New Jersey Devils",
       "venue": "Honda Center",
-      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio (3 tempi da 20 min) • In Italia su Disney+ • Record: Anaheim Ducks (19-19-3) vs New Jersey Devils (27-14-0) • Impianto: Honda Center (Anaheim)",
+      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio • In Italia su Disney+ • Record: Anaheim Ducks (19-19-3) vs New Jersey Devils (27-14-0) • Impianto: Honda Center (Anaheim)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -3978,7 +3949,7 @@
       "home": "San Jose Sharks",
       "away": "Philadelphia Flyers",
       "venue": "SAP Center at San Jose",
-      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio (3 tempi da 20 min) • In Italia su Disney+ • Record: San Jose Sharks (21-19-3) vs Philadelphia Flyers (15-19-7) • Impianto: SAP Center at San Jose",
+      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio • In Italia su Disney+ • Record: San Jose Sharks (21-19-3) vs Philadelphia Flyers (15-19-7) • Impianto: SAP Center at San Jose",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -4007,7 +3978,7 @@
       "home": "Washington Wizards",
       "away": "San Antonio Spurs",
       "venue": "Capital One Arena",
-      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare per squadra, 4 quarti da 12 minuti • Record: Washington Wizards (12-22) vs San Antonio Spurs (29-6) • Impianto: Capital One Arena (Washington)",
+      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Washington Wizards (12-22) vs San Antonio Spurs (29-6) • Impianto: Capital One Arena (Washington)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -4054,7 +4025,7 @@
       "home": "Pittsburgh Penguins",
       "away": "Minnesota Wild",
       "venue": "PPG Paints Arena",
-      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio (3 tempi da 20 min) • In Italia su Disney+ • Record: Pittsburgh Penguins (15-21-3) vs Minnesota Wild (25-9-7) • Impianto: PPG Paints Arena (Pittsburgh)",
+      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio • In Italia su Disney+ • Record: Pittsburgh Penguins (15-21-3) vs Minnesota Wild (25-9-7) • Impianto: PPG Paints Arena (Pittsburgh)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -4083,7 +4054,7 @@
       "home": "Francia",
       "away": "Gran Bretagna",
       "venue": "Ken Rosewall Arena, Sydney",
-      "note": "Torneo misto a squadre ATP/WTA di apertura stagione (singolare maschile, femminile e doppio misto) • Perth & Sydney • Gratis su SuperTennis • Impianto: Ken Rosewall Arena, Sydney • In chiaro in Italia su SuperTennis",
+      "note": "Torneo misto a squadre ATP/WTA di apertura stagione • Perth & Sydney • Gratis su SuperTennis • Impianto: Ken Rosewall Arena, Sydney • In chiaro in Italia su SuperTennis",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -4112,7 +4083,7 @@
       "home": "Detroit Pistons",
       "away": "Orlando Magic",
       "venue": "Little Caesars Arena",
-      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare per squadra, 4 quarti da 12 minuti • Record: Detroit Pistons (20-13) vs Orlando Magic (17-15) • Impianto: Little Caesars Arena (Detroit)",
+      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Detroit Pistons (20-13) vs Orlando Magic (17-15) • Impianto: Little Caesars Arena (Detroit)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -4135,7 +4106,7 @@
       "home": "Toronto Raptors",
       "away": "Los Angeles Clippers",
       "venue": "Scotiabank Arena",
-      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare per squadra, 4 quarti da 12 minuti • Record: Toronto Raptors (14-19) vs Los Angeles Clippers (6-26) • Impianto: Scotiabank Arena (Toronto)",
+      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Toronto Raptors (14-19) vs Los Angeles Clippers (6-26) • Impianto: Scotiabank Arena (Toronto)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -4170,7 +4141,7 @@
       "home": "Wake Forest Demon Deacons",
       "away": "Texas Longhorns",
       "venue": "Rose Bowl",
-      "note": "Football americano universitario USA • Stagione dei Bowl e Playoff nazionali CFP a eliminazione diretta • Bowl/Playoff: College Football Playoff Quarterfinal at the Rose Bowl Game Pres. by Prudential • Record: #4 Wake Forest Demon Deacons (12-1) vs #5 Texas Longhorns (11-3) • Impianto: Rose Bowl (Pasadena)",
+      "note": "Football americano universitario USA • Bowl e Playoff CFP • Bowl/Playoff: College Football Playoff Quarterfinal at the Rose Bowl Game Pres. by Prudential • Record: #4 Wake Forest Demon Deacons (12-1) vs #5 Texas Longhorns (11-3) • Impianto: Rose Bowl (Pasadena)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -4205,7 +4176,7 @@
       "home": "Milwaukee Bucks",
       "away": "Philadelphia 76ers",
       "venue": "Fiserv Forum",
-      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare per squadra, 4 quarti da 12 minuti • Record: Milwaukee Bucks (5-29) vs Philadelphia 76ers (22-12) • Impianto: Fiserv Forum (Milwaukee)",
+      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Milwaukee Bucks (5-29) vs Philadelphia 76ers (22-12) • Impianto: Fiserv Forum (Milwaukee)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -4234,7 +4205,7 @@
       "home": "Houston Rockets",
       "away": "Dallas Mavericks",
       "venue": "Toyota Center (Houston)",
-      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare per squadra, 4 quarti da 12 minuti • Record: Houston Rockets (22-11) vs Dallas Mavericks (20-11) • Impianto: Toyota Center (Houston)",
+      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Houston Rockets (22-11) vs Dallas Mavericks (20-11) • Impianto: Toyota Center (Houston)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -4287,7 +4258,7 @@
       "home": "Italia",
       "away": "Danimarca",
       "venue": "RAC Arena, Perth",
-      "note": "Torneo misto a squadre ATP/WTA di apertura stagione (singolare maschile, femminile e doppio misto) • Perth & Sydney • Gratis su SuperTennis • Impianto: RAC Arena, Perth • In chiaro in Italia su SuperTennis",
+      "note": "Torneo misto a squadre ATP/WTA di apertura stagione • Perth & Sydney • Gratis su SuperTennis • Impianto: RAC Arena, Perth • In chiaro in Italia su SuperTennis",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -4328,7 +4299,7 @@
       "home": "Utah Jazz",
       "away": "Boston Celtics",
       "venue": "Delta Center",
-      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare per squadra, 4 quarti da 12 minuti • Record: Utah Jazz (9-25) vs Boston Celtics (25-8) • Impianto: Delta Center (Salt Lake City)",
+      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Utah Jazz (9-25) vs Boston Celtics (25-8) • Impianto: Delta Center (Salt Lake City)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -4351,7 +4322,7 @@
       "home": "Repubblica Ceca",
       "away": "Grecia",
       "venue": "Ken Rosewall Arena, Sydney",
-      "note": "Torneo misto a squadre ATP/WTA di apertura stagione (singolare maschile, femminile e doppio misto) • Perth & Sydney • Gratis su SuperTennis • Impianto: Ken Rosewall Arena, Sydney • In chiaro in Italia su SuperTennis",
+      "note": "Torneo misto a squadre ATP/WTA di apertura stagione • Perth & Sydney • Gratis su SuperTennis • Impianto: Ken Rosewall Arena, Sydney • In chiaro in Italia su SuperTennis",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -4380,7 +4351,7 @@
       "home": "Sydney Thunder",
       "away": "Perth Scorchers",
       "venue": "Sydney Showground Stadium",
-      "note": "Principale campionato australiano di cricket in formato rapido T20 (20 over per squadra, ~3 ore) • Impianto: Sydney Showground Stadium",
+      "note": "Principale campionato australiano di cricket in formato rapido T20 • Impianto: Sydney Showground Stadium",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -4409,7 +4380,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Tappa ufficiale di Coppa del Mondo FIS di Sci Alpino • Pista Podkoren, Kranjska Gora (Slovenia)",
+      "note": "Coppa del Mondo FIS di Sci Alpino • Podkoren, Kranjska Gora (Slovenia)",
       "validation": "calendar_venue",
       "broadcasts": [
         {
@@ -4540,7 +4511,7 @@
       "home": "Stati Uniti",
       "away": "Kazakistan",
       "venue": "RAC Arena, Perth",
-      "note": "Torneo misto a squadre ATP/WTA di apertura stagione (singolare maschile, femminile e doppio misto) • Perth & Sydney • Gratis su SuperTennis • Impianto: RAC Arena, Perth • In chiaro in Italia su SuperTennis",
+      "note": "Torneo misto a squadre ATP/WTA di apertura stagione • Perth & Sydney • Gratis su SuperTennis • Impianto: RAC Arena, Perth • In chiaro in Italia su SuperTennis",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -4569,7 +4540,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Tappa ufficiale di Coppa del Mondo IBU di Biathlon • Altopiano di Pokljuka (Slovenia)",
+      "note": "Coppa del Mondo IBU di Biathlon • Pokljuka (Slovenia)",
       "validation": "calendar_venue",
       "broadcasts": [
         {
@@ -4866,7 +4837,7 @@
       "home": "Brighton",
       "away": "Manchester Utd",
       "venue": "American Express Stadium",
-      "note": "Massimo campionato inglese di calcio (20 squadre), il più seguito al mondo • In Italia su Sky Sport / NOW • Classifica: Brighton 3ª (34 pt, +25) vs Manchester Utd 15ª (17 pt, -10) • Impianto: American Express Stadium (Falmer)",
+      "note": "Massimo campionato inglese di calcio (20 squadre) • In Italia su Sky Sport / NOW • Classifica: Brighton 3ª (34 pt, +25) vs Manchester Utd 15ª (17 pt, -10) • Impianto: American Express Stadium (Falmer)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -5021,7 +4992,7 @@
       "home": "Dundee",
       "away": "Dundee United",
       "venue": "The Scot Foam Stadium at Dens Park",
-      "note": "Massimo campionato scozzese di calcio (12 squadre), storica sfida tra Celtic e Rangers • Classifica: Dundee 6ª (23 pt, -15) vs Dundee United 4ª (29 pt, -4) • Impianto: The Scot Foam Stadium at Dens Park (Dundee)",
+      "note": "Massimo campionato scozzese di calcio (12 squadre) • Classifica: Dundee 6ª (23 pt, -15) vs Dundee United 4ª (29 pt, -4) • Impianto: The Scot Foam Stadium at Dens Park (Dundee)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -5109,52 +5080,6 @@
       "broadcasts": [
         {
           "channel_id": "polonia_eurosport_1_pl",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
-      "id": "hockey_su_ghiaccio:2027-01-02:cpberne-geneveservettehc",
-      "start_utc": "2027-01-02T12:55:00Z",
-      "end_utc_est": "2027-01-02T15:30:00Z",
-      "date_rome": "2027-01-02",
-      "time_rome": "13:55",
-      "sport": "Hockey su ghiaccio",
-      "competition": "National League",
-      "title": "Genève-Servette HC - CP Berne",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Massima serie svizzera di hockey su ghiaccio, tra i campionati europei con il tasso tecnico più alto",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "svizzera_mysports_2",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
-      "id": "hockey_su_ghiaccio:2027-01-02:bern-geneveservettehc",
-      "start_utc": "2027-01-02T12:55:00Z",
-      "end_utc_est": "2027-01-02T15:30:00Z",
-      "date_rome": "2027-01-02",
-      "time_rome": "13:55",
-      "sport": "Hockey su ghiaccio",
-      "competition": "National League",
-      "title": "Genève-Servette HC - SC Bern",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Massima serie svizzera di hockey su ghiaccio, tra i campionati europei con il tasso tecnico più alto",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "svizzera_mysports_2",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
@@ -5340,7 +5265,7 @@
       "home": "Al Faisaly",
       "away": "Al Riyadh",
       "venue": "Al Majma'a Sport City Stadium",
-      "note": "Roshn Saudi League: massima serie saudita di calcio • Gratis in Arabia Saudita su Thmanyah (TV e app) e selezioni in chiaro all'estero • Classifica: Al Faisaly 14ª (14 pt, -12) vs Al Riyadh 16ª (13 pt, -25) • Scontro diretto • Impianto: Al Majma'a Sport City Stadium (Al Majma'ah)",
+      "note": "Roshn Saudi League: massima serie saudita di calcio • Gratis in Arabia Saudita su Thmanyah • Classifica: Al Faisaly 14ª (14 pt, -12) vs Al Riyadh 16ª (13 pt, -25) • Scontro diretto • Impianto: Al Majma'a Sport City Stadium (Al Majma'ah)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -5737,7 +5662,7 @@
       "home": "Al Diriyah",
       "away": "Al Shabab",
       "venue": "Al-Awwal Park",
-      "note": "Roshn Saudi League: massima serie saudita di calcio • Gratis in Arabia Saudita su Thmanyah (TV e app) e selezioni in chiaro all'estero • Classifica: Al Diriyah 10ª (20 pt, -2) vs Al Shabab 7ª (24 pt, +8) • Impianto: Al-Awwal Park (King Fahd International Stadium)",
+      "note": "Roshn Saudi League: massima serie saudita di calcio • Gratis in Arabia Saudita su Thmanyah • Classifica: Al Diriyah 10ª (20 pt, -2) vs Al Shabab 7ª (24 pt, +8) • Impianto: Al-Awwal Park (King Fahd International Stadium)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -5755,29 +5680,6 @@
       ]
     },
     {
-      "id": "calcio:2027-01-02:anorthosis-apoelnicosia",
-      "start_utc": "2027-01-02T15:00:00Z",
-      "end_utc_est": "2027-01-02T17:00:00Z",
-      "date_rome": "2027-01-02",
-      "time_rome": "16:00",
-      "sport": "Calcio",
-      "competition": "Cyprus League",
-      "title": "APOEL Nicosia - Anorthosis",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "serbia_arena_sport_6_rs",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        }
-      ]
-    },
-    {
       "id": "calcio:2027-01-02:arsenal-ipswich",
       "start_utc": "2027-01-02T15:00:00Z",
       "end_utc_est": "2027-01-02T17:00:00Z",
@@ -5789,7 +5691,7 @@
       "home": "Arsenal",
       "away": "Ipswich Town",
       "venue": "Emirates Stadium",
-      "note": "Massimo campionato inglese di calcio (20 squadre), il più seguito al mondo • In Italia su Sky Sport / NOW • Classifica: Arsenal 1ª (41 pt, +15) vs Ipswich Town 20ª (13 pt, -21) • Impianto: Emirates Stadium (London)",
+      "note": "Massimo campionato inglese di calcio (20 squadre) • In Italia su Sky Sport / NOW • Classifica: Arsenal 1ª (41 pt, +15) vs Ipswich Town 20ª (13 pt, -21) • Impianto: Emirates Stadium (London)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -5943,6 +5845,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "svezia_v_sport_premium",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "turchia_bein_sports_3_tr",
           "tier": "pay",
           "pre_game_min": 0,
@@ -5974,7 +5882,7 @@
       "home": "Brentford",
       "away": "Crystal Palace",
       "venue": "Gtech Community Stadium",
-      "note": "Massimo campionato inglese di calcio (20 squadre), il più seguito al mondo • In Italia su Sky Sport / NOW • Classifica: Brentford 6ª (29 pt, +14) vs Crystal Palace 19ª (13 pt, -18) • Impianto: Gtech Community Stadium (Brentford)",
+      "note": "Massimo campionato inglese di calcio (20 squadre) • In Italia su Sky Sport / NOW • Classifica: Brentford 6ª (29 pt, +14) vs Crystal Palace 19ª (13 pt, -18) • Impianto: Gtech Community Stadium (Brentford)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -6123,7 +6031,7 @@
       "home": "Liverpool",
       "away": "Coventry City",
       "venue": "Anfield",
-      "note": "Massimo campionato inglese di calcio (20 squadre), il più seguito al mondo • In Italia su Sky Sport / NOW • Classifica: Liverpool 4ª (33 pt, +10) vs Coventry City 17ª (16 pt, -21) • Impianto: Anfield (Liverpool)",
+      "note": "Massimo campionato inglese di calcio (20 squadre) • In Italia su Sky Sport / NOW • Classifica: Liverpool 4ª (33 pt, +10) vs Coventry City 17ª (16 pt, -21) • Impianto: Anfield (Liverpool)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -6332,7 +6240,7 @@
       "home": "Nottingham Forest",
       "away": "Fulham",
       "venue": "The City Ground",
-      "note": "Massimo campionato inglese di calcio (20 squadre), il più seguito al mondo • In Italia su Sky Sport / NOW • Classifica: Nottingham Forest 13ª (19 pt, -6) vs Fulham 18ª (13 pt, -13) • Impianto: The City Ground (Nottingham)",
+      "note": "Massimo campionato inglese di calcio (20 squadre) • In Italia su Sky Sport / NOW • Classifica: Nottingham Forest 13ª (19 pt, -6) vs Fulham 18ª (13 pt, -13) • Impianto: The City Ground (Nottingham)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -6463,7 +6371,7 @@
       "home": "Sunderland",
       "away": "Hull City",
       "venue": "Stadium of Light",
-      "note": "Massimo campionato inglese di calcio (20 squadre), il più seguito al mondo • In Italia su Sky Sport / NOW • Classifica: Sunderland 16ª (17 pt, -11) vs Hull City 11ª (25 pt, +1) • Impianto: Stadium of Light (Sunderland)",
+      "note": "Massimo campionato inglese di calcio (20 squadre) • In Italia su Sky Sport / NOW • Classifica: Sunderland 16ª (17 pt, -11) vs Hull City 11ª (25 pt, +1) • Impianto: Stadium of Light (Sunderland)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -6600,7 +6508,7 @@
       "home": "Scarlets",
       "away": "Dragons",
       "venue": "Parc y Scarlets",
-      "note": "Lega internazionale di rugby a 15 con club di Italia (Benetton e Zebre), Irlanda, Galles, Scozia e Sudafrica • Forma: Scarlets (LLLLL) vs Dragons (WLWLW) • Impianto: Parc y Scarlets (Llanelli)",
+      "note": "Lega internazionale di rugby a 15 con Benetton Treviso e Zebre • Forma: Scarlets (LLLLL) vs Dragons (WLWLW) • Impianto: Parc y Scarlets (Llanelli)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -6623,7 +6531,7 @@
       "home": "Sharks",
       "away": "Lions",
       "venue": "Hollywoodbets Kings Park",
-      "note": "Lega internazionale di rugby a 15 con club di Italia (Benetton e Zebre), Irlanda, Galles, Scozia e Sudafrica • Forma: Sharks (LWWWW) vs Lions (LLWLL) • Impianto: Hollywoodbets Kings Park (Durban)",
+      "note": "Lega internazionale di rugby a 15 con Benetton Treviso e Zebre • Forma: Sharks (LWWWW) vs Lions (LLWLL) • Impianto: Hollywoodbets Kings Park (Durban)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -6646,7 +6554,7 @@
       "home": "Zebre",
       "away": "Glasgow Warriors",
       "venue": "Stadio Sergio Lanfranchi",
-      "note": "Lega internazionale di rugby a 15 con club di Italia (Benetton e Zebre), Irlanda, Galles, Scozia e Sudafrica • Forma: Zebre (LLLLL) vs Glasgow Warriors (WLWTW) • Impianto: Stadio Sergio Lanfranchi (Parma)",
+      "note": "Lega internazionale di rugby a 15 con Benetton Treviso e Zebre • Forma: Zebre (LLLLL) vs Glasgow Warriors (WLWTW) • Impianto: Stadio Sergio Lanfranchi (Parma)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -6877,7 +6785,7 @@
       "home": "Olimpia Milano",
       "away": "Varese",
       "venue": "Unipol Forum",
-      "note": "Massimo campionato italiano di basket maschile (16 squadre, 4 quarti da 10 min) • Tutte su LBA TV, selezioni su Sky Sport e Cielo • Impianto: Unipol Forum",
+      "note": "Massimo campionato italiano di basket maschile (16 squadre) • Tutte su LBA TV, selezioni su Sky Sport e Cielo • Impianto: Unipol Forum",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -6900,7 +6808,7 @@
       "home": "Brest",
       "away": "Marsiglia",
       "venue": "Stade Francis-Le Blé",
-      "note": "Massimo campionato francese di calcio (18 squadre) • Grande vetrina di talenti emergenti • Classifica: Brest 9ª (21 pt, +6) vs Marsiglia 2ª (27 pt, +11) • Impianto: Stade Francis-Le Blé (Brest)",
+      "note": "Massimo campionato francese di calcio (18 squadre) • Classifica: Brest 9ª (21 pt, +6) vs Marsiglia 2ª (27 pt, +11) • Impianto: Stade Francis-Le Blé (Brest)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -6995,7 +6903,7 @@
       "home": "Al Qadsiah",
       "away": "Al Khaleej",
       "venue": "Aramco Stadium",
-      "note": "Roshn Saudi League: massima serie saudita di calcio • Gratis in Arabia Saudita su Thmanyah (TV e app) e selezioni in chiaro all'estero • Classifica: Al Qadsiah 3ª (37 pt, +27) vs Al Khaleej 12ª (16 pt, -12) • Impianto: Aramco Stadium (Khobar)",
+      "note": "Roshn Saudi League: massima serie saudita di calcio • Gratis in Arabia Saudita su Thmanyah • Classifica: Al Qadsiah 3ª (37 pt, +27) vs Al Khaleej 12ª (16 pt, -12) • Impianto: Aramco Stadium (Khobar)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -7292,7 +7200,7 @@
       "home": "Wisconsin Badgers",
       "away": "Oklahoma Sooners",
       "venue": "Camping World Stadium",
-      "note": "Football americano universitario USA • Stagione dei Bowl e Playoff nazionali CFP a eliminazione diretta • Bowl/Playoff: Ethos Citrus Bowl • Record: #25 Wisconsin Badgers (8-4) vs #14 Oklahoma Sooners (8-4) • Impianto: Camping World Stadium (Orlando)",
+      "note": "Football americano universitario USA • Bowl e Playoff CFP • Bowl/Playoff: Ethos Citrus Bowl • Record: #25 Wisconsin Badgers (8-4) vs #14 Oklahoma Sooners (8-4) • Impianto: Camping World Stadium (Orlando)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -7316,29 +7224,6 @@
       ]
     },
     {
-      "id": "hockey_su_ghiaccio:2027-01-02:bostonfleet-ottawacharge",
-      "start_utc": "2027-01-02T17:00:00Z",
-      "end_utc_est": "2027-01-02T19:35:00Z",
-      "date_rome": "2027-01-02",
-      "time_rome": "18:00",
-      "sport": "Hockey su ghiaccio",
-      "competition": "Hockey su ghiaccio",
-      "title": "Ottawa Charge - Boston Fleet",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "canada_sportsnet_ontario",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
       "id": "rugby:2027-01-02:connacht-munster",
       "start_utc": "2027-01-02T17:15:00Z",
       "end_utc_est": "2027-01-02T19:10:00Z",
@@ -7350,7 +7235,7 @@
       "home": "Connacht",
       "away": "Munster",
       "venue": "Dexcom Stadium",
-      "note": "Lega internazionale di rugby a 15 con club di Italia (Benetton e Zebre), Irlanda, Galles, Scozia e Sudafrica • Forma: Connacht (LWWWL) vs Munster (WWWWL) • Impianto: Dexcom Stadium (Galway)",
+      "note": "Lega internazionale di rugby a 15 con Benetton Treviso e Zebre • Forma: Connacht (LWWWL) vs Munster (WWWWL) • Impianto: Dexcom Stadium (Galway)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -7379,7 +7264,7 @@
       "home": "Bournemouth",
       "away": "Aston Villa",
       "venue": "Vitality Stadium",
-      "note": "Massimo campionato inglese di calcio (20 squadre), il più seguito al mondo • In Italia su Sky Sport / NOW • Classifica: Bournemouth 10ª (26 pt, +1) vs Aston Villa 8ª (28 pt, +5) • Scontro diretto • Impianto: Vitality Stadium (Bournemouth)",
+      "note": "Massimo campionato inglese di calcio (20 squadre) • In Italia su Sky Sport / NOW • Classifica: Bournemouth 10ª (26 pt, +1) vs Aston Villa 8ª (28 pt, +5) • Scontro diretto • Impianto: Vitality Stadium (Bournemouth)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -7695,7 +7580,7 @@
       "home": "Cardiff Rugby",
       "away": "Ospreys",
       "venue": "Cardiff Arms Park",
-      "note": "Lega internazionale di rugby a 15 con club di Italia (Benetton e Zebre), Irlanda, Galles, Scozia e Sudafrica • Forma: Cardiff Rugby (LWLLW) vs Ospreys (WLWLL) • Impianto: Cardiff Arms Park",
+      "note": "Lega internazionale di rugby a 15 con Benetton Treviso e Zebre • Forma: Cardiff Rugby (LWLLW) vs Ospreys (WLWLL) • Impianto: Cardiff Arms Park",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -7718,7 +7603,7 @@
       "home": "Edinburgh",
       "away": "Benetton Treviso",
       "venue": "Hive Stadium",
-      "note": "Lega internazionale di rugby a 15 con club di Italia (Benetton e Zebre), Irlanda, Galles, Scozia e Sudafrica • Forma: Edinburgh (LLLWL) vs Benetton Treviso (WWWTW) • Impianto: Hive Stadium (Edinburgh)",
+      "note": "Lega internazionale di rugby a 15 con Benetton Treviso e Zebre • Forma: Edinburgh (LLLWL) vs Benetton Treviso (WWWTW) • Impianto: Hive Stadium (Edinburgh)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -7736,35 +7621,6 @@
       ]
     },
     {
-      "id": "calcio:2027-01-02:cliftonville-glentoran",
-      "start_utc": "2027-01-02T18:00:00Z",
-      "end_utc_est": "2027-01-02T20:00:00Z",
-      "date_rome": "2027-01-02",
-      "time_rome": "19:00",
-      "sport": "Calcio",
-      "competition": "NIFL Premiership",
-      "title": "Glentoran - Cliftonville",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Massimo campionato nordirlandese di calcio",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "inghilterra_bbc_iplayer",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "inghilterra_bbc_sport",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        }
-      ]
-    },
-    {
       "id": "hockey_su_ghiaccio:2027-01-02:floridapanthers-montrealcanadiens",
       "start_utc": "2027-01-02T18:00:00Z",
       "end_utc_est": "2027-01-02T20:35:00Z",
@@ -7776,7 +7632,7 @@
       "home": "Florida Panthers",
       "away": "Montréal Canadiens",
       "venue": "Amerant Bank Arena",
-      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio (3 tempi da 20 min) • In Italia su Disney+ • Record: Florida Panthers (24-11-5) vs Montreal Canadiens (20-13-8) • Impianto: Amerant Bank Arena (Sunrise)",
+      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio • In Italia su Disney+ • Record: Florida Panthers (24-11-5) vs Montreal Canadiens (20-13-8) • Impianto: Amerant Bank Arena (Sunrise)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -7835,7 +7691,7 @@
       "home": "Charlotte Hornets",
       "away": "Cleveland Cavaliers",
       "venue": "Spectrum Center",
-      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare per squadra, 4 quarti da 12 minuti • Record: Charlotte Hornets (14-18) vs Cleveland Cavaliers (15-18) • Impianto: Spectrum Center (Charlotte)",
+      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Charlotte Hornets (14-18) vs Cleveland Cavaliers (15-18) • Impianto: Spectrum Center (Charlotte)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -7871,202 +7727,6 @@
       ]
     },
     {
-      "id": "nba:2027-01-02:maineceltics-motorcruise",
-      "start_utc": "2027-01-02T18:00:00Z",
-      "end_utc_est": "2027-01-02T20:35:00Z",
-      "date_rome": "2027-01-02",
-      "time_rome": "19:00",
-      "sport": "NBA",
-      "competition": "NBA G League",
-      "title": "Motor City Cruise - Maine Celtics",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Lega di sviluppo ufficiale della NBA nordamericana",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "usa_nba_tv",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        }
-      ]
-    },
-    {
-      "id": "hockey_su_ghiaccio:2027-01-02:lugano-rapperswiljonalakers",
-      "start_utc": "2027-01-02T18:15:00Z",
-      "end_utc_est": "2027-01-02T20:50:00Z",
-      "date_rome": "2027-01-02",
-      "time_rome": "19:15",
-      "sport": "Hockey su ghiaccio",
-      "competition": "National League",
-      "title": "SC Rapperswil-Jona Lakers - Lugano",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Massima serie svizzera di hockey su ghiaccio, tra i campionati europei con il tasso tecnico più alto",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "svizzera_mysports_10",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
-      "id": "hockey_su_ghiaccio:2027-01-02:ehcbielbienne-scltigers",
-      "start_utc": "2027-01-02T18:40:00Z",
-      "end_utc_est": "2027-01-02T21:15:00Z",
-      "date_rome": "2027-01-02",
-      "time_rome": "19:40",
-      "sport": "Hockey su ghiaccio",
-      "competition": "National League",
-      "title": "EHC Biel-Bienne - SCL Tigers",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Massima serie svizzera di hockey su ghiaccio, tra i campionati europei con il tasso tecnico più alto",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "svizzera_mysports_1",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "svizzera_mysports_7",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
-      "id": "hockey_su_ghiaccio:2027-01-02:ehckloten-hcfribourggotteron",
-      "start_utc": "2027-01-02T18:40:00Z",
-      "end_utc_est": "2027-01-02T21:15:00Z",
-      "date_rome": "2027-01-02",
-      "time_rome": "19:40",
-      "sport": "Hockey su ghiaccio",
-      "competition": "National League",
-      "title": "EHC Kloten - HC Fribourg-Gottéron",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Massima serie svizzera di hockey su ghiaccio, tra i campionati europei con il tasso tecnico più alto",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "svizzera_mysports_5",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
-      "id": "hockey_su_ghiaccio:2027-01-02:hcajoie-hcdavos",
-      "start_utc": "2027-01-02T18:40:00Z",
-      "end_utc_est": "2027-01-02T21:15:00Z",
-      "date_rome": "2027-01-02",
-      "time_rome": "19:40",
-      "sport": "Hockey su ghiaccio",
-      "competition": "National League",
-      "title": "HC Ajoie - HC Davos",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Massima serie svizzera di hockey su ghiaccio, tra i campionati europei con il tasso tecnico più alto",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "svizzera_mysports_3",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
-      "id": "hockey_su_ghiaccio:2027-01-02:hcambripiotta-lausannehc",
-      "start_utc": "2027-01-02T18:40:00Z",
-      "end_utc_est": "2027-01-02T21:15:00Z",
-      "date_rome": "2027-01-02",
-      "time_rome": "19:40",
-      "sport": "Hockey su ghiaccio",
-      "competition": "National League",
-      "title": "HC Ambrì-Piotta - Lausanne HC",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Massima serie svizzera di hockey su ghiaccio, tra i campionati europei con il tasso tecnico più alto",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "svizzera_mysports_4",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
-      "id": "hockey_su_ghiaccio:2027-01-02:hclugano-rapperswiljonalakers",
-      "start_utc": "2027-01-02T18:40:00Z",
-      "end_utc_est": "2027-01-02T21:15:00Z",
-      "date_rome": "2027-01-02",
-      "time_rome": "19:40",
-      "sport": "Hockey su ghiaccio",
-      "competition": "National League",
-      "title": "SC Rapperswil-Jona Lakers - HC Lugano",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Massima serie svizzera di hockey su ghiaccio, tra i campionati europei con il tasso tecnico più alto",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "svizzera_mysports_6",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
-      "id": "hockey_su_ghiaccio:2027-01-02:evzug-zsclions",
-      "start_utc": "2027-01-02T18:40:00Z",
-      "end_utc_est": "2027-01-02T21:15:00Z",
-      "date_rome": "2027-01-02",
-      "time_rome": "19:40",
-      "sport": "Hockey su ghiaccio",
-      "competition": "National League",
-      "title": "ZSC Lions - EV Zug",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Massima serie svizzera di hockey su ghiaccio, tra i campionati europei con il tasso tecnico più alto",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "svizzera_mysports_1",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "svizzera_mysports_8",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
       "id": "basket:2027-01-02:bcroma-reggioemilia",
       "start_utc": "2027-01-02T19:00:00Z",
       "end_utc_est": "2027-01-02T21:05:00Z",
@@ -8078,7 +7738,7 @@
       "home": "Reggio Emilia",
       "away": "BC Roma",
       "venue": "PalaBigi",
-      "note": "Massimo campionato italiano di basket maschile (16 squadre, 4 quarti da 10 min) • Tutte su LBA TV, selezioni su Sky Sport e Cielo • Impianto: PalaBigi",
+      "note": "Massimo campionato italiano di basket maschile (16 squadre) • Tutte su LBA TV, selezioni su Sky Sport e Cielo • Impianto: PalaBigi",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -8107,7 +7767,7 @@
       "home": "Trento",
       "away": "Verona",
       "venue": "BTS Arena",
-      "note": "Massimo campionato italiano di basket maschile (16 squadre, 4 quarti da 10 min) • Tutte su LBA TV, selezioni su Sky Sport e Cielo • Impianto: BTS Arena",
+      "note": "Massimo campionato italiano di basket maschile (16 squadre) • Tutte su LBA TV, selezioni su Sky Sport e Cielo • Impianto: BTS Arena",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -8130,7 +7790,7 @@
       "home": "",
       "away": "",
       "venue": "",
-      "note": "Campionato Mondiale PDC di freccette: torneo natalizio a eliminazione diretta all'Alexandra Palace di Londra",
+      "note": "Campionato Mondiale PDC di freccette • Alexandra Palace, Londra",
       "validation": "calendar_venue",
       "broadcasts": [
         {
@@ -8195,7 +7855,7 @@
       "home": "Maxima Roma",
       "away": "Scafati",
       "venue": "Palazzetto dello Sport",
-      "note": "Massimo campionato italiano di basket maschile (16 squadre, 4 quarti da 10 min) • Tutte su LBA TV, selezioni su Sky Sport e Cielo • Impianto: Palazzetto dello Sport",
+      "note": "Massimo campionato italiano di basket maschile (16 squadre) • Tutte su LBA TV, selezioni su Sky Sport e Cielo • Impianto: Palazzetto dello Sport",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -8415,7 +8075,7 @@
       "home": "Leinster",
       "away": "Ulster",
       "venue": "Laya Arena",
-      "note": "Lega internazionale di rugby a 15 con club di Italia (Benetton e Zebre), Irlanda, Galles, Scozia e Sudafrica • Forma: Leinster (LWLWW) vs Ulster (WWWWL) • Impianto: Laya Arena (Dublin)",
+      "note": "Lega internazionale di rugby a 15 con Benetton Treviso e Zebre • Forma: Leinster (LWLWW) vs Ulster (WWWWL) • Impianto: Laya Arena (Dublin)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -8491,7 +8151,7 @@
       "home": "AS Monaco",
       "away": "Nice",
       "venue": "Stade Louis II",
-      "note": "Massimo campionato francese di calcio (18 squadre) • Grande vetrina di talenti emergenti • Classifica: AS Monaco 5ª (23 pt, +3) vs Nice 11ª (20 pt, +3) • Impianto: Stade Louis II (Monaco)",
+      "note": "Massimo campionato francese di calcio (18 squadre) • Classifica: AS Monaco 5ª (23 pt, +3) vs Nice 11ª (20 pt, +3) • Impianto: Stade Louis II (Monaco)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -8807,7 +8467,7 @@
       "home": "Lorient",
       "away": "AJ Auxerre",
       "venue": "Stade du Moustoir - Yves Allainmat",
-      "note": "Massimo campionato francese di calcio (18 squadre) • Grande vetrina di talenti emergenti • Classifica: Lorient 8ª (22 pt, +3) vs AJ Auxerre 16ª (13 pt, -13) • Impianto: Stade du Moustoir - Yves Allainmat (Lorient)",
+      "note": "Massimo campionato francese di calcio (18 squadre) • Classifica: Lorient 8ª (22 pt, +3) vs AJ Auxerre 16ª (13 pt, -13) • Impianto: Stade du Moustoir - Yves Allainmat (Lorient)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -8878,7 +8538,7 @@
       "home": "Toulouse",
       "away": "Angers",
       "venue": "Stadium Municipal de Toulouse",
-      "note": "Massimo campionato francese di calcio (18 squadre) • Grande vetrina di talenti emergenti • Classifica: Toulouse 12ª (18 pt, +0) vs Angers 17ª (11 pt, -17) • Impianto: Stadium Municipal de Toulouse",
+      "note": "Massimo campionato francese di calcio (18 squadre) • Classifica: Toulouse 12ª (18 pt, +0) vs Angers 17ª (11 pt, -17) • Impianto: Stadium Municipal de Toulouse",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -8949,7 +8609,7 @@
       "home": "Troyes",
       "away": "Stade Rennais",
       "venue": "Stade de l'Aube",
-      "note": "Massimo campionato francese di calcio (18 squadre) • Grande vetrina di talenti emergenti • Classifica: Troyes 14ª (14 pt, -11) vs Stade Rennais 6ª (23 pt, +2) • Impianto: Stade de l'Aube (Paris)",
+      "note": "Massimo campionato francese di calcio (18 squadre) • Classifica: Troyes 14ª (14 pt, -11) vs Stade Rennais 6ª (23 pt, +2) • Impianto: Stade de l'Aube (Paris)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -9056,7 +8716,7 @@
       "home": "Sporting Lisbona",
       "away": "Santa Clara",
       "venue": "Estádio José Alvalade",
-      "note": "Massimo campionato portoghese di calcio (18 squadre), dominato storicamente da Benfica, Porto e Sporting • In Italia su DAZN • Classifica: Sporting Lisbona 3ª (33 pt, +16) vs Santa Clara 4ª (29 pt, +12) • Sfida di vertice • Impianto: Estádio José Alvalade (Lisbon)",
+      "note": "Massimo campionato portoghese di calcio (18 squadre) • In Italia su DAZN • Classifica: Sporting Lisbona 3ª (33 pt, +16) vs Santa Clara 4ª (29 pt, +12) • Sfida di vertice • Impianto: Estádio José Alvalade (Lisbon)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -9151,7 +8811,7 @@
       "home": "Louisiana Tech Bulldogs",
       "away": "Memphis Tigers",
       "venue": "Gerald J. Ford Stadium",
-      "note": "Football americano universitario USA • Stagione dei Bowl e Playoff nazionali CFP a eliminazione diretta • Bowl/Playoff: SERVPRO First Responder Bowl • Record: Louisiana Tech Bulldogs (9-4) vs Memphis Tigers (8-4) • Impianto: Gerald J. Ford Stadium (Dallas)",
+      "note": "Football americano universitario USA • Bowl e Playoff CFP • Bowl/Playoff: SERVPRO First Responder Bowl • Record: Louisiana Tech Bulldogs (9-4) vs Memphis Tigers (8-4) • Impianto: Gerald J. Ford Stadium (Dallas)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -9186,7 +8846,7 @@
       "home": "Detroit Red Wings",
       "away": "Edmonton Oilers",
       "venue": "Little Caesars Arena",
-      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio (3 tempi da 20 min) • In Italia su Disney+ • Record: Detroit Red Wings (15-20-5) vs Edmonton Oilers (29-9-4) • Impianto: Little Caesars Arena (Detroit)",
+      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio • In Italia su Disney+ • Record: Detroit Red Wings (15-20-5) vs Edmonton Oilers (29-9-4) • Impianto: Little Caesars Arena (Detroit)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -9227,7 +8887,7 @@
       "home": "Jacksonville Jaguars",
       "away": "Washington Commanders",
       "venue": "EverBank Stadium",
-      "note": "Campionato professionistico USA di football americano • Regular Season di 17 gare e Playoff verso il Super Bowl • Record: Jacksonville Jaguars (11-4) vs Washington Commanders (7-7-1) • Impianto: EverBank Stadium (Jacksonville)",
+      "note": "Campionato professionistico USA di football americano • Record: Jacksonville Jaguars (11-4) vs Washington Commanders (7-7-1) • Impianto: EverBank Stadium (Jacksonville)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -9286,7 +8946,7 @@
       "home": "Denver Nuggets",
       "away": "New York Knicks",
       "venue": "Ball Arena",
-      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare per squadra, 4 quarti da 12 minuti • Record: Denver Nuggets (18-13) vs New York Knicks (17-16) • Impianto: Ball Arena (Denver)",
+      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Denver Nuggets (18-13) vs New York Knicks (17-16) • Impianto: Ball Arena (Denver)",
       "validation": "fixture_exact",
       "broadcasts": [
         {

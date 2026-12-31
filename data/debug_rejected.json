@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-31T19:40:10.920567Z",
-  "sample_count": 295,
+  "generated_at_utc": "2026-12-31T20:28:17.641877Z",
+  "sample_count": 294,
   "rejected": [
     {
       "date": "2026-12-31",
@@ -174,46 +174,6 @@
     },
     {
       "date": "2026-12-31",
-      "time": "02:55",
-      "sport": "Hockey su ghiaccio",
-      "title": "Coppa Spengler 2026: Semifinale 2: SCL Tigers - US Collegiate Selects",
-      "channel": "RSI La 2",
-      "country": "Svizzera",
-      "source": "epg:Svizzera",
-      "reason": "low_quorum"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "21:15",
-      "sport": "Hockey su ghiaccio",
-      "title": "Raphael Diaz - Letzte Eiszeit",
-      "channel": "MySports 1",
-      "country": "Svizzera",
-      "source": "epg:Svizzera",
-      "reason": "low_quorum"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "19:55",
-      "sport": "Hockey su ghiaccio",
-      "title": "National League: Finale del campionato 2026: HC Davos - HC Fribourg-Gottéron",
-      "channel": "MySports 10",
-      "country": "Svizzera",
-      "source": "epg:Svizzera",
-      "reason": "low_quorum"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "20:25",
-      "sport": "Hockey su ghiaccio",
-      "title": "National League: Finale del campionato 2026: HC Davos - HC Fribourg-Gottéron",
-      "channel": "MySports 10",
-      "country": "Svizzera",
-      "source": "epg:Svizzera",
-      "reason": "low_quorum"
-    },
-    {
-      "date": "2026-12-31",
       "time": "12:00",
       "sport": "Hockey su ghiaccio",
       "title": "Coupe Spengler 2026: Semifinale 1: Frölunda HC - Ilves",
@@ -247,6 +207,46 @@
       "time": "03:25",
       "sport": "Basket",
       "title": "Basketball: Partizan Belgrade - Zalgiris Kaunas",
+      "channel": "blue Zoom",
+      "country": "Svizzera",
+      "source": "epg:Svizzera",
+      "reason": "low_quorum"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "06:55",
+      "sport": "Basket",
+      "title": "Adrien Moerman, un double vainqueur de l'EuroLeague en Suisse",
+      "channel": "blue Zoom",
+      "country": "Svizzera",
+      "source": "epg:Svizzera",
+      "reason": "low_quorum"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "01:50",
+      "sport": "Basket",
+      "title": "Basketball: Paris Basketball - Étoile Rouge Belgrade",
+      "channel": "blue Zoom",
+      "country": "Svizzera",
+      "source": "epg:Svizzera",
+      "reason": "low_quorum"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "04:30",
+      "sport": "Basket",
+      "title": "Sur le Kanap de Natan Jurkovitz",
+      "channel": "blue Zoom",
+      "country": "Svizzera",
+      "source": "epg:Svizzera",
+      "reason": "low_quorum"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "05:00",
+      "sport": "Basket",
+      "title": "Basketball: Fenerbahçe Istanbul - Panathinaikos Athens",
       "channel": "blue Zoom",
       "country": "Svizzera",
       "source": "epg:Svizzera",
@@ -1444,6 +1444,36 @@
     },
     {
       "date": "2027-01-02",
+      "time": "19:00",
+      "sport": "Calcio",
+      "title": "Glentoran - Cliftonville",
+      "channel": "BBC iPlayer",
+      "country": "Inghilterra",
+      "source": "fotmob_tv",
+      "reason": "block_keyword"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "19:00",
+      "sport": "Calcio",
+      "title": "Glentoran - Cliftonville",
+      "channel": "BBC Sport",
+      "country": "Inghilterra",
+      "source": "fotmob_tv",
+      "reason": "block_keyword"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "16:00",
+      "sport": "Calcio",
+      "title": "APOEL Nicosia - Anorthosis",
+      "channel": "Arena Sport 6 RS",
+      "country": "Serbia",
+      "source": "fotmob_tv",
+      "reason": "block_keyword"
+    },
+    {
+      "date": "2027-01-02",
       "time": "14:00",
       "sport": "Calcio",
       "title": "Maccabi Haifa - Hapoel Ironi Kiryat Shmona",
@@ -1503,6 +1533,26 @@
       "reason": "block_keyword"
     },
     {
+      "date": "2027-01-01",
+      "time": "21:00",
+      "sport": "NBA",
+      "title": "Osceola Magic - Westchester Knicks",
+      "channel": "NBA TV",
+      "country": "USA",
+      "source": "livesportsontv",
+      "reason": "block_keyword"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "19:00",
+      "sport": "NBA",
+      "title": "Motor City Cruise - Maine Celtics",
+      "channel": "NBA TV",
+      "country": "USA",
+      "source": "livesportsontv",
+      "reason": "block_keyword"
+    },
+    {
       "date": "2026-12-31",
       "time": "06:00",
       "sport": "Pallavolo",
@@ -1553,143 +1603,93 @@
       "reason": "block_keyword"
     },
     {
-      "date": "2027-01-01",
-      "time": "02:15",
-      "sport": "Calcio",
-      "title": "Melbourne City vs Auckland (Australian Football League – R10) 2026 / 2027",
-      "channel": "Dubai Sports 2",
-      "country": "Emirati Arabi",
-      "source": "epg:Emirati Arabi",
-      "reason": "block_keyword"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "09:00",
-      "sport": "Calcio",
-      "title": "(Western Sydney Wanderers vs Macarthur ) Australian Football League 2026 / 2027",
-      "channel": "Dubai Sports 2",
-      "country": "Emirati Arabi",
-      "source": "epg:Emirati Arabi",
+      "date": "2027-01-02",
+      "time": "13:55",
+      "sport": "Hockey su ghiaccio",
+      "title": "National League: Genève-Servette HC - CP Berne",
+      "channel": "MySports 2",
+      "country": "Svizzera",
+      "source": "epg:Svizzera",
       "reason": "block_keyword"
     },
     {
       "date": "2027-01-02",
-      "time": "05:00",
-      "sport": "Calcio",
-      "title": "Wellington Phoenix vs Newcastle Jets Australian Football League 2026 / 2027",
-      "channel": "Dubai Sports 2",
-      "country": "Emirati Arabi",
-      "source": "epg:Emirati Arabi",
+      "time": "19:15",
+      "sport": "Hockey su ghiaccio",
+      "title": "National League: Aperçu des rencontres",
+      "channel": "MySports 2",
+      "country": "Svizzera",
+      "source": "epg:Svizzera",
+      "reason": "block_keyword"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "19:40",
+      "sport": "Hockey su ghiaccio",
+      "title": "National League: HC Ajoie - HC Davos",
+      "channel": "MySports 3",
+      "country": "Svizzera",
+      "source": "epg:Svizzera",
+      "reason": "block_keyword"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "19:40",
+      "sport": "Hockey su ghiaccio",
+      "title": "National League: HC Ambrì-Piotta - Lausanne HC",
+      "channel": "MySports 4",
+      "country": "Svizzera",
+      "source": "epg:Svizzera",
+      "reason": "block_keyword"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "19:40",
+      "sport": "Hockey su ghiaccio",
+      "title": "National League: EHC Kloten - HC Fribourg-Gottéron",
+      "channel": "MySports 5",
+      "country": "Svizzera",
+      "source": "epg:Svizzera",
+      "reason": "block_keyword"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "19:40",
+      "sport": "Hockey su ghiaccio",
+      "title": "National League: SC Rapperswil-Jona Lakers - HC Lugano",
+      "channel": "MySports 6",
+      "country": "Svizzera",
+      "source": "epg:Svizzera",
+      "reason": "block_keyword"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "19:40",
+      "sport": "Hockey su ghiaccio",
+      "title": "National League: EHC Biel-Bienne - SCL Tigers",
+      "channel": "MySports 7",
+      "country": "Svizzera",
+      "source": "epg:Svizzera",
+      "reason": "block_keyword"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "19:40",
+      "sport": "Hockey su ghiaccio",
+      "title": "National League: ZSC Lions - EV Zoug",
+      "channel": "MySports 8",
+      "country": "Svizzera",
+      "source": "epg:Svizzera",
       "reason": "block_keyword"
     },
     {
       "date": "2026-12-31",
-      "time": "16:00",
-      "sport": "Calcio",
-      "title": "Central Coast Mariners vs Melbourne City (Australian Football League) 2026 / 2027",
-      "channel": "Dubai Sports 1",
-      "country": "Emirati Arabi",
-      "source": "epg:Emirati Arabi",
-      "reason": "block_keyword"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "23:00",
-      "sport": "Calcio",
-      "title": "Western Sydney Wanderers vs Newcastle Jets (Australian Football League – R10) 2026 / 2027",
-      "channel": "Dubai Sports 1",
-      "country": "Emirati Arabi",
-      "source": "epg:Emirati Arabi",
-      "reason": "block_keyword"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "15:45",
-      "sport": "Calcio",
-      "title": "(Western Sydney Wanderers vs Macarthur ) Australian Football League 2026 / 2027",
-      "channel": "Dubai Sports 1",
-      "country": "Emirati Arabi",
-      "source": "epg:Emirati Arabi",
-      "reason": "block_keyword"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "09:40",
-      "sport": "Calcio",
-      "title": "Sydney vs Brisbane Roar Australian Football League 2026 / 2027",
-      "channel": "Dubai Sports 1",
-      "country": "Emirati Arabi",
-      "source": "epg:Emirati Arabi",
-      "reason": "block_keyword"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "14:00",
-      "sport": "Calcio",
-      "title": "Brisbane Roar vs Perth Glory (Australian Football League – R10) 2026 / 2027",
-      "channel": "Dubai Sports 1",
-      "country": "Emirati Arabi",
-      "source": "epg:Emirati Arabi",
-      "reason": "block_keyword"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "20:15",
-      "sport": "Pallamano",
-      "title": "Die deutsche Handball-Nationalmannschaft gegen Joko & Klaas",
-      "channel": "ProSieben",
-      "country": "Germania",
-      "source": "epg:Germania",
-      "reason": "block_keyword"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "02:35",
-      "sport": "Pallamano",
-      "title": "Die deutsche Handball-Nationalmannschaft gegen Joko & Klaas",
-      "channel": "ProSieben",
-      "country": "Germania",
-      "source": "epg:Germania",
-      "reason": "block_keyword"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "08:55",
-      "sport": "Calcio",
-      "title": "Fußball: A-League: Central Coast Mariners – Melbourne City (11. Spieltag)",
-      "channel": "Sportdigital",
-      "country": "Germania",
-      "source": "epg:Germania",
-      "reason": "block_keyword"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "05:30",
-      "sport": "Calcio",
-      "title": "Fußball: A-League: Central Coast Mariners – Melbourne City (11. Spieltag)",
-      "channel": "Sportdigital",
-      "country": "Germania",
-      "source": "epg:Germania",
-      "reason": "block_keyword"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "09:40",
-      "sport": "Calcio",
-      "title": "Fußball: A-League: Sydney FC – Brisbane Roar (11. Spieltag)",
-      "channel": "Sportdigital",
-      "country": "Germania",
-      "source": "epg:Germania",
-      "reason": "block_keyword"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "08:00",
-      "sport": "Calcio",
-      "title": "A-League Women: Western Sydney Wanderers Women v Adelaide United Women (Kick-off 7.00am)",
-      "channel": "TNT Sports 3",
-      "country": "Inghilterra",
-      "source": "epg:Inghilterra",
+      "time": "17:15",
+      "sport": "Hockey su ghiaccio",
+      "title": "Slow Hockey: National League",
+      "channel": "MySports 1",
+      "country": "Svizzera",
+      "source": "epg:Svizzera",
       "reason": "block_keyword"
     },
     {
@@ -1861,17 +1861,6 @@
       "country": "Lettonia",
       "source": "epg:Lettonia",
       "reason": "history_replay"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "16:00",
-      "sport": "Calcio",
-      "title": "Arsenal - Ipswich Town",
-      "channel": "V Sport Premium",
-      "country": "Svezia",
-      "source": "fotmob_tv",
-      "reason": "epg_conflict",
-      "detail": "Calcio: Premier League-studion: Förstudio"
     },
     {
       "date": "2027-01-01",
