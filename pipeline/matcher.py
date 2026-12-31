@@ -31,78 +31,44 @@ from pipeline.text_utils import (
 )
 
 _US_NET_MAP: list[tuple[str, str, str]] = [
-    ("ABC", "ABC", "USA"),
-    ("NBC", "NBC", "USA"),
-    ("CBS", "CBS", "USA"),
-    ("FOX", "FOX", "USA"),
-    ("ESPN2", "ESPN2", "USA"),
-    ("ESPN+", "ESPN+", "USA"),
-    ("ESPN DEPORTES", "ESPN Deportes", "USA"),
-    ("ESPN", "ESPN", "USA"),
-    ("TNT", "TNT", "USA"),
-    ("PEACOCK", "Peacock", "USA"),
-    ("NBA TV", "NBA TV", "USA"),
-    ("NFL NETWORK", "NFL Network", "USA"),
-    ("NFL NET", "NFL Network", "USA"),
-    ("TSN 1", "TSN 1", "Canada"),
-    ("TSN 3", "TSN 3", "Canada"),
-    ("TSN+", "TSN+", "Canada"),
-    ("RDS2", "RDS2", "Canada"),
-    ("RDS", "RDS", "Canada"),
-    ("TVA SPORTS", "TVA Sports", "Canada"),
-    ("TV4 HOCKEY", "TV4 Hockey", "Svezia"),
-    ("TV4 PLAY", "TV4 Play", "Svezia"),
-    ("WILLOW TV", "Willow TV", "USA"),
-    ("NETFLIX", "Netflix", "Italia"),
-    ("PRIME VIDEO", "Prime Video IT", "Italia"),
-    ("AMAZON", "Prime Video IT", "Italia"),
+    ("ABC", "ABC", "USA"), ("NBC", "NBC", "USA"), ("CBS", "CBS", "USA"), ("FOX", "FOX", "USA"),
+    ("ESPN2", "ESPN2", "USA"), ("ESPN+", "ESPN+", "USA"), ("ESPN DEPORTES", "ESPN Deportes", "USA"), ("ESPN", "ESPN", "USA"),
+    ("TNT", "TNT", "USA"), ("PEACOCK", "Peacock", "USA"), ("NBA TV", "NBA TV", "USA"),
+    ("NFL NETWORK", "NFL Network", "USA"), ("NFL NET", "NFL Network", "USA"),
+    ("TSN 1", "TSN 1", "Canada"), ("TSN 3", "TSN 3", "Canada"), ("TSN+", "TSN+", "Canada"),
+    ("RDS2", "RDS2", "Canada"), ("RDS", "RDS", "Canada"), ("TVA SPORTS", "TVA Sports", "Canada"),
+    ("TV4 HOCKEY", "TV4 Hockey", "Svezia"), ("TV4 PLAY", "TV4 Play", "Svezia"),
+    ("WILLOW TV", "Willow TV", "USA"), ("NETFLIX", "Netflix", "Italia"),
+    ("PRIME VIDEO", "Prime Video IT", "Italia"), ("AMAZON", "Prime Video IT", "Italia"),
     ("MAGENTASPORT DE", "MagentaSport DE", "Germania"),
-    ("RSI LA 2", "RSI La 2", "Svizzera"),
-    ("SRF 2", "SRF 2", "Svizzera"),
-    ("RTS 2", "RTS 2", "Svizzera"),
+    ("RSI LA 2", "RSI La 2", "Svizzera"), ("SRF 2", "SRF 2", "Svizzera"), ("RTS 2", "RTS 2", "Svizzera"),
     ("SPORTEUROPE.TV", "Sporteurope.TV", "Austria"),
-    ("RAI SPORT", "Rai Sport", "Italia"),
-    ("RAIPLAY", "RaiPlay", "Italia"),
-    ("SUPERTENNIS", "SuperTennis", "Italia"),
-    ("COMO TV", "Como TV", "Italia"),
-    ("DAZN 1 IT", "DAZN 1 IT", "Italia"),
-    ("DAZN IT", "DAZN IT", "Italia"),
-    ("VBTV", "VBTV", "Italia"),
-    ("LVF YT IT", "Lega Volley Femminile (YouTube IT)", "Italia"),
-    ("LBA TV", "LBA TV", "Italia"),
-    ("SKY SPORT 4K", "Sky Sport 4K", "Italia"),
-    ("SKY SPORT BASKET", "Sky Sport Basket", "Italia"),
-    ("SKY SPORT UNO", "Sky Sport Uno", "Italia"),
-    ("CIELO", "Cielo", "Italia"),
-    ("EUROLEAGUE TV", "EuroLeague TV", "Europa"),
+    ("RAI SPORT", "Rai Sport", "Italia"), ("RAIPLAY", "RaiPlay", "Italia"),
+    ("SUPERTENNIS", "SuperTennis", "Italia"), ("COMO TV", "Como TV", "Italia"),
+    ("DAZN 1 IT", "DAZN 1 IT", "Italia"), ("DAZN IT", "DAZN IT", "Italia"),
+    ("VBTV", "VBTV", "Italia"), ("LVF YT IT", "Lega Volley Femminile (YouTube IT)", "Italia"),
+    ("LBA TV", "LBA TV", "Italia"), ("SKY SPORT 4K", "Sky Sport 4K", "Italia"),
+    ("SKY SPORT BASKET", "Sky Sport Basket", "Italia"), ("SKY SPORT UNO", "Sky Sport Uno", "Italia"),
+    ("CIELO", "Cielo", "Italia"), ("EUROLEAGUE TV", "EuroLeague TV", "Europa"),
 ]
 _MAJOR_NCAA_BB_NETS = {"ABC", "NBC", "CBS", "FOX", "ESPN", "ESPN2", "TNT", "TRUTV", "PEACOCK", "NBA TV"}
 _ESPN_DISNEY_IT_NETS = {"ABC", "ESPN", "ESPN2", "ESPNU", "ESPN+", "ACC", "SECN"}
-_WINTER_SPORTS = {
-    "Sci Alpino", "Biathlon & Fondo", "Salto con gli Sci",
-    "Snowboard", "Bob & Skeleton", "Pattinaggio",
-}
+_WINTER_SPORTS = {"Sci Alpino", "Biathlon & Fondo", "Salto con gli Sci", "Snowboard", "Bob & Skeleton", "Pattinaggio"}
 _WINTER_GENERIC_FALLBACK_CHANS = {
     "Rai 2", "Rai Sport", "Peacock", "CBC Gem",
-    "Eurosport 1 IT", "Eurosport 2 IT",
-    "Eurosport 1 DE", "Eurosport 2 DE",
-    "Eurosport 1 AT", "Eurosport 2 AT",
-    "Eurosport 1 NL", "Eurosport 2 NL",
-    "Eurosport 1 PL", "Eurosport 2 PL",
-    "Eurosport 1 SK", "Eurosport 2 SK",
-    "Eurosport 1 PT", "Eurosport 2 PT",
-    "Eurosport 1 RO", "Eurosport 2 RO",
-    "Eurosport 1 ES", "Eurosport 2 ES",
-    "Eurosport 2 DK",
+    "Eurosport 1 IT", "Eurosport 2 IT", "Eurosport 1 DE", "Eurosport 2 DE",
+    "Eurosport 1 AT", "Eurosport 2 AT", "Eurosport 1 NL", "Eurosport 2 NL",
+    "Eurosport 1 PL", "Eurosport 2 PL", "Eurosport 1 SK", "Eurosport 2 SK",
+    "Eurosport 1 PT", "Eurosport 2 PT", "Eurosport 1 RO", "Eurosport 2 RO",
+    "Eurosport 1 ES", "Eurosport 2 ES", "Eurosport 2 DK",
     "ORF 1", "ZDF", "ARD", "RSI La 2", "SRF 2", "SRF Info", "RTS 2",
-    "TNT Sports 1", "TNT Sports 2", "TNT Sports 4",
-    "ČT sport", "JOJ Šport",
+    "TNT Sports 1", "TNT Sports 2", "TNT Sports 4", "ČT sport", "JOJ Šport",
 }
 _CX_SERIES_TOKENS = ("superprestige", "x2o", "world cup", "coppa del mondo", "weltcup", "exact cross")
 _NA_WINTER_RE = re.compile(r"\b(?:beaver\s+creek|killington|tremblant|aspen|copper|lake\s+placid|lake\s+louise|park\s+city|whistler|calgary)\b", re.I)
 _ASIA_WINTER_RE = re.compile(r"\b(?:yanqing|pechino|beijing|zhangjiakou|chongli|sapporo|pyeongchang)\b", re.I)
 _EXCLUDED_DIV_RE = re.compile(
-    r"\b(?:league\s+one(?:\s+volleyball)?|league\s+two|national\s+league|serie\s*d|primavera|"
+    r"\b(?:league\s+one(?:\s+volleyball)?|league\s+two|serie\s*d|primavera|"
     r"u-?(?:17|18|19|21|23)|2\.?\s*bundesliga|3\.?\s*liga|ligue\s*[23]|segunda\s+divisi[óo]n|laliga\s*2|"
     r"cymru\s+premier|welsh\s+premier|eihl|elite\s+ice\s+hockey\s+league|"
     r"ligat\s+ha'?al|israeli\s+premier\s+league|leumit\s+league|primera\s+federaci[óo]n|i[\s-]league|"
@@ -151,38 +117,26 @@ _GENERIC_TEAM_TOK = {
     "endesa", "serie", "super", "league", "women", "men", "femminile", "fc", "bc", "cb",
 }
 _GENERIC_HISTORY_CORES = {
-    "gallagherpremrugby", "premrugby", "premiershiprugby",
-    "seriea", "superlega", "eurolega", "eurocup",
-    "premierleague", "laliga", "bundesliga", "ligue1",
-    "nhl", "nba", "nfl", "niflpremiership", "scottishpremiership", "ligaportugal",
+    "gallagherpremrugby", "premrugby", "premiershiprugby", "seriea", "superlega", "eurolega", "eurocup",
+    "premierleague", "laliga", "bundesliga", "ligue1", "nhl", "nba", "nfl", "niflpremiership", "scottishpremiership", "ligaportugal",
 }
-_TEAM_NEEDLE_STRIP_RE = re.compile(
-    r"\b(?:fc|afc|cf|fk|sc|ac|as|us|ss|cd|ca|sl|cb|bc|c\.d\.|f\.c\.|basket|basketball|baloncesto|volley)\b",
-    re.I,
-)
-_TRAILING_NOISE_RE = re.compile(
-    r"[.\-–—\s]+\b(?:diretta\s+streaming|in\s+diretta|live\s+streaming|dazn|nba\s+league\s+pass|m\+\s*basket\s*\d+|catalu[ñn]a)\s*$",
-    re.I,
-)
+_TEAM_NEEDLE_STRIP_RE = re.compile(r"\b(?:fc|afc|cf|fk|sc|ac|as|us|ss|cd|ca|sl|cb|bc|c\.d\.|f\.c\.|basket|basketball|baloncesto|volley)\b", re.I)
+_TRAILING_NOISE_RE = re.compile(r"[.\-–—\s]+\b(?:diretta\s+streaming|in\s+diretta|live\s+streaming|dazn|nba\s+league\s+pass|m\+\s*basket\s*\d+|catalu[ñn]a)\s*$", re.I)
 _LEADING_NOISE_RE = re.compile(r"^(?:en\s+cours\s*|[\u2600-\u27bf\U0001f300-\U0001faff·•⭐✨⚽🏀🏈🏉🏒🎾🏁🏐]+\s*)+", re.I)
 _DISPLAY_DUP_PREFIX_RE = re.compile(
-    r"^(?:liga\s+endesa\s+liga\s+regular|nba\s+liga\s+regular|nfl\s+liga\s+regular|"
-    r"foot\s*[•·]\s*liga\s+portugal|pallanuoto\s*,\s*)\s*",
+    r"^(?:liga\s+endesa\s+liga\s+regular|nba\s+liga\s+regular|nfl\s+liga\s+regular|foot\s*[•·]\s*liga\s+portugal|pallanuoto\s*,\s*)\s*",
     re.I,
 )
 _REJECT_REASON_ORDER = [
-    "low_quorum", "eurosport_unverified", "strict_no_fixture",
-    "venue_or_session_mismatch", "missing_live_tag", "excluded_division",
-    "block_keyword", "history_replay", "epg_conflict", "wrong_sport_match",
+    "low_quorum", "eurosport_unverified", "strict_no_fixture", "venue_or_session_mismatch", "missing_live_tag",
+    "excluded_division", "block_keyword", "history_replay", "epg_conflict", "wrong_sport_match",
     "outside_fixture_window", "no_calendar_slot_today", "same_day_repeat",
 ]
-
 _PDC_NO_AFT_DATES = {"2027-01-02", "2027-01-03"}
 _COMP_DESCS_CACHE: list[tuple[str, str]] | None = None
 
 
 def _is_ncaa_bb_playoff(dt_utc: datetime) -> bool:
-    """NCAA Basket / NCAAW ammessi solo durante March Madness / postseason."""
     m, d = dt_utc.month, dt_utc.day
     return (m == 3 and d >= 14) or (m == 4 and d <= 12)
 
@@ -277,14 +231,7 @@ def _history_sig(sport: str, title: str, pair: tuple[str, str] | None, session_t
     return f"{sport.lower()}|{core}|{session_tag}"
 
 
-def _is_in_history(
-    sig: str,
-    start_utc: datetime,
-    history_index: dict[str, list[datetime]],
-    replay_after_min: int,
-    has_pair: bool = True,
-    allow_b2b_live: bool = False,
-) -> bool:
+def _is_in_history(sig: str, start_utc: datetime, history_index: dict[str, list[datetime]], replay_after_min: int, has_pair: bool = True, allow_b2b_live: bool = False) -> bool:
     if not has_pair:
         core = sig.split("|")[1] if "|" in sig else ""
         if core in _GENERIC_HISTORY_CORES:
@@ -370,8 +317,12 @@ def _enrich_missing_note(ev: ValidatedEvent) -> None:
 
 def _apply_confirmed_rights(cfg: AppConfig, ev: ValidatedEvent) -> None:
     c_low = ev.competition.lower()
-    if ev.sport == "Basket" and "liga endesa" in c_low:
-        ch = cfg.resolve_channel("DAZN App Gratis (PT)", country="Portogallo")
+    if ev.sport == "Calcio" and "saudi pro league" in c_low:
+        ch_sa = cfg.resolve_channel("Thmanyah", country="Arabia Saudita")
+        if ch_sa:
+            ev.add_broadcast(BroadcastRef(channel_id=ch_sa.id, tier="free", source_kind="editorial"))
+    elif ev.sport == "Basket" and "liga endesa" in c_low:
+        ch = cfg.resolve_channel("DAZN App Gratis (PT)", country="DAZN Free Portogallo")
         if ch:
             ev.add_broadcast(BroadcastRef(channel_id=ch.id, tier="free", source_kind="editorial"))
     elif ev.sport == "Cricket" and "big bash" in c_low:
@@ -392,7 +343,6 @@ def _apply_confirmed_rights(cfg: AppConfig, ev: ValidatedEvent) -> None:
 
 
 def _prune_unconfirmed_arena_clusters(ev: ValidatedEvent) -> None:
-    """Elimina cluster multi-canale spammosi da tv_agg (Arena RS/HR/BA/SI e Sport 5 IL)."""
     for prefix in ("serbia_arena_", "croazia_arena_sport_", "bosnia_arena_", "slovenia_arena_sport_", "israele_sport_5"):
         cluster = [(cid, ref) for cid, ref in ev.broadcasts.items() if cid.startswith(prefix)]
         if len(cluster) <= 1:
@@ -427,17 +377,10 @@ def _seed_events_from_fixtures(cfg: AppConfig, fixtures: list[Fixture]) -> dict[
         comp_base = _clean_comp_label(fx.competition)
         comp_lbl = f"{comp_base} • {fx.round_label}" if fx.round_label else comp_base
         ev = ValidatedEvent(
-            id=fx.id,
-            start_utc=fx.start_utc,
-            end_utc_est=fx.end_utc_est,
-            date_rome=dt_loc.strftime("%Y-%m-%d"),
-            time_rome=dt_loc.strftime("%H:%M"),
-            sport=fx.sport,
-            competition=comp_lbl,
-            title=f"{h_clean} - {a_clean}",
-            home=h_clean,
-            away=a_clean,
-            venue=fx.venue,
+            id=fx.id, start_utc=fx.start_utc, end_utc_est=fx.end_utc_est,
+            date_rome=dt_loc.strftime("%Y-%m-%d"), time_rome=dt_loc.strftime("%H:%M"),
+            sport=fx.sport, competition=comp_lbl, title=f"{h_clean} - {a_clean}",
+            home=h_clean, away=a_clean, venue=fx.venue,
             note=_compose_fixture_note(fx).replace(fx.home, h_clean).replace(fx.away, a_clean),
             validation="fixture_exact",
         )
@@ -464,6 +407,10 @@ def _seed_events_from_fixtures(cfg: AppConfig, fixtures: list[Fixture]) -> dict[
             ch_z = cfg.resolve_channel("ZEE5", country="India")
             if ch_z:
                 ev.add_broadcast(BroadcastRef(channel_id=ch_z.id, tier="free", pre_game_min=0, source_kind="fixture_api"))
+        elif fx.competition == "Saudi Pro League":
+            ch_sa = cfg.resolve_channel("Thmanyah", country="Arabia Saudita")
+            if ch_sa:
+                ev.add_broadcast(BroadcastRef(channel_id=ch_sa.id, tier="free", pre_game_min=0, source_kind="fixture_api"))
         elif fx.competition == "NHL" or (fx.competition == "NCAA Football" and (nets_u & _ESPN_DISNEY_IT_NETS)):
             ch = cfg.resolve_channel("Disney+ IT", country="Italia")
             if ch:
@@ -537,15 +484,8 @@ def _deduplicate_events(events: list[ValidatedEvent]) -> list[ValidatedEvent]:
         ):
             continue
         elif (
-            ev.validation == "editorial_live"
-            and not pair
-            and any(
-                k_ev.sport == ev.sport
-                and k_ev.validation == "fixture_exact"
-                and abs((ev.start_utc - k_ev.start_utc).total_seconds()) <= 20 * 60
-                and bool(set(k_ev.broadcasts.keys()) & set(ev.broadcasts.keys()))
-                for k_ev, _, _ in kept_meta
-            )
+            ev.validation == "editorial_live" and not pair
+            and any(k_ev.sport == ev.sport and k_ev.validation == "fixture_exact" and abs((ev.start_utc - k_ev.start_utc).total_seconds()) <= 20 * 60 and bool(set(k_ev.broadcasts.keys()) & set(ev.broadcasts.keys())) for k_ev, _, _ in kept_meta)
         ):
             continue
         else:
@@ -555,14 +495,8 @@ def _deduplicate_events(events: list[ValidatedEvent]) -> list[ValidatedEvent]:
 
 
 def match_and_validate(
-    cfg: AppConfig,
-    fixtures: list[Fixture],
-    calendar_slots: list[CalendarSlot],
-    sightings: list[BroadcastSighting],
-    history_index: dict[str, list[datetime]],
-    manual_added: list[dict[str, Any]],
-    manual_hidden: list[dict[str, Any]],
-    health: RunHealth,
+    cfg: AppConfig, fixtures: list[Fixture], calendar_slots: list[CalendarSlot], sightings: list[BroadcastSighting],
+    history_index: dict[str, list[datetime]], manual_added: list[dict[str, Any]], manual_hidden: list[dict[str, Any]], health: RunHealth,
 ) -> tuple[list[ValidatedEvent], list[dict[str, Any]]]:
     fuzzy_thr = int(cfg.defaults.get("fuzzy_team_threshold", 84))
     replay_after_min = int(cfg.defaults.get("history_replay_after_min", 120))
@@ -675,12 +609,7 @@ def match_and_validate(
         win_b = int(sp_cfg.get("window_min_before", cfg.defaults.get("strict_window_min_before", 45)))
         win_a = int(sp_cfg.get("window_min_after", cfg.defaults.get("strict_window_min_after", 20)))
 
-        if (
-            s.sport == "Hockey su ghiaccio"
-            and spengler_fixtures
-            and _SPENGLER_TITLE_RE.search(f"{s.competition} {s.title} {s.raw_text}")
-            and not _SPENGLER_NON_FINAL_RE.search(f"{s.title} {s.raw_text}".lower())
-        ):
+        if s.sport == "Hockey su ghiaccio" and spengler_fixtures and _SPENGLER_TITLE_RE.search(f"{s.competition} {s.title} {s.raw_text}") and not _SPENGLER_NON_FINAL_RE.search(f"{s.title} {s.raw_text}".lower()):
             sp_hits = [(int(round((s.start_utc - fx.start_utc).total_seconds() / 60.0)), fx) for fx in spengler_fixtures if -win_b <= int(round((s.start_utc - fx.start_utc).total_seconds() / 60.0)) <= win_a]
             if sp_hits:
                 d_b, fx_b = min(sp_hits, key=lambda x: abs(x[0]))
@@ -701,7 +630,6 @@ def match_and_validate(
 
         if (s.date_local, s.sport, s.pair) in excluded_by_day_sport_pair:
             return None, 0, "excluded_division"
-
         cands = fx_by_sport_pair.get((s.sport, s.pair))
         if not cands:
             fp = fuzzy_find_pair(s.pair, pair_list_by_sport.get(s.sport, []), threshold=fuzzy_thr)
@@ -743,7 +671,6 @@ def match_and_validate(
         if cfg.is_channel_blocked(s.channel_name, s.country):
             _reject(s, "blocked_channel")
             continue
-
         sp_cfg = cfg.sports.get(s.sport) or {}
         policy = str(sp_cfg.get("policy") or "quorum_only")
         sp_block = cfg.sport_block_res.get(s.sport)
@@ -761,15 +688,13 @@ def match_and_validate(
         if s.title.strip().lower() in ("femminile", "maschile", ""):
             _reject(s, "block_keyword")
             continue
-        if _GARBAGE_GENERIC_TITLE_RE.match(s.title) and not (
-            s.sport == "Calcio" and re.match(r"^\s*premier\s+league\s*$", s.title.strip(), re.I)
-        ):
+        if _GARBAGE_GENERIC_TITLE_RE.match(s.title) and not (s.sport == "Calcio" and re.match(r"^\s*premier\s+league\s*$", s.title.strip(), re.I)):
             _reject(s, "strict_no_fixture" if policy == "strict" else "block_keyword")
             continue
         if s.sport == "Boxe" and _SOCCER_WORDS_IN_BOXE_RE.search(f"{comb_ct} {s.raw_text}"):
             _reject(s, "wrong_sport_match")
             continue
-        if _EXCLUDED_DIV_RE.search(comb_ct):
+        if _EXCLUDED_DIV_RE.search(comb_ct) or (s.sport == "Calcio" and re.search(r"\bnational\s+league\b", comb_ct, re.I)):
             _reject(s, "excluded_division")
             continue
         if s.sport == "Hockey su ghiaccio" and _EIHL_CLUBS_RE.search(f"{comb_ct} {s.raw_text}"):
@@ -814,7 +739,6 @@ def match_and_validate(
             _reject(s, "excluded_division")
             continue
 
-        # ── POLICY 1: STRICT ────────────────────────────────────────────────
         if policy == "strict":
             allow_specials = [x.lower() for x in (sp_cfg.get("allow_special_titles") or [])]
             if any(sp_t in low_all for sp_t in allow_specials) and s.start_utc.astimezone(cfg.display_tz).weekday() == 6:
@@ -874,7 +798,6 @@ def match_and_validate(
             _reject(s, "strict_no_fixture")
             continue
 
-        # ── POLICY 2: CALENDAR_VENUE ────────────────────────────────────────
         if policy == "calendar_venue":
             s_subdisc = detect_subdisc(s.sport, low_all)
             is_rest = any((not rs.subdisc or not s_subdisc or rs.subdisc == s_subdisc) and any(v in low_all for v in rs.venues) for rs in rest_by_day_sport.get((s.date_local, s.sport), []))
@@ -906,11 +829,9 @@ def match_and_validate(
                 continue
 
             cx_exact_ok = (
-                s.sport == "Ciclismo"
-                and s_subdisc == "cyclocross"
+                s.sport == "Ciclismo" and s_subdisc == "cyclocross"
                 and any(
-                    sl.subdisc == "cyclocross"
-                    and sl.start_utc is not None
+                    sl.subdisc == "cyclocross" and sl.start_utc is not None
                     and -15.0 <= (s.start_utc - sl.start_utc).total_seconds() / 60.0 <= 10.0
                     and any(ser in low_all and ser in f"{sl.competition} {sl.raw}".lower() for ser in _CX_SERIES_TOKENS)
                     for sl in active_slots
@@ -930,11 +851,7 @@ def match_and_validate(
                     venue_ok = bool(s.venue_tokens & sl.venues) or any(v in low_all for v in sl.venues if len(v) >= 4)
                 elif cx_exact_ok:
                     cx_comp_low = f"{sl.competition} {sl.raw}".lower()
-                    venue_ok = (
-                        any(ser in low_all and ser in cx_comp_low for ser in _CX_SERIES_TOKENS)
-                        and sl.start_utc is not None
-                        and -15.0 <= (s.start_utc - sl.start_utc).total_seconds() / 60.0 <= 10.0
-                    )
+                    venue_ok = any(ser in low_all and ser in cx_comp_low for ser in _CX_SERIES_TOKENS) and sl.start_utc is not None and -15.0 <= (s.start_utc - sl.start_utc).total_seconds() / 60.0 <= 10.0
                 else:
                     venue_ok = any(v in low_all for v in sl.venues if len(v) >= 4)
                 if not venue_ok:
@@ -978,12 +895,10 @@ def match_and_validate(
             if s.sport in _WINTER_SPORTS and matched_slot.start_utc is None and not _winter_hour_ok(s.start_utc, cfg, f"{matched_slot.competition} {matched_slot.title} {s.title}"):
                 _reject(s, "winter_off_hours")
                 continue
-
             sig = _history_sig(s.sport, matched_slot.title or s.title, s.pair, matched_slot.session_tag or s.session_tag)
             if matched_slot.start_utc is None and _is_in_history(sig, s.start_utc, history_index, replay_after_min, has_pair=(s.pair is not None)):
                 _reject(s, "history_replay")
                 continue
-
             ev_dt = matched_slot.start_utc or s.start_utc
             dt_loc = ev_dt.astimezone(cfg.display_tz)
             id_seed = f"{matched_slot.title}_{matched_slot.session_tag}" if matched_slot.source in ("espn_cricket_test", "verified_winter") else f"{matched_slot.competition}_{matched_slot.session_tag}"
@@ -993,7 +908,6 @@ def match_and_validate(
             source_matched[s.source_key] += 1
             continue
 
-        # ── POLICY 3: QUORUM_ONLY ───────────────────────────────────────────
         if sp_cfg.get("require_live_tag_on_xmltv") and s.source_kind == "epg_xmltv" and not s.has_live_flag:
             _reject(s, "missing_live_tag")
             continue
