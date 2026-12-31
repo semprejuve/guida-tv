@@ -208,7 +208,9 @@ class RunHealth:
     calendar_slots_count: int = 0
     events_count: int = 0
 
-    def record_source(self, report: SourceReport) -> None:
+    def record_source(self, report: SourceReport | None) -> None:
+        if report is None:
+            return
         self.sources[report.key] = report
 
     def to_dict(self) -> dict[str, Any]:
