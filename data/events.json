@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-31T19:11:24.695846Z",
+  "generated_at_utc": "2026-12-31T19:16:25.458685Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 164,
+  "count": 163,
   "events": [
     {
       "id": "hockey_su_ghiaccio:2026-12-31:buffalosabres-floridapanthers",
@@ -380,6 +380,12 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "turchia_ht_spor",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         },
         {
           "channel_id": "usa_nba_tv",
@@ -819,29 +825,6 @@
       ]
     },
     {
-      "id": "rugby:2026-12-31:28septembre20261512rugbylalnrsinquiteauprs_men",
-      "start_utc": "2026-12-31T14:12:00Z",
-      "end_utc_est": "2026-12-31T16:07:00Z",
-      "date_rome": "2026-12-31",
-      "time_rome": "15:12",
-      "sport": "Rugby",
-      "competition": "Rugby",
-      "title": "28 septembre 2026 | 15:12 Rugby : la LNR s'inquiète auprès de l'Élysée face au projet de doublement de la TVA pour Canal+",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "editorial_live",
-      "broadcasts": [
-        {
-          "channel_id": "francia_canal_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        }
-      ]
-    },
-    {
       "id": "calcio:2026-12-31:alhazem-alkholood",
       "start_utc": "2026-12-31T15:10:00Z",
       "end_utc_est": "2026-12-31T17:10:00Z",
@@ -957,40 +940,16 @@
           "source_kind": "fixture_api"
         },
         {
-          "channel_id": "brasile_canal_goat_youtube",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "portogallo_sport_tv_1",
           "tier": "pay",
           "pre_game_min": 6,
-          "source_kind": "tv_agg"
+          "source_kind": "editorial"
         },
         {
-          "channel_id": "slovenia_sportklub_1_si",
-          "tier": "pay",
+          "channel_id": "turchia_tv8_5",
+          "tier": "free",
           "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "spagna_m_plus_liga_de_campeones",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "spagna_m_plus_vamos",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "usa_fox_deportes",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "editorial"
         }
       ]
     },
@@ -2710,6 +2669,12 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
         }
       ]
     },
@@ -2742,6 +2707,12 @@
         },
         {
           "channel_id": "finlandia_viaplay_fi",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_plus",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -2780,6 +2751,12 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
         }
       ]
     },
@@ -2806,6 +2783,12 @@
         },
         {
           "channel_id": "finlandia_viaplay_fi",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_plus",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -2838,6 +2821,12 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
         }
       ]
     },
@@ -2858,6 +2847,12 @@
       "broadcasts": [
         {
           "channel_id": "finlandia_viaplay_fi",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_plus",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -2884,6 +2879,12 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
         }
       ]
     },
@@ -2904,6 +2905,12 @@
       "broadcasts": [
         {
           "channel_id": "finlandia_viaplay_fi",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_plus",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -3013,6 +3020,12 @@
           "tier": "pay",
           "pre_game_min": 5,
           "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
         },
         {
           "channel_id": "israele_sport_1_il",
