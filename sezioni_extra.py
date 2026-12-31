@@ -40,7 +40,6 @@ from extra.common import (
     write_json_atomic,
 )
 
-# Whitelist canali in chiaro per evitare che finiscano dentro guide solo pay-TV
 _FR_FTA_RE = re.compile(r"\b(?:france\s*[2-5]|france\.tv|l['’][eé]quipe|w9\b|m6\b|tf1\b|tmc\b|arte\b|en\s+clair|gratuit\w*)\b", re.I)
 _IT_GUIDE_RE = re.compile(r"\b(?:sport\s+in\s+tv\s+oggi|in\s+chiaro|gratis|su\s+che\s+canale\s+vedere|dove\s+vedere|palinsesto)\b", re.I)
 _IT_FTA_RE = re.compile(r"\b(?:rai\s*(?:1|2|3|sport|play)|raiplay|canale\s*5|italia\s*1|mediaset\s+infinity|tv8\b|cielo\b|nove\b|dmax\b|supertennis|sportitalia|in\s+chiaro|gratis)\b", re.I)
@@ -64,14 +63,9 @@ _REAL_SPORT_GUIDE_RE = re.compile(
 
 
 def _build_sport_gratis_guides():
-    """
-    Costruisce sport_gratis.json come hub completo dei canali gratuiti dal config/channels.yaml:
-    Europa (IT, Eurovision Sport, DE/AT/CH, FR, ES, PT, GR, Benelux, UK/IE, Nordici, Est EU),
-    MENA & Africa, USA & Canada FAST, Oceania + unione bilanciata di asia_free, youtube_free e fast_americas.
-    """
     now = now_roma()
     transl_cache = load_transl_cache()
-    print("🆓 Aggiorno Sport Gratis (tutti i canali gratis di channels.yaml)...")
+    print("🆓 Aggiorno Sport Gratis (tutti i canali gratis di channels.yaml, tradotti IT con cura)...")
 
     direct_rss = [
         ("🇮🇹 Italia Free TV", "https://www.simonesalvador.it/feed/", "TV in chiaro Italia"),
@@ -136,9 +130,8 @@ def _build_sport_gratis_guides():
             continue
 
         lang = detect_lang(title, url=url, source=src_lbl)
-        skip_tr = lang in ("it", "en")
         is_eu_priority = it["_cat"].startswith(("🇮🇹", "🇪🇺", "🇩🇪", "🇫🇷", "🇪🇸", "🇵🇹", "🇬🇷"))
-        score = (0 if it.get("_is_gn") else 55) + (20 if is_eu_priority else 0) + (20 if len(desc_c) >= 50 else 0) + (10 if lang == "it" else 0)
+        score = (0 if it.get("_is_gn") else 80) + (20 if is_eu_priority else 0) + (20 if len(desc_c) >= 50 else 0) + (10 if lang == "it" else 0)
         candidates.append({
             "titolo": title,
             "titolo_orig": "",
@@ -153,10 +146,11 @@ def _build_sport_gratis_guides():
             "ts": int(dt.timestamp()),
             "lingua": lang_label(lang),
             "_score": score,
-            "_skip_tr": skip_tr,
+            "_is_it_orig": (lang == "it"),
+            "_is_gn": it.get("_is_gn", False),
         })
 
-    candidates.sort(key=lambda x: (x["_score"], x["ts"]), reverse=True)
+    candidates.sort(key=lambda x: (0 if x["_is_gn"] else 1, 1 if len(x["riassunto"]) >= 50 else 0, x["_score"], x["ts"]), reverse=True)
     pre, seen_u = [], set()
     for c in candidates:
         if c["url"] in seen_u:
@@ -167,12 +161,12 @@ def _build_sport_gratis_guides():
             break
 
     def _tr(item):
-        if not item.get("_skip_tr"):
+        if not item.get("_is_it_orig"):
             tr_t = translate_text(item["titolo"], transl_cache, url=item["url"], source=item["fonte"])
             if tr_t != item["titolo"]:
                 item["titolo_orig"] = item["titolo"]
             item["titolo"] = tr_t
-        if item["riassunto"] and item["lingua"] not in ("IT", "EN") and should_translate(item["riassunto"], url=item["url"], source=item["fonte"]):
+        if item["riassunto"] and should_translate(item["riassunto"], url=item["url"], source=item["fonte"]):
             item["riassunto"] = translate_text(item["riassunto"], transl_cache, url=item["url"], source=item["fonte"])
         return item
 
@@ -223,13 +217,13 @@ def _build_sport_gratis_guides():
     picked.sort(key=lambda x: x.get("ts", 0), reverse=True)
     results = picked[:130]
 
-    enrich_missing_summaries(results, max_fetch=40, transl_cache=transl_cache)
+    enrich_missing_summaries(results, max_fetch=45, transl_cache=transl_cache)
     save_transl_cache(transl_cache)
     write_json_atomic(
         "sport_gratis.json",
         {"aggiornato": now.strftime("%d/%m/%Y %H:%M"), "totale": len(results), "notizie": results},
     )
-    print(f"🆓 Aggiornato sport_gratis.json: {len(results)} news (tutti i canali gratis config)")
+    print(f"🆓 Aggiornato sport_gratis.json: {len(results)} news (tradotte IT con cura)")
 
 
 def main():
