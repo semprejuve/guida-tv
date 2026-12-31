@@ -1,5 +1,5 @@
 {
-  "aggiornato": "31/12/2026 10:06",
+  "aggiornato": "31/12/2026 10:14",
   "totale": 85,
   "notizie": [
     {
@@ -219,18 +219,6 @@
       "ts": 1798700400
     },
     {
-      "titolo": "portale fin - Gestionale Federnuoto | - Federazione Italiana Nuoto",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9jaVc0R2JlUS1KYzdyUVVISGh4eGxBZ3pyZG9jdFJsaW8zRXNWSDlRNkJBMnl6aklEai1EODV1bUMwNC0taW1zdDNyOHpKdw?oc=5",
-      "fonte": "Federazione Italiana Nuoto",
-      "categoria": "🏅 Sport Individuali",
-      "sotto_categoria": "Nuoto & Tuffi",
-      "italia": true,
-      "data_str": "31/12/2026",
-      "ora_str": "07:40",
-      "ts": 1798699203
-    },
-    {
       "titolo": "Biathlon, Coppa del Mondo maschile Pokljuka 2027. Si riparte da un contesto ostile agli italiani",
       "riassunto": "La quarta tappa della Coppa del Mondo maschile di biathlon andrà in scena a Pokljuka, borgo che ribadisce la propria attitudine a essere un “coltellino svizzero”. La location delle Alpi Giulie è difatti entrata nel giro del massimo circuito nel 1992, senza tuttavia avere mai una collocazione fissa.",
       "url": "https://www.oasport.it/2026/12/biathlon-coppa-del-mondo-maschile-pokljuka-2027-si-riparte-da-un-contesto-ostile-agli-italiani/",
@@ -387,6 +375,18 @@
       "ts": 1798667221
     },
     {
+      "titolo": "Musetti ha vinto al Six Kings il triplo dei soldi di tutto il 2026 e quasi un terzo dei premi in carriera!",
+      "riassunto": "La vittoria di questa sera nel Six Kings Slam consegna a Lorenzo Musetti un assegno da 6 milioni di dollari statunitensi, pari a circa 5,66 milioni di euro: nel resto del 2026 i premi nei tornei ATP vinti da Musetti erano pari a 2,05 milioni di dollari, pari a 1,93 milioni di euro.",
+      "url": "https://www.oasport.it/2026/12/musetti-ha-vinto-al-six-kings-il-triplo-dei-soldi-di-tutto-il-2026-e-quasi-un-terzo-dei-premi-in-carriera/",
+      "fonte": "OA Sport • Tennis",
+      "categoria": "🏅 Sport Individuali",
+      "sotto_categoria": "Tennis",
+      "italia": true,
+      "data_str": "30/12/2026",
+      "ora_str": "22:40",
+      "ts": 1798666804
+    },
+    {
       "titolo": "Basket, l’Olimpia Milano ne fa 100 a Bologna e sorpassa la Virtus in Eurolega",
       "riassunto": "Nona vittoria consecutiva per l’Armani Olimpia Milano e un successo pesantissimo quello conquistato alla Unipol Hall di Bologna. Perché contro la Virtus era uno scontro diretto tra due squadre in forma e in corsa per i play-in, ma anche perché dopo il successo dell’andata ora i ragazzi di Banchi sono virtualmente davanti agli emiliani.",
       "url": "https://www.oasport.it/2026/12/basket-lolimpia-milano-ne-fa-100-a-bologna-e-sorpassa-la-virtus-in-eurolega/",
@@ -397,6 +397,18 @@
       "data_str": "30/12/2026",
       "ora_str": "22:31",
       "ts": 1798666285
+    },
+    {
+      "titolo": "LORENZO D’ARABIA! Musetti doma Djokovic al tie-break del terzo set e vince il Six Kings Slam!",
+      "riassunto": "C’è una sottile, meravigliosa ironia nel modo in cui Lorenzo Musetti ha scelto di chiudere il suo 2026. Approdato a Riad quasi in punta di piedi, ripescato in extremis dopo il forfait di Alex de Minaur e costretto a rinunciare al Natale in famiglia per inseguire un invito dorato, il carrarino si è preso l’intera scena sul cemento indoor...",
+      "url": "https://www.oasport.it/2026/12/lorenzo-darabia-musetti-doma-djokovic-al-tie-break-del-terzo-set-e-vince-il-six-kings-slam/",
+      "fonte": "OA Sport • Tennis",
+      "categoria": "🏅 Sport Individuali",
+      "sotto_categoria": "Tennis",
+      "italia": true,
+      "data_str": "30/12/2026",
+      "ora_str": "22:28",
+      "ts": 1798666107
     },
     {
       "titolo": "Basket, Napoli torna alla vittoria in Eurocup battendo i lituani del Neptunas",
@@ -558,9 +570,9 @@
       "titolo": "Kimi Antonelli tra i miti sportivi del 2026 secondo l’Equipe: solo Pogacar meglio del campione del mondo di F1",
       "riassunto": "C’è anche un po’ di Italia nella top10 maschile e femminile dei migliori sportivi del 2026 secondo L’Equipe. Il celebre quotidiano francese ha stilato come da tradizione la graduatoria degli atleti che hanno lasciato maggiormente il segno nel corso dell’anno solare, premiando in questo caso le due stelle più luminose del ciclismo...",
       "url": "https://www.oasport.it/2026/12/kimi-antonelli-tra-i-miti-sportivi-del-2026-secondo-lequipe-solo-pogacar-meglio-del-campione-del-mondo-di-f1/",
-      "fonte": "OA Sport • Formula 1",
-      "categoria": "🏎️ Motori",
-      "sotto_categoria": "Formula 1",
+      "fonte": "OA Sport • Ciclismo",
+      "categoria": "🏅 Sport Individuali",
+      "sotto_categoria": "Ciclismo",
       "italia": true,
       "data_str": "30/12/2026",
       "ora_str": "14:53",
@@ -711,28 +723,28 @@
       "ts": 1798579889
     },
     {
-      "titolo": "Sara Casasola in testa alla Coppa del Mondo di ciclocross, Brand rosicchia punti: la nuova classifica",
-      "riassunto": "Sara Casasola ha dovuto fare i conti con un problema meccanico nelle battute iniziali dell’ottava tappa della Coppa del Mondo di ciclocross, ma poi è stata molto brava a rimontare ed è riuscita a conquistare un prezioso sesto posto nel fango di Besançon (Francia).",
-      "url": "https://www.oasport.it/2026/12/sara-casasola-in-testa-alla-coppa-del-mondo-di-ciclocross-brand-rosicchia-punti-la-nuova-classifica/",
-      "fonte": "OA Sport • Ciclismo",
-      "categoria": "🏅 Sport Individuali",
-      "sotto_categoria": "Ciclismo",
+      "titolo": "F1, Verstappen preferito ad Antonelli dai team principal come miglior pilota del 2026",
+      "riassunto": "Come ogni anno, il sito ufficiale della Formula Uno ha chiesto a tutti i team principal di stilare una classifica dei migliori dieci piloti della stagione.",
+      "url": "https://www.oasport.it/2026/12/f1-verstappen-preferito-ad-antonelli-dai-team-principal-come-miglior-pilota-del-2026/",
+      "fonte": "OA Sport • Formula 1",
+      "categoria": "🏎️ Motori",
+      "sotto_categoria": "Formula 1",
       "italia": true,
       "data_str": "29/12/2026",
-      "ora_str": "15:23",
-      "ts": 1798554196
+      "ora_str": "22:12",
+      "ts": 1798578737
     },
     {
-      "titolo": "Fernando Alonso torna alla Dakar. Ecco com'è nato il progetto e quali sono le aspettative",
-      "riassunto": "\"Penso che affrontare la Dakar nel 2027 sarà una sfida molto più grande rispetto a quella che ho affrontato nel 2020\". Fernando Alonso ci riprova. A distanza di sette anni dall'esordio nel rally raid più famoso al mondo, l'attuale pilota di Aston Martin Racing in Formula 1 si rimette in gioco.",
-      "url": "https://it.motorsport.com/dakar/news/fernando-alonso-torna-alla-dakar-ecco-come-nato-il-progetto-e-quali-sono-le-aspettative/10881743/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-ALL&utm_term=News&utm_content=it",
-      "fonte": "Motorsport IT",
-      "categoria": "🏎️ Motori",
-      "sotto_categoria": "Dakar & Rally",
-      "italia": false,
+      "titolo": "Galleria fotografica - Category: Coppa Italia Unipol. Semifinali",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOU0hNWlVSd2VRTjhfUTl6SDRpVEx4RDFWREpsVUN2bFdNbTZmVERuSGRhRzBjS1QwNUliV0RFZlhVdFdmRjU1d3A4c0NQY05JVnBwLTV2UlBHeHBhZDNlU25yeE5QaWN1bFVBWjNucGh6ZW9Fam5PUjlBa2M1ZkJ2WHFRcWUweXlHT1JrWHc5QnhlSVpHNzlHcU5IRW9HdEJnQzBkMTBLdlE3MTRpQjhKR1FGNUJqM2xENkNRakdhLU4?oc=5",
+      "fonte": "Federazione Italiana Nuoto",
+      "categoria": "🏅 Sport Individuali",
+      "sotto_categoria": "Nuoto & Tuffi",
+      "italia": true,
       "data_str": "29/12/2026",
-      "ora_str": "12:45",
-      "ts": 1798544702
+      "ora_str": "12:27",
+      "ts": 1798543669
     },
     {
       "titolo": "Calendario pallanuoto: tutti gli eventi del 2027. Settebello e Setterosa a caccia del pass olimpico",
@@ -745,30 +757,6 @@
       "data_str": "29/12/2026",
       "ora_str": "03:40",
       "ts": 1798512036
-    },
-    {
-      "titolo": "Natale con i tuoi… modelli in pedana! \"Un Giorno da Campione\", nel ritiro della sciabola azzurra esperienza speciale per i vincitori dei titoli italiani Under 14",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOM3JzMk9nMkxRN2VUelNrTm4zeXZCakZkdkkyclZkWlB0cnhNQ3Q5T3RGU01TR3pELVZNS1RfTmdGdG16RVNkd3BRUHJZa0UydDF1Tl9pQkQ5RzZGeFdtbVJ4YURpSUlxUU5yb1J2MTg5TEdmLUduYTNMSnFjbDdjZmNNUUJGZG5ybUszVGNnWWswTVFza0dfa3dJOENEaDh3WGYzVk54NzdVSnFpbXV2bmgyOUtFUXIyMWhZNkFvNzlEazZnU2FUVmRGbEdwcnpaVXdMNDNtSXlvSmxkeGkxMkVFejN1bVl2STZqM0JvVDlCa0RCVmt2VEdFSVp0S0wtWW5RTUh1WWNlcmZiTVE?oc=5",
-      "fonte": "Federscherma",
-      "categoria": "🏅 Sport Individuali",
-      "sotto_categoria": "Scherma",
-      "italia": true,
-      "data_str": "28/12/2026",
-      "ora_str": "19:27",
-      "ts": 1798482438
-    },
-    {
-      "titolo": "Spada maschile azzurra, proseguono gli allenamenti a porte aperte: oggi a Roma, domani a Monza",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQc3JpbkhmdXdYN1V1aFJtQlpQOXpVdHF6bURLSU8zTExsVlR0ZWRZcGdBZ3VXcDNNY2hnaTFRVkdKbklhSUxzTGRWUVJ0ekt0WUlVSFRqZGlKQU9xSUV3eW5WTmRyOFgwRXB2N2E3aEtWWUlWZWlnNTNEYkVXVWMxYklXMWl1czBvbnRYTmNyWTlrTDBMUlhpcExQU05wYV9WdHdvLWVBTWZheVRPUXMxSGF2WUhQRGc?oc=5",
-      "fonte": "Federscherma",
-      "categoria": "🏅 Sport Individuali",
-      "sotto_categoria": "Scherma",
-      "italia": true,
-      "data_str": "28/12/2026",
-      "ora_str": "19:06",
-      "ts": 1798481217
     },
     {
       "titolo": "Pallamano: Italia, buone notizie dall’infermeria. Tre possibili recuperi per i Mondiali 2027",
@@ -819,6 +807,18 @@
       "ts": 1798301959
     },
     {
+      "titolo": "Un anno di grandi successi in giro per il mondo: tutte le medaglie conquistate dalla scherma azzurra nel 2026",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPaEktS2FHTjQwN01TdURONG5XM2w4UENGRjRtbk1DY2x2NXZnMF85ZHVfUll5dHJiTmFYV3RuamhvcElManlqRUhNRmNrNUpiTE5QN0lOOENEMnVsWlJIOEt6Ykt3ZzhvLXE3QWZrMlF2X3RpaHFPNFlienJPMEFsV2kyR1dmcHE3d2h2ZWl1bHNyaGs4UjBOcHRZTGpHZE9DdEhVUGxwOWd5S3U4MjNRLU5sWVczNXpXakRVcGV5NGlmZXFJV2FOZVVKekpJQQ?oc=5",
+      "fonte": "Federscherma",
+      "categoria": "🏅 Sport Individuali",
+      "sotto_categoria": "Scherma",
+      "italia": true,
+      "data_str": "26/12/2026",
+      "ora_str": "16:00",
+      "ts": 1798297236
+    },
+    {
       "titolo": "Oscar 2026, il flop dell’anno è l’Italia del calcio. Ma gli azzurri del volley…",
       "riassunto": "L’Italia archivia un 2026 caratterizzato da risultati brillanti dal punto di vista sportivo, come testimoniano le eccellenti Olimpiadi Invernali, l’apoteosi di Kimi Antonelli nel Mondiale F1, le tante medaglie conquistate nelle varie rassegne iridate, i trionfi in Coppa Davis e di Jannik Sinner a Wimbledon, i vari successi in Coppa del...",
       "url": "https://www.oasport.it/2026/12/oscar-2026-il-flop-dellanno-e-litalia-del-calcio-ma-gli-azzurri-del-volley/",
@@ -829,6 +829,18 @@
       "data_str": "26/12/2026",
       "ora_str": "11:00",
       "ts": 1798279255
+    },
+    {
+      "titolo": "Oscar 2026, Federica Brignone e Kimi Antonelli sono gli sportivi dell’anno per OA Sport! Classifica completa ed albo d’oro",
+      "riassunto": "Il 2026 è stato un anno ricco di successi per lo sport italiano, caratterizzato da eccellenti risultati e da momenti di rilevante impatto agonistico. Nel corso degli ultimi dodici mesi non sono mancate imprese e gesta memorabili, capaci di scaldare il cuore di tutti gli appassionati.",
+      "url": "https://www.oasport.it/2026/12/oscar-2026-federica-brignone-e-kimi-antonelli-sono-gli-sportivi-dellanno-per-oa-sport-la-classifica-completa-e-lalbo-doro/",
+      "fonte": "OA Sport • Scherma",
+      "categoria": "🏅 Sport Individuali",
+      "sotto_categoria": "Scherma",
+      "italia": true,
+      "data_str": "25/12/2026",
+      "ora_str": "15:58",
+      "ts": 1798210703
     },
     {
       "titolo": "Scherma, il Presidente Mazzone commenta il 2026 dell’Italia: “Un anno da nove in pagella”",
@@ -961,18 +973,6 @@
       "data_str": "21/12/2026",
       "ora_str": "18:54",
       "ts": 1797875657
-    },
-    {
-      "titolo": "Giochi Olimpici Giovanili a Dakar. Rossi quarta nei 200 dorso",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNblA4SEVNQURlZnpPeHZOU2RFSXdlQTg1TEJGeVJOeWVHMUxFM3ZjUUl6OC1RYWU3X2dIV2pZTDVsQ2NDSmhRMVZfbl9NYW9hUU4xQU4ya3ZGcUE3cXBwWGRqZnF5LS1nMEdmX2lNLXdNQ2x3ekZxZ05Fd0h5SkRNOGxwQldOQ3ctQ3RYdU94dWkzSkVKd3BCcmk5SXZoWHRZSTQycnRhUGM4MC1pUmM2emNBSm91dkhpaERfXzk3OV9vQQ?oc=5",
-      "fonte": "Federazione Italiana Nuoto",
-      "categoria": "🏎️ Motori",
-      "sotto_categoria": "Dakar & Rally",
-      "italia": true,
-      "data_str": "21/12/2026",
-      "ora_str": "16:35",
-      "ts": 1797867319
     },
     {
       "titolo": "Maggiora: “Sara Curtis ha una fame innata, guarda sempre all’obiettivo successivo. Non credo aggiungerà la farfalla”",
