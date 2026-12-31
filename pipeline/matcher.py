@@ -59,6 +59,7 @@ _US_NET_MAP: list[tuple[str, str, str]] = [
     ("RTS 2", "RTS 2", "Svizzera"),
     ("SPORTEUROPE.TV", "Sporteurope.TV", "Austria"),
     ("RAI SPORT", "Rai Sport", "Italia"),
+    ("RAIPLAY", "RaiPlay", "Italia"),
     ("SUPERTENNIS", "SuperTennis", "Italia"),
     ("COMO TV", "Como TV", "Italia"),
     ("DAZN 1 IT", "DAZN 1 IT", "Italia"),
@@ -111,7 +112,8 @@ _SOCCER_WORDS_IN_BOXE_RE = re.compile(r"\b(?:championship|football|soccer|calcio
 _GARBAGE_GENERIC_TITLE_RE = re.compile(r"^\s*(?:ball\s+match|match|game|premier\s+league)\s*$", re.I)
 _INTL_CUP_RE = re.compile(
     r"\b(?:champions\s+league|basketball\s+champions|fiba\s+champions|bcl|"
-    r"krep[šs]inio\s+[čc]empion\w*|euroleague|eurocup|champions\s+cup|challenge\s+cup|world\s+cup|mondiali)\b",
+    r"krep[šs]inio\s+[čc]empion\w*|euroleague|eurocup|champions\s+cup|challenge\s+cup|"
+    r"world\s+cup|mondiali|world\s+juniors?|u-?20|iihf|spengler)\b",
     re.I,
 )
 _GENERIC_TEAM_TOK = {
@@ -359,7 +361,6 @@ def _seed_events_from_fixtures(cfg: AppConfig, fixtures: list[Fixture]) -> dict[
         if fx.excluded or not (cfg.window_start_utc <= fx.start_utc <= cfg.window_end_utc):
             continue
         nets_u = {n.upper() for n in fx.us_broadcasts}
-        # Evita di riempire la guida con ~180 partite minori NCAA Basket trasmesse solo su ESPN+
         if fx.competition in ("NCAA Basket", "NCAA Basket Femminile"):
             if not (nets_u & _MAJOR_NCAA_BB_NETS):
                 continue
@@ -749,7 +750,8 @@ def match_and_validate(
                     _reject(s, "epg_conflict", conflict)
                     continue
                 sig = _history_sig(s.sport, s.title, s.pair, s.session_tag)
-                if _is_in_history(sig, s.start_utc, history_index, replay_after_min, has_pair=True, allow_b2b_live=bool(s.has_live_flag and s.pair)):
+                is_intl_s = bool(_INTL_CUP_RE.search(low_all))
+                if _is_in_history(sig, s.start_utc, history_index, replay_after_min, has_pair=True, allow_b2b_live=bool(s.has_live_flag and s.pair and not is_intl_s)):
                     _reject(s, "history_replay")
                     continue
                 ev_id = f"{_sport_slug(s.sport)}:{s.date_local}:{s.pair[0]}-{s.pair[1]}"
@@ -760,6 +762,23 @@ def match_and_validate(
                 ev.add_broadcast(BroadcastRef(channel_id=s.channel_id, tier=s.tier, source_kind="tv_agg"))
                 source_matched[s.source_key] += 1
                 continue
+
+            # Permette a guide editoriali IT/EU affidabili (es. Goal.com -> Como TV / Sportitalia)
+            # di agganciarsi a partite già validate da FotMob (Saudi Pro League, Scottish Premiership, ecc.)
+            if s.source_kind == "editorial" and s.source_key in ("it_extra_guides", "oasport_rss", "bolanatv_pt", "futbolenlatv_es", "tvsports_fr") and s.pair:
+                existing_ev = None
+                for ev_c in events_map.values():
+                    if ev_c.sport != s.sport or abs((ev_c.start_utc - s.start_utc).total_seconds()) > 20 * 60:
+                        continue
+                    ev_p = extract_team_pair(ev_c.title, ev_c.sport)
+                    if ev_p and (ev_p == s.pair or fuzzy_find_pair(s.pair, [ev_p], threshold=86)):
+                        existing_ev = ev_c
+                        break
+                if existing_ev is not None:
+                    if not (s.channel_name in ("Sportitalia", "SoloCalcio") and any(c in existing_ev.competition for c in _IT_PRO_SOCCER_COMPS)):
+                        existing_ev.add_broadcast(BroadcastRef(channel_id=s.channel_id, tier=s.tier, source_kind="editorial"))
+                        source_matched[s.source_key] += 1
+                        continue
 
             _reject(s, "strict_no_fixture")
             continue
@@ -846,7 +865,7 @@ def match_and_validate(
                     sl for sl in active_slots
                     if (not sl.subdisc or not s_subdisc or sl.subdisc == s_subdisc)
                     and (not sl.start_utc or -60.0 <= (s.start_utc - sl.start_utc).total_seconds() / 60.0 <= 90.0)
-                    and _winter_hour_ok(s.start_utc, cfg, low_all)
+                    and _winter_hour_ok(s.start_utc, cfg, f"{sl.competition} {sl.title} {s.title}")
                     and (s.has_live_flag or s.channel_name in ("Rai 2", "Rai Sport", "Peacock", "CBC Gem"))
                     and re.search(r"\b(?:coppa\s+del\s+mondo|world\s+cup|slalom|downhill|super[\s-]?g|discesa|gigante|salto|ski\s+jumping|ciclocross|tour\s+de\s+ski)\b", low_all)
                 ]
@@ -865,7 +884,8 @@ def match_and_validate(
 
             scored_slots.sort(key=lambda x: (x[0], x[1]))
             matched_slot = scored_slots[0][2]
-            if s.sport in _WINTER_SPORTS and matched_slot.start_utc is None and not _winter_hour_ok(s.start_utc, cfg, low_all):
+            # Controlla orario solo su competition + title (evita falsi positivi da raw_text!)
+            if s.sport in _WINTER_SPORTS and matched_slot.start_utc is None and not _winter_hour_ok(s.start_utc, cfg, f"{matched_slot.competition} {matched_slot.title} {s.title}"):
                 _reject(s, "winter_off_hours")
                 continue
 
@@ -904,7 +924,9 @@ def match_and_validate(
             for x in group:
                 _reject(x, "low_quorum")
             continue
-        if _is_in_history(sig, rep.start_utc, history_index, replay_after_min, has_pair=(rep.pair is not None), allow_b2b_live=bool(rep.has_live_flag and rep.pair)):
+        # Tornei internazionali (U20, IIHF, Spengler, Mondiali) non usano mai eccezione back-to-back
+        allow_b2b = bool(rep.has_live_flag and rep.pair and not is_intl_cup)
+        if _is_in_history(sig, rep.start_utc, history_index, replay_after_min, has_pair=(rep.pair is not None), allow_b2b_live=allow_b2b):
             for x in group:
                 _reject(x, "history_replay")
             continue
