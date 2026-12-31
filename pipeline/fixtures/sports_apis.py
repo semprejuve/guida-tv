@@ -47,6 +47,7 @@ _ESPN_META: dict[str, tuple[str, str, str]] = {
     "soccer/sco.1": ("Calcio", "Scottish Premiership", ""),
     "soccer/tur.1": ("Calcio", "Campionato Turco", ""),
     "soccer/tur.cup": ("Calcio", "Coppa di Turchia", ""),
+    "soccer/ksa.1": ("Calcio", "Saudi Pro League", ""),
     "soccer/uefa.champions": ("Calcio", "Champions League", ""),
     "soccer/uefa.wchampions": ("Calcio", "Champions League Femminile", ""),
     "soccer/uefa.europa": ("Calcio", "Europa League", ""),
@@ -111,6 +112,9 @@ _RIVALRY_TRIVIA: dict[tuple[str, str], str] = {
     tuple(sorted(("bayernmonaco", "borussiadortmund"))): "Der Klassiker del calcio tedesco.",
     tuple(sorted(("marsiglia", "psg"))): "Le Classique del calcio francese.",
     tuple(sorted(("ajax", "feyenoord"))): "De Klassieker del calcio olandese.",
+    tuple(sorted(("alhilal", "alnassr"))): "Derby di Riyadh: la rivalità principale del calcio saudita.",
+    tuple(sorted(("alahli", "alittihad"))): "Derby di Gedda: storica stracittadina del calcio saudita.",
+    tuple(sorted(("alhilal", "alittihad"))): "El Clásico saudita tra le due squadre più titolate del Paese.",
     tuple(sorted(("benettontreviso", "zebre"))): "Derby italiano di United Rugby Championship.",
     tuple(sorted(("leinster", "munster"))): "Classico derby d'Irlanda nel rugby.",
     tuple(sorted(("bostonceltics", "losangeleslakers"))): "La rivalità più iconica della storia NBA.",
@@ -1011,7 +1015,6 @@ async def fetch_icehl_thesportsdb(
     out: list[Fixture] = []
     seen_ids: set[str] = set()
 
-    # A) Game Center ufficiale ÖEHV eishockey.at (SSR HTML con date DD.MM.YYYY · HH:MM)
     gc_url = "https://www.eishockey.at/game-center/win2day-ice-hockey-league"
     gc_html = await client.get_text(gc_url, timeout=9.0, impersonate=True)
     if gc_html and len(gc_html) >= 500:
@@ -1026,7 +1029,6 @@ async def fetch_icehl_thesportsdb(
                 continue
             if not _in_buffer(cfg, dt_utc):
                 continue
-            # Cerca i nomi delle due squadre nelle righe vicine
             blk = lines[max(0, i - 1):min(len(lines), i + 7)]
             teams_cand: list[str] = []
             for c_ln in blk:
@@ -1060,7 +1062,6 @@ async def fetch_icehl_thesportsdb(
                 )
             )
 
-    # B) Fallback TheSportsDB
     if not out:
         days_ahead = int(cfg.defaults.get("fetch_days_ahead", 3))
         dates = [(cfg.window_start_local + timedelta(days=d)).strftime("%Y-%m-%d") for d in range(days_ahead)]
