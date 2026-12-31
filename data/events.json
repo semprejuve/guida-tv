@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-31T18:25:18.730376Z",
+  "generated_at_utc": "2026-12-31T18:32:40.387948Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 154,
+  "count": 153,
   "events": [
     {
       "id": "hockey_su_ghiaccio:2026-12-31:buffalosabres-floridapanthers",
@@ -449,12 +449,6 @@
           "channel_id": "inghilterra_sky_sports_main_event",
           "tier": "pay",
           "pre_game_min": 5,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "nuova_zelanda_sky_sport_1_nz",
-          "tier": "pay",
-          "pre_game_min": 0,
           "source_kind": "epg_live"
         },
         {
@@ -2033,12 +2027,6 @@
           "source_kind": "epg_live"
         },
         {
-          "channel_id": "nuova_zelanda_sky_sport_2_nz",
-          "tier": "pay",
-          "pre_game_min": 30,
-          "source_kind": "epg_live"
-        },
-        {
           "channel_id": "usa_willow_tv",
           "tier": "pay",
           "pre_game_min": 0,
@@ -2317,18 +2305,6 @@
           "source_kind": "epg_live"
         },
         {
-          "channel_id": "nuova_zelanda_sky_sport_1_nz",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "nuova_zelanda_sky_sport_7_nz",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
           "channel_id": "polonia_canal_plus_sport_5_pl",
           "tier": "pay",
           "pre_game_min": 0,
@@ -2366,6 +2342,12 @@
         {
           "channel_id": "austria_eurosport_2_at",
           "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "belgio_rtl_play",
+          "tier": "free",
           "pre_game_min": 0,
           "source_kind": "epg_live"
         },
@@ -2543,6 +2525,12 @@
         {
           "channel_id": "austria_eurosport_2_at",
           "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "belgio_rtl_play",
+          "tier": "free",
           "pre_game_min": 0,
           "source_kind": "epg_live"
         },
@@ -3053,6 +3041,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "thailandia_mono29",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "turchia_s_sport",
           "tier": "pay",
           "pre_game_min": 0,
@@ -3241,41 +3235,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
-        }
-      ]
-    },
-    {
-      "id": "basket:2027-01-01:hapoelta-maccabi",
-      "start_utc": "2027-01-01T17:00:00Z",
-      "end_utc_est": "2027-01-01T19:05:00Z",
-      "date_rome": "2027-01-01",
-      "time_rome": "18:00",
-      "sport": "Basket",
-      "competition": "Eurolega",
-      "title": "Hapoel TA - Maccabi",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Principale competizione europea per club di basket • Partecipano Olimpia Milano e Virtus Bologna • Ogni turno è decisivo verso Playoff e Final Four",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "estonia_go3_sport_1_ee",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "europa_euroleague_tv",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
-          "channel_id": "lettonia_go3_sport_1",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
         }
       ]
     },
@@ -3574,12 +3533,6 @@
           "source_kind": "epg_live"
         },
         {
-          "channel_id": "nuova_zelanda_sky_sport_1_nz",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
           "channel_id": "polonia_canal_plus_sport_5_pl",
           "tier": "pay",
           "pre_game_min": 0,
@@ -3747,10 +3700,10 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "nuova_zelanda_sky_sport_8_nz",
-          "tier": "pay",
-          "pre_game_min": 30,
-          "source_kind": "epg_live"
+          "channel_id": "pakistan_myco",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
         },
         {
           "channel_id": "portogallo_dazn_1_pt",
@@ -3834,6 +3787,12 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "rep_ceca_prima_sport",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "usa_espn_plus",
@@ -4360,12 +4319,6 @@
           "source_kind": "epg_live"
         },
         {
-          "channel_id": "nuova_zelanda_sky_sport_1_nz",
-          "tier": "pay",
-          "pre_game_min": 30,
-          "source_kind": "epg_live"
-        },
-        {
           "channel_id": "usa_willow_tv",
           "tier": "pay",
           "pre_game_min": 0,
@@ -4650,6 +4603,12 @@
       "validation": "quorum_live",
       "broadcasts": [
         {
+          "channel_id": "egitto_al_ahly_tv",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "egitto_on_sport_1_eg",
           "tier": "free",
           "pre_game_min": 0,
@@ -4914,6 +4873,12 @@
         {
           "channel_id": "mena_bein_sports_1_mena",
           "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "pakistan_myco",
+          "tier": "free",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
         },
@@ -5767,7 +5732,13 @@
         {
           "channel_id": "nuova_zelanda_sky_sport_3_nz",
           "tier": "pay",
-          "pre_game_min": 10,
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "pakistan_myco",
+          "tier": "free",
+          "pre_game_min": 0,
           "source_kind": "tv_agg"
         },
         {
@@ -5904,7 +5875,13 @@
         {
           "channel_id": "nuova_zelanda_sky_sport_5_nz",
           "tier": "pay",
-          "pre_game_min": 10,
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "pakistan_myco",
+          "tier": "free",
+          "pre_game_min": 0,
           "source_kind": "tv_agg"
         },
         {
@@ -5928,6 +5905,12 @@
         {
           "channel_id": "slovenia_arena_sport_3_si",
           "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "thailandia_mono29",
+          "tier": "free",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
         },
@@ -6083,7 +6066,13 @@
         {
           "channel_id": "nuova_zelanda_sky_sport_4_nz",
           "tier": "pay",
-          "pre_game_min": 10,
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "pakistan_myco",
+          "tier": "free",
+          "pre_game_min": 0,
           "source_kind": "tv_agg"
         },
         {
@@ -6232,7 +6221,7 @@
         {
           "channel_id": "nuova_zelanda_sky_sport_6_nz",
           "tier": "pay",
-          "pre_game_min": 10,
+          "pre_game_min": 0,
           "source_kind": "tv_agg"
         },
         {
@@ -6357,7 +6346,7 @@
         {
           "channel_id": "nuova_zelanda_sky_sport_7_nz",
           "tier": "pay",
-          "pre_game_min": 10,
+          "pre_game_min": 0,
           "source_kind": "tv_agg"
         },
         {
@@ -7277,12 +7266,6 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "nuova_zelanda_sky_sport_8_nz",
-          "tier": "pay",
-          "pre_game_min": 10,
-          "source_kind": "epg_live"
-        },
-        {
           "channel_id": "portogallo_dazn_1_pt",
           "tier": "pay",
           "pre_game_min": 10,
@@ -7747,12 +7730,6 @@
           "source_kind": "epg_live"
         },
         {
-          "channel_id": "nuova_zelanda_sky_sport_1_nz",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
           "channel_id": "polonia_canal_plus_sport_5_pl",
           "tier": "pay",
           "pre_game_min": 0,
@@ -8045,6 +8022,12 @@
         {
           "channel_id": "portogallo_dazn_3_pt",
           "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "rep_ceca_prima_sport",
+          "tier": "free",
           "pre_game_min": 0,
           "source_kind": "epg_live"
         },

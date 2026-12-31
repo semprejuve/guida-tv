@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-31T18:25:18.730376Z",
-  "sample_count": 294,
+  "generated_at_utc": "2026-12-31T18:32:40.387948Z",
+  "sample_count": 295,
   "rejected": [
     {
       "date": "2026-12-31",
@@ -753,6 +753,26 @@
       "reason": "strict_no_fixture"
     },
     {
+      "date": "2027-01-01",
+      "time": "11:20",
+      "sport": "Cricket",
+      "title": "Northern Brave (M) v Central Stags",
+      "channel": "TVNZ+",
+      "country": "Nuova Zelanda",
+      "source": "tvnz_nz",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "15:05",
+      "sport": "Cricket",
+      "title": "Wellington Blaze v Sparks",
+      "channel": "TVNZ+",
+      "country": "Nuova Zelanda",
+      "source": "tvnz_nz",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
       "date": "2026-12-31",
       "time": "05:00",
       "sport": "Tennis",
@@ -977,26 +997,6 @@
       "time": "02:20",
       "sport": "Salto con gli Sci",
       "title": "Salto con gli Sci",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "10:25",
-      "sport": "Biathlon & Fondo",
-      "title": "Sci di Fondo 2026",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2026-12-31",
-      "time": "08:40",
-      "sport": "Salto con gli Sci",
-      "title": "Salto con gli Sci: 1a tappa: Oberstdorf (Uomini)",
       "channel": "Rai Sport",
       "country": "Italia",
       "source": "epg:Italia",
@@ -1744,9 +1744,9 @@
     },
     {
       "date": "2027-01-01",
-      "time": "20:00",
+      "time": "18:00",
       "sport": "Basket",
-      "title": "EuroLeague: Partizan - Zalgiris Kaunas",
+      "title": "EuroLeague: Hapoel TA - Maccabi",
       "channel": "Go3 Sport 1 EE",
       "country": "Estonia",
       "source": "epg:Estonia",
@@ -1754,12 +1754,22 @@
     },
     {
       "date": "2027-01-01",
-      "time": "20:00",
+      "time": "18:00",
       "sport": "Basket",
       "title": "Eirolīga",
       "channel": "Go3 Sport 1",
       "country": "Lettonia",
       "source": "epg:Lettonia",
+      "reason": "history_replay"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "20:00",
+      "sport": "Basket",
+      "title": "EuroLeague: Partizan - Zalgiris Kaunas",
+      "channel": "Go3 Sport 1 EE",
+      "country": "Estonia",
+      "source": "epg:Estonia",
       "reason": "history_replay"
     },
     {
@@ -2845,52 +2855,52 @@
     },
     {
       "date": "2026-12-31",
-      "time": "01:00",
-      "sport": "Snooker & Darts",
-      "title": "Snooker Shanghai Masters Döntő 2026",
-      "channel": "Eurosport 2 HU",
-      "country": "Ungheria",
-      "source": "epg:Ungheria",
-      "reason": "calendar_rest_day"
-    },
-    {
-      "date": "2026-12-31",
       "time": "03:00",
       "sport": "Snooker & Darts",
-      "title": "Snooker UK Championship Döntő",
-      "channel": "Eurosport 1 HU",
-      "country": "Ungheria",
-      "source": "epg:Ungheria",
+      "title": "World Snooker Tour: UK Championship: Finale",
+      "channel": "Eurosport 1 NL",
+      "country": "Olanda",
+      "source": "epg:Olanda",
       "reason": "calendar_rest_day"
     },
     {
       "date": "2026-12-31",
       "time": "08:30",
       "sport": "Snooker & Darts",
-      "title": "Snooker Home Nations Series English Open Döntő",
-      "channel": "Eurosport 1 HU",
-      "country": "Ungheria",
-      "source": "epg:Ungheria",
+      "title": "World Snooker Tour: Ali Carter - Mark Williams",
+      "channel": "Eurosport 1 NL",
+      "country": "Olanda",
+      "source": "epg:Olanda",
       "reason": "calendar_rest_day"
     },
     {
       "date": "2026-12-31",
-      "time": "01:45",
+      "time": "01:06",
       "sport": "Snooker & Darts",
-      "title": "Darts. Kilencnyilasok a Sport TV-n, 5. rész",
-      "channel": "Sport 2 HU",
-      "country": "Ungheria",
-      "source": "epg:Ungheria",
+      "title": "World Snooker Tour: Shanghai Masters",
+      "channel": "Eurosport 2 NL",
+      "country": "Olanda",
+      "source": "epg:Olanda",
       "reason": "calendar_rest_day"
     },
     {
       "date": "2026-12-31",
-      "time": "03:00",
+      "time": "08:30",
       "sport": "Snooker & Darts",
-      "title": "Snooker: UK Championship - finále",
-      "channel": "Eurosport 1 SK",
-      "country": "Slovacchia",
-      "source": "epg:Slovacchia",
+      "title": "Snooker: English Open",
+      "channel": "Eurosport 1 AT",
+      "country": "Austria",
+      "source": "epg:Austria",
+      "reason": "calendar_rest_day"
+    },
+    {
+      "date": "2026-12-31",
+      "time": "20:00",
+      "sport": "Snooker & Darts",
+      "title": "Snooker: UK Championship",
+      "channel": "Eurosport 1 AT",
+      "country": "Austria",
+      "source": "epg:Austria",
       "reason": "calendar_rest_day"
     },
     {
