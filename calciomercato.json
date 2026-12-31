@@ -1,5 +1,5 @@
 {
-  "aggiornato": "31/12/2026 09:49",
+  "aggiornato": "31/12/2026 09:53",
   "totale": 35,
   "notizie": [
     {
@@ -144,19 +144,6 @@
       "data_str": "30/12/2026",
       "ora_str": "11:51",
       "ts": 1798627901
-    },
-    {
-      "titolo": "Milik non rientra nei piani della Juventus, ma ha un contratto fino a giugno 2027 da 1,8M€ lordi. I bianconeri sono al lavoro per trovare una soluzione per l’attaccante polacco.",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYYndHOG5MbFdleTNldUZjWjEwU2JMNVpfbmZnOF9hMnpVSk05dGFUS0NYcU9oa1lrTEJTSWQ0ZUh0UHZSNzZCdnphaXZTSHBDWnFwNU1tZFJXdTVqU25BVkhzaFVRX2M?oc=5",
-      "fonte": "Nicolò Schira",
-      "insider": "Nicolò Schira",
-      "categoria": "🇮🇹 Serie A",
-      "italia": true,
-      "data_str": "30/12/2026",
-      "ora_str": "11:43",
-      "ts": 1798627439
     },
     {
       "titolo": "Calciomercato Milan, un club di Premier si inserisce per Araujo: il punto di Moretto",
@@ -456,6 +443,19 @@
       "data_str": "28/12/2026",
       "ora_str": "14:16",
       "ts": 1798463767
+    },
+    {
+      "titolo": "Fabrizio Romano: \"Dopo André può esserci un ritorno a Napoli. E pronte 4 cessioni\"",
+      "titolo_orig": "",
+      "riassunto": "Fabrizio Romano: \"Dopo André può esserci un ritorno a Napoli. E pronte 4 cessioni\" CalcioNapoli24",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcXM1Yl9pMGNZSklEOUtzWnVyUDFyTDFNNU8xdVNYV2hkQWdrTHJLNXpfS1Z3NGQzdXBGcDBONmRqclI5bGt5eFZpaVhpeTZhX2NwTjJyOWdsbmNVRFl2aF9pdG1ON25HQk5OREZMaURhNmlyc05mMThoQkFEWTBnYkJ2SnBtOGJ1cTRqUThXeU9CR2FIS1RfUk1weDdtOVZHc0dwRjkzbzVfUHFvX1pmZFczRzF0Zjg?oc=5",
+      "fonte": "Fabrizio Romano",
+      "insider": "Fabrizio Romano",
+      "categoria": "🇮🇹 Serie A",
+      "italia": true,
+      "data_str": "28/12/2026",
+      "ora_str": "14:15",
+      "ts": 1798463701
     }
   ]
 }
