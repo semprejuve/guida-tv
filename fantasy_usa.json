@@ -1,5 +1,5 @@
 {
-  "aggiornato": "31/12/2026 23:52",
+  "aggiornato": "31/12/2026 23:58",
   "totale": 44,
   "notizie": [
     {
@@ -13,7 +13,7 @@
       "italia": false,
       "data_str": "31/12/2026",
       "ora_str": "20:00",
-      "ts": 1798757524,
+      "ts": 1798757915,
       "lingua": "IT"
     },
     {
@@ -27,7 +27,7 @@
       "italia": false,
       "data_str": "29/12/2026",
       "ora_str": "01:15",
-      "ts": 1798757514,
+      "ts": 1798757905,
       "lingua": "IT"
     },
     {
@@ -41,27 +41,27 @@
       "italia": false,
       "data_str": "29/12/2026",
       "ora_str": "01:15",
-      "ts": 1798757504,
+      "ts": 1798757895,
       "lingua": "IT"
     },
     {
-      "titolo": "🏒 NHL Top Fantasy della notte: Aliaksei Protas (2G 1A)",
+      "titolo": "🏒 NHL Top Fantasy della notte: Pierre-Luc Dubois (2G 1A)",
       "titolo_orig": "",
-      "riassunto": "1) Aliaksei Protas (WSH): 2G 1A (0 SOG, 8,0 FP) · 2) Dylan Strome (WSH): 2G 1A (0 SOG, 8,0 FP) · 3) Pierre-Luc Dubois (WSH): 2G 1A (0 SOG, 8,0 FP) · 4) Drake Batherson (OTT): 1G 2A (0 SOG, 7,0 FP) · Top Portiere: Ilya Sorokin (NYI) — 35/38 parate (92.1%)",
-      "url": "https://www.espn.com/nhl/boxscore/_/gameId/401893038",
+      "riassunto": "1) Pierre-Luc Dubois (WSH): 2G 1A (0 SOG, 8,0 FP) · 2) Aliaksei Protas (WSH): 2G 1A (0 SOG, 8,0 FP) · 3) Dylan Strome (WSH): 2G 1A (0 SOG, 8,0 FP) · 4) Drake Batherson (OTT): 1G 2A (0 SOG, 7,0 FP) · Top Portiere: Ilya Sorokin (NYI) — 35/38 parate (92.1%)",
+      "url": "https://www.espn.com/nhl/boxscore/_/gameId/401893030",
       "fonte": "Boxscore ESPN • NHL",
       "categoria": "🏒 Fantasy NHL",
       "tipo_fantasy": "Top Performer",
       "italia": false,
-      "data_str": "31/12/2026",
-      "ora_str": "19:00",
-      "ts": 1798757494,
+      "data_str": "30/12/2026",
+      "ora_str": "21:00",
+      "ts": 1798757885,
       "lingua": "IT"
     },
     {
-      "titolo": "Cowboys place Shavon Revel, Luke Schoonmaker, Jonathan Mingo on IR",
-      "titolo_orig": "",
-      "riassunto": "The Cowboys placed three players on season-ending injured reserve Wednesday. The team announced that cornerback Shavon Revel (ankle), wide receiver Jonathan Mingo (ankle) and tight end Luke Schoonmaker (ankle) will not play again this season. Revel underwent surgery this week on his dislocated and fractured ankle.",
+      "titolo": "Cowboys piazza Shavon Revel, Luke Schoonmaker, Jonathan Mingo su IR",
+      "titolo_orig": "Cowboys place Shavon Revel, Luke Schoonmaker, Jonathan Mingo on IR",
+      "riassunto": "Mercoledì i Cowboys hanno inserito tre giocatori nella lista degli infortunati di fine stagione (IR). La squadra ha annunciato che il cornerback Shavon Revel (caviglia), il wide receiver Jonathan Mingo (caviglia) e il tight end Luke Schoonmaker (caviglia) non giocheranno più in questa stagione. Revel è stato sottoposto a un intervento chirurgico questa settimana alla caviglia lussata e fratturata.",
       "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cowboys-place-shavon-revel-luke-schoonmaker-jonathan-mingo-on-ir",
       "fonte": "ProFootballTalk",
       "categoria": "🏈 Fantasy NFL",
@@ -70,12 +70,12 @@
       "data_str": "31/12/2026",
       "ora_str": "23:46",
       "ts": 1798757178,
-      "lingua": "EN"
+      "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Christian McCaffrey misses practice with a kidney issue",
-      "titolo_orig": "",
-      "riassunto": "49ers running back Christian McCaffrey took a rest day on Wednesday, but he remained out of practice on Thursday for a different reason. McCaffrey is listed on Thursday's injury report because of his kidney.",
+      "titolo": "Christian McCaffrey salta l'allenamento a causa di un problema ai reni",
+      "titolo_orig": "Christian McCaffrey misses practice with a kidney issue",
+      "riassunto": "Il running back 49ers Christian McCaffrey si è preso un giorno di riposo mercoledì, ma giovedì è rimasto fuori allenamento per un motivo diverso. McCaffrey figura nel referto degli infortuni di giovedì a causa del suo rene.",
       "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/christian-mccaffrey-misses-practice-with-a-kidney-issue",
       "fonte": "ProFootballTalk",
       "categoria": "🏈 Fantasy NFL",
@@ -84,12 +84,12 @@
       "data_str": "31/12/2026",
       "ora_str": "23:44",
       "ts": 1798757077,
-      "lingua": "EN"
+      "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Rhamondre Stevenson downgraded to out of practice Thursday",
-      "titolo_orig": "",
-      "riassunto": "Patriots running back Rhamondre Stevenson's practice participation took a step in the wrong direction on Thursday. Stevenson was limited in Wednesday's practice due to a knee injury and he did not participate at all as the team continued preparing for Sunday night's game against the Broncos.",
+      "titolo": "Rhamondre Stevenson è stato declassato a fuori allenamento giovedì",
+      "titolo_orig": "Rhamondre Stevenson downgraded to out of practice Thursday",
+      "riassunto": "Giovedì la partecipazione agli allenamenti del running back Patriots Rhamondre Stevenson ha fatto un passo nella direzione sbagliata. Stevenson è stato limitato nell'allenamento di mercoledì a causa di un infortunio al ginocchio e non ha partecipato affatto mentre la squadra continuava a prepararsi per la partita di domenica sera contro i Broncos.",
       "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rhamondre-stevenson-downgraded-to-out-of-practice-thursday",
       "fonte": "ProFootballTalk",
       "categoria": "🏈 Fantasy NFL",
@@ -98,12 +98,12 @@
       "data_str": "31/12/2026",
       "ora_str": "23:34",
       "ts": 1798756458,
-      "lingua": "EN"
+      "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Josh Jacobs did not practice on Thursday",
-      "titolo_orig": "",
-      "riassunto": "The Packers were missing running back Josh Jacobs at their first practice ahead of Monday night's game against the Texans. Jacobs sat out with a quad injury. Jacobs was on the injury report due to his quad in Week 15, but was only listed with a finger injury and an illness last week.",
+      "titolo": "Josh Jacobs nessun allenamento giovedì",
+      "titolo_orig": "Josh Jacobs did not practice on Thursday",
+      "riassunto": "Gli Packers mancavano al running back Josh Jacobs al loro primo allenamento in vista della partita di lunedì sera contro gli Texans. Jacobs è rimasto fuori per un infortunio al quad. Jacobs era nel verbale degli infortuni a causa del suo quadricipite nella settimana 15, ma era elencato solo con un infortunio al dito e un malore la scorsa settimana.",
       "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/josh-jacobs-did-not-practice-on-thursday",
       "fonte": "ProFootballTalk",
       "categoria": "🏈 Fantasy NFL",
@@ -112,12 +112,12 @@
       "data_str": "31/12/2026",
       "ora_str": "23:25",
       "ts": 1798755914,
-      "lingua": "EN"
+      "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Jahmyr Gibbs did not practice on Thursday due to ankle injury",
-      "titolo_orig": "",
-      "riassunto": "There is some more clarity on Jahmyr Gibbs’ absence from Thursday’s practice. The Lions listed Gibbs as a non-participant due to an ankle injury on the club’s injury report. According to Ian Rapoport of NFL Network, the belief is that Gibbs is day-to-day with the injury and it's not any worse than that.",
+      "titolo": "Jahmyr Gibbs nessun allenamento giovedì a causa di un infortunio alla caviglia",
+      "titolo_orig": "Jahmyr Gibbs did not practice on Thursday due to ankle injury",
+      "riassunto": "C’è più chiarezza sull’assenza di Jahmyr Gibbs dall’allenamento di giovedì. I Lions elencava Gibbs come non partecipante a causa di un infortunio alla caviglia nel rapporto sugli infortuni del club. Secondo Ian Rapoport di NFL Network, la convinzione è che Gibbs venga valutato giorno per giorno con l'infortunio e non sia peggio di così.",
       "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-did-not-practice-on-thursday-due-to-ankle-injury",
       "fonte": "ProFootballTalk",
       "categoria": "🏈 Fantasy NFL",
@@ -126,12 +126,12 @@
       "data_str": "31/12/2026",
       "ora_str": "23:15",
       "ts": 1798755353,
-      "lingua": "EN"
+      "lingua": "Tradotta IT"
     },
     {
-      "titolo": "DJ Moore, Dawson Knox remain out of Bills' practice",
-      "titolo_orig": "",
-      "riassunto": "Bills wide receiver DJ Moore (knee) remained a non-participant in Thursday's practice. Moore avoided a serious injury in last Friday's win over the Broncos, but it seems likely the Bills will take a deliberate approach in his return to ensure he's healthy for the postseason. The Bills can clinch the No.",
+      "titolo": "DJ Moore e Dawson Knox rimangono fuori dagli allenamenti degli Bills",
+      "titolo_orig": "DJ Moore, Dawson Knox remain out of Bills' practice",
+      "riassunto": "Il ricevitore largo Bills DJ Moore (ginocchio) è rimasto un non partecipante alle prove di giovedì. Moore ha evitato un grave infortunio nella vittoria di venerdì scorso sui Broncos, ma sembra probabile che i Bills adotterà un approccio deliberato al suo ritorno per assicurarsi che sia in buona salute per la postseason. I Bills può conquistare il n.",
       "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dj-moore-dawson-knox-remain-out-of-bills-practice",
       "fonte": "ProFootballTalk",
       "categoria": "🏈 Fantasy NFL",
@@ -140,12 +140,12 @@
       "data_str": "31/12/2026",
       "ora_str": "23:04",
       "ts": 1798754696,
-      "lingua": "EN"
+      "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Leafs place Nick Paul on injured reserve",
-      "titolo_orig": "",
-      "riassunto": "The Toronto Maple Leafs will see their center depth take a hit for at least a week, as they have placed Nick Paul on injured reserve, as reported by The Hockey News’ David Alter. The Maple Leafs have placed Nick Paul on injured reserve, keeping him out of the lineup a minimum of 7 days.",
+      "titolo": "I Leafs inseriscono Nick Paul nella lista degli sfortunati (IR)",
+      "titolo_orig": "Leafs place Nick Paul on injured reserve",
+      "riassunto": "I Toronto Maple Leafs vedranno la loro profondità centrale subire un duro colpo per almeno una settimana, poiché hanno inserito Nick Paul nella lista degli sfortunati (IR), come riportato da David Alter di The Hockey News. Gli Maple Leafs hanno inserito Nick Paul nella lista degli infortunati (IR), tenendolo fuori dal programma per un minimo di 7 giorni.",
       "url": "https://www.dailyfaceoff.com/news/nick-paul-toronto-maple-leafs-lower-body-injury-injured-reserve-nhl",
       "fonte": "Daily Faceoff",
       "categoria": "🏒 Fantasy NHL",
@@ -154,12 +154,12 @@
       "data_str": "31/12/2026",
       "ora_str": "22:07",
       "ts": 1798751251,
-      "lingua": "EN"
+      "lingua": "Tradotta IT"
     },
     {
-      "titolo": "CeeDee Lamb misses practice Thursday",
-      "titolo_orig": "",
-      "riassunto": "Concussion For a second straight day, Cowboys WR CeeDee Lamb didn’t practice today and remains in concussion protocol. ( Adam Schefter on X ) FF Today's Take: Lamb is going to have a difficult time clearing concussion protocol this week. He'll need to practice on Friday and be symptom free.",
+      "titolo": "CeeDee Lamb salterà l'allenamento giovedì",
+      "titolo_orig": "CeeDee Lamb misses practice Thursday",
+      "riassunto": "Commozione cerebrale Per il secondo giorno consecutivo, Cowboys WR CeeDee Lamb non si è allenato oggi e rimane nel protocollo per la commozione cerebrale. (Adam Schefter su X) FF Opinione di oggi: Lamb avrà difficoltà a superare il protocollo sulla commozione cerebrale questa settimana. Dovrà allenarsi venerdì ed essere privo di sintomi.",
       "url": "https://www.fftoday.com/news/index.php?Item=17267",
       "fonte": "FFToday",
       "categoria": "🏈 Fantasy NFL",
@@ -168,12 +168,12 @@
       "data_str": "31/12/2026",
       "ora_str": "21:26",
       "ts": 1798748760,
-      "lingua": "EN"
+      "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Kings activate Darcy Kuemper off injured reserve",
-      "titolo_orig": "",
-      "riassunto": "The Los Angeles Kings appear ready to enter 2027 with their veteran goalie back in the fold. On Thursday, the Kings announced that they have activated goaltender Darcy Kuemper off of injured reserve.",
+      "titolo": "Kings attiva Darcy Kuemper fuori lista sfortunati (IR)",
+      "titolo_orig": "Kings activate Darcy Kuemper off injured reserve",
+      "riassunto": "Gli Kings di Los Angeles sembrano pronti per entrare nel 2027 con il loro portiere veterano di nuovo in campo. Giovedì, i Kings hanno annunciato di aver attivato il portiere Darcy Kuemper dalla lista infortunati (IR).",
       "url": "https://www.dailyfaceoff.com/news/los-angeles-kings-activate-darcy-kuemper-injured-reserve-nhl-carter-george",
       "fonte": "Daily Faceoff",
       "categoria": "🏒 Fantasy NHL",
@@ -182,12 +182,12 @@
       "data_str": "31/12/2026",
       "ora_str": "20:59",
       "ts": 1798747153,
-      "lingua": "EN"
+      "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Who Should I Start for Week 17? Travis Kelce, Brock Bowers, Trey McBride, AJ Barner, Harold Fannin Jr., Kyle Pitts Sr., Tyler Warren, Colby Parkinson, Brenton Strange, George Kittle",
-      "titolo_orig": "",
-      "riassunto": "Who Should I Start? Who Should I Sit? Some of the most common Week 17 fantasy football lineup decisions involve",
+      "titolo": "Chi dovrei iniziare per la settimana 17? Travis Kelce, Brock Bowers, Trey McBride, AJ Barner, Harold Fannin Jr., Kyle Pitts Sr., Tyler Warren, Colby Parkinson, Brenton Strange, George Kittle",
+      "titolo_orig": "Who Should I Start for Week 17? Travis Kelce, Brock Bowers, Trey McBride, AJ Barner, Harold Fannin Jr., Kyle Pitts Sr., Tyler Warren, Colby Parkinson, Brenton Strange, George Kittle",
+      "riassunto": "Chi dovrei iniziare? Chi dovrei sedermi? Alcune delle decisioni più comuni sulla formazione del fantasy football della Settimana 17 riguardano",
       "url": "https://www.rotoballer.com/who-should-i-start-for-week-17-travis-kelce-brock-bowers-trey-mcbride-aj-barner-harold-fannin-jr-kyle-pitts-sr-tyler-warren-colby-parkinson-brenton-strange-george-kittle-2/2035168",
       "fonte": "RotoBaller",
       "categoria": "🏈 Fantasy NFL",
@@ -196,12 +196,12 @@
       "data_str": "31/12/2026",
       "ora_str": "20:27",
       "ts": 1798745250,
-      "lingua": "EN"
+      "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Who Should I Start for Week 17? Tee Higgins, Zay Flowers, Justice Hill, Derrick Henry, Mike Gesicki, Mark Andrews, Chase Brown, Samaje Perine, Ja'Kobi Lane, Ja'Marr Chase, Andrei Iosivas",
-      "titolo_orig": "",
-      "riassunto": "Who Should I Start? Who Should I Sit? Some of the most common Week 17 fantasy football lineup decisions involve",
+      "titolo": "Chi dovrei iniziare per la settimana 17? Tee Higgins, Zay Flowers, Justice Hill, Derrick Henry, Mike Gesicki, Mark Andrews, Chase Brown, Samaje Perine, Ja'Kobi Lane, Ja'Marr Chase, Andrei Iosivas",
+      "titolo_orig": "Who Should I Start for Week 17? Tee Higgins, Zay Flowers, Justice Hill, Derrick Henry, Mike Gesicki, Mark Andrews, Chase Brown, Samaje Perine, Ja'Kobi Lane, Ja'Marr Chase, Andrei Iosivas",
+      "riassunto": "Chi dovrei iniziare? Chi dovrei sedermi? Alcune delle decisioni più comuni sulla formazione del fantasy football della Settimana 17 riguardano",
       "url": "https://www.rotoballer.com/who-should-i-start-for-week-17-tee-higgins-zay-flowers-justice-hill-derrick-henry-mike-gesicki-mark-andrews-chase-brown-samaje-perine-jakobi-lane-jamarr-chase-andrei-iosivas/2034364",
       "fonte": "RotoBaller",
       "categoria": "🏈 Fantasy NFL",
@@ -210,12 +210,12 @@
       "data_str": "31/12/2026",
       "ora_str": "20:25",
       "ts": 1798745122,
-      "lingua": "EN"
+      "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Who Should I Start for Week 17? Jacoby Brissett, Joe Burrow, Kirk Cousins, Jayden Daniels, Brock Purdy, Justin Herbert, Baker Mayfield, Caleb Williams, Patrick Mahomes II, Trevor Lawrence",
-      "titolo_orig": "",
-      "riassunto": "Who Should I Start? Who Should I Sit? Some of the most common Week 17 fantasy football lineup decisions involve",
+      "titolo": "Chi dovrei iniziare per la settimana 17? Jacoby Brissett, Joe Burrow, Kirk Cousins, Jayden Daniels, Brock Purdy, Justin Herbert, Baker Mayfield, Caleb Williams, Patrick Mahomes II, Trevor Lawrence",
+      "titolo_orig": "Who Should I Start for Week 17? Jacoby Brissett, Joe Burrow, Kirk Cousins, Jayden Daniels, Brock Purdy, Justin Herbert, Baker Mayfield, Caleb Williams, Patrick Mahomes II, Trevor Lawrence",
+      "riassunto": "Chi dovrei iniziare? Chi dovrei sedermi? Alcune delle decisioni più comuni sulla formazione del fantasy football della Settimana 17 riguardano",
       "url": "https://www.rotoballer.com/who-should-i-start-for-week-17-jacoby-brissett-joe-burrow-kirk-cousins-jayden-daniels-brock-purdy-justin-herbert-baker-mayfield-caleb-williams-patrick-mahomes-ii-trevor-lawrence-2/2035098",
       "fonte": "RotoBaller",
       "categoria": "🏈 Fantasy NFL",
@@ -224,12 +224,12 @@
       "data_str": "31/12/2026",
       "ora_str": "20:23",
       "ts": 1798744985,
-      "lingua": "EN"
+      "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Predators’ Mavrik Bourque out week-to-week with upper-body injury",
-      "titolo_orig": "",
-      "riassunto": "Tough news for a team trying to stay near the top of the Central Division. On Thursday, it was reported that Nashville Predators forward Mavrik Bourque is out week-to-week with an upper-body injury. #Preds forward Mavrik Bourque (IR) is week-to-week with his upper-body injury.",
+      "titolo": "Mavrik Bourque dei Predators fuori settimana per settimana per infortunio alla parte superiore del corpo",
+      "titolo_orig": "Predators’ Mavrik Bourque out week-to-week with upper-body injury",
+      "riassunto": "Brutte notizie per una squadra che cerca di restare ai vertici della Divisione Centrale. Giovedì, è stato riferito che l'attaccante dei Nashville Predators Mavrik Bourque è fuori settimana per settimana per un infortunio alla parte superiore del corpo. L'attaccante del #Preds Mavrik Bourque (IR) soffre di settimana in settimana del suo infortunio alla parte superiore del corpo.",
       "url": "https://www.dailyfaceoff.com/news/nashville-predators-mavrik-bourque-out-week-to-week-upper-body-injury-injury-ir-nhl-news",
       "fonte": "Daily Faceoff",
       "categoria": "🏒 Fantasy NHL",
@@ -238,11 +238,11 @@
       "data_str": "31/12/2026",
       "ora_str": "19:53",
       "ts": 1798743215,
-      "lingua": "EN"
+      "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Jake Guentzel (head) back in lineup Thursday",
-      "titolo_orig": "",
+      "titolo": "Jake Guentzel (capo) torna in formazione giovedì",
+      "titolo_orig": "Jake Guentzel (head) back in lineup Thursday",
       "riassunto": "",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUlRGN3Bma0NaajFVeEY0dkZFdEtvbmpiM2wwZjBPV2ZzeDRiUTc1SXpTWkpVWmdvVzZDbG84eDFfWURsQ21EdzM0RVdwS1BwUlVwXzZQVjVYSlZHQjNDYmNfMGZiZHI0SVJXUUUwRUM4TUl0cWQ4bXBTMWZLNzhmZWtMREVxOHRjanUybWdYNXLSAZYBQVVfeXFMTWNPcGdMZ2NDNW5lX0djd2hmUHRSRHFJWXY1Vmo1ZFRlTlI1UUZKNkhPQ0lQYXlZVm5wZTNxSW0wcWxoWWdxT1l2QTB6UnF4dWlkWnhfUUszQ2FXcFl4ZlgzM1prSVpRUXRIc3ZnZXBOelpGblYzRzNESUc0b3Z3U3pQR2g4RXFRWHNKVnl4aVdDMWNxTDdn?oc=5",
       "fonte": "FantasyPros",
@@ -252,11 +252,11 @@
       "data_str": "31/12/2026",
       "ora_str": "19:17",
       "ts": 1798741039,
-      "lingua": "EN"
+      "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Fantasy Basketball Injury Update: VJ Edgecombe and Two Potential Waive Wire Targets",
-      "titolo_orig": "",
+      "titolo": "Fantasy Basketball Injury Update: VJ Edgecombe e due potenziali bersagli cablati con rinuncia",
+      "titolo_orig": "Fantasy Basketball Injury Update: VJ Edgecombe and Two Potential Waive Wire Targets",
       "riassunto": "",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbTIzRmg3N2pKTUpodjJkWFhmWFU5VzhxRGoyQkdONFdVbWtsS1pvWUJod2l5R1ZCNnRodTZ4QnZBRFN5THRHcUdVUGY1a3pBX0l1YUwtdkJnX0dLS3V1M3pwUTJiVlJfMXR2bjRzV2ctVmp1LVo0OGxzRktZeGdxMGZ5NjF0Q1hJZW93aFRUSHJrSVBkWmQ2X3M5VQ?oc=5",
       "fonte": "Yahoo Sports",
@@ -266,12 +266,12 @@
       "data_str": "31/12/2026",
       "ora_str": "18:35",
       "ts": 1798738519,
-      "lingua": "EN"
+      "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Fantasy Football Week 17 Start/Sit Advice: 10 Sleepers & Duds (2026)",
-      "titolo_orig": "",
-      "riassunto": "Brevyn Spann-Ford is the top Week 17 fantasy football sleeper, named by two of the six experts we surveyed as a good start from outside the top 100 in the FantasyPros Flex rankings. The Cowboys tight end had six catches for 93 yards and a touchdown in Week 16, and he could see more work against the Giants if CeeDee Lamb (concussion) is out.",
+      "titolo": "Fantasy Football Settimana 17 Start/Sit Consigli: 10 sleeper e Duds (2026)",
+      "titolo_orig": "Fantasy Football Week 17 Start/Sit Advice: 10 Sleepers & Duds (2026)",
+      "riassunto": "Brevyn Spann-Ford è il miglior fantacalcio sleeper della settimana 17, nominato da due dei sei esperti che abbiamo intervistato come un buon inizio fuori dalla top 100 nella classifica FantasyPros Flex. Il tight end Cowboys hanno avuto sei ricezioni per 93 yard e uno touchdown nella settimana 16, e potrebbe vedere più lavoro contro i Giants se CeeDee Lamb (commozione cerebrale) fosse eliminato.",
       "url": "https://www.fantasypros.com/2026/12/fantasy-football-week-17-start-sit-advice-10-sleepers-duds-2026/",
       "fonte": "FantasyPros",
       "categoria": "🏈 Fantasy NFL",
@@ -280,12 +280,12 @@
       "data_str": "31/12/2026",
       "ora_str": "18:28",
       "ts": 1798738107,
-      "lingua": "EN"
+      "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Report: Kucherov not interested in signing extension as part of trade",
-      "titolo_orig": "",
-      "riassunto": "For any potential suitor of Nikita Kucherov, he might not want to stay with you for a long time, at the moment. According to David Pagnotta of The Fourth Period, the Tampa Bay Lightning forward has no interest in signing an extension as part of a potential trade.",
+      "titolo": "Rapporto: Kucherov non è interessato a firmare il prolungamento nell'ambito dello scambio",
+      "titolo_orig": "Report: Kucherov not interested in signing extension as part of trade",
+      "riassunto": "Qualsiasi potenziale corteggiatore di Nikita Kucherov potrebbe non voler restare con te per molto tempo, al momento. Secondo David Pagnotta di The Fourth Period, l'attaccante del Tampa Bay Lightning non ha interesse a firmare un prolungamento come parte di un potenziale scambio.",
       "url": "https://www.dailyfaceoff.com/news/tampa-bay-lightning-nikita-kucherov-not-interested-signing-contract-extension-part-of-trade-nhl-news",
       "fonte": "Daily Faceoff",
       "categoria": "🏒 Fantasy NHL",
@@ -294,12 +294,12 @@
       "data_str": "31/12/2026",
       "ora_str": "17:24",
       "ts": 1798734245,
-      "lingua": "EN"
+      "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Flyers’ New Year’s resolution is removing the toxic energy",
-      "titolo_orig": "",
-      "riassunto": "The first half of the 2026-27 NHL regular season for the Philadelphia Flyers did not go as planned. After the team made it to the second round of the Stanley Cup Playoffs last spring, fans hoped the rebuilding squad would continue to develop their lineup and punch their ticket to the postseason for a second straight season.",
+      "titolo": "Il proposito di Capodanno dei Flyers è rimuovere l’energia tossica",
+      "titolo_orig": "Flyers’ New Year’s resolution is removing the toxic energy",
+      "riassunto": "La prima metà della stagione regolare NHL 2026-27 per i Philadelphia Flyers non è andata come previsto. Dopo che la squadra è arrivata al secondo turno dei playoff della Stanley Cup la scorsa primavera, i fan speravano che la squadra in ricostruzione avrebbe continuato a sviluppare la propria formazione e avrebbe ottenuto il biglietto per la postseason per la seconda stagione consecutiva.",
       "url": "https://www.dailyfaceoff.com/news/philadelphia-flyers-new-years-resolutions-remove-toxic-energy-michkov-tocchet-zegras-briere",
       "fonte": "Daily Faceoff",
       "categoria": "🏒 Fantasy NHL",
@@ -308,12 +308,26 @@
       "data_str": "31/12/2026",
       "ora_str": "17:00",
       "ts": 1798732800,
-      "lingua": "EN"
+      "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Best of BP 2026: The Stash List: Big Picture Numbers",
-      "titolo_orig": "",
-      "riassunto": "(This piece originally ran on November 25, 2026.) The end of the fantasy season always provides a welcome break to what, at that point, has become a well-worn routine. Stepping back and being able to think in a different lane, or from a different perspective, is a tiny but real relief.",
+      "titolo": "Classifiche RB Fantasy Football 2026 - Inizio settimana 17, Sit Running Backs",
+      "titolo_orig": "2026 Fantasy Football RB Rankings - Week 17 Start, Sit Running Backs",
+      "riassunto": "Andiamo a organizzare un campionato di fantasy football! Come sempre, siamo qui per aiutarti a prendere la giusta decisione in merito alla formazione",
+      "url": "https://www.rotoballer.com/2026-fantasy-football-rb-rankings-week-17-start-sit-running-backs/2035084",
+      "fonte": "RotoBaller",
+      "categoria": "🏈 Fantasy NFL",
+      "tipo_fantasy": "Infortuni & Lineup",
+      "italia": false,
+      "data_str": "31/12/2026",
+      "ora_str": "16:56",
+      "ts": 1798732571,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Il meglio della BP 2026: la lista delle scorte: numeri d'insieme",
+      "titolo_orig": "Best of BP 2026: The Stash List: Big Picture Numbers",
+      "riassunto": "(Questo pezzo è stato originariamente pubblicato il 25 novembre 2026.) La fine della stagione fantasy offre sempre una gradita pausa a quella che, a quel punto, è diventata una routine logora. Fare un passo indietro e poter pensare in una corsia diversa, o da una prospettiva diversa, è un piccolo ma reale sollievo.",
       "url": "https://www.baseballprospectus.com/fantasy/article/112000/best-of-bp-2026-the-stash-list-big-picture-numbers/",
       "fonte": "Baseball Prospectus",
       "categoria": "⚾ Fantasy MLB",
@@ -322,12 +336,12 @@
       "data_str": "31/12/2026",
       "ora_str": "12:03",
       "ts": 1798715026,
-      "lingua": "EN"
+      "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Best of BP 2026: Box Score Banter: The Red Sox Get Fire(d)",
-      "titolo_orig": "",
-      "riassunto": "(This piece originally ran on April 27, 2026.) Welcome to Box Score Banter, your daily dose of the previous day’s games, with a preview of what’s to come. All season stats mentioned are entering yesterday’s games. BSB is free to read with a Basic login, which you can sign up for here —or upgrade to a paid subscription to support BP’s work.",
+      "titolo": "Il meglio dei BP 2026: battute sul box score: i Red Sox prende fuoco(d)",
+      "titolo_orig": "Best of BP 2026: Box Score Banter: The Red Sox Get Fire(d)",
+      "riassunto": "(Questo articolo è stato pubblicato originariamente il 27 aprile 2026.) Benvenuto in Box Score Banter, la tua dose giornaliera dei giochi del giorno precedente, con un'anteprima di ciò che verrà. Tutte le statistiche della stagione menzionate si riferiscono alle partite di ieri. BSB è leggibile gratuitamente con un accesso di base, a cui puoi iscriverti qui o passare a un abbonamento a pagamento per supportare il lavoro di BP.",
       "url": "https://www.baseballprospectus.com/news/article/112004/best-of-bp-2026-box-score-banter-the-red-sox-get-fired/",
       "fonte": "Baseball Prospectus",
       "categoria": "⚾ Fantasy MLB",
@@ -336,12 +350,12 @@
       "data_str": "31/12/2026",
       "ora_str": "12:03",
       "ts": 1798714996,
-      "lingua": "EN"
+      "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Devin Cooley: Dealing with injury",
-      "titolo_orig": "",
-      "riassunto": "Cooley (undisclosed) will miss Thursday's game against Winnipeg.",
+      "titolo": "Devin Cooley: Affrontare gli infortuni",
+      "titolo_orig": "Devin Cooley: Dealing with injury",
+      "riassunto": "Cooley (non divulgato) salterà la partita di giovedì contro Winnipeg.",
       "url": "https://www.rotowire.com//hockey/player/devin-cooley-6360",
       "fonte": "RotoWire • NHL",
       "categoria": "🏒 Fantasy NHL",
@@ -350,12 +364,12 @@
       "data_str": "31/12/2026",
       "ora_str": "11:40",
       "ts": 1798713600,
-      "lingua": "EN"
+      "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Effectively Wild Episode 2578: The Stories We Missed in 2026 (NL Edition)",
-      "titolo_orig": "",
-      "riassunto": "This is a free preview of a paid episode. To hear more, please visit our Patreon. Ben Lindbergh and Meg Rowley follow up on renaming old-timers’ games and the import of attaining 10 years of service time, investigate whether each MLB club had a successful season based on the goals set by the guests on the podcast’s season preview series, and then...",
+      "titolo": "Efficacemente selvaggio episodio 2578: le storie che ci siamo persi nel 2026 (edizione NL)",
+      "titolo_orig": "Effectively Wild Episode 2578: The Stories We Missed in 2026 (NL Edition)",
+      "riassunto": "Questa è un'anteprima gratuita di un episodio a pagamento. Per saperne di più, visita il nostro Patreon. Ben Lindbergh e Meg Rowley approfondiscono la questione della ridenominazione delle partite dei veterani e l'importanza di raggiungere 10 anni di servizio, indagano se ogni club MLB ha avuto una stagione di successo in base agli obiettivi fissati dagli ospiti nella serie di anteprime della stagione del podcast, e poi...",
       "url": "https://blogs.fangraphs.com/effectively-wild-episode-2578-the-stories-we-missed-in-2026-nl-edition/",
       "fonte": "FanGraphs",
       "categoria": "🏒 Fantasy NHL",
@@ -364,12 +378,12 @@
       "data_str": "31/12/2026",
       "ora_str": "08:57",
       "ts": 1798703823,
-      "lingua": "EN"
+      "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Leafs’ Nick Paul leaves game with lower-body injury",
-      "titolo_orig": "",
-      "riassunto": "The Toronto Maple Leafs announced that forward Nick Paul left Wednesday’s game against the Los Angeles Kings with a lower-body injury and would not return. Nick Paul officially ruled out with lower-body injury per Leafs.",
+      "titolo": "Nick Paul dei Leafs lascia il gioco con un infortunio alla parte inferiore del corpo",
+      "titolo_orig": "Leafs’ Nick Paul leaves game with lower-body injury",
+      "riassunto": "Il Toronto Maple Leafs hanno annunciato che l'attaccante Nick Paul ha lasciato la partita di mercoledì contro il Los Angeles Kings con un infortunio alla parte inferiore del corpo e non sarebbe tornato. Nick Paul dichiarato ufficialmente indisponibile per infortunio alla parte inferiore del corpo secondo i Leafs.",
       "url": "https://www.dailyfaceoff.com/news/nick-paul-injury-toronto-maple-leafs-leaves-game-los-angeles-kings-roslovic-marchenko-gallant",
       "fonte": "Daily Faceoff",
       "categoria": "🏒 Fantasy NHL",
@@ -378,12 +392,54 @@
       "data_str": "31/12/2026",
       "ora_str": "05:53",
       "ts": 1798692784,
-      "lingua": "EN"
+      "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Donovan Mitchell: Erupts for season-high 42 points Thursday",
-      "titolo_orig": "",
-      "riassunto": "Mitchell finished Thursday's 135-123 win over the Clippers with 42 points (16-26 FG, 3-9 3Pt, 7-7 FT), three rebounds, nine assists and two steals across 35 minutes.",
+      "titolo": "Fred VanVleet: cancellato dal rapporto sugli infortuni",
+      "titolo_orig": "Fred VanVleet: Cleared from injury report",
+      "riassunto": "VanVleet (ginocchio) è disponibile (fuori dal report infortuni) per la partita di venerdì contro i Mavericks.",
+      "url": "https://www.rotowire.com//basketball/player/fred-vanvleet-3935",
+      "fonte": "RotoWire • NBA",
+      "categoria": "🏀 Fantasy NBA",
+      "tipo_fantasy": "Infortuni & Lineup",
+      "italia": false,
+      "data_str": "31/12/2026",
+      "ora_str": "03:55",
+      "ts": 1798685700,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Kevin Durant: non elencato nel rapporto sugli infortuni",
+      "titolo_orig": "Kevin Durant: Not listed on injury report",
+      "riassunto": "Durant (riposo) non è elencato nel rapporto sugli infortuni per la partita di venerdì contro Dallas.",
+      "url": "https://www.rotowire.com//basketball/player/kevin-durant-2811",
+      "fonte": "RotoWire • NBA",
+      "categoria": "🏀 Fantasy NBA",
+      "tipo_fantasy": "Infortuni & Lineup",
+      "italia": false,
+      "data_str": "31/12/2026",
+      "ora_str": "03:55",
+      "ts": 1798685700,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Cooper Flagg: improbabile per venerdì",
+      "titolo_orig": "Cooper Flagg: Doubtful for Friday",
+      "riassunto": "Flagg (braccio) è indicato come improbabile per la partita di venerdì contro i Rockets.",
+      "url": "https://www.rotowire.com//basketball/player/cooper-flagg-6548",
+      "fonte": "RotoWire • NBA",
+      "categoria": "🏀 Fantasy NBA",
+      "tipo_fantasy": "Infortuni & Lineup",
+      "italia": false,
+      "data_str": "31/12/2026",
+      "ora_str": "03:54",
+      "ts": 1798685640,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Donovan Mitchell: giovedì segna il record stagionale di 42 punti",
+      "titolo_orig": "Donovan Mitchell: Erupts for season-high 42 points Thursday",
+      "riassunto": "Mitchell ha concluso la vittoria per 135-123 di giovedì sui Clippers con 42 punti (16-26 FG, 3-9 3Pt, 7-7 FT), tre rimbalzi, nove assist e due palle recuperate in 35 minuti.",
       "url": "https://www.rotowire.com//basketball/player/donovan-mitchell-4166",
       "fonte": "RotoWire • NBA",
       "categoria": "🏀 Fantasy NBA",
@@ -392,12 +448,12 @@
       "data_str": "31/12/2026",
       "ora_str": "03:43",
       "ts": 1798684980,
-      "lingua": "EN"
+      "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Darius Garland: Scores 23 points in return to Cleveland",
-      "titolo_orig": "",
-      "riassunto": "Garland notched 23 points (8-15 FG, 3-6 3Pt, 4-4 FT), one rebound and four assists across 28 minutes during Thursday's 135-123 loss to Cleveland.",
+      "titolo": "Darius Garland: Segna 23 punti al rientro a Cleveland",
+      "titolo_orig": "Darius Garland: Scores 23 points in return to Cleveland",
+      "riassunto": "Garland ha segnato 23 punti (8-15 FG, 3-6 3Pt, 4-4 FT), un rimbalzo e quattro assist in 28 minuti durante la sconfitta per 135-123 di giovedì contro Cleveland.",
       "url": "https://www.rotowire.com//basketball/player/darius-garland-4749",
       "fonte": "RotoWire • NBA",
       "categoria": "🏀 Fantasy NBA",
@@ -406,67 +462,11 @@
       "data_str": "31/12/2026",
       "ora_str": "03:34",
       "ts": 1798684440,
-      "lingua": "EN"
+      "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Nickeil Alexander-Walker: Drops 32 points in win",
-      "titolo_orig": "",
-      "riassunto": "Alexander-Walker amassed 32 points (10-18 FG, 6-7 3Pt, 6-6 FT), nine assists, five rebounds and one steal across 35 minutes in Thursday's 128-111 win over the Bucks.",
-      "url": "https://www.rotowire.com//basketball/player/nickeil-alexander-walker-4765",
-      "fonte": "RotoWire • NBA",
-      "categoria": "🏀 Fantasy NBA",
-      "tipo_fantasy": "Statistiche & Analisi",
-      "italia": false,
-      "data_str": "31/12/2026",
-      "ora_str": "03:27",
-      "ts": 1798684020,
-      "lingua": "EN"
-    },
-    {
-      "titolo": "Kel'el Ware: Logs another double-double in loss",
-      "titolo_orig": "",
-      "riassunto": "Ware finished Thursday's 128-111 loss to the Hawks with 29 points (12-18 FG, 5-6 3Pt), 13 rebounds, four assists, two blocks and one steal across 36 minutes.",
-      "url": "https://www.rotowire.com//basketball/player/kelel-ware-6275",
-      "fonte": "RotoWire • NBA",
-      "categoria": "🏀 Fantasy NBA",
-      "tipo_fantasy": "Statistiche & Analisi",
-      "italia": false,
-      "data_str": "31/12/2026",
-      "ora_str": "03:23",
-      "ts": 1798683780,
-      "lingua": "EN"
-    },
-    {
-      "titolo": "Josh Jacobs: Tending to quad issue",
-      "titolo_orig": "",
-      "riassunto": "Jacobs didn't practice Thursday due to a quadriceps injury, Rob Demovsky of ESPN.com reports.",
-      "url": "https://www.rotowire.com//football/player/josh-jacobs-13582",
-      "fonte": "RotoWire • NFL",
-      "categoria": "🏈 Fantasy NFL",
-      "tipo_fantasy": "Infortuni & Lineup",
-      "italia": false,
-      "data_str": "31/12/2026",
-      "ora_str": "03:16",
-      "ts": 1798683360,
-      "lingua": "EN"
-    },
-    {
-      "titolo": "Alex Sarr: Iffy for Friday",
-      "titolo_orig": "",
-      "riassunto": "Sarr (thumb) is listed as questionable for Friday's game against the Spurs.",
-      "url": "https://www.rotowire.com//basketball/player/alex-sarr-6240",
-      "fonte": "RotoWire • NBA",
-      "categoria": "🏀 Fantasy NBA",
-      "tipo_fantasy": "Infortuni & Lineup",
-      "italia": false,
-      "data_str": "31/12/2026",
-      "ora_str": "02:53",
-      "ts": 1798681980,
-      "lingua": "EN"
-    },
-    {
-      "titolo": "Yahoo Perfect 5: Nikola Jokić and Jamal Murray lead my Nuggets-Timberwolves lineup for Thursday",
-      "titolo_orig": "",
+      "titolo": "Yahoo Perfect 5: Nikola Jokić e Jamal Murray guidano la mia formazione Nuggets-Timberwolves per giovedì",
+      "titolo_orig": "Yahoo Perfect 5: Nikola Jokić and Jamal Murray lead my Nuggets-Timberwolves lineup for Thursday",
       "riassunto": "",
       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQWEhZeXRSc21PTGVYRUdQdEFKSmZXVE1QYmNXZmgxY25zQ3ZTNVU2cjNkSVV4R2JhZEdnNXZBLTR2eDFhTmVTVnVyYnZUaDdCejJaU0tMLXBFbVpiWTNqbkhZTzVXT2RoTnpZcnRMUTRIM2MtR0xobDJlT19Bd0NLdGdlZnVvNzRZRWgtUVFZQUpTNnlMNmZCUDJ5TnY5cWpJTUFwS3UtMWVoMVdXR1A2cUJTeGVBYzVLSzN2SFFJOHVjd2RqUmkxQnFSOUgtSEQzaHVESll5Y3RneHJPV2lwZy1LUGU?oc=5",
       "fonte": "Yahoo Sports",
@@ -476,11 +476,11 @@
       "data_str": "30/12/2026",
       "ora_str": "20:26",
       "ts": 1798658811,
-      "lingua": "EN"
+      "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Top 10 Shortstop Prospect Rankings for Fantasy Baseball (2027)",
-      "titolo_orig": "",
+      "titolo": "Le 10 migliori classifiche dei potenziali interbase per il Fantasy Baseball (2027)",
+      "titolo_orig": "Top 10 Shortstop Prospect Rankings for Fantasy Baseball (2027)",
       "riassunto": "",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQb01VdnRPYUV5ZDJMclZrWF9HY0RNSWVVRnRTUkk5RmlVOG40bkQzZzN0OGNRRWRuYTJ0ajZRZEJzWkhGUUlPZEl3amVsWjFXU3BzQ25COS1xUG1pcThtTHk0ckZOZktYcHZoMnRiQ0Rwc2d4bjNjT3FTaHFSYkFRUlY4NjFjX3RqdVp6TE01N3RZUQ?oc=5",
       "fonte": "RotoBaller",
@@ -490,11 +490,11 @@
       "data_str": "30/12/2026",
       "ora_str": "16:06",
       "ts": 1798643182,
-      "lingua": "EN"
+      "lingua": "Tradotta IT"
     },
     {
-      "titolo": "5 Infield Dynasty Fantasy Baseball Prospects to Stash for 2027",
-      "titolo_orig": "",
+      "titolo": "5 Infield Dynasty Fantasy Baseball prospetti da Stash per il 2027",
+      "titolo_orig": "5 Infield Dynasty Fantasy Baseball Prospects to Stash for 2027",
       "riassunto": "",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcFJDQ0RURW96OVhjY0R3eXl1bktiMm9WdHVhajFKNkdoQkFna0lYajNBYTFfak9GLUJmak5uMDk4WktEbTB0VUhONGFoeTU1LWFHdlJEZlY2NnNQdjN5SkpwdmpxaTFVY1Vhc0pidzhUU0Z4WVdITjNnc2VkWmhTR0l3NFJPM3U3Q0c2cHR1QTN3UkJMSzYzUmF5MW16QQ?oc=5",
       "fonte": "RotoBaller",
@@ -504,12 +504,12 @@
       "data_str": "30/12/2026",
       "ora_str": "15:11",
       "ts": 1798639893,
-      "lingua": "EN"
+      "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Best of BP 2026: Box Score Banter: Left Field, By Teoscar",
-      "titolo_orig": "",
-      "riassunto": "(This piece originally ran on May 15, 2026.) Welcome to Box Score Banter, your daily dose of the previous day’s games, with a preview of what’s to come. All season stats mentioned are entering yesterday’s games. Left Field, by Teoscar Los Angeles N.L. 5, San Francisco 2 AB R H RBI HR J.H.",
+      "titolo": "Il meglio della BP 2026: Box Score Banter: Left Field, di Teoscar",
+      "titolo_orig": "Best of BP 2026: Box Score Banter: Left Field, By Teoscar",
+      "riassunto": "(Questo articolo è stato pubblicato originariamente il 15 maggio 2026.) Benvenuto in Box Score Banter, la tua dose giornaliera dei giochi del giorno precedente, con un'anteprima di ciò che verrà. Tutte le statistiche della stagione menzionate si riferiscono alle partite di ieri. Left Field, di Teoscar Los Angeles N.L. 5, San Francisco 2 AB R H RBI HR J.H.",
       "url": "https://www.baseballprospectus.com/news/article/111990/best-of-bp-2026-box-score-banter-left-field-by-teoscar/",
       "fonte": "Baseball Prospectus",
       "categoria": "⚾ Fantasy MLB",
@@ -518,11 +518,11 @@
       "data_str": "30/12/2026",
       "ora_str": "12:03",
       "ts": 1798628582,
-      "lingua": "EN"
+      "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Cooper Flagg breakout continues with historic 39-point triple-double, but sustains late arm injury",
-      "titolo_orig": "",
+      "titolo": "Il breakout di Cooper Flagg continua con la storica tripla doppia da 39 punti, ma subisce un infortunio al braccio",
+      "titolo_orig": "Cooper Flagg breakout continues with historic 39-point triple-double, but sustains late arm injury",
       "riassunto": "",
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOZ1FDMVpyRzRhcENySlhoNFA3SmJCQjV5ZHRwdEZHRHlYRldWTjAyeXREaEhRZGNoeHFFcjByN2dMZTA4R01NXy0xMElIUEp2N3JXdVJGOVJzVk1kYldnMF9zRW1WVUhDSFNrTDdnSENZaHFGZm1tQ0FGT1p1Wk9sTzNqV1RDY1FYUHJNdHEyT2dTbFhRb05HTGFSZm8wbTdKSTlvRkN1VXQzeUlIaERXZnNSU3pEbkxwOUgzTTNBYThqNGcyYnF2NFdvaG5SUkJTSDN5UDJ5c2tFQXJORTdFby1wSF92UQ?oc=5",
       "fonte": "Yahoo",
@@ -532,11 +532,11 @@
       "data_str": "30/12/2026",
       "ora_str": "05:55",
       "ts": 1798606500,
-      "lingua": "EN"
+      "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Injury Report: Washington Wizards vs. Toronto Raptors",
-      "titolo_orig": "",
+      "titolo": "Rapporto sugli infortuni: Washington Wizards contro Toronto Raptors",
+      "titolo_orig": "Injury Report: Washington Wizards vs. Toronto Raptors",
       "riassunto": "",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZEJBVWZxb1FDTFZxTU85N2hCeVhibEtYQkxGdHpEWXpERTZJTHg5dXVXVlM3VDd4QXNwaThxdl9ybE1HcmgtcW1oR180NUxQVk00a196ZEhxRG9SRkd3NUZhQWhBc0lONjM4emVwMlg2UW40WWZULVpPcWo1eGZYYVVmdWNpZ2dnUnM0?oc=5",
       "fonte": "Yahoo",
@@ -546,11 +546,11 @@
       "data_str": "30/12/2026",
       "ora_str": "04:36",
       "ts": 1798601760,
-      "lingua": "EN"
+      "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Fantasy Basketball Injury Update: Coby White's Absence Opens Door for Dennis Schroder",
-      "titolo_orig": "",
+      "titolo": "Aggiornamento sugli infortuni nel Fantasy Basketball: l'assenza di Coby White apre le porte a Dennis Schroder",
+      "titolo_orig": "Fantasy Basketball Injury Update: Coby White's Absence Opens Door for Dennis Schroder",
       "riassunto": "",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQLUI4WjYxSGwzc1lwME03Yll5TksyNEI2cGFBLXFYdU9PUGg2bWRudklZZGNXWGY0QnlPUkVJZGE1aE9xNmNjN2ViZjYtd3RUNGJiUjdCQ0F6ZVhsdWl0NHZpeG9pWk9rOElnNjljNjFKNzZlSU1JLXJTODIxUGFMV3JCeUhpN252cF9hTVN3?oc=5",
       "fonte": "Yahoo",
@@ -560,11 +560,11 @@
       "data_str": "30/12/2026",
       "ora_str": "03:23",
       "ts": 1798597380,
-      "lingua": "EN"
+      "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Fantasy Basketball Injury Update: Stephen Curry Gets Encouraging MRI Results",
-      "titolo_orig": "",
+      "titolo": "Aggiornamento sugli infortuni nel Fantasy Basketball: Stephen Curry ottiene risultati MRI incoraggianti",
+      "titolo_orig": "Fantasy Basketball Injury Update: Stephen Curry Gets Encouraging MRI Results",
       "riassunto": "",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONE1Ya095anNySTNBMVJOVW1ON2xMV1N1cjNEUjA3cVNzclJNcXhDRE9qcm1yeEhrWGhPbU1DWUtzX3ljX29TVnlyZmVHMmNmMXVueC1FZm1QTDFDYXBFa3RwMFZzMkc0a2NyUTR6a3ktRXFudExmWjl2aDdCOEF6LTF4TVpNZjI0aFhLQlJ1b1Q?oc=5",
       "fonte": "Yahoo",
@@ -574,11 +574,11 @@
       "data_str": "29/12/2026",
       "ora_str": "19:30",
       "ts": 1798569007,
-      "lingua": "EN"
+      "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Fantasy Basketball Injury Update: Victor Wembanyama's Recovery and Luke Kornet's Short-Term Potential",
-      "titolo_orig": "",
+      "titolo": "Aggiornamento sugli infortuni nel Fantasy Basketball: il recupero di Victor Wembanyama e il potenziale a breve termine di Luke Kornet",
+      "titolo_orig": "Fantasy Basketball Injury Update: Victor Wembanyama's Recovery and Luke Kornet's Short-Term Potential",
       "riassunto": "",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYjhWbkxuRGQxN1pzWFlHVDlGMDVMaEw2dkstMmZwbWk5czZIZUdhc2w5V3R4R3NmNGF5WjM3OWc0OU80WHVZZjZVRy1QSWJhOG84c0QxSG5VQjRFSFowLWlXT3QxcmRNSF9kSks1WWxYbVBVLWlYVVJkd3pUNDFSZUdaRm5tR0hnblR5UThIMk1UbzEtZ0VF?oc=5",
       "fonte": "Yahoo",
@@ -588,12 +588,12 @@
       "data_str": "29/12/2026",
       "ora_str": "14:00",
       "ts": 1798549204,
-      "lingua": "EN"
+      "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Effectively Wild Episode 2576: The Major Leaguers We Met Along the Way",
-      "titolo_orig": "",
-      "riassunto": "Ben Lindbergh and Meg Rowley discuss the state of the thumb Meg injured prior to the preceding episode, lament the loss of late EW legend (and A’s pitcher) Bobby Shantz and provide an update on living EW legend (and A’s pitcher) John Brebbia, and (10:35) break down the distortions and contradictions in Rob Manfred’s written response to a...",
+      "titolo": "Effettivamente selvaggio Episodio 2576: I principali leghisti che abbiamo incontrato lungo la strada",
+      "titolo_orig": "Effectively Wild Episode 2576: The Major Leaguers We Met Along the Way",
+      "riassunto": "Ben Lindbergh e Meg Rowley discutono dello stato del pollice di Meg infortunato prima dell'episodio precedente, lamentano la perdita della defunta leggenda di EW (e lanciatore di A) Bobby Shantz e forniscono un aggiornamento sulla leggenda vivente di EW (e lanciatore di A) John Brebbia, e (10:35) analizzano le distorsioni e le contraddizioni nella risposta scritta di Rob Manfred a...",
       "url": "https://blogs.fangraphs.com/effectively-wild-episode-2576-the-major-leaguers-we-met-along-the-way/",
       "fonte": "FanGraphs",
       "categoria": "🏒 Fantasy NHL",
@@ -602,12 +602,12 @@
       "data_str": "29/12/2026",
       "ora_str": "06:05",
       "ts": 1798520727,
-      "lingua": "EN"
+      "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Sunday Notes: Parker Messick Plays His Bullpen Sessions By Ear",
-      "titolo_orig": "",
-      "riassunto": "Parker Messick is coming off an outstanding first full MLB season. Across 32 starts, the 26-year-old Cleveland Guardians left-hander put up a 2.56 ERA and a 3.07 FIP over 186-and-a-third innings. Along with earning an All-Star berth, he finished third in AL Cy Young Award voting.",
+      "titolo": "Sunday Notes: Parker Messick suona le sue sessioni bullpen a orecchio",
+      "titolo_orig": "Sunday Notes: Parker Messick Plays His Bullpen Sessions By Ear",
+      "riassunto": "Parker Messick viene da una straordinaria prima stagione completa della MLB. In 32 partenze, il 26enne mancino dei Cleveland Guardians ha messo a segno un'ERA di 2,56 e un FIP di 3,07 su 186 inning e un terzo. Oltre a guadagnare un posto All-Star, è arrivato terzo nella votazione dell'AL Cy Young Award.",
       "url": "https://blogs.fangraphs.com/sunday-notes-parker-messick-plays-his-bullpen-sessions-by-ear/",
       "fonte": "FanGraphs",
       "categoria": "⚾ Fantasy MLB",
@@ -616,7 +616,7 @@
       "data_str": "27/12/2026",
       "ora_str": "13:00",
       "ts": 1798372809,
-      "lingua": "EN"
+      "lingua": "Tradotta IT"
     }
   ]
 }
