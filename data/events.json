@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-31T22:43:48.771324Z",
+  "generated_at_utc": "2026-12-31T22:47:33.376028Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
   "count": 155,
@@ -2665,12 +2665,6 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "turchia_tv8_5",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
         }
       ]
     },
@@ -3574,12 +3568,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "turchia_tv8_5",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
         },
         {
           "channel_id": "usa_fox_deportes",

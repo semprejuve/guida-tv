@@ -1,19 +1,19 @@
 {
-  "aggiornato": "31/12/2026 23:46",
+  "aggiornato": "31/12/2026 23:52",
   "totale": 44,
   "notizie": [
     {
-      "titolo": "🏀 NBA Top Fantasy della notte: Victor Wembanyama (62,1 FP) · Top scorer Donovan Mitchell (42 PT)",
+      "titolo": "🏀 NBA Top Fantasy della notte: Donovan Mitchell (62,1 FP) · Top scorer Donovan Mitchell (42 PT)",
       "titolo_orig": "",
-      "riassunto": "1) Victor Wembanyama (SA): 31 PT, 13 REB, 3 AST, 4 BLK — 62,1 FP (Doppia Doppia) · 2) Donovan Mitchell (CLE): 42 PT, 3 REB, 9 AST, 2 STL — 62,1 FP · 3) Stephon Castle (SA): 28 PT, 2 REB, 14 AST, 3 STL — 59,4 FP (Doppia Doppia) · 4) Tyrese Maxey (PHI): 34 PT, 5 REB, 8 AST, 2 STL — 58,0 FP · 5) Jaylen Brown (PHI): 36 PT, 6 REB, 3 AST, 3 STL — 56,7 FP",
-      "url": "https://www.espn.com/nba/boxscore/_/gameId/401910226",
+      "riassunto": "1) Donovan Mitchell (CLE): 42 PT, 3 REB, 9 AST, 2 STL — 62,1 FP · 2) Victor Wembanyama (SA): 31 PT, 13 REB, 3 AST, 4 BLK — 62,1 FP (Doppia Doppia) · 3) Stephon Castle (SA): 28 PT, 2 REB, 14 AST, 3 STL — 59,4 FP (Doppia Doppia) · 4) Tyrese Maxey (PHI): 34 PT, 5 REB, 8 AST, 2 STL — 58,0 FP · 5) Jaylen Brown (PHI): 36 PT, 6 REB, 3 AST, 3 STL — 56,7 FP",
+      "url": "https://www.espn.com/nba/boxscore/_/gameId/401910228",
       "fonte": "Boxscore ESPN • NBA",
       "categoria": "🏀 Fantasy NBA",
       "tipo_fantasy": "Top Performer",
       "italia": false,
       "data_str": "31/12/2026",
-      "ora_str": "18:00",
-      "ts": 1798757183,
+      "ora_str": "20:00",
+      "ts": 1798757524,
       "lingua": "IT"
     },
     {
@@ -27,7 +27,7 @@
       "italia": false,
       "data_str": "29/12/2026",
       "ora_str": "01:15",
-      "ts": 1798757173,
+      "ts": 1798757514,
       "lingua": "IT"
     },
     {
@@ -41,7 +41,7 @@
       "italia": false,
       "data_str": "29/12/2026",
       "ora_str": "01:15",
-      "ts": 1798757163,
+      "ts": 1798757504,
       "lingua": "IT"
     },
     {
@@ -55,8 +55,36 @@
       "italia": false,
       "data_str": "31/12/2026",
       "ora_str": "19:00",
-      "ts": 1798757153,
+      "ts": 1798757494,
       "lingua": "IT"
+    },
+    {
+      "titolo": "Cowboys place Shavon Revel, Luke Schoonmaker, Jonathan Mingo on IR",
+      "titolo_orig": "",
+      "riassunto": "The Cowboys placed three players on season-ending injured reserve Wednesday. The team announced that cornerback Shavon Revel (ankle), wide receiver Jonathan Mingo (ankle) and tight end Luke Schoonmaker (ankle) will not play again this season. Revel underwent surgery this week on his dislocated and fractured ankle.",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cowboys-place-shavon-revel-luke-schoonmaker-jonathan-mingo-on-ir",
+      "fonte": "ProFootballTalk",
+      "categoria": "🏈 Fantasy NFL",
+      "tipo_fantasy": "Infortuni & Lineup",
+      "italia": false,
+      "data_str": "31/12/2026",
+      "ora_str": "23:46",
+      "ts": 1798757178,
+      "lingua": "EN"
+    },
+    {
+      "titolo": "Christian McCaffrey misses practice with a kidney issue",
+      "titolo_orig": "",
+      "riassunto": "49ers running back Christian McCaffrey took a rest day on Wednesday, but he remained out of practice on Thursday for a different reason. McCaffrey is listed on Thursday's injury report because of his kidney.",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/christian-mccaffrey-misses-practice-with-a-kidney-issue",
+      "fonte": "ProFootballTalk",
+      "categoria": "🏈 Fantasy NFL",
+      "tipo_fantasy": "Infortuni & Lineup",
+      "italia": false,
+      "data_str": "31/12/2026",
+      "ora_str": "23:44",
+      "ts": 1798757077,
+      "lingua": "EN"
     },
     {
       "titolo": "Rhamondre Stevenson downgraded to out of practice Thursday",
@@ -112,34 +140,6 @@
       "data_str": "31/12/2026",
       "ora_str": "23:04",
       "ts": 1798754696,
-      "lingua": "EN"
-    },
-    {
-      "titolo": "Christian Darrisaw added to Vikings injury report as a limited practice participant",
-      "titolo_orig": "",
-      "riassunto": "The Vikings added left tackle Christian Darrisaw to their injury report on Thursday. Darrisaw was a limited participant due to an ankle injury. The team will update Darrisaw's status and issue injury designations for their game against the Jets on Friday.",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/christian-darrisaw-added-to-vikings-injury-report-as-a-limited-practice-participant",
-      "fonte": "ProFootballTalk",
-      "categoria": "🏈 Fantasy NFL",
-      "tipo_fantasy": "Infortuni & Lineup",
-      "italia": false,
-      "data_str": "31/12/2026",
-      "ora_str": "22:50",
-      "ts": 1798753838,
-      "lingua": "EN"
-    },
-    {
-      "titolo": "CeeDee Lamb remains out of practice with a concussion",
-      "titolo_orig": "",
-      "riassunto": "Cowboys wide receiver CeeDee Lamb remained out of practice Thursday, which doesn't bode well for his availability for Sunday's game against the Giants. Lamb is in concussion protocol after hitting his head on the turf with 3:03 remaining in Sunday's loss to the Jaguars. Lamb has 106 receptions for 1,434 yards and 10 touchdowns this season.",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ceedee-lamb-remains-out-of-practice-with-a-concussion",
-      "fonte": "ProFootballTalk",
-      "categoria": "🏈 Fantasy NFL",
-      "tipo_fantasy": "Infortuni & Lineup",
-      "italia": false,
-      "data_str": "31/12/2026",
-      "ora_str": "22:31",
-      "ts": 1798752672,
       "lingua": "EN"
     },
     {
@@ -381,13 +381,13 @@
       "lingua": "EN"
     },
     {
-      "titolo": "Christian McCaffrey: DNP due to 'kidney' issue",
+      "titolo": "Donovan Mitchell: Erupts for season-high 42 points Thursday",
       "titolo_orig": "",
-      "riassunto": "McCaffrey didn't practice Thursday due to a listed 'kidney' concern, Matt Maiocco of NBC Sports Bay Area reports.",
-      "url": "https://www.rotowire.com//football/player/christian-mccaffrey-11690",
-      "fonte": "RotoWire • NFL",
-      "categoria": "🏈 Fantasy NFL",
-      "tipo_fantasy": "Infortuni & Lineup",
+      "riassunto": "Mitchell finished Thursday's 135-123 win over the Clippers with 42 points (16-26 FG, 3-9 3Pt, 7-7 FT), three rebounds, nine assists and two steals across 35 minutes.",
+      "url": "https://www.rotowire.com//basketball/player/donovan-mitchell-4166",
+      "fonte": "RotoWire • NBA",
+      "categoria": "🏀 Fantasy NBA",
+      "tipo_fantasy": "Statistiche & Analisi",
       "italia": false,
       "data_str": "31/12/2026",
       "ora_str": "03:43",
@@ -437,6 +437,20 @@
       "lingua": "EN"
     },
     {
+      "titolo": "Josh Jacobs: Tending to quad issue",
+      "titolo_orig": "",
+      "riassunto": "Jacobs didn't practice Thursday due to a quadriceps injury, Rob Demovsky of ESPN.com reports.",
+      "url": "https://www.rotowire.com//football/player/josh-jacobs-13582",
+      "fonte": "RotoWire • NFL",
+      "categoria": "🏈 Fantasy NFL",
+      "tipo_fantasy": "Infortuni & Lineup",
+      "italia": false,
+      "data_str": "31/12/2026",
+      "ora_str": "03:16",
+      "ts": 1798683360,
+      "lingua": "EN"
+    },
+    {
       "titolo": "Alex Sarr: Iffy for Friday",
       "titolo_orig": "",
       "riassunto": "Sarr (thumb) is listed as questionable for Friday's game against the Spurs.",
@@ -448,20 +462,6 @@
       "data_str": "31/12/2026",
       "ora_str": "02:53",
       "ts": 1798681980,
-      "lingua": "EN"
-    },
-    {
-      "titolo": "Kyshawn George: Ruled out for Friday",
-      "titolo_orig": "",
-      "riassunto": "George (right groin strain) is out for Friday's game against the Spurs.",
-      "url": "https://www.rotowire.com//basketball/player/kyshawn-george-6269",
-      "fonte": "RotoWire • NBA",
-      "categoria": "🏀 Fantasy NBA",
-      "tipo_fantasy": "Infortuni & Lineup",
-      "italia": false,
-      "data_str": "31/12/2026",
-      "ora_str": "02:50",
-      "ts": 1798681800,
       "lingua": "EN"
     },
     {
