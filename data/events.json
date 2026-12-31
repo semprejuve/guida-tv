@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-31T20:59:38.760314Z",
+  "generated_at_utc": "2026-12-31T21:02:18.008034Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
   "count": 149,
@@ -943,7 +943,7 @@
           "channel_id": "portogallo_sport_tv_1",
           "tier": "pay",
           "pre_game_min": 6,
-          "source_kind": "editorial"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "turchia_tv8_5",
