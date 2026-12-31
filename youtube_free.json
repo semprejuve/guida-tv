@@ -1,5 +1,5 @@
 {
-  "aggiornato": "31/12/2026 23:41",
+  "aggiornato": "31/12/2026 23:45",
   "totale": 55,
   "notizie": [
     {
@@ -467,22 +467,6 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "GE TV trasmette la finale del Mondiale per Club tra PSG e Mamelodi Sundowns; scopri come guardare gratuitamente",
-      "titolo_orig": "GE TV transmite final do Mundial de Clubes entre PSG e Mamelodi Sundowns; veja como assistir de graça",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNU250Z0VaanVXdnhwdWlQaTFuTE01TENXQVdiWHN2RVJ0Sm5pTHNqZTRMTjRLOUYyTXFWRkpRQm9pZUJUTkZTVEw0N3pyb1FVZkZuUGpXV3FVbXlHWlZXdG02TXlQUmM2Y2FDbGpjZktzV0pXYTFRRkdYWG8tUjdnUUNiM3NBWnNaeHRxUmFzaG5LVVcwWGVF?oc=5",
-      "fonte": "Revista Oeste",
-      "categoria": "🇧🇷 CazéTV / GE TV",
-      "canali": [
-        "CazéTV / GE TV (YT)"
-      ],
-      "italia": false,
-      "data_str": "15/12/2026",
-      "ora_str": "09:00",
-      "ts": 1797321600,
-      "lingua": "Tradotta IT"
-    },
-    {
       "titolo": "SportyNet trasmette questa settimana le partite decisive della Coppa Italia e gli scontri più importanti dei campionati europei",
       "titolo_orig": "SportyNet transmite jogos decisivos da Copa da Itália e confrontos de peso das ligas europeias nesta semana",
       "riassunto": "",
@@ -491,6 +475,22 @@
       "categoria": "🇧🇷 Xsports / GOAT / SportyNet",
       "canali": [
         "YouTube Brasile"
+      ],
+      "italia": false,
+      "data_str": "15/12/2026",
+      "ora_str": "09:00",
+      "ts": 1797321600,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "GE TV trasmette la finale del Mondiale per Club tra PSG e Mamelodi Sundowns; scopri come guardare gratuitamente",
+      "titolo_orig": "GE TV transmite final do Mundial de Clubes entre PSG e Mamelodi Sundowns; veja como assistir de graça",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNU250Z0VaanVXdnhwdWlQaTFuTE01TENXQVdiWHN2RVJ0Sm5pTHNqZTRMTjRLOUYyTXFWRkpRQm9pZUJUTkZTVEw0N3pyb1FVZkZuUGpXV3FVbXlHWlZXdG02TXlQUmM2Y2FDbGpjZktzV0pXYTFRRkdYWG8tUjdnUUNiM3NBWnNaeHRxUmFzaG5LVVcwWGVF?oc=5",
+      "fonte": "Revista Oeste",
+      "categoria": "🇧🇷 CazéTV / GE TV",
+      "canali": [
+        "CazéTV / GE TV (YT)"
       ],
       "italia": false,
       "data_str": "15/12/2026",
@@ -755,6 +755,22 @@
       "lingua": "Tradotta IT"
     },
     {
+      "titolo": "SportyNet transmite final do Campeonato Mexicano e duelo entre Atlético de Madrid e Valencia nesta semana",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPV204UldtVVZjdnIwQTF5Mk9ZRlBrT0Q4bkgtZC16blNGeWZvOWVQTE03QzhOMkVpWGlPR0JKbUVIdDdQVDJmdGxKOUVOdzUyNm4za0cyM1FqU1M0d3hhWWx5N2R1eXdVcXlXSE82RGNXSjFISWVza2xfX1N6VXgxUkxrV1hGSUpZSUE?oc=5",
+      "fonte": "O Universo da TV",
+      "categoria": "🇧🇷 Xsports / GOAT / SportyNet",
+      "canali": [
+        "YouTube Brasile"
+      ],
+      "italia": false,
+      "data_str": "08/12/2026",
+      "ora_str": "09:00",
+      "ts": 1796716800,
+      "lingua": "Tradotta IT"
+    },
+    {
       "titolo": "CazéTV trasmetterà questo sabato Alcaraz x Guto Miguel e Naná Silva x Venus",
       "titolo_orig": "CazéTV transmite Alcaraz x Guto Miguel e Naná Silva x Venus neste sábado",
       "riassunto": "",
@@ -771,19 +787,19 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "SportyNet transmite final do Campeonato Mexicano e duelo entre Atlético de Madrid e Valencia nesta semana",
-      "titolo_orig": "",
+      "titolo": "Coppa del Mondo: palinsesti Sportv e GE TV per le trasmissioni",
+      "titolo_orig": "Mundial: escalas de Sportv e GE TV para as transmissões",
       "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPV204UldtVVZjdnIwQTF5Mk9ZRlBrT0Q4bkgtZC16blNGeWZvOWVQTE03QzhOMkVpWGlPR0JKbUVIdDdQVDJmdGxKOUVOdzUyNm4za0cyM1FqU1M0d3hhWWx5N2R1eXdVcXlXSE82RGNXSjFISWVza2xfX1N6VXgxUkxrV1hGSUpZSUE?oc=5",
-      "fonte": "O Universo da TV",
-      "categoria": "🇧🇷 Xsports / GOAT / SportyNet",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcFVudUhSZE5uQ0Q1SDJJVnNHSDUzRDFRb25MckRyVjdVNTAwdkpNdENIWTduSmtOQ0xyaTlZTnBQZ1FVd2xKeExhQW5ZcFc3ZzlTWk9xR042MkswSmFLM3o1T0h6MTRGZW83bW1CNGdTNFhFakZIR3NqMXJlQzJzYjJFSi1iQdIBiwFBVV95cUxPVW42Z1BwdEotTzMxcGhvcnFyNC14cXZvV2pZZWpQbUhmZ3Jlb3BJRmtHTXVQUzA2TktudUNNZ1V4UDlaZEtjb0tEa0EtZ1pjQmJ4ajlHVzZzNUZNVGFRWVpBQkV5Q3B6SFI3OFNjNzE2RXJUVTVqSEdaM05fMHktb2VVVURkTm9lSEp3?oc=5",
+      "fonte": "Web Vôlei",
+      "categoria": "🇧🇷 Brasile YT • Sport Vari",
       "canali": [
         "YouTube Brasile"
       ],
       "italia": false,
-      "data_str": "08/12/2026",
+      "data_str": "07/12/2026",
       "ora_str": "09:00",
-      "ts": 1796716800,
+      "ts": 1796630400,
       "lingua": "Tradotta IT"
     },
     {
@@ -811,22 +827,6 @@
       "categoria": "🇧🇷 CazéTV / GE TV",
       "canali": [
         "CazéTV / GE TV (YT)"
-      ],
-      "italia": false,
-      "data_str": "07/12/2026",
-      "ora_str": "09:00",
-      "ts": 1796630400,
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Coppa del Mondo: palinsesti Sportv e GE TV per le trasmissioni",
-      "titolo_orig": "Mundial: escalas de Sportv e GE TV para as transmissões",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcFVudUhSZE5uQ0Q1SDJJVnNHSDUzRDFRb25MckRyVjdVNTAwdkpNdENIWTduSmtOQ0xyaTlZTnBQZ1FVd2xKeExhQW5ZcFc3ZzlTWk9xR042MkswSmFLM3o1T0h6MTRGZW83bW1CNGdTNFhFakZIR3NqMXJlQzJzYjJFSi1iQdIBiwFBVV95cUxPVW42Z1BwdEotTzMxcGhvcnFyNC14cXZvV2pZZWpQbUhmZ3Jlb3BJRmtHTXVQUzA2TktudUNNZ1V4UDlaZEtjb0tEa0EtZ1pjQmJ4ajlHVzZzNUZNVGFRWVpBQkV5Q3B6SFI3OFNjNzE2RXJUVTVqSEdaM05fMHktb2VVVURkTm9lSEp3?oc=5",
-      "fonte": "Web Vôlei",
-      "categoria": "🇧🇷 Brasile YT • Sport Vari",
-      "canali": [
-        "YouTube Brasile"
       ],
       "italia": false,
       "data_str": "07/12/2026",

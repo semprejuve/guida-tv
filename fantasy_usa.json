@@ -1,5 +1,5 @@
 {
-  "aggiornato": "31/12/2026 23:42",
+  "aggiornato": "31/12/2026 23:46",
   "totale": 44,
   "notizie": [
     {
@@ -13,7 +13,7 @@
       "italia": false,
       "data_str": "31/12/2026",
       "ora_str": "18:00",
-      "ts": 1798756951,
+      "ts": 1798757183,
       "lingua": "IT"
     },
     {
@@ -27,7 +27,7 @@
       "italia": false,
       "data_str": "29/12/2026",
       "ora_str": "01:15",
-      "ts": 1798756941,
+      "ts": 1798757173,
       "lingua": "IT"
     },
     {
@@ -41,7 +41,7 @@
       "italia": false,
       "data_str": "29/12/2026",
       "ora_str": "01:15",
-      "ts": 1798756931,
+      "ts": 1798757163,
       "lingua": "IT"
     },
     {
@@ -55,7 +55,7 @@
       "italia": false,
       "data_str": "31/12/2026",
       "ora_str": "19:00",
-      "ts": 1798756921,
+      "ts": 1798757153,
       "lingua": "IT"
     },
     {
@@ -381,6 +381,20 @@
       "lingua": "EN"
     },
     {
+      "titolo": "Christian McCaffrey: DNP due to 'kidney' issue",
+      "titolo_orig": "",
+      "riassunto": "McCaffrey didn't practice Thursday due to a listed 'kidney' concern, Matt Maiocco of NBC Sports Bay Area reports.",
+      "url": "https://www.rotowire.com//football/player/christian-mccaffrey-11690",
+      "fonte": "RotoWire • NFL",
+      "categoria": "🏈 Fantasy NFL",
+      "tipo_fantasy": "Infortuni & Lineup",
+      "italia": false,
+      "data_str": "31/12/2026",
+      "ora_str": "03:43",
+      "ts": 1798684980,
+      "lingua": "EN"
+    },
+    {
       "titolo": "Darius Garland: Scores 23 points in return to Cleveland",
       "titolo_orig": "",
       "riassunto": "Garland notched 23 points (8-15 FG, 3-6 3Pt, 4-4 FT), one rebound and four assists across 28 minutes during Thursday's 135-123 loss to Cleveland.",
@@ -420,20 +434,6 @@
       "data_str": "31/12/2026",
       "ora_str": "03:23",
       "ts": 1798683780,
-      "lingua": "EN"
-    },
-    {
-      "titolo": "Josh Jacobs: Tending to quad issue",
-      "titolo_orig": "",
-      "riassunto": "Jacobs didn't practice Thursday due to a quadriceps injury, Rob Demovsky of ESPN.com reports.",
-      "url": "https://www.rotowire.com//football/player/josh-jacobs-13582",
-      "fonte": "RotoWire • NFL",
-      "categoria": "🏈 Fantasy NFL",
-      "tipo_fantasy": "Infortuni & Lineup",
-      "italia": false,
-      "data_str": "31/12/2026",
-      "ora_str": "03:16",
-      "ts": 1798683360,
       "lingua": "EN"
     },
     {

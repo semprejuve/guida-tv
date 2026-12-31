@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-31T22:39:44.405028Z",
+  "generated_at_utc": "2026-12-31T22:43:48.771324Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
   "count": 155,
@@ -1245,7 +1245,7 @@
       "home": "Vegas Golden Knights",
       "away": "St. Louis Blues",
       "venue": "T-Mobile Arena",
-      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio • In Italia su Disney+ • Record: Vegas Golden Knights (21-9-11) vs St. Louis Blues (21-16-4) • Impianto: T-Mobile Arena (Las Vegas)",
+      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio • In Italia su Disney+ • Record: Vegas Golden Knights (21-10-11) vs St. Louis Blues (22-16-4) • Impianto: T-Mobile Arena (Las Vegas)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -2665,6 +2665,12 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "turchia_tv8_5",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         }
       ]
     },
@@ -3568,6 +3574,12 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "turchia_tv8_5",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         },
         {
           "channel_id": "usa_fox_deportes",
