@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-31T23:47:31.804423Z",
+  "generated_at_utc": "2026-12-31T23:57:08.663429Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
   "count": 205,
@@ -9912,12 +9912,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "pakistan_a_sports",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
         },
         {
           "channel_id": "polonia_polsat_sport_3",
