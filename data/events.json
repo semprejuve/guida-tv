@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2027-01-01T01:45:23.384748Z",
+  "generated_at_utc": "2027-01-01T01:54:34.863370Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
   "count": 210,
@@ -9991,6 +9991,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "bosnia_arena_premium_2_ba",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "bulgaria_max_sport_3",
           "tier": "pay",
           "pre_game_min": 0,
@@ -10919,6 +10925,12 @@
         },
         {
           "channel_id": "albania_tring_sport_1",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "bosnia_arena_premium_2_ba",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -12179,6 +12191,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "bosnia_arena_premium_1_ba",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "croazia_arena_sport_1_hr",
           "tier": "pay",
           "pre_game_min": 0,
@@ -12370,6 +12388,12 @@
       "broadcasts": [
         {
           "channel_id": "albania_tring_sport_1",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "bosnia_arena_premium_2_ba",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -13424,6 +13448,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "bosnia_arena_premium_2_ba",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "bulgaria_max_sport_3",
           "tier": "pay",
           "pre_game_min": 0,
@@ -13604,6 +13634,12 @@
       "broadcasts": [
         {
           "channel_id": "albania_supersport_2",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "bosnia_arena_premium_1_ba",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"

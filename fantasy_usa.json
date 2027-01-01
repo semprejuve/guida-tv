@@ -1,5 +1,5 @@
 {
-  "aggiornato": "01/01/2027 02:48",
+  "aggiornato": "01/01/2027 02:58",
   "totale": 45,
   "notizie": [
     {
@@ -13,7 +13,7 @@
       "italia": false,
       "data_str": "31/12/2026",
       "ora_str": "20:00",
-      "ts": 1798768108,
+      "ts": 1798768670,
       "lingua": "IT"
     },
     {
@@ -27,7 +27,7 @@
       "italia": false,
       "data_str": "29/12/2026",
       "ora_str": "01:15",
-      "ts": 1798768098,
+      "ts": 1798768660,
       "lingua": "IT"
     },
     {
@@ -41,7 +41,7 @@
       "italia": false,
       "data_str": "29/12/2026",
       "ora_str": "01:15",
-      "ts": 1798768088,
+      "ts": 1798768650,
       "lingua": "IT"
     },
     {
@@ -55,7 +55,7 @@
       "italia": false,
       "data_str": "31/12/2026",
       "ora_str": "19:00",
-      "ts": 1798768078,
+      "ts": 1798768640,
       "lingua": "IT"
     },
     {
@@ -297,6 +297,20 @@
       "lingua": "EN"
     },
     {
+      "titolo": "Mikko Rantanen: Should return during January",
+      "titolo_orig": "",
+      "riassunto": "Rantanen (finger) is slated to return at some point in January, Stars radio analyst Bruce LeVine reports Thursday.",
+      "url": "https://www.rotowire.com//hockey/player/mikko-rantanen-4883",
+      "fonte": "RotoWire • NHL",
+      "categoria": "🏒 Fantasy NHL",
+      "tipo_fantasy": "Statistiche & Analisi",
+      "italia": false,
+      "data_str": "31/12/2026",
+      "ora_str": "06:46",
+      "ts": 1798695960,
+      "lingua": "EN"
+    },
+    {
       "titolo": "Dejounte Murray: Ruled out versus Knicks",
       "titolo_orig": "",
       "riassunto": "Murray (illness) is listed as out for Thursday's game versus New York, Duane Rankin of The Arizona Republic reports.",
@@ -400,7 +414,7 @@
       "riassunto": "",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMUJCOGIyNk1oZkxWY0R1V1ZoTVFBVTdVMnZsRGV5bEQtZktReVFXX2RpQ0w5MFRWbWlMNjU5ZnJCcWZvdDFLU3RsYjJtSTZMRnNzeDZZSWhCaktVZnpXNkRTOEpPblJWam5NU1dBVDNtVGhBMlZlTmstRWlhR2pOc2hJVU44d1JNSHlEOGJRNW53Zw?oc=5",
       "fonte": "Yahoo Sports",
-      "categoria": "🏒 Fantasy NHL",
+      "categoria": "🏀 Fantasy NBA",
       "tipo_fantasy": "Infortuni & Lineup",
       "italia": false,
       "data_str": "30/12/2026",
@@ -420,20 +434,6 @@
       "data_str": "30/12/2026",
       "ora_str": "20:54",
       "ts": 1798660440,
-      "lingua": "EN"
-    },
-    {
-      "titolo": "Fantasy hoops points league rankings: Where Anthony Davis lands after the trade",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOblNSSWo1SldmekljN0hRTXRDbjdYZDlHMmZXdVRnd2UybENFckFYclE3MzdGSDJvNm90VWczSFZmcmxIRTFmaVhDQlpnczExYURUeGFEaUlwbWhqcEdOT1V4bUVTamJveWJ0X0lCWDNNamN0YjNBRl9heXNJMkxFaVdWNi1fWVJqdlJlV2FiWjRxR2VzUThlWG0wWHBtcDNYVWxXVFJKWm1MWkhMLXR0MjdyOG5WMUttN1FTTA?oc=5",
-      "fonte": "ESPN",
-      "categoria": "🏀 Fantasy NBA",
-      "tipo_fantasy": "Statistiche & Analisi",
-      "italia": false,
-      "data_str": "30/12/2026",
-      "ora_str": "19:14",
-      "ts": 1798654440,
       "lingua": "EN"
     },
     {
@@ -493,6 +493,20 @@
       "lingua": "EN"
     },
     {
+      "titolo": "Fantasy Basketball Injury Update: Coby White's Absence Opens Door for Dennis Schroder",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQLUI4WjYxSGwzc1lwME03Yll5TksyNEI2cGFBLXFYdU9PUGg2bWRudklZZGNXWGY0QnlPUkVJZGE1aE9xNmNjN2ViZjYtd3RUNGJiUjdCQ0F6ZVhsdWl0NHZpeG9pWk9rOElnNjljNjFKNzZlSU1JLXJTODIxUGFMV3JCeUhpN252cF9hTVN3?oc=5",
+      "fonte": "Yahoo",
+      "categoria": "🏀 Fantasy NBA",
+      "tipo_fantasy": "Infortuni & Lineup",
+      "italia": false,
+      "data_str": "30/12/2026",
+      "ora_str": "03:23",
+      "ts": 1798597380,
+      "lingua": "EN"
+    },
+    {
       "titolo": "Fantasy Football Injury Update: Jahmyr Gibbs is Set to Play in Fantasy Championship Following hip Contusion",
       "titolo_orig": "",
       "riassunto": "",
@@ -546,20 +560,6 @@
       "data_str": "29/12/2026",
       "ora_str": "14:00",
       "ts": 1798549204,
-      "lingua": "EN"
-    },
-    {
-      "titolo": "Jalen Johnson Ankle Injury Keeps Hawks Forward Out",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNN1paMnlIRkhkNmVHNlJwQTVFZFlTSjB1RXpWQ21xRHpzb0hjWGQ2dWpEQmkxcmd0R19EbmY4Wkw2VGxid2ptb1FNaE1UaUhaM0lYVDB5MFl4b1VzdzB0V3ZJelc0aEVOa3IxR3FqNlNOYXI1eDRnX2J6WHgzbTVTSVVjNkpwUVk?oc=5",
-      "fonte": "Yahoo",
-      "categoria": "🏀 Fantasy NBA",
-      "tipo_fantasy": "Infortuni & Lineup",
-      "italia": false,
-      "data_str": "29/12/2026",
-      "ora_str": "08:05",
-      "ts": 1798527900,
       "lingua": "EN"
     },
     {
