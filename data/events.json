@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2027-01-01T02:55:36.232917Z",
+  "generated_at_utc": "2027-01-01T10:57:55.231245Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 201,
+  "count": 213,
   "events": [
     {
       "id": "hockey_su_ghiaccio:2027-01-01:canada-repubblicaceca",
@@ -20,22 +20,10 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
-          "channel_id": "canada_rds",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
           "channel_id": "canada_tsn_1",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "canada_tsn_4",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
         },
         {
           "channel_id": "rep_ceca_ct_sport",
@@ -85,24 +73,6 @@
           "source_kind": "fixture_api"
         },
         {
-          "channel_id": "germania_sky_sport_mix_de",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "germania_sky_sport_top_event",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "irlanda_premier_sports_2_ie",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
           "channel_id": "italia_disney_plus_it",
           "tier": "pay",
           "pre_game_min": 0,
@@ -110,12 +80,6 @@
         },
         {
           "channel_id": "rep_ceca_nova_sport_1_cz",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "serbia_arena_premium_3_rs",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
@@ -163,7 +127,7 @@
       "home": "Missouri Tigers",
       "away": "Baylor Bears",
       "venue": "Reliant Stadium",
-      "note": "Football americano universitario USA • Bowl e Playoff CFP • Bowl/Playoff: Kinder's Texas Bowl • Record: Missouri Tigers (7-5) vs Baylor Bears (6-6) • Impianto: Reliant Stadium (Houston)",
+      "note": "Football americano universitario USA • Bowl e Playoff CFP • Bowl/Playoff: Kinder's Texas Bowl • Record: Missouri Tigers (8-5) vs Baylor Bears (6-7) • Impianto: Reliant Stadium (Houston)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -198,7 +162,7 @@
       "home": "Calgary Flames",
       "away": "Winnipeg Jets",
       "venue": "Scotiabank Saddledome",
-      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio • In Italia su Disney+ • Record: Calgary Flames (16-20-4) vs Winnipeg Jets (20-16-5) • Impianto: Scotiabank Saddledome (Calgary)",
+      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio • In Italia su Disney+ • Record: Calgary Flames (17-20-4) vs Winnipeg Jets (20-17-5) • Impianto: Scotiabank Saddledome (Calgary)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -233,7 +197,7 @@
       "home": "New Orleans Pelicans",
       "away": "Los Angeles Lakers",
       "venue": "Smoothie King Center",
-      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: New Orleans Pelicans (8-27) vs Los Angeles Lakers (25-8) • Impianto: Smoothie King Center (New Orleans)",
+      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: New Orleans Pelicans (8-28) vs Los Angeles Lakers (26-8) • Impianto: Smoothie King Center (New Orleans)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -256,15 +220,9 @@
       "home": "Oklahoma City Thunder",
       "away": "Miami Heat",
       "venue": "Paycom Center",
-      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Oklahoma City Thunder (19-14) vs Miami Heat (20-13) • Impianto: Paycom Center (Oklahoma City)",
+      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Oklahoma City Thunder (20-14) vs Miami Heat (20-14) • Impianto: Paycom Center (Oklahoma City)",
       "validation": "fixture_exact",
       "broadcasts": [
-        {
-          "channel_id": "canada_sportsnet_one",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
         {
           "channel_id": "italia_nba_league_pass",
           "tier": "pay",
@@ -285,7 +243,7 @@
       "home": "Cincinnati Bengals",
       "away": "Baltimore Ravens",
       "venue": "Paycor Stadium",
-      "note": "Campionato professionistico USA di football americano • Record: Cincinnati Bengals (10-5) vs Baltimore Ravens (5-9-1) • Impianto: Paycor Stadium (Cincinnati)",
+      "note": "Campionato professionistico USA di football americano • Record: Cincinnati Bengals (11-5) vs Baltimore Ravens (5-10-1) • Impianto: Paycor Stadium (Cincinnati)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -360,22 +318,10 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
-          "channel_id": "canada_rds",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
           "channel_id": "canada_tsn_1",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "canada_tsn_2",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
         },
         {
           "channel_id": "rep_ceca_ct_sport_plus_ivysilani",
@@ -392,41 +338,6 @@
       ]
     },
     {
-      "id": "tennis:2027-01-01:atpworldtour_",
-      "start_utc": "2027-01-01T01:30:00Z",
-      "end_utc_est": "2027-01-01T04:30:00Z",
-      "date_rome": "2027-01-01",
-      "time_rome": "02:30",
-      "sport": "Tennis",
-      "competition": "Tennis",
-      "title": "ATP World Tour",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Circuito mondiale maschile di tennis",
-      "validation": "editorial_live",
-      "broadcasts": [
-        {
-          "channel_id": "inghilterra_sky_sports_main_event",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
-          "channel_id": "inghilterra_sky_sports_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
-          "channel_id": "inghilterra_sky_sports_tennis",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        }
-      ]
-    },
-    {
       "id": "hockey_su_ghiaccio:2027-01-01:dallasstars-newyorkrangers",
       "start_utc": "2027-01-01T02:00:00Z",
       "end_utc_est": "2027-01-01T04:35:00Z",
@@ -438,7 +349,7 @@
       "home": "Dallas Stars",
       "away": "New York Rangers",
       "venue": "American Airlines Center",
-      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio • In Italia su Disney+ • Record: Dallas Stars (22-13-3) vs New York Rangers (21-16-3) • Impianto: American Airlines Center (Dallas)",
+      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio • In Italia su Disney+ • Record: Dallas Stars (22-14-3) vs New York Rangers (22-16-3) • Impianto: American Airlines Center (Dallas)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -479,7 +390,7 @@
       "home": "Phoenix Suns",
       "away": "New York Knicks",
       "venue": "Mortgage Matchup Center",
-      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Phoenix Suns (17-16) vs New York Knicks (17-16) • Impianto: Mortgage Matchup Center (Phoenix)",
+      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Phoenix Suns (18-16) vs New York Knicks (17-17) • Impianto: Mortgage Matchup Center (Phoenix)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -522,12 +433,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "danimarca_tv_2_sport_dk",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
         },
         {
           "channel_id": "francia_bein_sports_2_fr",
@@ -820,10 +725,16 @@
           "source_kind": "editorial"
         },
         {
-          "channel_id": "olanda_eurosport_1_nl",
-          "tier": "pay",
+          "channel_id": "italia_rai_sport",
+          "tier": "free",
           "pre_game_min": 0,
-          "source_kind": "epg_live"
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_raiplay",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         },
         {
           "channel_id": "polonia_eurosport_1_pl",
@@ -1232,6 +1143,29 @@
       ]
     },
     {
+      "id": "calcio:2027-01-01:almesaimeer-muaither",
+      "start_utc": "2027-01-01T13:15:00Z",
+      "end_utc_est": "2027-01-01T15:15:00Z",
+      "date_rome": "2027-01-01",
+      "time_rome": "14:15",
+      "sport": "Calcio",
+      "competition": "Amir of Qatar Cup - Preliminary Round",
+      "title": "Muaither SC - Al Mesaimeer",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "qatar_shoof_alkass",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        }
+      ]
+    },
+    {
       "id": "sci_di_fondo:2027-01-01:tour_de_ski_sprint_finali_cl_les_rousses_fin",
       "start_utc": "2027-01-01T13:15:00Z",
       "end_utc_est": "2027-01-01T14:45:00Z",
@@ -1271,40 +1205,16 @@
           "source_kind": "editorial"
         },
         {
-          "channel_id": "italia_dazn_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
-          "channel_id": "italia_discovery_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
           "channel_id": "italia_eurosport_1_it",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
-          "channel_id": "italia_hbo_max_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "italia_rai_sport",
           "tier": "free",
           "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
-          "channel_id": "italia_raiplay",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "olanda_eurosport_2_nl",
@@ -1555,6 +1465,29 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "calcio:2027-01-01:alahly-suezpetrojet",
+      "start_utc": "2027-01-01T15:00:00Z",
+      "end_utc_est": "2027-01-01T17:00:00Z",
+      "date_rome": "2027-01-01",
+      "time_rome": "16:00",
+      "sport": "Calcio",
+      "competition": "Cup",
+      "title": "Al Ahly SC - Suez Petrojet",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "egitto_on_sport_1_eg",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
         }
       ]
     },
@@ -2118,6 +2051,29 @@
       ]
     },
     {
+      "id": "calcio:2027-01-01:alkharaitiyat-alwaab",
+      "start_utc": "2027-01-01T16:00:00Z",
+      "end_utc_est": "2027-01-01T18:00:00Z",
+      "date_rome": "2027-01-01",
+      "time_rome": "17:00",
+      "sport": "Calcio",
+      "competition": "Amir of Qatar Cup - Preliminary Round",
+      "title": "Al-Kharaitiyat SC - Al-Waab SC",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "qatar_shoof_alkass",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        }
+      ]
+    },
+    {
       "id": "calcio:2027-01-01:alhilal-alnassr",
       "start_utc": "2027-01-01T16:30:00Z",
       "end_utc_est": "2027-01-01T18:30:00Z",
@@ -2209,6 +2165,12 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "turchia_tv8_5",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         },
         {
           "channel_id": "usa_fox_deportes",
@@ -2331,7 +2293,7 @@
         {
           "channel_id": "indonesia_vidio",
           "tier": "pay",
-          "pre_game_min": 5,
+          "pre_game_min": 0,
           "source_kind": "epg_live"
         },
         {
@@ -2671,6 +2633,12 @@
           "channel_id": "inghilterra_sky_sports_premier_league",
           "tier": "pay",
           "pre_game_min": 30,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "iran_irib_varzesh",
+          "tier": "free",
+          "pre_game_min": 0,
           "source_kind": "tv_agg"
         },
         {
@@ -3848,6 +3816,12 @@
           "source_kind": "epg_live"
         },
         {
+          "channel_id": "estonia_etv",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "germania_eurosport_1_de",
           "tier": "free",
           "pre_game_min": 0,
@@ -3916,6 +3890,12 @@
         {
           "channel_id": "slovacchia_eurosport_2_sk",
           "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "slovenia_tv_slo_2",
+          "tier": "free",
           "pre_game_min": 0,
           "source_kind": "epg_live"
         },
@@ -4380,6 +4360,29 @@
       ]
     },
     {
+      "id": "calcio:2027-01-02:ajman-aldhafra",
+      "start_utc": "2027-01-02T12:55:00Z",
+      "end_utc_est": "2027-01-02T14:55:00Z",
+      "date_rome": "2027-01-02",
+      "time_rome": "13:55",
+      "sport": "Calcio",
+      "competition": "Pro League",
+      "title": "Al-Dhafra - Ajman",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "emirati_arabi_abu_dhabi_sports_1",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        }
+      ]
+    },
+    {
       "id": "calcio:2027-01-02:atleticomadrid-rayovallecano",
       "start_utc": "2027-01-02T13:00:00Z",
       "end_utc_est": "2027-01-02T15:00:00Z",
@@ -4439,7 +4442,7 @@
         {
           "channel_id": "estonia_go3_sport_1_ee",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 10,
           "source_kind": "tv_agg"
         },
         {
@@ -4543,6 +4546,29 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "calcio:2027-01-02:albidda-lusail",
+      "start_utc": "2027-01-02T13:15:00Z",
+      "end_utc_est": "2027-01-02T15:15:00Z",
+      "date_rome": "2027-01-02",
+      "time_rome": "14:15",
+      "sport": "Calcio",
+      "competition": "Amir of Qatar Cup - Preliminary Round",
+      "title": "Lusail SC - Al-Bidda SC",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "qatar_shoof_alkass",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
         }
       ]
     },
@@ -4867,7 +4893,7 @@
         {
           "channel_id": "estonia_go3_sport_2_ee",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 10,
           "source_kind": "tv_agg"
         },
         {
@@ -5233,6 +5259,12 @@
           "source_kind": "editorial"
         },
         {
+          "channel_id": "portogallo_livemodetv_youtube",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
           "channel_id": "rep_ceca_canal_plus_sport_cz",
           "tier": "pay",
           "pre_game_min": 0,
@@ -5348,7 +5380,7 @@
         {
           "channel_id": "indonesia_moji",
           "tier": "free",
-          "pre_game_min": 30,
+          "pre_game_min": 0,
           "source_kind": "epg_live"
         },
         {
@@ -6084,7 +6116,7 @@
         {
           "channel_id": "estonia_go3_sport_1_ee",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 10,
           "source_kind": "tv_agg"
         },
         {
@@ -6192,6 +6224,29 @@
       ]
     },
     {
+      "id": "calcio:2027-01-02:alnasr-alwasl",
+      "start_utc": "2027-01-02T15:45:00Z",
+      "end_utc_est": "2027-01-02T17:45:00Z",
+      "date_rome": "2027-01-02",
+      "time_rome": "16:45",
+      "sport": "Calcio",
+      "competition": "Pro League",
+      "title": "Al-Wasl - Al-Nasr SC",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "emirati_arabi_abu_dhabi_sports_1",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        }
+      ]
+    },
+    {
       "id": "basket:2027-01-02:olimpiamilano-varese",
       "start_utc": "2027-01-02T16:00:00Z",
       "end_utc_est": "2027-01-02T18:05:00Z",
@@ -6260,12 +6315,6 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "israele_sport_5_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "malta_tvmsport_plus",
           "tier": "free",
           "pre_game_min": 0,
@@ -6304,6 +6353,35 @@
         {
           "channel_id": "svezia_viaplay_sport_se",
           "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        }
+      ]
+    },
+    {
+      "id": "calcio:2027-01-02:amaltiznit-hassaniaagadir",
+      "start_utc": "2027-01-02T16:00:00Z",
+      "end_utc_est": "2027-01-02T18:00:00Z",
+      "date_rome": "2027-01-02",
+      "time_rome": "17:00",
+      "sport": "Calcio",
+      "competition": "Botola Pro",
+      "title": "Hassania Agadir - US Amal Tiznit",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "marocco_arryadia",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "marocco_snrt_live",
+          "tier": "free",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
         }
@@ -6475,7 +6553,7 @@
         {
           "channel_id": "estonia_go3_sport_2_ee",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 10,
           "source_kind": "tv_agg"
         },
         {
@@ -7051,6 +7129,64 @@
       ]
     },
     {
+      "id": "calcio:2027-01-02:mattetouan-renaissanceclubzemamra",
+      "start_utc": "2027-01-02T18:00:00Z",
+      "end_utc_est": "2027-01-02T20:00:00Z",
+      "date_rome": "2027-01-02",
+      "time_rome": "19:00",
+      "sport": "Calcio",
+      "competition": "Botola Pro",
+      "title": "Renaissance Club Zemamra - MAT Tetouan",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "marocco_arryadia",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "marocco_snrt_live",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        }
+      ]
+    },
+    {
+      "id": "calcio:2027-01-02:difaaeljadida-widadtemara",
+      "start_utc": "2027-01-02T18:00:00Z",
+      "end_utc_est": "2027-01-02T20:00:00Z",
+      "date_rome": "2027-01-02",
+      "time_rome": "19:00",
+      "sport": "Calcio",
+      "competition": "Botola Pro",
+      "title": "Widad Temara - Difaâ El Jadida",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "marocco_arryadia",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "marocco_snrt_live",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        }
+      ]
+    },
+    {
       "id": "hockey_su_ghiaccio:2027-01-02:floridapanthers-montrealcanadiens",
       "start_utc": "2027-01-02T18:00:00Z",
       "end_utc_est": "2027-01-02T20:35:00Z",
@@ -7309,47 +7445,6 @@
       ]
     },
     {
-      "id": "pallavolo:2027-01-02:milanovolley-perugia",
-      "start_utc": "2027-01-02T19:30:00Z",
-      "end_utc_est": "2027-01-02T21:35:00Z",
-      "date_rome": "2027-01-02",
-      "time_rome": "20:30",
-      "sport": "Pallavolo",
-      "competition": "SuperLega",
-      "title": "Perugia - Milano",
-      "home": "Perugia",
-      "away": "Milano",
-      "venue": "",
-      "note": "Massimo campionato italiano di pallavolo maschile • VBTV / Rai Sport / DAZN • SuperLega Credem Banca: tutte su VBTV, selezioni su Rai Sport e DAZN.",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "albania_supersport_4",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "italia_dazn_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "italia_vbtv",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "serbia_arena_sport_4_rs",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
       "id": "calcio:2027-01-02:milan-monza",
       "start_utc": "2027-01-02T19:45:00Z",
       "end_utc_est": "2027-01-02T21:45:00Z",
@@ -7409,7 +7504,7 @@
         {
           "channel_id": "estonia_go3_sport_2_ee",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 10,
           "source_kind": "tv_agg"
         },
         {
@@ -7710,12 +7805,6 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "israele_sport_5_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "malta_tvmsport_plus",
           "tier": "free",
           "pre_game_min": 0,
@@ -7825,7 +7914,7 @@
         {
           "channel_id": "estonia_go3_sport_1_ee",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 10,
           "source_kind": "tv_agg"
         },
         {
@@ -7957,6 +8046,35 @@
       ]
     },
     {
+      "id": "calcio:2027-01-02:codmmeknes-ittihadtanger",
+      "start_utc": "2027-01-02T20:00:00Z",
+      "end_utc_est": "2027-01-02T22:00:00Z",
+      "date_rome": "2027-01-02",
+      "time_rome": "21:00",
+      "sport": "Calcio",
+      "competition": "Botola Pro",
+      "title": "Ittihad Tanger - CODM Meknès",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "marocco_arryadia",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "marocco_snrt_live",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        }
+      ]
+    },
+    {
       "id": "calcio:2027-01-02:ajauxerre-lorient",
       "start_utc": "2027-01-02T20:00:00Z",
       "end_utc_est": "2027-01-02T22:00:00Z",
@@ -8008,6 +8126,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "israele_sport_5_live",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "mena_bein_sports_2_mena",
           "tier": "pay",
           "pre_game_min": 0,
@@ -8022,6 +8146,18 @@
         {
           "channel_id": "turchia_bein_sports_4_tr",
           "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "usa_plex",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "usa_xumo_play",
+          "tier": "free",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
         }
@@ -8453,7 +8589,7 @@
       "home": "Denver Nuggets",
       "away": "New York Knicks",
       "venue": "Ball Arena",
-      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Denver Nuggets (19-13) vs New York Knicks (17-16) • Impianto: Ball Arena (Denver)",
+      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Denver Nuggets (19-13) vs New York Knicks (17-17) • Impianto: Ball Arena (Denver)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -8787,7 +8923,7 @@
       "home": "Winnipeg Jets",
       "away": "Calgary Flames",
       "venue": "Canada Life Centre",
-      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio • In Italia su Disney+ • Record: Winnipeg Jets (20-16-5) vs Calgary Flames (16-20-4) • Impianto: Canada Life Centre (Winnipeg)",
+      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio • In Italia su Disney+ • Record: Winnipeg Jets (20-17-5) vs Calgary Flames (17-20-4) • Impianto: Canada Life Centre (Winnipeg)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -8845,7 +8981,7 @@
       "home": "New Orleans Pelicans",
       "away": "Miami Heat",
       "venue": "Smoothie King Center",
-      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: New Orleans Pelicans (8-27) vs Miami Heat (20-13) • Impianto: Smoothie King Center (New Orleans)",
+      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: New Orleans Pelicans (8-28) vs Miami Heat (20-14) • Impianto: Smoothie King Center (New Orleans)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -8961,7 +9097,7 @@
       "home": "Dallas Stars",
       "away": "Chicago Blackhawks",
       "venue": "American Airlines Center",
-      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio • In Italia su Disney+ • Record: Dallas Stars (22-13-3) vs Chicago Blackhawks (14-22-2) • Impianto: American Airlines Center (Dallas)",
+      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio • In Italia su Disney+ • Record: Dallas Stars (22-14-3) vs Chicago Blackhawks (14-22-2) • Impianto: American Airlines Center (Dallas)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -8990,7 +9126,7 @@
       "home": "Chicago Bulls",
       "away": "Los Angeles Lakers",
       "venue": "United Center",
-      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Chicago Bulls (13-20) vs Los Angeles Lakers (25-8) • Impianto: United Center (Chicago)",
+      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Chicago Bulls (13-20) vs Los Angeles Lakers (26-8) • Impianto: United Center (Chicago)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -9013,7 +9149,7 @@
       "home": "Oklahoma City Thunder",
       "away": "Utah Jazz",
       "venue": "Paycom Center",
-      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Oklahoma City Thunder (19-14) vs Utah Jazz (9-25) • Impianto: Paycom Center (Oklahoma City)",
+      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Oklahoma City Thunder (20-14) vs Utah Jazz (9-25) • Impianto: Paycom Center (Oklahoma City)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -9088,7 +9224,7 @@
       "home": "Phoenix Suns",
       "away": "Sacramento Kings",
       "venue": "Mortgage Matchup Center",
-      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Phoenix Suns (17-16) vs Sacramento Kings (4-28) • Impianto: Mortgage Matchup Center (Phoenix)",
+      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Phoenix Suns (18-16) vs Sacramento Kings (4-28) • Impianto: Mortgage Matchup Center (Phoenix)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -9967,6 +10103,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "bosnia_arena_premium_1_ba",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "croazia_sportklub_1_hr",
           "tier": "pay",
           "pre_game_min": 0,
@@ -10237,6 +10379,52 @@
       ]
     },
     {
+      "id": "calcio:2027-01-03:baniyas-sharjahculturalclub",
+      "start_utc": "2027-01-03T12:55:00Z",
+      "end_utc_est": "2027-01-03T14:55:00Z",
+      "date_rome": "2027-01-03",
+      "time_rome": "13:55",
+      "sport": "Calcio",
+      "competition": "Pro League",
+      "title": "Baniyas - Sharjah Cultural Club",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "emirati_arabi_abu_dhabi_sports_1",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        }
+      ]
+    },
+    {
+      "id": "calcio:2027-01-03:kalba-khorfakkan",
+      "start_utc": "2027-01-03T12:55:00Z",
+      "end_utc_est": "2027-01-03T14:55:00Z",
+      "date_rome": "2027-01-03",
+      "time_rome": "13:55",
+      "sport": "Calcio",
+      "competition": "Pro League",
+      "title": "Khorfakkan - Kalba FC",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "emirati_arabi_abu_dhabi_sports_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        }
+      ]
+    },
+    {
       "id": "biathlon:2027-01-03:coppa_del_mondo_pokljuka",
       "start_utc": "2027-01-03T13:00:00Z",
       "end_utc_est": "2027-01-03T14:30:00Z",
@@ -10295,6 +10483,12 @@
         },
         {
           "channel_id": "italia_eurosport_2_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "olanda_eurosport_2_nl",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
@@ -10867,6 +11061,12 @@
         {
           "channel_id": "francia_ligue_1_plus",
           "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "giappone_abema",
+          "tier": "free",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
         },
@@ -11632,6 +11832,81 @@
       ]
     },
     {
+      "id": "calcio:2027-01-03:aljazira-alwahda",
+      "start_utc": "2027-01-03T15:45:00Z",
+      "end_utc_est": "2027-01-03T17:45:00Z",
+      "date_rome": "2027-01-03",
+      "time_rome": "16:45",
+      "sport": "Calcio",
+      "competition": "Pro League",
+      "title": "Al-Wahda - Al-Jazira",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "emirati_arabi_abu_dhabi_sports_1",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        }
+      ]
+    },
+    {
+      "id": "calcio:2027-01-03:hatta-shababalahlidubai",
+      "start_utc": "2027-01-03T15:45:00Z",
+      "end_utc_est": "2027-01-03T17:45:00Z",
+      "date_rome": "2027-01-03",
+      "time_rome": "16:45",
+      "sport": "Calcio",
+      "competition": "Saudi Pro League",
+      "title": "Hatta - Shabab Al Ahli Dubai FC",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Roshn Saudi League: massima serie saudita di calcio • Gratis in Arabia Saudita su Thmanyah",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "arabia_saudita_thmanyah",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "emirati_arabi_abu_dhabi_sports_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        }
+      ]
+    },
+    {
+      "id": "pallavolo:2027-01-03:cisterna-padova",
+      "start_utc": "2027-01-03T15:50:00Z",
+      "end_utc_est": "2027-01-03T17:50:00Z",
+      "date_rome": "2027-01-03",
+      "time_rome": "16:50",
+      "sport": "Pallavolo",
+      "competition": "CEV Champions League",
+      "title": "Padova - Cisterna",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Massima competizione europea per club di pallavolo",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "italia_dazn_1_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
       "id": "basket:2027-01-03:derthonatortona-trieste",
       "start_utc": "2027-01-03T16:00:00Z",
       "end_utc_est": "2027-01-03T18:05:00Z",
@@ -11655,37 +11930,60 @@
       ]
     },
     {
-      "id": "pallavolo:2027-01-03:cisterna-padova",
+      "id": "calcio:2027-01-03:masfes-uniontouargasport",
       "start_utc": "2027-01-03T16:00:00Z",
-      "end_utc_est": "2027-01-03T18:05:00Z",
+      "end_utc_est": "2027-01-03T18:00:00Z",
       "date_rome": "2027-01-03",
       "time_rome": "17:00",
-      "sport": "Pallavolo",
-      "competition": "SuperLega",
-      "title": "Padova - Cisterna",
-      "home": "Padova",
-      "away": "Cisterna",
+      "sport": "Calcio",
+      "competition": "Botola Pro",
+      "title": "MAS Fès - Union Touarga Sport",
+      "home": "",
+      "away": "",
       "venue": "",
-      "note": "Massimo campionato italiano di pallavolo maschile • VBTV / Rai Sport / DAZN • SuperLega Credem Banca: tutte su VBTV, selezioni su Rai Sport e DAZN.",
-      "validation": "fixture_exact",
+      "note": "",
+      "validation": "quorum_live",
       "broadcasts": [
         {
-          "channel_id": "italia_dazn_1_it",
-          "tier": "pay",
-          "pre_game_min": 10,
-          "source_kind": "epg_live"
+          "channel_id": "marocco_arryadia",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
         },
         {
-          "channel_id": "italia_dazn_it",
-          "tier": "pay",
+          "channel_id": "marocco_snrt_live",
+          "tier": "free",
           "pre_game_min": 0,
-          "source_kind": "fixture_api"
+          "source_kind": "tv_agg"
+        }
+      ]
+    },
+    {
+      "id": "calcio:2027-01-03:rsberkane-wydadcasablanca",
+      "start_utc": "2027-01-03T16:00:00Z",
+      "end_utc_est": "2027-01-03T18:00:00Z",
+      "date_rome": "2027-01-03",
+      "time_rome": "17:00",
+      "sport": "Calcio",
+      "competition": "Botola Pro",
+      "title": "RS Berkane - Wydad Casablanca",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "marocco_arryadia",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
         },
         {
-          "channel_id": "italia_vbtv",
-          "tier": "pay",
+          "channel_id": "marocco_snrt_live",
+          "tier": "free",
           "pre_game_min": 0,
-          "source_kind": "fixture_api"
+          "source_kind": "tv_agg"
         }
       ]
     },
@@ -11737,7 +12035,7 @@
         {
           "channel_id": "indonesia_vidio",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 5,
           "source_kind": "tv_agg"
         },
         {
@@ -12314,52 +12612,6 @@
       ]
     },
     {
-      "id": "pallavolo:2027-01-03:civitanova-cuneo",
-      "start_utc": "2027-01-03T17:00:00Z",
-      "end_utc_est": "2027-01-03T19:05:00Z",
-      "date_rome": "2027-01-03",
-      "time_rome": "18:00",
-      "sport": "Pallavolo",
-      "competition": "SuperLega",
-      "title": "Civitanova - Cuneo",
-      "home": "Civitanova",
-      "away": "Cuneo",
-      "venue": "",
-      "note": "Massimo campionato italiano di pallavolo maschile • VBTV / Rai Sport / DAZN • SuperLega Credem Banca: tutte su VBTV, selezioni su Rai Sport e DAZN.",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "italia_vbtv",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
-      "id": "pallavolo:2027-01-03:monza-pratadipordenone",
-      "start_utc": "2027-01-03T17:00:00Z",
-      "end_utc_est": "2027-01-03T19:05:00Z",
-      "date_rome": "2027-01-03",
-      "time_rome": "18:00",
-      "sport": "Pallavolo",
-      "competition": "SuperLega",
-      "title": "Monza - Prata di Pordenone",
-      "home": "Monza",
-      "away": "Prata di Pordenone",
-      "venue": "",
-      "note": "Massimo campionato italiano di pallavolo maschile • VBTV / Rai Sport / DAZN • SuperLega Credem Banca: tutte su VBTV, selezioni su Rai Sport e DAZN.",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "italia_vbtv",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
       "id": "calcio:2027-01-03:elche-malaga",
       "start_utc": "2027-01-03T17:30:00Z",
       "end_utc_est": "2027-01-03T19:30:00Z",
@@ -12518,6 +12770,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "brasile_sportynet_youtube",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "bulgaria_max_sport_4",
           "tier": "pay",
           "pre_game_min": 0,
@@ -12669,35 +12927,6 @@
       ]
     },
     {
-      "id": "pallavolo:2027-01-03:trento-verona",
-      "start_utc": "2027-01-03T17:30:00Z",
-      "end_utc_est": "2027-01-03T19:35:00Z",
-      "date_rome": "2027-01-03",
-      "time_rome": "18:30",
-      "sport": "Pallavolo",
-      "competition": "SuperLega",
-      "title": "Trento - Verona",
-      "home": "Trento",
-      "away": "Verona",
-      "venue": "",
-      "note": "Massimo campionato italiano di pallavolo maschile • VBTV / Rai Sport / DAZN • SuperLega Credem Banca: tutte su VBTV, selezioni su Rai Sport e DAZN.",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "italia_rai_sport",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "italia_vbtv",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
       "id": "basket:2027-01-03:barcellona-baskonia",
       "start_utc": "2027-01-03T18:00:00Z",
       "end_utc_est": "2027-01-03T20:05:00Z",
@@ -12729,6 +12958,12 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "serbia_arena_premium_2_rs",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         }
       ]
     },
@@ -12756,6 +12991,35 @@
         {
           "channel_id": "portogallo_sport_tv_1",
           "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        }
+      ]
+    },
+    {
+      "id": "calcio:2027-01-03:kacm-rajacasablanca",
+      "start_utc": "2027-01-03T18:00:00Z",
+      "end_utc_est": "2027-01-03T20:00:00Z",
+      "date_rome": "2027-01-03",
+      "time_rome": "19:00",
+      "sport": "Calcio",
+      "competition": "Botola Pro",
+      "title": "Raja Casablanca - KACM",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "marocco_arryadia",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "marocco_snrt_live",
+          "tier": "free",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
         }
@@ -13072,35 +13336,6 @@
       ]
     },
     {
-      "id": "pallavolo:2027-01-03:modena-piacenza",
-      "start_utc": "2027-01-03T18:00:00Z",
-      "end_utc_est": "2027-01-03T20:05:00Z",
-      "date_rome": "2027-01-03",
-      "time_rome": "19:00",
-      "sport": "Pallavolo",
-      "competition": "SuperLega",
-      "title": "Modena - Piacenza",
-      "home": "Modena",
-      "away": "Piacenza",
-      "venue": "",
-      "note": "Massimo campionato italiano di pallavolo maschile • VBTV / Rai Sport / DAZN • SuperLega Credem Banca: tutte su VBTV, selezioni su Rai Sport e DAZN.",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "italia_dazn_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "italia_vbtv",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
       "id": "snooker_darts:2027-01-03:mondiali_pdc_darts_eve",
       "start_utc": "2027-01-03T19:00:00Z",
       "end_utc_est": "2027-01-03T22:30:00Z",
@@ -13396,6 +13631,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "brasile_xsports_youtube",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "croazia_arena_sport_3_hr",
           "tier": "pay",
           "pre_game_min": 0,
@@ -13451,12 +13692,6 @@
         },
         {
           "channel_id": "indonesia_vidio",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "israele_sport_5_plus",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -13685,6 +13920,35 @@
       ]
     },
     {
+      "id": "calcio:2027-01-03:farrabat-fusrabat",
+      "start_utc": "2027-01-03T20:00:00Z",
+      "end_utc_est": "2027-01-03T22:00:00Z",
+      "date_rome": "2027-01-03",
+      "time_rome": "21:00",
+      "sport": "Calcio",
+      "competition": "Botola Pro",
+      "title": "FUS Rabat - FAR Rabat",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "marocco_arryadia",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "marocco_snrt_live",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        }
+      ]
+    },
+    {
       "id": "hockey_su_ghiaccio:2027-01-03:edmontonoilers-pittsburghpenguins",
       "start_utc": "2027-01-03T20:00:00Z",
       "end_utc_est": "2027-01-03T22:35:00Z",
@@ -13737,6 +14001,12 @@
         },
         {
           "channel_id": "rep_ceca_nova_sport_1_cz",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "serbia_arena_sport_3_rs",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"

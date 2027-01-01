@@ -1,23 +1,7 @@
 {
-  "aggiornato": "01/01/2027 03:57",
-  "totale": 25,
+  "aggiornato": "01/01/2027 11:59",
+  "totale": 17,
   "notizie": [
-    {
-      "titolo": "JioStar finalises sale of seven channels to Rahul Johri-led consortium",
-      "titolo_orig": "",
-      "riassunto": "A consortium led by former Board of Control for Cricket in India (BCCI) chief executive Rahul Johri has agreed to acquire seven television channels from JioStar as part of the divestment required by the Competition Commission of India (CCI) following the merger of Reliance Industries’ Viacom18 and Walt Disney’s Star India businesses.",
-      "url": "https://www.broadcastprome.com/news/jiostar-finalises-sale-of-seven-channels-to-rahul-johri-led-consortium/",
-      "fonte": "BroadcastPro ME",
-      "categoria": "ASIA",
-      "italia": false,
-      "data_str": "31/12/2026",
-      "ora_str": "06:16",
-      "ts": 1798694177,
-      "canali": [
-        "JioStar / DD Sports"
-      ],
-      "lingua": "EN"
-    },
     {
       "titolo": "Disney+ UK to stream all LaLiga matches",
       "titolo_orig": "",
@@ -51,52 +35,6 @@
         "Disney+",
         "Premier Sports"
       ],
-      "lingua": "EN"
-    },
-    {
-      "titolo": "StarzPlay and Thmanyah strike Serie A broadcasting deal",
-      "titolo_orig": "",
-      "riassunto": "StarzPlay has entered into a strategic partnership with Saudi media company Thmanyah, granting it a licence to broadcast Italy’s Serie A football competition in Saudi Arabia and Bahrain, expanding the league’s distribution across the Middle East.",
-      "url": "https://www.broadcastprome.com/news/starzplay-and-thmanyah-strike-serie-a-broadcasting-deal/",
-      "fonte": "BroadcastPro ME",
-      "categoria": "IT",
-      "italia": true,
-      "data_str": "30/12/2026",
-      "ora_str": "09:41",
-      "ts": 1798620093,
-      "canali": [
-        "StarzPlay / Thmanyah"
-      ],
-      "lingua": "EN"
-    },
-    {
-      "titolo": "DAZN weighs sale and partnerships as rights fees drive steep losses",
-      "titolo_orig": "",
-      "riassunto": "International sports streaming service DAZN is reportedly exploring an outright sale, a merger, or multiple strategic commercial partnerships as mounting sports rights costs continue to exceed subscription income.",
-      "url": "https://www.sportcal.com/news/dazn-weighs-sale-and-partnerships-as-rights-fees-drive-steep-losses/",
-      "fonte": "Sportcal",
-      "categoria": "MEDIA",
-      "italia": false,
-      "data_str": "24/12/2026",
-      "ora_str": "10:47",
-      "ts": 1798105652,
-      "canali": [
-        "DAZN"
-      ],
-      "lingua": "EN"
-    },
-    {
-      "titolo": "EuroLeague nets ‘largest commercial deal’ as Skai lands rights in Greece",
-      "titolo_orig": "",
-      "riassunto": "Euroleague Basketball has secured the \"largest commercial deal in its history\" after agreeing a long-term media rights deal with Greek broadcaster Skai for its top club competitions from the 2028-29 season.",
-      "url": "https://www.sportcal.com/news/euroleague-nets-largest-commercial-deal-as-skai-lands-rights-in-greece/",
-      "fonte": "Sportcal",
-      "categoria": "COPPE",
-      "italia": false,
-      "data_str": "24/12/2026",
-      "ora_str": "10:44",
-      "ts": 1798105484,
-      "canali": [],
       "lingua": "EN"
     },
     {
@@ -234,22 +172,6 @@
       "lingua": "EN"
     },
     {
-      "titolo": "Serie A 2026/27 - Diretta DAZN 15a Giornata: Palinsesto e Telecronisti",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNb1FENWU4ZE9hZUtCTEliMkduaEdSUGJCUjlicndzLTNQV1dVMmZmby1sU1Zid1NSYnowMDREMmNCS3dpQ0JsdXpDVnU4bEhhaE0zU01VanBDVlFDR2ZQckkxV3hEb1BNa01HN2Y2TkRxRmFMRTBiSy15S1dlT2pBZHBIeXBtMGdTSWcwcnNUNmlnU080NWhYVTN5cVVLc01KZElpWFp1YVhvM2R3dmVBMw?oc=5",
-      "fonte": "Digital-News.it",
-      "categoria": "IT",
-      "italia": true,
-      "data_str": "13/12/2026",
-      "ora_str": "09:00",
-      "ts": 1797148800,
-      "canali": [
-        "DAZN"
-      ],
-      "lingua": "IT"
-    },
-    {
       "titolo": "Guida TV DAZN 1: Canale 214 Sky, Palinsesto dall'11 al 17 Dicembre 2026",
       "titolo_orig": "",
       "riassunto": "",
@@ -278,22 +200,6 @@
       "ts": 1797062400,
       "canali": [
         "Prime Video"
-      ],
-      "lingua": "IT"
-    },
-    {
-      "titolo": "Netflix conquista i Mondiali di calcio 2030 e 2034 negli Stati Uniti: accordo da 4 miliardi di dollari",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOdVNtWjREanBnVEJzVmV5TzBSeUFsVnBMQ2J3TGJQb2xhTURBYy1DWFBGeTdDekl6VTNNTkhnM0ZFTVJXcm85MkluUFM3c1hwc19rZjYxT1pKTV9ubzc2Y0pDV21rQmU2YVNpZEdjX0dsT1huV2g5RGFVTlpNdERBekpzelI2OWlfWEZDbU95aVVRc0tVV3hMQktxNW4yeGlsVmg4alBWNzNEMjlGQ1RsbjZPanBQejZGNDVDLUNxSDV3VlRycFZKd2JVeXBBT3pXMTE1azlNbVU3eFNoVU5uR1M3YVNHZDFHNlZFYlp3?oc=5",
-      "fonte": "Digital-News.it",
-      "categoria": "IT",
-      "italia": true,
-      "data_str": "11/12/2026",
-      "ora_str": "09:00",
-      "ts": 1796976000,
-      "canali": [
-        "Netflix"
       ],
       "lingua": "IT"
     },
@@ -357,38 +263,6 @@
       "canali": [
         "Disney+",
         "beIN Sports"
-      ],
-      "lingua": "EN"
-    },
-    {
-      "titolo": "Concacaf Champions Cup embraces new direction with CBS Sports",
-      "titolo_orig": "",
-      "riassunto": "The new rights deal represents the next step for a competition that is building real commercial momentum.",
-      "url": "https://www.sportbusiness.com/2026/12/concacaf-champions-cup-embraces-new-direction-with-cbs-sports/?utm_source=rss&utm_medium=rss&utm_campaign=concacaf-champions-cup-embraces-new-direction-with-cbs-sports",
-      "fonte": "SportBusiness",
-      "categoria": "MEDIA",
-      "italia": false,
-      "data_str": "07/12/2026",
-      "ora_str": "11:12",
-      "ts": 1796638374,
-      "canali": [
-        "CBS Sports / Golazo"
-      ],
-      "lingua": "EN"
-    },
-    {
-      "titolo": "LFP extends Ligue 1 rights talks as Disney+ and beIN bids fall short",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcTVCUXlmT3NIUWhpcWFkY1pwNEhFZEV5ZFJwMHd6Vzh6ellOdVkyOEpOUVhsVlZCd0xRaUtsOWx6S0VOajY2QkZhMXV4YkVDamc4bmtkaTN4S3hidkRINjRYNTZPcTRWendOMXZlSmN5TW1KZmJhcmpoaG5wUTRCczF6TzI1Z2pTcFRkYXNwYXJiQ2REV1ZPVjZZODNHZ3J2RnFpZ2lEdzRoMjJLemMxcQ?oc=5",
-      "fonte": "Broadband TV News",
-      "categoria": "COPPE",
-      "italia": false,
-      "data_str": "07/12/2026",
-      "ora_str": "09:00",
-      "ts": 1796630400,
-      "canali": [
-        "Disney+"
       ],
       "lingua": "EN"
     }
