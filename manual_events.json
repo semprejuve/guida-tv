@@ -81,6 +81,12 @@
       "data": "2027-01-02",
       "sport": "Tennis",
       "evento": "ATP World Tour"
+    },
+    {
+      "id": "rugby:2027-01-01:gallagherpremrugby_",
+      "data": "2027-01-01",
+      "sport": "Rugby",
+      "evento": "Gallagher PREM Rugby"
     }
   ]
 }
