@@ -153,6 +153,12 @@
       "data": "2027-01-02",
       "sport": "Calcio",
       "evento": "Al-Dhafra - Ajman"
+    },
+    {
+      "id": "calcio:2027-01-02:alnasr-alwasl",
+      "data": "2027-01-02",
+      "sport": "Calcio",
+      "evento": "Al-Wasl - Al-Nasr SC"
     }
   ]
 }
