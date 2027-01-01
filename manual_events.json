@@ -147,6 +147,12 @@
       "data": "2027-01-01",
       "sport": "Calcio",
       "evento": "Al Ahly SC - Suez Petrojet"
+    },
+    {
+      "id": "calcio:2027-01-02:ajman-aldhafra",
+      "data": "2027-01-02",
+      "sport": "Calcio",
+      "evento": "Al-Dhafra - Ajman"
     }
   ]
 }
