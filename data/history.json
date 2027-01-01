@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2027-01-01T01:11:02.739866Z",
+  "updated_at_utc": "2027-01-01T01:23:56.475353Z",
   "retention_days": 30,
-  "count": 954,
+  "count": 960,
   "entries": [
     {
       "sig": "hockey su ghiaccio|canada-svizzera|",
@@ -3572,6 +3572,10 @@
       "start_utc": "2027-01-03T06:30:00Z"
     },
     {
+      "sig": "cricket|adelaidestrikers-sydneysixers|",
+      "start_utc": "2027-01-03T08:15:00Z"
+    },
+    {
       "sig": "basket|sportsnews|",
       "start_utc": "2027-01-03T08:45:00Z"
     },
@@ -3590,6 +3594,10 @@
     {
       "sig": "biathlon|biathlonpokljukamen10kmsprint|m_spri",
       "start_utc": "2027-01-03T10:35:00Z"
+    },
+    {
+      "sig": "basket|mecibasketabaleague|",
+      "start_utc": "2027-01-03T11:00:00Z"
     },
     {
       "sig": "basket|napoli-virtusbologna|",
@@ -3616,8 +3624,16 @@
       "start_utc": "2027-01-03T12:40:00Z"
     },
     {
+      "sig": "biathlon|biathlonpokljuka|",
+      "start_utc": "2027-01-03T13:00:00Z"
+    },
+    {
       "sig": "calcio|siviglia-villarreal|",
       "start_utc": "2027-01-03T13:00:00Z"
+    },
+    {
+      "sig": "biathlon|biathlonpokljukawomen75kmsprint|spri_w",
+      "start_utc": "2027-01-03T13:15:00Z"
     },
     {
       "sig": "calcio|atalanta-udinese|",
@@ -3684,6 +3700,10 @@
       "start_utc": "2027-01-03T16:15:00Z"
     },
     {
+      "sig": "pallavolo|benfica-saomamede|",
+      "start_utc": "2027-01-03T16:25:00Z"
+    },
+    {
       "sig": "basket|cantu-treviso|",
       "start_utc": "2027-01-03T16:30:00Z"
     },
@@ -3713,6 +3733,10 @@
     },
     {
       "sig": "calcio|elche-malaga|",
+      "start_utc": "2027-01-03T17:30:00Z"
+    },
+    {
+      "sig": "football americano|nflredzone|",
       "start_utc": "2027-01-03T17:30:00Z"
     },
     {

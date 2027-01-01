@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2027-01-01T01:11:02.739866Z",
+  "generated_at_utc": "2027-01-01T01:23:56.475353Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 206,
+  "count": 210,
   "events": [
     {
       "id": "hockey_su_ghiaccio:2027-01-01:canada-repubblicaceca",
@@ -140,7 +140,7 @@
       "home": "Sacramento Kings",
       "away": "Brooklyn Nets",
       "venue": "Golden 1 Center",
-      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Sacramento Kings (4-27) vs Brooklyn Nets (12-21) • Impianto: Golden 1 Center (Sacramento)",
+      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Sacramento Kings (4-28) vs Brooklyn Nets (13-21) • Impianto: Golden 1 Center (Sacramento)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -339,7 +339,7 @@
         {
           "channel_id": "spagna_dazn_2_es",
           "tier": "pay",
-          "pre_game_min": 13,
+          "pre_game_min": 4,
           "source_kind": "epg_live"
         }
       ]
@@ -5064,6 +5064,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "romania_prima_sport_3",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "russia_match_tv",
           "tier": "free",
           "pre_game_min": 0,
@@ -6000,7 +6006,7 @@
         {
           "channel_id": "italia_sky_sport_258",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 30,
           "source_kind": "tv_agg"
         },
         {
@@ -7600,6 +7606,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "italia_sky_sport_251",
+          "tier": "pay",
+          "pre_game_min": 45,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "italia_sky_sport_4k",
           "tier": "pay",
           "pre_game_min": 5,
@@ -7807,10 +7819,10 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "croazia_arena_sport_5_hr",
+          "channel_id": "croazia_arena_sport_2_hr",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "finlandia_v_sport_premium_fi",
@@ -8539,7 +8551,7 @@
         {
           "channel_id": "inghilterra_sky_sports_action",
           "tier": "pay",
-          "pre_game_min": 5,
+          "pre_game_min": 30,
           "source_kind": "epg_live"
         },
         {
@@ -9221,7 +9233,7 @@
       "home": "Phoenix Suns",
       "away": "Sacramento Kings",
       "venue": "Mortgage Matchup Center",
-      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Phoenix Suns (17-16) vs Sacramento Kings (4-27) • Impianto: Mortgage Matchup Center (Phoenix)",
+      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Phoenix Suns (17-16) vs Sacramento Kings (4-28) • Impianto: Mortgage Matchup Center (Phoenix)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -9551,6 +9563,35 @@
       ]
     },
     {
+      "id": "cricket:2027-01-03:adelaidestrikers-sydneysixers",
+      "start_utc": "2027-01-03T08:15:00Z",
+      "end_utc_est": "2027-01-03T13:15:00Z",
+      "date_rome": "2027-01-03",
+      "time_rome": "09:15",
+      "sport": "Cricket",
+      "competition": "Big Bash League",
+      "title": "Sydney Sixers - Adelaide Strikers",
+      "home": "Sydney Sixers",
+      "away": "Adelaide Strikers",
+      "venue": "Manuka Oval, Canberra",
+      "note": "Principale campionato australiano di cricket in formato rapido T20 • Impianto: Manuka Oval, Canberra",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 5,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "usa_willow_tv",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
       "id": "basket:2027-01-03:sportsnews",
       "start_utc": "2027-01-03T08:45:00Z",
       "end_utc_est": "2027-01-03T10:50:00Z",
@@ -9607,7 +9648,55 @@
       "validation": "calendar_venue",
       "broadcasts": [
         {
+          "channel_id": "austria_orf_1",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "canada_cbc_gem",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_tnt_sports_1",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_tnt_sports_2",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_tnt_sports_3",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_eurosport_1_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_eurosport_2_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_rai_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_rai_sport",
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "epg_live"
@@ -9620,6 +9709,24 @@
         },
         {
           "channel_id": "olanda_eurosport_2_nl",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "portogallo_eurosport_1_pt",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "portogallo_eurosport_2_pt",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "romania_eurosport_1_ro",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
@@ -9639,6 +9746,36 @@
         {
           "channel_id": "slovacchia_joj_sport",
           "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "spagna_eurosport_1_es",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "spagna_eurosport_2_es",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "svizzera_rsi_la_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "svizzera_rts_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "svizzera_srf_2",
+          "tier": "free",
           "pre_game_min": 0,
           "source_kind": "epg_live"
         },
@@ -9740,41 +9877,6 @@
       ]
     },
     {
-      "id": "biathlon:2027-01-03:coppa_del_mondo_pokljuka",
-      "start_utc": "2027-01-03T10:20:00Z",
-      "end_utc_est": "2027-01-03T11:50:00Z",
-      "date_rome": "2027-01-03",
-      "time_rome": "11:20",
-      "sport": "Biathlon",
-      "competition": "Coppa del Mondo • Pokljuka",
-      "title": "Biathlon - Pokljuka",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Coppa del Mondo IBU di Biathlon • Pokljuka (Slovenia)",
-      "validation": "calendar_venue",
-      "broadcasts": [
-        {
-          "channel_id": "germania_eurosport_1_de",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "germania_eurosport_2_de",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "slovacchia_eurosport_2_sk",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
       "id": "biathlon:2027-01-03:coppa_del_mondo_biathlon_pokljuka_m_spri",
       "start_utc": "2027-01-03T10:35:00Z",
       "end_utc_est": "2027-01-03T12:05:00Z",
@@ -9791,6 +9893,35 @@
       "broadcasts": [
         {
           "channel_id": "rep_ceca_ct_sport",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "svizzera_srf_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "basket:2027-01-03:megabelgrad-ucluj",
+      "start_utc": "2027-01-03T11:00:00Z",
+      "end_utc_est": "2027-01-03T13:05:00Z",
+      "date_rome": "2027-01-03",
+      "time_rome": "12:00",
+      "sport": "Basket",
+      "competition": "Basket",
+      "title": "MECI Basket ABA LEAGUE",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "romania_prima_sport_3",
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "epg_live"
@@ -9813,10 +9944,28 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
+          "channel_id": "italia_cielo",
+          "tier": "free",
+          "pre_game_min": 10,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "italia_lba_tv",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "italia_sky_sport_basket",
+          "tier": "pay",
+          "pre_game_min": 10,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_sky_sport_uno",
+          "tier": "pay",
+          "pre_game_min": 10,
+          "source_kind": "epg_live"
         }
       ]
     },
@@ -9946,8 +10095,8 @@
         {
           "channel_id": "portogallo_sport_tv_1",
           "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "pre_game_min": 6,
+          "source_kind": "editorial"
         },
         {
           "channel_id": "romania_digi_sport_1",
@@ -10083,7 +10232,7 @@
         {
           "channel_id": "portogallo_sport_tv_4",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 5,
           "source_kind": "tv_agg"
         },
         {
@@ -10122,6 +10271,12 @@
       "validation": "calendar_venue",
       "broadcasts": [
         {
+          "channel_id": "austria_orf_sport_plus",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "finlandia_viaplay_3_urheilu",
           "tier": "pay",
           "pre_game_min": 0,
@@ -10134,7 +10289,31 @@
           "source_kind": "epg_live"
         },
         {
+          "channel_id": "italia_eurosport_2_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_rai_sport",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "polonia_eurosport_2_pl",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "portogallo_eurosport_2_pt",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "romania_eurosport_2_ro",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
@@ -10142,6 +10321,18 @@
         {
           "channel_id": "slovacchia_eurosport_2_sk",
           "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "spagna_eurosport_2_es",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "svizzera_rsi_la_2",
+          "tier": "free",
           "pre_game_min": 0,
           "source_kind": "epg_live"
         },
@@ -10198,6 +10389,24 @@
           "source_kind": "epg_live"
         },
         {
+          "channel_id": "inghilterra_tnt_sports_4",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_eurosport_2_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_rai_sport",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "olanda_eurosport_1_nl",
           "tier": "pay",
           "pre_game_min": 0,
@@ -10210,7 +10419,25 @@
           "source_kind": "epg_live"
         },
         {
+          "channel_id": "portogallo_eurosport_2_pt",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "romania_eurosport_2_ro",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "slovacchia_eurosport_2_sk",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "spagna_eurosport_2_es",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
@@ -10236,6 +10463,95 @@
         {
           "channel_id": "ungheria_m4_sport",
           "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "biathlon:2027-01-03:coppa_del_mondo_pokljuka",
+      "start_utc": "2027-01-03T13:00:00Z",
+      "end_utc_est": "2027-01-03T14:30:00Z",
+      "date_rome": "2027-01-03",
+      "time_rome": "14:00",
+      "sport": "Biathlon",
+      "competition": "Coppa del Mondo • Pokljuka",
+      "title": "Biathlon - Pokljuka",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Coppa del Mondo IBU di Biathlon • Pokljuka (Slovenia)",
+      "validation": "calendar_venue",
+      "broadcasts": [
+        {
+          "channel_id": "austria_orf_1",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "germania_eurosport_1_de",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "germania_eurosport_2_de",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_tnt_sports_2",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_tnt_sports_3",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_tnt_sports_4",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_eurosport_1_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_eurosport_2_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "portogallo_eurosport_1_pt",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "portogallo_eurosport_2_pt",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "slovacchia_eurosport_2_sk",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "spagna_eurosport_2_es",
+          "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
         }
@@ -10331,7 +10647,7 @@
         {
           "channel_id": "portogallo_dazn_2_pt",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 10,
           "source_kind": "editorial"
         },
         {
@@ -10387,6 +10703,29 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "biathlon:2027-01-03:coppa_del_mondo_biathlon_pokljuka_spri_w",
+      "start_utc": "2027-01-03T13:15:00Z",
+      "end_utc_est": "2027-01-03T14:45:00Z",
+      "date_rome": "2027-01-03",
+      "time_rome": "14:15",
+      "sport": "Biathlon",
+      "competition": "Coppa del Mondo Biathlon • Pokljuka",
+      "title": "Biathlon Pokljuka: Women 7.5km Sprint",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Tappa ufficiale di Coppa del Mondo IBU di biathlon",
+      "validation": "calendar_venue",
+      "broadcasts": [
+        {
+          "channel_id": "svizzera_srf_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         }
       ]
     },
@@ -10516,13 +10855,13 @@
         {
           "channel_id": "italia_sky_sport_4k",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 5,
           "source_kind": "tv_agg"
         },
         {
           "channel_id": "italia_sky_sport_uno",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 5,
           "source_kind": "tv_agg"
         },
         {
@@ -10534,7 +10873,7 @@
         {
           "channel_id": "portogallo_dazn_1_pt",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 10,
           "source_kind": "editorial"
         },
         {
@@ -10665,7 +11004,7 @@
         {
           "channel_id": "portogallo_sport_tv_2",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 6,
           "source_kind": "tv_agg"
         },
         {
@@ -10673,6 +11012,12 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "romania_prima_sport_3",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "russia_match_tv",
@@ -10909,7 +11254,7 @@
         {
           "channel_id": "portogallo_sport_tv_4",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 6,
           "source_kind": "editorial"
         },
         {
@@ -10984,6 +11329,18 @@
           "source_kind": "epg_live"
         },
         {
+          "channel_id": "inghilterra_tnt_sports_4",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_eurosport_2_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "olanda_eurosport_1_nl",
           "tier": "pay",
           "pre_game_min": 0,
@@ -10996,7 +11353,25 @@
           "source_kind": "epg_live"
         },
         {
+          "channel_id": "portogallo_eurosport_2_pt",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "romania_eurosport_2_ro",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "slovacchia_eurosport_2_sk",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "spagna_eurosport_2_es",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
@@ -11078,6 +11453,18 @@
       "validation": "calendar_venue",
       "broadcasts": [
         {
+          "channel_id": "austria_orf_1",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "austria_orf_sport_plus",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "finlandia_viaplay_3_urheilu",
           "tier": "pay",
           "pre_game_min": 0,
@@ -11090,7 +11477,31 @@
           "source_kind": "epg_live"
         },
         {
+          "channel_id": "italia_eurosport_1_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_rai_sport",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "olanda_eurosport_2_nl",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "portogallo_eurosport_1_pt",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "romania_eurosport_1_ro",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
@@ -11098,6 +11509,30 @@
         {
           "channel_id": "slovacchia_eurosport_1_sk",
           "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "spagna_eurosport_1_es",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "svizzera_rsi_la_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "svizzera_rts_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "svizzera_srf_2",
+          "tier": "free",
           "pre_game_min": 0,
           "source_kind": "epg_live"
         },
@@ -11126,6 +11561,12 @@
       "broadcasts": [
         {
           "channel_id": "rep_ceca_nova_sport_1_cz",
+          "tier": "pay",
+          "pre_game_min": 5,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "spagna_m_plus_deportes_1",
           "tier": "pay",
           "pre_game_min": 5,
           "source_kind": "epg_live"
@@ -11246,7 +11687,7 @@
         {
           "channel_id": "portogallo_dazn_2_pt",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 10,
           "source_kind": "editorial"
         },
         {
@@ -11373,6 +11814,12 @@
       "validation": "calendar_venue",
       "broadcasts": [
         {
+          "channel_id": "austria_eurosport_1_at",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "germania_das_erste",
           "tier": "free",
           "pre_game_min": 0,
@@ -11380,6 +11827,24 @@
         },
         {
           "channel_id": "germania_eurosport_1_de",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_tnt_sports_3",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_eurosport_1_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_rai_sport",
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "epg_live"
@@ -11399,6 +11864,24 @@
         {
           "channel_id": "slovacchia_eurosport_1_sk",
           "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "svizzera_rsi_la_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "svizzera_rts_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "svizzera_srf_2",
+          "tier": "free",
           "pre_game_min": 0,
           "source_kind": "epg_live"
         }
@@ -11442,6 +11925,12 @@
       "note": "Massimo campionato italiano di pallavolo maschile • VBTV / Rai Sport / DAZN • SuperLega Credem Banca: tutte su VBTV, selezioni su Rai Sport e DAZN.",
       "validation": "fixture_exact",
       "broadcasts": [
+        {
+          "channel_id": "italia_dazn_1_it",
+          "tier": "pay",
+          "pre_game_min": 10,
+          "source_kind": "epg_live"
+        },
         {
           "channel_id": "italia_dazn_it",
           "tier": "pay",
@@ -11522,7 +12011,7 @@
         {
           "channel_id": "portogallo_sport_tv_6",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 6,
           "source_kind": "tv_agg"
         },
         {
@@ -11623,7 +12112,7 @@
         {
           "channel_id": "portogallo_sport_tv_3",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 6,
           "source_kind": "tv_agg"
         },
         {
@@ -11655,6 +12144,29 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
+        }
+      ]
+    },
+    {
+      "id": "pallavolo:2027-01-03:benfica-saomamede",
+      "start_utc": "2027-01-03T16:25:00Z",
+      "end_utc_est": "2027-01-03T18:25:00Z",
+      "date_rome": "2027-01-03",
+      "time_rome": "17:25",
+      "sport": "Pallavolo",
+      "competition": "Pallavolo",
+      "title": "São Mamede - Benfica",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "portogallo_sport_tv_4",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         }
       ]
     },
@@ -11783,13 +12295,13 @@
         {
           "channel_id": "inghilterra_sky_sports_main_event",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 30,
           "source_kind": "tv_agg"
         },
         {
           "channel_id": "inghilterra_sky_sports_premier_league",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 30,
           "source_kind": "tv_agg"
         },
         {
@@ -11813,7 +12325,7 @@
         {
           "channel_id": "italia_sky_sport_uno",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 5,
           "source_kind": "tv_agg"
         },
         {
@@ -11825,7 +12337,7 @@
         {
           "channel_id": "portogallo_dazn_1_pt",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 30,
           "source_kind": "editorial"
         },
         {
@@ -11967,7 +12479,7 @@
         {
           "channel_id": "inghilterra_bbc_alba",
           "tier": "free",
-          "pre_game_min": 0,
+          "pre_game_min": 5,
           "source_kind": "tv_agg"
         },
         {
@@ -12003,13 +12515,13 @@
         {
           "channel_id": "italia_sky_sport_4k",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 5,
           "source_kind": "tv_agg"
         },
         {
           "channel_id": "italia_sky_sport_calcio",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 5,
           "source_kind": "editorial"
         },
         {
@@ -12028,7 +12540,7 @@
           "channel_id": "portogallo_sport_tv_2",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "editorial"
         },
         {
           "channel_id": "romania_prima_sport_2",
@@ -12204,7 +12716,7 @@
         {
           "channel_id": "portogallo_dazn_3_pt",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 10,
           "source_kind": "editorial"
         },
         {
@@ -12218,6 +12730,12 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "romania_prima_sport_3",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "russia_match_tv",
@@ -12347,7 +12865,7 @@
         {
           "channel_id": "portogallo_dazn_2_pt",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 10,
           "source_kind": "editorial"
         },
         {
@@ -12413,6 +12931,41 @@
       ]
     },
     {
+      "id": "football_americano:2027-01-03:special_nfl_redzone",
+      "start_utc": "2027-01-03T17:30:00Z",
+      "end_utc_est": "2027-01-03T20:50:00Z",
+      "date_rome": "2027-01-03",
+      "time_rome": "18:30",
+      "sport": "Football Americano",
+      "competition": "NFL • RedZone",
+      "title": "NFL RedZone",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Campionato professionistico USA di football americano • Diretta NFL RedZone (tutti i touchdown della domenica).",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "croazia_arena_sport_5_hr",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_mix",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "olanda_espn_4_nl",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
       "id": "pallavolo:2027-01-03:trento-verona",
       "start_utc": "2027-01-03T17:30:00Z",
       "end_utc_est": "2027-01-03T19:35:00Z",
@@ -12464,6 +13017,12 @@
         },
         {
           "channel_id": "grecia_magenta_sport_4",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "portogallo_dazn_4_pt",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
@@ -12562,6 +13121,12 @@
           "source_kind": "epg_live"
         },
         {
+          "channel_id": "inghilterra_sky_sports_football",
+          "tier": "pay",
+          "pre_game_min": 30,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "italia_dazn_nfl_game_pass",
           "tier": "pay",
           "pre_game_min": 0,
@@ -12632,6 +13197,24 @@
           "source_kind": "editorial"
         },
         {
+          "channel_id": "inghilterra_5action",
+          "tier": "free",
+          "pre_game_min": 30,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_action",
+          "tier": "pay",
+          "pre_game_min": 30,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_nfl",
+          "tier": "pay",
+          "pre_game_min": 30,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "italia_dazn_nfl_game_pass",
           "tier": "pay",
           "pre_game_min": 0,
@@ -12681,29 +13264,6 @@
       ]
     },
     {
-      "id": "football_americano:2027-01-03:special_nfl_redzone",
-      "start_utc": "2027-01-03T18:00:00Z",
-      "end_utc_est": "2027-01-03T21:20:00Z",
-      "date_rome": "2027-01-03",
-      "time_rome": "19:00",
-      "sport": "Football Americano",
-      "competition": "NFL • RedZone",
-      "title": "NFL RedZone",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Campionato professionistico USA di football americano • Diretta NFL RedZone (tutti i touchdown della domenica).",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "olanda_espn_4_nl",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
       "id": "football_americano:2027-01-03:minnesotavikings-newyorkjets",
       "start_utc": "2027-01-03T18:00:00Z",
       "end_utc_est": "2027-01-03T21:20:00Z",
@@ -12723,6 +13283,12 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "editorial"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 30,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "italia_dazn_nfl_game_pass",
@@ -12847,6 +13413,12 @@
       "validation": "calendar_venue",
       "broadcasts": [
         {
+          "channel_id": "belgio_vtm_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "dazn_free_italia_dazn_app_gratis_it",
           "tier": "free",
           "pre_game_min": 0,
@@ -12861,6 +13433,12 @@
         {
           "channel_id": "germania_sport1",
           "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_main_event",
+          "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
         },
@@ -12968,7 +13546,7 @@
         {
           "channel_id": "inghilterra_tnt_sports_1",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 15,
           "source_kind": "tv_agg"
         },
         {
@@ -13017,7 +13595,7 @@
           "channel_id": "portogallo_sport_tv_2",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "editorial"
         },
         {
           "channel_id": "romania_digi_sport_1",
@@ -13195,7 +13773,7 @@
         {
           "channel_id": "portogallo_sport_tv_3",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 6,
           "source_kind": "tv_agg"
         },
         {
@@ -13292,6 +13870,12 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "inghilterra_premier_sports_1",
+          "tier": "pay",
+          "pre_game_min": 5,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "irlanda_premier_sports_1_ie",
@@ -13455,6 +14039,12 @@
           "source_kind": "epg_live"
         },
         {
+          "channel_id": "svizzera_mysports_9",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "usa_espn_plus",
           "tier": "pay",
           "pre_game_min": 0,
@@ -13479,6 +14069,12 @@
       "broadcasts": [
         {
           "channel_id": "irlanda_premier_sports_2_ie",
+          "tier": "pay",
+          "pre_game_min": 5,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "portogallo_sport_tv_4",
           "tier": "pay",
           "pre_game_min": 5,
           "source_kind": "epg_live"
@@ -13509,7 +14105,7 @@
         {
           "channel_id": "portogallo_sport_tv_1",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 12,
           "source_kind": "tv_agg"
         }
       ]
@@ -13571,6 +14167,24 @@
           "source_kind": "epg_live"
         },
         {
+          "channel_id": "inghilterra_sky_sports_action",
+          "tier": "pay",
+          "pre_game_min": 10,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_football",
+          "tier": "pay",
+          "pre_game_min": 10,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_nfl",
+          "tier": "pay",
+          "pre_game_min": 10,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "irlanda_virgin_media_three",
           "tier": "free",
           "pre_game_min": 25,
@@ -13586,6 +14200,12 @@
           "channel_id": "olanda_espn_3_nl",
           "tier": "pay",
           "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "portogallo_dazn_2_pt",
+          "tier": "pay",
+          "pre_game_min": 5,
           "source_kind": "epg_live"
         },
         {
@@ -13614,6 +14234,12 @@
         {
           "channel_id": "australia_7mate",
           "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
         },
@@ -13680,6 +14306,18 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "italia_sky_sport_basket",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_sky_sport_uno",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "lettonia_go3_sport_1",
