@@ -18,7 +18,6 @@ _SPORT_RE = re.compile(
     re.I,
 )
 
-# Accetta gratis/ao vivo + accordi, diritti, perdite/rinnovi diritti, novità, audience, palinsesto YouTube
 _YT_KEEP_RE = re.compile(
     r"(?:" + FREE_PROG_KW_RE.pattern + r"|"
     r"\b(?:transmite|transmitir|transmiss[aã]o|transmiss[oõ]es|exibe|exibir|exibi[cç][aã]o|"
@@ -28,11 +27,11 @@ _YT_KEEP_RE = re.compile(
     re.I,
 )
 
-# Blocca solo le liste ripetitive giornaliere di calcio generico e le scommesse/pirateria
+# Escluso anche OA Sport così non finisce dentro Sport Gratis -> "Tutto Free"
 _YT_FIX_RE = re.compile(
-    r"(?:\b(?:free[- ]scoring|without\s+cable|senza\s+cavo|goal\s+chart|classifica\s+dei\s+gol|"
-    r"jogos\s+de\s+hoje|jogos\s+hoje|partidas\s+de\s+hoje|futebol\s+ao\s+vivo\s+hoje|agenda\s+do\s+dia|"
-    r"confira\s+os\s+jogos|le\s+partite\s+di\s+oggi|partite\s+di\s+calcio\s+in\s+diretta\s+oggi)\b|"
+    r"(?:\b(?:oa\s*sport|oasport\.it|free[- ]scoring|without\s+cable|senza\s+cavo|goal\s+chart|classifica\s+dei\s+gol|"
+    r"jogos\s+de\s+hoje|jogos\s+hoje|partidas\s+de\s+hoje|futebol\s+ao\s+vivo\s+hoje|agenda\s+do\s+dia|programa[cç][aã]o\s+esportiva|"
+    r"gf\s+esporte|confira\s+os\s+jogos|le\s+partite\s+di\s+oggi|partite\s+di\s+calcio\s+in\s+diretta\s+oggi)\b|"
     + NOT_FREE_TV_RE.pattern + ")",
     re.I,
 )
@@ -40,7 +39,6 @@ _YT_FIX_RE = re.compile(
 
 def aggiorna():
     queries = [
-        # --- BRASILE YT: query divise e larghe (zero strozzatura 3x AND!) ---
         (
             "🇧🇷 CazéTV / GE TV",
             "https://news.google.com/rss/search?q="
@@ -85,7 +83,6 @@ def aggiorna():
             + "&hl=pt-BR&gl=BR&ceid=BR:pt-419",
             "YouTube Brasile",
         ),
-        # --- ALTRI CANALI YOUTUBE FREE DAL TUO CONFIG ---
         (
             "🇪🇸 CayoTV ES",
             "https://news.google.com/rss/search?q="
@@ -110,7 +107,7 @@ def aggiorna():
         (
             "🇮🇹 Italia YT",
             "https://news.google.com/rss/search?q="
-            + quote_plus('("Lega Volley Femminile" OR "Corriere dello Sport" OR PallamanoTV) YouTube (diretta OR gratis OR streaming OR esclusiva) when:25d')
+            + quote_plus('("Lega Volley Femminile" OR "Corriere dello Sport" OR PallamanoTV) YouTube (diretta OR gratis OR streaming OR esclusiva) -site:oasport.it when:25d')
             + "&hl=it&gl=IT&ceid=IT:it",
             "YouTube Italia",
         ),
