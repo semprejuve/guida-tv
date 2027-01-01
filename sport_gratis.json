@@ -1,6 +1,6 @@
 {
-  "aggiornato": "01/01/2027 03:11",
-  "totale": 140,
+  "aggiornato": "01/01/2027 03:16",
+  "totale": 127,
   "notizie": [
     {
       "titolo": "La spada nella roccia",
@@ -16,6 +16,39 @@
       "data_str": "01/01/2027",
       "ora_str": "02:28",
       "ts": 1798766936,
+      "lingua": "EST"
+    },
+    {
+      "titolo": "France 2 en direct",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9uSG0tSUZIRDlxYWhrRDJzeWxaNTJOSFhwZUNKNDJrY1pTRkF4VXVvVFpxZnJ4cGI2cjYtRVdxcVZGaEZjcFl5dm1pMmZ2UEdydTZQWQ?oc=5",
+      "fonte": "France TV",
+      "categoria": "🇫🇷 Francia Free TV",
+      "canali": [
+        "France 2",
+        "France.tv"
+      ],
+      "italia": false,
+      "data_str": "01/01/2027",
+      "ora_str": "02:27",
+      "ts": 1798766822,
+      "lingua": "EST"
+    },
+    {
+      "titolo": "LCP - Public Sénat en direct",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5BLWRzN1VTLWQyT3I4eWhvVFhFbkZMOWo3N3UwUkhjZ3ZTVE8xR1E1ZEMxNXFCcVEzc0ZvTU5xaDF5dnhoczBMbnlmNXhhLXpXQVJtQWlzVll5c2Y4S2lJ?oc=5",
+      "fonte": "France TV",
+      "categoria": "🇫🇷 Francia Free TV",
+      "canali": [
+        "France.tv"
+      ],
+      "italia": false,
+      "data_str": "01/01/2027",
+      "ora_str": "02:27",
+      "ts": 1798766822,
       "lingua": "EST"
     },
     {
@@ -113,22 +146,6 @@
       "data_str": "01/01/2027",
       "ora_str": "01:57",
       "ts": 1798765037,
-      "lingua": "EN"
-    },
-    {
-      "titolo": "World welcomes 2027 with fireworks and celebration",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5SWW0xVncxbi1ya1dHTEZzbE9xcTV2VGxKWVc0c3B0QTlKamdYZFVvdW93eTA1ZlQ0RjZ1b3VaVmdZTEUxOWFBNkN2cl9GcnR6c0JFaVp0TTVqOE5LSklGemk1WGM3eWNodFktbEFiNkpRSGlIX2c?oc=5",
-      "fonte": "CBC",
-      "categoria": "🇨🇦 USA & CA FAST Free",
-      "canali": [
-        "CBC"
-      ],
-      "italia": false,
-      "data_str": "01/01/2027",
-      "ora_str": "01:57",
-      "ts": 1798765025,
       "lingua": "EN"
     },
     {
@@ -536,22 +553,6 @@
       "lingua": "ES"
     },
     {
-      "titolo": "France Inter en direct",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Ka25Wal9NUFF5M0xoX1haeDhnYWE2SkE4WEdTeFZRaVRUWWFWay0wQ0VKU001VlhDWnZmSEJ3WThSVF90dTVfbzAzMmx1QXNTdTNNRE9MdGNEdw?oc=5",
-      "fonte": "France TV",
-      "categoria": "🇫🇷 Francia Free TV",
-      "canali": [
-        "France.tv"
-      ],
-      "italia": true,
-      "data_str": "31/12/2026",
-      "ora_str": "23:00",
-      "ts": 1798754400,
-      "lingua": "EST"
-    },
-    {
       "titolo": "Personal information accessed in cyberattack: Workers Compensation Board of Manitoba",
       "titolo_orig": "",
       "riassunto": "",
@@ -648,22 +649,6 @@
       "data_str": "31/12/2026",
       "ora_str": "22:24",
       "ts": 1798752299,
-      "lingua": "EN"
-    },
-    {
-      "titolo": "Hockey fans, hockey family: tribute to famed game hits 42 years and counting",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTFRmSXVnWVdFZVVBZFVhcUlOZlFKTnpXSFZLV2hVRlF6SWxxb0xpYVJlZnJfazhFQ3hRd0U0QXhmTHQyTzEyTHFPWEctOEh6RWV5MHdpM1F6ZEFBLWI3Vlp1ZGcwa1lub3lmalNoZzk5OWgyenJaa2Z0OE9IUW9zTEcwalZCeTVsVXd6bzhRNUhGZE0?oc=5",
-      "fonte": "CBC",
-      "categoria": "🇨🇦 USA & CA FAST Free",
-      "canali": [
-        "CBC"
-      ],
-      "italia": false,
-      "data_str": "31/12/2026",
-      "ora_str": "22:11",
-      "ts": 1798751502,
       "lingua": "EN"
     },
     {
@@ -1292,22 +1277,6 @@
       "lingua": "FR"
     },
     {
-      "titolo": "PSG: « Je n’aimais pas le PSG » confie Pascal Dupraz qui admire désormais le travail de Luis Enrique",
-      "titolo_orig": "",
-      "riassunto": "Le PSG a décroché sa première Ligue des champions en mai 2025 face à l’Inter Milan. Un an plus tard, le club parisien a signé le back-to-back contre Arsenal aux tirs au but. Pascal Dupraz a désigné ce second sacre comme l’événement sportif de l’année 2026.",
-      "url": "https://www.mediasportif.fr/2026/12/30/psg-je-naimais-pas-le-psg-confie-pascal-dupraz-qui-admire-desormais-le-travail-de-luis-enrique/",
-      "fonte": "🇫🇷 Francia Free TV",
-      "categoria": "🇫🇷 Francia Free TV",
-      "canali": [
-        "TV in chiaro Francia"
-      ],
-      "italia": false,
-      "data_str": "30/12/2026",
-      "ora_str": "07:32",
-      "ts": 1798612320,
-      "lingua": "FR"
-    },
-    {
       "titolo": "Álvaro Fidalgo 2027: cuatro clubes de Europa lo siguen",
       "titolo_orig": "",
       "riassunto": "",
@@ -1401,86 +1370,6 @@
       "data_str": "27/12/2026",
       "ora_str": "13:33",
       "ts": 1798374780,
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Tutto pronto a Dubai per i Globe Soccer Awards 2026: i candidati e dove seguire l'evento in tv e in streaming",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNV0NvQXpzalNmNWh3dmtPVElTNloyajZ6R2hEVjZTSllGUmxyVjduT1J0by1ySWY0a2FkVVJadWlPZTZzNzFJZ1M2eGhxMFU3OEZXZUNSLUcySFh5UmxUZkVWMmdDLURZTG1TY2R2MWFJVW9pNVNIQnRPaUt2Tjc4X0VYWjdGQ2ZxeFNnbUZtNFp3ZS1rT0g4U29vOTVRMlc3ald1QzlsbkNyY3VpVW9xSENzVTFBYmRmVWlwTDUtZHFGRFh1TUN3S01iRk1MT0xhdmUtanF5WEpyRW5SSEFxel9lNGcwNmRVZkd0S1Vib1owd3c5MzUtSXRLQUxlY211Q3lJUktB0gGIAkFVX3lxTE9GWm5aMFVWdVppTGxJdXoyV0JSdzN3Z3VfRm91N293WnV4WWwtUDlTWGZhSk1teS1ZRDZjRzJJNTZnVXVXWXNEVDYyUUtUQVBjWklhTTFBREZpYTZWdjZ4Y1RncjFoNHRtTEd3Rm9KMno5c2lRYkNyWHdUem9JVVJScnJ0cThSOTBxbHRrZTY1dmpOOE5XeWlIQ2oyOEt5YmlCeENSYUppVjBxdTNIWlZRX2lqQ3JLdE5Gd2pZaV9xWnhBLW9YZzZXXzFjRUtmMDVVazlKWjZqRHhMSGxTclkyY1JBTklUNDJyTVJtU3h0a3ViVVh2czg0SXpvUmRVQ1ZqaW9aa3NSNw?oc=5",
-      "fonte": "Corriere dello Sport",
-      "categoria": "🇮🇹 Italia YT",
-      "canali": [
-        "YouTube Italia"
-      ],
-      "italia": false,
-      "data_str": "27/12/2026",
-      "ora_str": "12:03",
-      "ts": 1798369380,
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Olimpia Milano-Maxima Roma, Serie A di basket: dove vedere la partita in tv e in streaming",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPTzB5dzFEOXk5ZzBGM0JrMjJGYWtOQWxWSTFYaUR0UXowMC1tZ0dwRElfWjlYcUJhUjhBa09CcTdUMmV6WGU3TWg1UVUtdDltWUR0bnVFNmVhU0Y3WkhNZ05QbE5UUmQzMFFmV3YwcU9UbUo2U0tzOXNPSFBFOXpLLVNyZG1TYktqZ1VrbUs0ZW8tSk9QOGdDLVBrUWVoWnpuZ0R1OEVjT0VDQlQ2R1hNTEVGbW1OS2hkQUpEOU1JaE9mUUtMS3JLZ3NXUm5xU28xMFRaM08wT0hLY05sNWdwc2Nac1l0QVlGT1NjN3IteGQ1eHp5V3fSAfgBQVVfeXFMUHktZzh0VFBaZzlxcTZlZW1PZVZTSkVhZUtVQWlqbXYyOHBCV3UtcE5SdzFicTh1TWZTN0hLN1BZazhEMnpiX1FwaV8yU2NWZ2hNMEpMNGItVnF1V0MtNFlUeUw2VGFOUTQ1cmtIa3BZdWt4ZEZDbllkZ0E5Y0QydGZXX3NUV0xDdFdMR3VhT2wzNWE5bHFFWk9MeWlTWDIyMkJxZllTcEJpTmFkY0xuRWdVeWxLZnpUei1peEo3R0lDQVVQandlblFtQUpVUjNQaU16dGRyd0l5b3VpdUZIdTJlUlc1aW9kZFo1cVIweGFPWkZDX1dfMVI?oc=5",
-      "fonte": "Corriere dello Sport",
-      "categoria": "🇮🇹 Italia YT",
-      "canali": [
-        "YouTube Italia"
-      ],
-      "italia": true,
-      "data_str": "27/12/2026",
-      "ora_str": "11:43",
-      "ts": 1798368180,
-      "lingua": "IT"
-    },
-    {
-      "titolo": "BC Roma-Cantù, Serie A di basket: dove vedere la partita in tv e in streaming",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPWW1Oa2lFdG9Ha3VFbW9ZdE5aREU4SzQ0cE1SU2VfU3U0QnRYMWwtbDdSTlFIUjJqQlM2anNJU01Wc1hWS3phc3ZXQUJuWklsZHIwYVZXTEd2a0l4ejM2VGhkSFJCeDdMakdKNzd4TXI5bF9NT3Rpc0lBdnMtRWJxWU5hTmphZ19FWHJGRkRodHdwQlo0X05PeTVkMklzek5lS3dJQjhwc053dXdOT1lBSUxLZ2lIRElnQ29ON1RqWFg3YlhiZ205N0J6aHc1UjVmTmF4b091YXViOVhRVE1xamM5SdIB5gFBVV95cUxPZDdEY2l5QVpEMUU2UFphUTFfakRBX21GMkIyQmd1d0RkU0pVTWNhbllvM0ZBQUR1WlEyaEJSb3EzRXdmWkN6R2dYbmdaM2lOTmJXYjU3S0pvRDVxcjI4elMtRk1YVFVFSUZETUNfZzJDU003ODhPa3hrNEZzZ2gxQWZ0cjVubW9MZmtabnB4bWlLNUVBWVZYU1NaZDF3d0VZUzBKa1pib0o2OUEwTklCekJDQm8tcTMzdVB5UUJTNFduVkg1T2EtVzdwaHFjbFg4cV9xVTBfUXJCUW5nUWxHWmM4bEItZw?oc=5",
-      "fonte": "Corriere dello Sport",
-      "categoria": "🇮🇹 Italia YT",
-      "canali": [
-        "YouTube Italia"
-      ],
-      "italia": true,
-      "data_str": "27/12/2026",
-      "ora_str": "11:29",
-      "ts": 1798367340,
-      "lingua": "IT"
-    },
-    {
-      "titolo": "Sport in TV e streaming oggi, domenica 27 dicembre: gli orari di tutti gli eventi",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNk82bGVfdktBWWZObFNSLXdXNGRnb1NyMW9CcFpvYUhEV2lrQV8xVkhSZjR6c0JCSnJ3Tk0wcF8yZExmUlF2bTVKT1JhWHlkZHBHdzB4OFJHWFZQLTV3aUlTMjRNYTNMRnd3c3VVVGVvelcwT2NaRUdmRnVMbldjSXNMS2JGdEVtOGZ2OWM4Sm1fQVBjT21lTG9jSUNsQVd3QVlJS3NaUXJzYTQ4VVHSAbMBQVVfeXFMTnU4anc0VUNDVWFFQlhsNmM5Q01MdlNjTVNCb2xva1kwWGl5aWhTcXBaSUs4Ry0yNUVFUWlUTllqVHRGMURFTXFwTkY0TTlqOTRMYTd4eXhnXzc4QlE2cWY3ZXU0WDI2NTVGUno4bHl6S1V0MEcyTFpPUVRBMzhRZ3hxLXdBSUFJMWd2Zks3R1pad0JEWW9DRE5yeG5YZEtEcjNMd1BEWUFoQ0VEcF9KSDEwTWM?oc=5",
-      "fonte": "Datasport.it",
-      "categoria": "🇮🇹 Italia YT",
-      "canali": [
-        "YouTube Italia"
-      ],
-      "italia": false,
-      "data_str": "27/12/2026",
-      "ora_str": "09:12",
-      "ts": 1798359120,
-      "lingua": "IT"
-    },
-    {
-      "titolo": "LIVE Bergamo - Busto Arsizio | 16^ Round, Serie A1 Fineco | Lega Volley Femminile 2026/27",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBnRWpoWktQX3k1X081RVhqbnhPYWJSd1pZM0FVYi1tQjVjWGZaanlDd3BoZWt5ZTRqWmlNUHp2N3QzQ1h1dy1wSnVZb25qYzNYN05BdU9R?oc=5",
-      "fonte": "YouTube",
-      "categoria": "🇮🇹 Italia YT",
-      "canali": [
-        "YouTube Italia"
-      ],
-      "italia": false,
-      "data_str": "26/12/2026",
-      "ora_str": "21:31",
-      "ts": 1798317102,
       "lingua": "Tradotta IT"
     },
     {
@@ -1580,22 +1469,6 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "LIVE Chieri - Novara | Quarter Finals Coppa Italia Frecciarossa | Lega Volley Femminile 2026/27",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1WYUVvVEpVV3hSRk1LN0w1cHpObFpQdkIyYXhOQ2NycWNPWGMwajJqTU9TdUM3aEJSMTJibnNWT3VEYlRCbC1kSGRramJROUc3SXNkZ3J3?oc=5",
-      "fonte": "YouTube",
-      "categoria": "🇮🇹 Italia YT",
-      "canali": [
-        "YouTube Italia"
-      ],
-      "italia": true,
-      "data_str": "23/12/2026",
-      "ora_str": "22:12",
-      "ts": 1798060331,
-      "lingua": "Tradotta IT"
-    },
-    {
       "titolo": "箱根駅伝2027の生中継はスマホで見れる？ネット・地上波の視聴方法を紹介",
       "titolo_orig": "",
       "riassunto": "",
@@ -1660,22 +1533,6 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Il volley dove non si era mai visto: Chieri-Novara di Coppa Italia Frecciarossa live anche sul canale TikTok della pallavolista Eggleston",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQQVctR0w1UUEzZTBLWm90dVhEM3g0bTFGMHhBbEEzYTNBT19TUjA2Wko1ZUlQM3FUd2p5VHV0MWRSMl9naG9ScndDM1lFQnBrSHdtWElfUTMycnMzSVR3R1dwWlVod2hUVDdQekFhVGYwRlQ1MzF2X0xuTC1pdEFyU2dIR0ZZcXBVRjl6cFZwWHhiZ3pWbGpuRnNDb1dZZmMzcUt1RkhUTlk4Q2lNbzZTaXJHSkRVdVdYalVsb0xzLVotSkFnUGJBbks3aFdxdDhYZ3g1VGgtVjVoVzVLVS1veEZuZTJUOG9YZE1WdnRPMC16Ql9ialhTZmpfeXg3UXM1N1E?oc=5",
-      "fonte": "Lega Volley Femminile",
-      "categoria": "🇮🇹 Italia YT",
-      "canali": [
-        "YouTube Italia"
-      ],
-      "italia": true,
-      "data_str": "22/12/2026",
-      "ora_str": "10:32",
-      "ts": 1797931952,
-      "lingua": "IT"
-    },
-    {
       "titolo": "Jadwal Siaran Langsung Final Livoli Divisi 1 Hari Ini di MOJI, Cek Jam Tayang dan Link Streaming - Suara Merdeka",
       "titolo_orig": "",
       "riassunto": "",
@@ -1737,22 +1594,6 @@
       "data_str": "21/12/2026",
       "ora_str": "09:00",
       "ts": 1797840000,
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "LIVE Milano - Macerata | 15^ Round, Serie A1 Fineco | Lega Volley Femminile 2026/27",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9oNmEza1BxTGdzTmRCYXFQY2tRbG9GU0ZDYWdqdVJGQkJTemdqTkJ6dHhmX0lHV0psZ3RsbXp1Ny1rZlpxNWhMVmJ1aHNvd3F6ZzNJd3hB?oc=5",
-      "fonte": "YouTube",
-      "categoria": "🇮🇹 Italia YT",
-      "canali": [
-        "YouTube Italia"
-      ],
-      "italia": false,
-      "data_str": "20/12/2026",
-      "ora_str": "18:19",
-      "ts": 1797787180,
       "lingua": "Tradotta IT"
     },
     {
@@ -2012,22 +1853,6 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "LIVE San Giovanni in M.no - Vallefoglia | 14^ Round, Serie A1 Fineco | Lega Volley Femminile 2026/27",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5tcEFySWNkV1BqNFBXOTBNd09CeWtiTUhLUVAyRUltU0czM09MRTlFR0pTSmxnemxBekhDQ20xNG9wcnRtcTV2aDVhYmxwRVFMa3RKTEtn?oc=5",
-      "fonte": "YouTube",
-      "categoria": "🇮🇹 Italia YT",
-      "canali": [
-        "YouTube Italia"
-      ],
-      "italia": false,
-      "data_str": "13/12/2026",
-      "ora_str": "20:34",
-      "ts": 1797190448,
-      "lingua": "Tradotta IT"
-    },
-    {
       "titolo": "Brighton vs. Everton en vivo: dónde ver por TV y streaming online, por la jornada 15 de la Premier League",
       "titolo_orig": "",
       "riassunto": "",
@@ -2074,22 +1899,6 @@
       "ora_str": "09:00",
       "ts": 1797062400,
       "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "📺📽 WARMUP CHIERI-SCANDICCI ⭐️ Live now @Chieri ‘76 vs @SDB Volley Scandicci su RaiPlay (RaiSport a fine dello sci), DAZN 🇮🇹 e sul canale Youtube LVF 🌎 #Ilovevolley #volley #volleyball",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB3WndGSWRZSVFXRU5yY2pBdndUVEExVkd1UkFWVnNTRUViY0xYbEtCdnJKQ01leXc3aG5DZkRES1FZOGhfTTFmdHlZNVl6Z2ZCcEx4ZDNyMU5tVU1Kb0JhRUlGeEZiWlpudjY5SmZrYW1JQ0lnU255dg?oc=5",
-      "fonte": "TikTok",
-      "categoria": "🇮🇹 Italia YT",
-      "canali": [
-        "YouTube Italia"
-      ],
-      "italia": true,
-      "data_str": "12/12/2026",
-      "ora_str": "09:00",
-      "ts": 1797062400,
-      "lingua": "IT"
     },
     {
       "titolo": "UFC 335: Horarios y dónde ver EN VIVO la función con Brandon Moreno y Diego Lopes",
@@ -2201,22 +2010,6 @@
       "data_str": "07/12/2026",
       "ora_str": "09:00",
       "ts": 1796630400,
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "LIVE Melendugno - Marsala | 12^ Round, Serie A2 Fineco | Lega Volley Femminile 2026/27",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9UQ3BYNVVpNFc1OWRIM0hpS0Z2b0ZhZkM5OUdXazlPWWxXVFVCeWlPUGw3VGZmaGR0eXBTTi1JRHpSOHh5eWlHTzMwN2U1bmFWVEl1UnJn?oc=5",
-      "fonte": "YouTube",
-      "categoria": "🇮🇹 Italia YT",
-      "canali": [
-        "YouTube Italia"
-      ],
-      "italia": true,
-      "data_str": "07/12/2026",
-      "ora_str": "07:17",
-      "ts": 1796624279,
       "lingua": "Tradotta IT"
     },
     {

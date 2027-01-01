@@ -1,5 +1,5 @@
 {
-  "aggiornato": "01/01/2027 03:12",
+  "aggiornato": "01/01/2027 03:17",
   "totale": 45,
   "notizie": [
     {
@@ -13,7 +13,7 @@
       "italia": false,
       "data_str": "31/12/2026",
       "ora_str": "18:00",
-      "ts": 1798769528,
+      "ts": 1798769818,
       "lingua": "IT"
     },
     {
@@ -27,7 +27,7 @@
       "italia": false,
       "data_str": "29/12/2026",
       "ora_str": "01:15",
-      "ts": 1798769518,
+      "ts": 1798769808,
       "lingua": "IT"
     },
     {
@@ -41,7 +41,7 @@
       "italia": false,
       "data_str": "29/12/2026",
       "ora_str": "01:15",
-      "ts": 1798769508,
+      "ts": 1798769798,
       "lingua": "IT"
     },
     {
@@ -55,7 +55,7 @@
       "italia": false,
       "data_str": "31/12/2026",
       "ora_str": "19:00",
-      "ts": 1798769498,
+      "ts": 1798769788,
       "lingua": "IT"
     },
     {
@@ -154,6 +154,20 @@
       "data_str": "31/12/2026",
       "ora_str": "23:25",
       "ts": 1798755914,
+      "lingua": "EN"
+    },
+    {
+      "titolo": "Jalen Duren is not listed on tomorrow's injury report vs the Magic",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOLVdlWWNCd05FU3lyQm9JRlZxbURzcHhuQTVlMWthdS1sdlJzeGZIcFd6LW1qTFo1b1RYenRqV1NPNmZCb2l3T01iRGJfb01MeWxyWEhYdEMydGE2dy1CcF95UkZBU0s1N0Y3UXlPNjE3ZUtBNFk0SHVKVlI5TDRfNXpaakhTdE0?oc=5",
+      "fonte": "Yahoo",
+      "categoria": "🏀 Fantasy NBA",
+      "tipo_fantasy": "Infortuni & Lineup",
+      "italia": false,
+      "data_str": "31/12/2026",
+      "ora_str": "23:23",
+      "ts": 1798755796,
       "lingua": "EN"
     },
     {
@@ -546,20 +560,6 @@
       "data_str": "29/12/2026",
       "ora_str": "14:00",
       "ts": 1798549204,
-      "lingua": "EN"
-    },
-    {
-      "titolo": "Jalen Johnson Ankle Injury Keeps Hawks Forward Out",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNN1paMnlIRkhkNmVHNlJwQTVFZFlTSjB1RXpWQ21xRHpzb0hjWGQ2dWpEQmkxcmd0R19EbmY4Wkw2VGxid2ptb1FNaE1UaUhaM0lYVDB5MFl4b1VzdzB0V3ZJelc0aEVOa3IxR3FqNlNOYXI1eDRnX2J6WHgzbTVTSVVjNkpwUVk?oc=5",
-      "fonte": "Yahoo",
-      "categoria": "🏀 Fantasy NBA",
-      "tipo_fantasy": "Infortuni & Lineup",
-      "italia": false,
-      "data_str": "29/12/2026",
-      "ora_str": "08:05",
-      "ts": 1798527900,
       "lingua": "EN"
     },
     {
