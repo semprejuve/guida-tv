@@ -141,6 +141,12 @@
       "data": "2027-01-01",
       "sport": "Calcio",
       "evento": "Al-Kharaitiyat SC - Al-Waab SC"
+    },
+    {
+      "id": "calcio:2027-01-01:alahly-suezpetrojet",
+      "data": "2027-01-01",
+      "sport": "Calcio",
+      "evento": "Al Ahly SC - Suez Petrojet"
     }
   ]
 }
