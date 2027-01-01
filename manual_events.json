@@ -93,6 +93,12 @@
       "data": "2027-01-01",
       "sport": "Biathlon",
       "evento": "Biathlon - Pokljuka"
+    },
+    {
+      "id": "basket:2027-01-01:lietkabelis-ulm",
+      "data": "2027-01-01",
+      "sport": "Basket",
+      "evento": "Ulm - Lietkabelis"
     }
   ]
 }
