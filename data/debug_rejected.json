@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2027-01-01T01:54:34.863370Z",
-  "sample_count": 304,
+  "generated_at_utc": "2027-01-01T02:04:01.753968Z",
+  "sample_count": 305,
   "rejected": [
     {
       "date": "2027-01-02",
@@ -2745,6 +2745,16 @@
       "country": "Lettonia",
       "source": "epg:Lettonia",
       "reason": "same_day_repeat"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "20:45",
+      "sport": "Rugby",
+      "title": "Gallagher PREM Rugby",
+      "channel": "TNT Sports 1",
+      "country": "Inghilterra",
+      "source": "wheresthematch",
+      "reason": "manual_hidden"
     },
     {
       "date": "2027-01-02",

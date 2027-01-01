@@ -1,19 +1,19 @@
 {
-  "aggiornato": "01/01/2027 02:58",
+  "aggiornato": "01/01/2027 03:07",
   "totale": 45,
   "notizie": [
     {
-      "titolo": "🏀 NBA Top Fantasy della notte: Donovan Mitchell (62,1 FP) · Top scorer Donovan Mitchell (42 PT)",
+      "titolo": "🏀 NBA Top Fantasy della notte: Victor Wembanyama (62,1 FP) · Top scorer Donovan Mitchell (42 PT)",
       "titolo_orig": "",
-      "riassunto": "1) Donovan Mitchell (CLE): 42 PT, 3 REB, 9 AST, 2 STL — 62,1 FP · 2) Victor Wembanyama (SA): 31 PT, 13 REB, 3 AST, 4 BLK — 62,1 FP (Doppia Doppia) · 3) Stephon Castle (SA): 28 PT, 2 REB, 14 AST, 3 STL — 59,4 FP (Doppia Doppia) · 4) Kel'el Ware (MIL): 29 PT, 13 REB, 4 AST, 2 BLK — 56,6 FP (Doppia Doppia) · 5) Rudy Gobert (MIN): 20 PT, 16 REB, 4 AST, 4 BLK — 56,2 FP (Doppia Doppia)",
-      "url": "https://www.espn.com/nba/boxscore/_/gameId/401910228",
+      "riassunto": "1) Victor Wembanyama (SA): 31 PT, 13 REB, 3 AST, 4 BLK — 62,1 FP (Doppia Doppia) · 2) Donovan Mitchell (CLE): 42 PT, 3 REB, 9 AST, 2 STL — 62,1 FP · 3) Stephon Castle (SA): 28 PT, 2 REB, 14 AST, 3 STL — 59,4 FP (Doppia Doppia) · 4) Kel'el Ware (MIL): 29 PT, 13 REB, 4 AST, 2 BLK — 56,6 FP (Doppia Doppia) · 5) Rudy Gobert (MIN): 20 PT, 16 REB, 4 AST, 4 BLK — 56,2 FP (Doppia Doppia)",
+      "url": "https://www.espn.com/nba/boxscore/_/gameId/401910226",
       "fonte": "Boxscore ESPN • NBA",
       "categoria": "🏀 Fantasy NBA",
       "tipo_fantasy": "Top Performer",
       "italia": false,
       "data_str": "31/12/2026",
-      "ora_str": "20:00",
-      "ts": 1798768670,
+      "ora_str": "18:00",
+      "ts": 1798769237,
       "lingua": "IT"
     },
     {
@@ -27,7 +27,7 @@
       "italia": false,
       "data_str": "29/12/2026",
       "ora_str": "01:15",
-      "ts": 1798768660,
+      "ts": 1798769227,
       "lingua": "IT"
     },
     {
@@ -41,7 +41,7 @@
       "italia": false,
       "data_str": "29/12/2026",
       "ora_str": "01:15",
-      "ts": 1798768650,
+      "ts": 1798769217,
       "lingua": "IT"
     },
     {
@@ -55,7 +55,7 @@
       "italia": false,
       "data_str": "31/12/2026",
       "ora_str": "19:00",
-      "ts": 1798768640,
+      "ts": 1798769207,
       "lingua": "IT"
     },
     {
@@ -294,6 +294,20 @@
       "data_str": "31/12/2026",
       "ora_str": "12:03",
       "ts": 1798714996,
+      "lingua": "EN"
+    },
+    {
+      "titolo": "Zach LaVine: Pours in game-high 29 points Thursday",
+      "titolo_orig": "",
+      "riassunto": "LaVine posted 29 points (11-16 FG, 3-7 3Pt, 4-4 FT), six rebounds, one assist and one steal across 36 minutes during Thursday's 129-105 loss to the Nets.",
+      "url": "https://www.rotowire.com//basketball/player/zach-lavine-3597",
+      "fonte": "RotoWire • NBA",
+      "categoria": "🏀 Fantasy NBA",
+      "tipo_fantasy": "Statistiche & Analisi",
+      "italia": false,
+      "data_str": "31/12/2026",
+      "ora_str": "06:57",
+      "ts": 1798696620,
       "lingua": "EN"
     },
     {
@@ -602,20 +616,6 @@
       "data_str": "28/12/2026",
       "ora_str": "18:33",
       "ts": 1798479221,
-      "lingua": "EN"
-    },
-    {
-      "titolo": "Fantasy Football Start 'Em Sit 'Em: Justin Boone's Week 16 lineup advice",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPb3Y2aGYzN2VXeDNuZXp1YmRmaERZMjh1UkZXNGZocTJrU3l2cmdNaTMtdXNXTTRCOTdpaWdFTkRpR29FWlBCWjI0Y0I5R2VWNVV1YVY3dHc2dzIwSkpCZ2psOVNPWTFIM3ZiaVJ1Vlo2ekdSWl9nOW90MlBySHBuMVFnQ1FtdFc2dFpYa2VjVy0ybDhnWnNhUkZxU0dEcEFjb2hhcjh0RExKYjk5RjNpSlI2UG9EMS1YY0xXZzZ3bkFyZw?oc=5",
-      "fonte": "Yahoo Sports",
-      "categoria": "🏀 Fantasy NBA",
-      "tipo_fantasy": "Infortuni & Lineup",
-      "italia": false,
-      "data_str": "27/12/2026",
-      "ora_str": "16:12",
-      "ts": 1798384368,
       "lingua": "EN"
     },
     {

@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2027-01-01T01:54:34.863370Z",
+  "generated_at_utc": "2027-01-01T02:04:01.753968Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 210,
+  "count": 209,
   "events": [
     {
       "id": "hockey_su_ghiaccio:2027-01-01:canada-repubblicaceca",
@@ -2588,29 +2588,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
-      "id": "rugby:2027-01-01:gallagherpremrugby_",
-      "start_utc": "2027-01-01T19:45:00Z",
-      "end_utc_est": "2027-01-01T21:40:00Z",
-      "date_rome": "2027-01-01",
-      "time_rome": "20:45",
-      "sport": "Rugby",
-      "competition": "Rugby",
-      "title": "Gallagher PREM Rugby",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "editorial_live",
-      "broadcasts": [
-        {
-          "channel_id": "inghilterra_tnt_sports_1",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
         }
       ]
     },
