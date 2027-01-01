@@ -234,22 +234,45 @@ def aggiorna():
         })
 
     candidates.sort(key=lambda x: (0 if x["_is_gn"] else 1, 1 if len(x["_raw_desc"]) >= 55 else 0, x["_score"], x["ts"]), reverse=True)
-    translated, seen_u = [], set()
+    pre, seen_u = [], set()
+    pre_cat_counts, pre_fam_counts = defaultdict(int), defaultdict(int)
     for item in candidates:
         if item["url"] in seen_u:
             continue
+        cat = item["categoria"]
+        if pre_cat_counts[cat] >= _LEAGUE_CAPS.get(cat, 6) * 2:
+            continue
+        fam = _source_family(item["fonte"])
+        if fam and pre_fam_counts[fam] >= _MAX_PER_SOURCE_FAMILY[fam] * 2:
+            continue
         seen_u.add(item["url"])
-        t_raw, d_raw = item["_raw_title"], item["_raw_desc"]
-        tr_t = t_raw if item["_is_it"] else translate_text(t_raw, transl_cache, url=item["url"], source=item["fonte"])
-        tr_d = d_raw if (not d_raw or not should_translate(d_raw, url=item["url"], source=item["fonte"])) else translate_text(d_raw, transl_cache, url=item["url"], source=item["fonte"])
-        translated.append({
-            "titolo": tr_t, "titolo_orig": "" if tr_t == t_raw else t_raw, "riassunto": tr_d,
-            "url": item["url"], "fonte": item["fonte"], "categoria": item["categoria"],
-            "italia": item["italia"], "data_str": item["data_str"], "ora_str": item["ora_str"],
-            "ts": item["ts"], "lingua": "IT" if item["_is_it"] else "Tradotta IT", "_score": item["_score"],
-        })
-        if len(translated) >= 150:
+        pre_cat_counts[cat] += 1
+        if fam:
+            pre_fam_counts[fam] += 1
+        pre.append(item)
+        if len(pre) >= 110:
             break
+
+    def _tr_title(item):
+        t_raw = item["_raw_title"]
+        tr_t = t_raw if item["_is_it"] else translate_text(t_raw, transl_cache, url=item["url"], source=item["fonte"])
+        return {
+            "titolo": tr_t,
+            "titolo_orig": "" if tr_t == t_raw else t_raw,
+            "riassunto": item["_raw_desc"],
+            "url": item["url"],
+            "fonte": item["fonte"],
+            "categoria": item["categoria"],
+            "italia": item["italia"],
+            "data_str": item["data_str"],
+            "ora_str": item["ora_str"],
+            "ts": item["ts"],
+            "lingua": "IT" if item["_is_it"] else "Tradotta IT",
+            "_score": item["_score"],
+        }
+
+    with concurrent.futures.ThreadPoolExecutor(max_workers=5) as tex:
+        translated = list(tex.map(_tr_title, pre))
 
     deduped = dedup_translated(translated, sim_thr=0.42, window_days=4)
     picked, cat_counts, ev_counts, fam_counts = [], defaultdict(int), defaultdict(int), defaultdict(int)
@@ -271,6 +294,15 @@ def aggiorna():
         picked.append({k: v for k, v in it.items() if not k.startswith("_")})
         if len(picked) >= 56:
             break
+
+    def _tr_desc(it):
+        d_raw = it["riassunto"]
+        if d_raw and should_translate(d_raw, url=it["url"], source=it["fonte"]):
+            it["riassunto"] = translate_text(d_raw, transl_cache, url=it["url"], source=it["fonte"])
+        return it
+
+    with concurrent.futures.ThreadPoolExecutor(max_workers=5) as tex:
+        picked = list(tex.map(_tr_desc, picked))
 
     picked.sort(key=lambda x: x["ts"], reverse=True)
     enrich_missing_summaries(picked, max_fetch=30, transl_cache=transl_cache)
