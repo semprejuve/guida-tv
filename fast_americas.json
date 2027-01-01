@@ -1,5 +1,5 @@
 {
-  "aggiornato": "01/01/2027 22:09",
+  "aggiornato": "01/01/2027 23:23",
   "totale": 9,
   "notizie": [
     {
@@ -67,22 +67,6 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Dónde y cómo ver deportes gratis en Estados Unidos con Fubo: NFL, La Liga de España, Liga MX y más",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcXh6d1lOaXctTW9CMTZnamRzWlU4enRTNGN4U1k0TlJodGdrY1VvRHJfeXlYSG1JVXdHWW8ycEQyc2xwR1pDSUFHSXhucllvRU9FWGttNFp4V1dWX2NFbEthbHZEMDNpSG4ydzNHSlRhMU5pejFOTHBMX2hrcmQ5b2Vqa0NIM1NsWldiSWhOU0kxbDJ0TlY4TXg4b2p1T1pzbUZIc08xLV9kQVllT0lRcnZXQjlQOHFfQVE?oc=5",
-      "fonte": "Sporting News",
-      "categoria": "🌎 FAST LatAm",
-      "canali": [
-        "FAST Sud/Centro AM"
-      ],
-      "italia": false,
-      "data_str": "14/12/2026",
-      "ora_str": "09:00",
-      "ts": 1797235200,
-      "lingua": "Tradotta IT"
-    },
-    {
       "titolo": "Dónde ver en México transmisión en vivo de fútbol de Liga MX",
       "titolo_orig": "",
       "riassunto": "",
@@ -91,6 +75,22 @@
       "categoria": "🇲🇽 FOX en Tubi MX",
       "canali": [
         "FOX (Tubi MX)"
+      ],
+      "italia": false,
+      "data_str": "14/12/2026",
+      "ora_str": "09:00",
+      "ts": 1797235200,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Dónde y cómo ver deportes gratis en Estados Unidos con Fubo: NFL, La Liga de España, Liga MX y más",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcXh6d1lOaXctTW9CMTZnamRzWlU4enRTNGN4U1k0TlJodGdrY1VvRHJfeXlYSG1JVXdHWW8ycEQyc2xwR1pDSUFHSXhucllvRU9FWGttNFp4V1dWX2NFbEthbHZEMDNpSG4ydzNHSlRhMU5pejFOTHBMX2hrcmQ5b2Vqa0NIM1NsWldiSWhOU0kxbDJ0TlY4TXg4b2p1T1pzbUZIc08xLV9kQVllT0lRcnZXQjlQOHFfQVE?oc=5",
+      "fonte": "Sporting News",
+      "categoria": "🌎 FAST LatAm",
+      "canali": [
+        "FAST Sud/Centro AM"
       ],
       "italia": false,
       "data_str": "14/12/2026",

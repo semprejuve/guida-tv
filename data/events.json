@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2027-01-01T21:06:58.606830Z",
+  "generated_at_utc": "2027-01-01T22:21:57.230266Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
   "count": 210,
@@ -1548,6 +1548,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "pakistan_a_sports",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
           "channel_id": "polonia_tvp_sport",
           "tier": "free",
           "pre_game_min": 5,
@@ -1604,7 +1610,7 @@
           "channel_id": "inghilterra_tnt_sports_1",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "editorial"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "inghilterra_tnt_sports_2",
@@ -1815,7 +1821,7 @@
       "home": "Nashville Predators",
       "away": "Florida Panthers",
       "venue": "Bridgestone Arena",
-      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio • In Italia su Disney+ • Record: Nashville Predators (21-10-9) vs Florida Panthers (24-11-5) • Impianto: Bridgestone Arena (Nashville)",
+      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio • In Italia su Disney+ • Record: Nashville Predators (22-10-9) vs Florida Panthers (24-11-6) • Impianto: Bridgestone Arena (Nashville)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -1951,39 +1957,9 @@
       "home": "Leeds United",
       "away": "Everton",
       "venue": "Elland Road",
-      "note": "Massimo campionato inglese di calcio (20 squadre) • In Italia su Sky Sport / NOW • Classifica: Leeds United 5ª (30 pt, +13) vs Everton 14ª (19 pt, -7) • Impianto: Elland Road (Leeds)",
+      "note": "Massimo campionato inglese di calcio (20 squadre) • In Italia su Sky Sport / NOW • Classifica: Leeds United 4ª (33 pt, +15) vs Everton 14ª (19 pt, -9) • Impianto: Elland Road (Leeds)",
       "validation": "fixture_exact",
       "broadcasts": [
-        {
-          "channel_id": "albania_supersport_2",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "austria_sky_sport_austria_1",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "azerbaigian_idman_tv",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "belgio_play_sports_1",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "bosnia_arena_sport_1_ba",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
         {
           "channel_id": "brasile_sbt",
           "tier": "free",
@@ -1994,37 +1970,19 @@
           "channel_id": "croazia_arena_sport_1_hr",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "danimarca_tv3_max_dk",
           "tier": "pay",
           "pre_game_min": 5,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "finlandia_v_sport_premium_fi",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "finlandia_viaplay_2_urheilu",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "finlandia_viaplay_fi",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "francia_canal_plus_foot",
           "tier": "pay",
           "pre_game_min": 5,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "francia_canal_plus_live_1",
@@ -2045,12 +2003,6 @@
           "source_kind": "epg_live"
         },
         {
-          "channel_id": "indonesia_vidio",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "inghilterra_sky_sports_main_event",
           "tier": "pay",
           "pre_game_min": 30,
@@ -2063,58 +2015,22 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "iran_irib_varzesh",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "islanda_syn_sport_1",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "israele_sport_1_il",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "israele_sport_5_stars",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "italia_sky_sport_4k",
           "tier": "pay",
           "pre_game_min": 5,
-          "source_kind": "tv_agg"
+          "source_kind": "editorial"
         },
         {
           "channel_id": "italia_sky_sport_calcio",
           "tier": "pay",
           "pre_game_min": 5,
-          "source_kind": "tv_agg"
+          "source_kind": "editorial"
         },
         {
           "channel_id": "italia_sky_sport_uno",
           "tier": "pay",
           "pre_game_min": 5,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "mena_bein_sports_1_mena",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "pakistan_myco",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "editorial"
         },
         {
           "channel_id": "portogallo_dazn_1_pt",
@@ -2123,46 +2039,10 @@
           "source_kind": "editorial"
         },
         {
-          "channel_id": "rep_ceca_canal_plus_sport_cz",
+          "channel_id": "serbia_arena_premium_1_rs",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "setanta_eurasia_setanta_sports_1_eurasia",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "slovenia_arena_sport_1_si",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "svezia_v_sport_premium",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "turchia_bein_sports_1_tr",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "turchia_bein_sports_3_tr",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "usa_usa_network",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         }
       ]
     },
@@ -4873,7 +4753,7 @@
       "home": "Liverpool",
       "away": "Coventry City",
       "venue": "Anfield",
-      "note": "Massimo campionato inglese di calcio (20 squadre) • In Italia su Sky Sport / NOW • Classifica: Liverpool 4ª (33 pt, +10) vs Coventry City 17ª (16 pt, -21) • Impianto: Anfield (Liverpool)",
+      "note": "Massimo campionato inglese di calcio (20 squadre) • In Italia su Sky Sport / NOW • Classifica: Liverpool 5ª (33 pt, +10) vs Coventry City 17ª (16 pt, -21) • Impianto: Anfield (Liverpool)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -6573,7 +6453,7 @@
       "home": "Florida Panthers",
       "away": "Montréal Canadiens",
       "venue": "Amerant Bank Arena",
-      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio • In Italia su Disney+ • Record: Florida Panthers (24-11-5) vs Montreal Canadiens (21-13-8) • Impianto: Amerant Bank Arena (Sunrise)",
+      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio • In Italia su Disney+ • Record: Florida Panthers (24-11-6) vs Montreal Canadiens (21-13-8) • Impianto: Amerant Bank Arena (Sunrise)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -6722,12 +6602,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "italia_vbtv",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
         }
       ]
     },
@@ -8146,7 +8020,7 @@
       "home": "Carolina Hurricanes",
       "away": "Nashville Predators",
       "venue": "Lenovo Center",
-      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio • In Italia su Disney+ • Record: Carolina Hurricanes (31-6-3) vs Nashville Predators (21-10-9) • Impianto: Lenovo Center (Raleigh)",
+      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio • In Italia su Disney+ • Record: Carolina Hurricanes (31-6-3) vs Nashville Predators (22-10-9) • Impianto: Lenovo Center (Raleigh)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -11839,12 +11713,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "usa_peacock",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
         },
         {
           "channel_id": "usa_usa_network",
