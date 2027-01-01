@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2027-01-01T10:57:55.231245Z",
-  "sample_count": 317,
+  "generated_at_utc": "2027-01-01T13:17:34.118706Z",
+  "sample_count": 318,
   "rejected": [
     {
       "date": "2027-01-02",
@@ -513,86 +513,6 @@
       "reason": "strict_no_fixture"
     },
     {
-      "date": "2027-01-02",
-      "time": "17:30",
-      "sport": "Calcio",
-      "title": "Monopoli-Team Altamura",
-      "channel": "Sky Sport Calcio",
-      "country": "Italia",
-      "source": "it_extra_guides",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "17:30",
-      "sport": "Calcio",
-      "title": "Savoia-Picerno",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "it_extra_guides",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2027-01-03",
-      "time": "12:30",
-      "sport": "Calcio",
-      "title": "Cavese-Bari",
-      "channel": "Sky Sport Calcio",
-      "country": "Italia",
-      "source": "it_extra_guides",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2027-01-03",
-      "time": "12:30",
-      "sport": "Calcio",
-      "title": "Foggia-Crotone",
-      "channel": "Sky Sport Arena",
-      "country": "Italia",
-      "source": "it_extra_guides",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2027-01-03",
-      "time": "12:30",
-      "sport": "Calcio",
-      "title": "Lumezzane-Ospitaletto",
-      "channel": "Sky Sport Max",
-      "country": "Italia",
-      "source": "it_extra_guides",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2027-01-03",
-      "time": "14:30",
-      "sport": "Calcio",
-      "title": "Gubbio-Guidonia",
-      "channel": "Sky Sport Arena",
-      "country": "Italia",
-      "source": "it_extra_guides",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2027-01-03",
-      "time": "17:30",
-      "sport": "Calcio",
-      "title": "Carpi-Union Brescia",
-      "channel": "Sky Sport Arena",
-      "country": "Italia",
-      "source": "it_extra_guides",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2027-01-03",
-      "time": "17:30",
-      "sport": "Calcio",
-      "title": "Ravenna-Reggiana",
-      "channel": "Sky Sport Max",
-      "country": "Italia",
-      "source": "it_extra_guides",
-      "reason": "strict_no_fixture"
-    },
-    {
       "date": "2027-01-01",
       "time": "13:30",
       "sport": "Calcio",
@@ -754,6 +674,86 @@
     },
     {
       "date": "2027-01-01",
+      "time": "03:30",
+      "sport": "Calcio",
+      "title": "Champions League: Messi tutti i gol",
+      "channel": "Sky Sport Calcio",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "04:10",
+      "sport": "Calcio",
+      "title": "Roma - Barcellona 10/04/18",
+      "channel": "Sky Sport Calcio",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "06:00",
+      "sport": "Calcio",
+      "title": "Milan - Inter",
+      "channel": "Sky Sport Calcio",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "09:45",
+      "sport": "Calcio",
+      "title": "Regine D'inghilterra Le Italiane In Wsl",
+      "channel": "Sky Sport Calcio",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "10:15",
+      "sport": "Calcio",
+      "title": "Parte 1",
+      "channel": "Sky Sport Calcio",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "11:15",
+      "sport": "Calcio",
+      "title": "Parte 2",
+      "channel": "Sky Sport Calcio",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "18:15",
+      "sport": "Calcio",
+      "title": "Globe Soccer Awards",
+      "channel": "Sky Sport Calcio",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "20:25",
+      "sport": "Calcio",
+      "title": "Sheva il Re dell'est",
+      "channel": "Sky Sport Calcio",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2027-01-01",
       "time": "08:30",
       "sport": "Sci di Fondo",
       "title": "Sci di fondo, Tour de Ski, Coppa del Mondo a Les Rousses (Francia): sprint maschile e femminile in tecnica classica, qualificazioni",
@@ -787,6 +787,66 @@
       "time": "08:30",
       "sport": "Sci di Fondo",
       "title": "Sci di fondo, Tour de Ski, Coppa del Mondo a Les Rousses (Francia): sprint maschile e femminile in tecnica classica, qualificazioni",
+      "channel": "HBO Max IT",
+      "country": "Italia",
+      "source": "oasport_rss",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "15:15",
+      "sport": "Salto con gli Sci",
+      "title": "Salto con gli sci, Torneo dei Quattro Trampolini, Coppa del Mondo a Garmisch-Partenkirchen (Germania): gara maschile HS142 (Neujahrsspringen), prima serie e finale",
+      "channel": "Rai Sport",
+      "country": "Italia",
+      "source": "oasport_rss",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "15:15",
+      "sport": "Salto con gli Sci",
+      "title": "Salto con gli sci, Torneo dei Quattro Trampolini, Coppa del Mondo a Garmisch-Partenkirchen (Germania): gara maschile HS142 (Neujahrsspringen), prima serie e finale",
+      "channel": "RaiPlay",
+      "country": "Italia",
+      "source": "oasport_rss",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "15:15",
+      "sport": "Salto con gli Sci",
+      "title": "Salto con gli sci, Torneo dei Quattro Trampolini, Coppa del Mondo a Garmisch-Partenkirchen (Germania): gara maschile HS142 (Neujahrsspringen), prima serie e finale",
+      "channel": "Eurosport 1 IT",
+      "country": "Italia",
+      "source": "oasport_rss",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "15:15",
+      "sport": "Salto con gli Sci",
+      "title": "Salto con gli sci, Torneo dei Quattro Trampolini, Coppa del Mondo a Garmisch-Partenkirchen (Germania): gara maschile HS142 (Neujahrsspringen), prima serie e finale",
+      "channel": "DAZN IT",
+      "country": "Italia",
+      "source": "oasport_rss",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "15:15",
+      "sport": "Salto con gli Sci",
+      "title": "Salto con gli sci, Torneo dei Quattro Trampolini, Coppa del Mondo a Garmisch-Partenkirchen (Germania): gara maschile HS142 (Neujahrsspringen), prima serie e finale",
+      "channel": "Discovery+",
+      "country": "Italia",
+      "source": "oasport_rss",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "15:15",
+      "sport": "Salto con gli Sci",
+      "title": "Salto con gli sci, Torneo dei Quattro Trampolini, Coppa del Mondo a Garmisch-Partenkirchen (Germania): gara maschile HS142 (Neujahrsspringen), prima serie e finale",
       "channel": "HBO Max IT",
       "country": "Italia",
       "source": "oasport_rss",
@@ -938,66 +998,6 @@
       "sport": "Tennis",
       "title": "News",
       "channel": "SuperTennis",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "18:55",
-      "sport": "Tennis",
-      "title": "Ljubo - L'uomo Salvato Dal Tennis - Ep. 1 - 1a parte",
-      "channel": "Sky Sport 4K",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "19:35",
-      "sport": "Tennis",
-      "title": "Ljubo - L'uomo Salvato Dal Tennis - Ep. 2 - 2a parte",
-      "channel": "Sky Sport 4K",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "10:10",
-      "sport": "Ciclismo",
-      "title": "Ciclocross",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "00:35",
-      "sport": "Sci di Fondo",
-      "title": "Sci di Fondo",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "02:20",
-      "sport": "Salto con gli Sci",
-      "title": "Salto con gli Sci",
-      "channel": "Rai Sport",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2027-01-03",
-      "time": "02:10",
-      "sport": "Salto con gli Sci",
-      "title": "Salto con gli Sci",
-      "channel": "Rai Sport",
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "venue_or_session_mismatch"
@@ -1544,16 +1544,6 @@
     },
     {
       "date": "2027-01-01",
-      "time": "07:00",
-      "sport": "Calcio",
-      "title": "A-League Women New Year's Day Football",
-      "channel": "TNT Sports 2",
-      "country": "Inghilterra",
-      "source": "wheresthematch",
-      "reason": "block_keyword"
-    },
-    {
-      "date": "2027-01-01",
       "time": "09:00",
       "sport": "Calcio",
       "title": "A-League Men New Year's Day Football",
@@ -1664,6 +1654,16 @@
     },
     {
       "date": "2027-01-01",
+      "time": "17:00",
+      "sport": "Hockey su ghiaccio",
+      "title": "Slow Hockey",
+      "channel": "MySports 10",
+      "country": "Svizzera",
+      "source": "epg:Svizzera",
+      "reason": "block_keyword"
+    },
+    {
+      "date": "2027-01-02",
       "time": "17:00",
       "sport": "Hockey su ghiaccio",
       "title": "Slow Hockey",
@@ -2755,6 +2755,16 @@
       "country": "Estonia",
       "source": "epg:Estonia",
       "reason": "same_day_repeat"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "17:00",
+      "sport": "Calcio",
+      "title": "Al-Kharaitiyat SC - Al-Waab SC",
+      "channel": "Shoof (Alkass)",
+      "country": "Qatar",
+      "source": "fotmob_tv",
+      "reason": "manual_hidden"
     },
     {
       "date": "2027-01-01",

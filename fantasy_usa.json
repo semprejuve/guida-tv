@@ -1,5 +1,5 @@
 {
-  "aggiornato": "01/01/2027 12:01",
+  "aggiornato": "01/01/2027 14:20",
   "totale": 42,
   "notizie": [
     {
@@ -13,7 +13,7 @@
       "italia": false,
       "data_str": "31/12/2026",
       "ora_str": "20:00",
-      "ts": 1798801256,
+      "ts": 1798809596,
       "lingua": "IT"
     },
     {
@@ -27,36 +27,92 @@
       "italia": false,
       "data_str": "01/01/2027",
       "ora_str": "01:15",
-      "ts": 1798801246,
+      "ts": 1798809586,
       "lingua": "IT"
     },
     {
       "titolo": "🏈 NFL Leader Yard (Passaggi & Corsa): Jacoby Brissett (545 YDS) · Zay Flowers (218 YDS scrimmage)",
       "titolo_orig": "",
       "riassunto": "Miglior QB: Jacoby Brissett (BAL): 545 pass YDS, 2 TD, 1 INT · 13 rush YDS — 29,1 FP | Miglior RB/WR/TE per yard totali: Zay Flowers (BAL): 39 rush YDS · 12 ric, 179 YDS — 27,8 FP",
-      "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873156",
+      "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873149",
       "fonte": "Boxscore ESPN • NFL",
       "categoria": "🏈 Fantasy NFL",
       "tipo_fantasy": "Top Performer",
       "italia": false,
       "data_str": "01/01/2027",
       "ora_str": "01:15",
-      "ts": 1798801236,
+      "ts": 1798809576,
       "lingua": "IT"
     },
     {
-      "titolo": "🏒 NHL Top Fantasy della notte: Mikael Backlund (2G 1A)",
+      "titolo": "🏒 NHL Top Fantasy della notte: Wyatt Johnston (2G 1A)",
       "titolo_orig": "",
-      "riassunto": "1) Mikael Backlund (CGY): 2G 1A (8,0 FP) · 2) Wyatt Johnston (DAL): 2G 1A (8,0 FP) · 3) Aliaksei Protas (WSH): 2G 1A (8,0 FP) · 4) Dylan Strome (WSH): 2G 1A (8,0 FP) · Top Portiere: Michal Postava (DET) — 30/34 parate (88.2%)",
-      "url": "https://www.espn.com/nhl/boxscore/_/gameId/401893040",
+      "riassunto": "1) Wyatt Johnston (DAL): 2G 1A (8,0 FP) · 2) Mikael Backlund (CGY): 2G 1A (8,0 FP) · 3) Aliaksei Protas (WSH): 2G 1A (8,0 FP) · 4) Dylan Strome (WSH): 2G 1A (8,0 FP) · Top Portiere: Michal Postava (DET) — 30/34 parate (88.2%)",
+      "url": "https://www.espn.com/nhl/boxscore/_/gameId/401893041",
       "fonte": "Boxscore ESPN • NHL",
       "categoria": "🏒 Fantasy NHL",
       "tipo_fantasy": "Top Performer",
       "italia": false,
       "data_str": "01/01/2027",
-      "ora_str": "01:00",
-      "ts": 1798801226,
+      "ora_str": "02:00",
+      "ts": 1798809566,
       "lingua": "IT"
+    },
+    {
+      "titolo": "15 Injuries to Know for Week 17 (2026 Fantasy Football)",
+      "titolo_orig": "",
+      "riassunto": "Player availability can swing a fantasy football championship. Here are 15 players on the Week 17 injury report and what to watch before setting your lineup.",
+      "url": "https://www.fantasypros.com/2027/01/15-injuries-to-know-for-week-17-2026-fantasy-football/",
+      "fonte": "FantasyPros",
+      "categoria": "🏈 Fantasy NFL",
+      "tipo_fantasy": "Infortuni & Lineup",
+      "italia": false,
+      "data_str": "01/01/2027",
+      "ora_str": "14:03",
+      "ts": 1798808615,
+      "lingua": "EN"
+    },
+    {
+      "titolo": "Week 15 Fantasy Hockey Waiver Wire Pickups, Streamers and Stashes",
+      "titolo_orig": "",
+      "riassunto": "Hey RotoBallers! The holidays are behind us, and the calendar now turns to 2027. However, we still have nearly half",
+      "url": "https://www.rotoballer.com/week-15-fantasy-hockey-waiver-wire-pickups-streamers-stashes-all-positions-2026/2035100",
+      "fonte": "RotoBaller",
+      "categoria": "🏒 Fantasy NHL",
+      "tipo_fantasy": "Mercato & Waiver",
+      "italia": false,
+      "data_str": "01/01/2027",
+      "ora_str": "13:41",
+      "ts": 1798807271,
+      "lingua": "EN"
+    },
+    {
+      "titolo": "High-Upside Streamers: Sneaky Fantasy Football Playoffs Waiver Wire Adds Before Week 17",
+      "titolo_orig": "",
+      "riassunto": "Hey RotoBallers! We have reached the final week of the fantasy football season. While in the past 16 weeks we",
+      "url": "https://www.rotoballer.com/must-have-fantasy-football-playoffs-waiver-adds-and-streamers-week-17-2026/2034520",
+      "fonte": "RotoBaller",
+      "categoria": "🏈 Fantasy NFL",
+      "tipo_fantasy": "Mercato & Waiver",
+      "italia": false,
+      "data_str": "01/01/2027",
+      "ora_str": "13:15",
+      "ts": 1798805700,
+      "lingua": "EN"
+    },
+    {
+      "titolo": "Best of BP 2026: The Call-Up: Curtis Washington Jr.",
+      "titolo_orig": "",
+      "riassunto": "(This piece originally ran on June 18, 2026.) The Situation: The Mariners, facing an injury crisis, called up Curtis Washington Jr. on Tuesday night. If you’ve heard of him before and aren’t a diehard fan of the Mariners minors or one of his college teams, you’re in the top 0.0001 percent of baseball sickos, give or take a decimal.",
+      "url": "https://www.baseballprospectus.com/prospects/article/112011/best-of-bp-2026-the-call-up-curtis-washington-jr/",
+      "fonte": "Baseball Prospectus",
+      "categoria": "⚾ Fantasy MLB",
+      "tipo_fantasy": "Mercato & Waiver",
+      "italia": false,
+      "data_str": "01/01/2027",
+      "ora_str": "12:03",
+      "ts": 1798801399,
+      "lingua": "EN"
     },
     {
       "titolo": "Flames’ Adam Klapka exits with injury after fight with Jets’ Tyrel Bauer",
@@ -157,20 +213,6 @@
       "lingua": "EN"
     },
     {
-      "titolo": "Jalen Duren is not listed on tomorrow's injury report vs the Magic",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOLVdlWWNCd05FU3lyQm9JRlZxbURzcHhuQTVlMWthdS1sdlJzeGZIcFd6LW1qTFo1b1RYenRqV1NPNmZCb2l3T01iRGJfb01MeWxyWEhYdEMydGE2dy1CcF95UkZBU0s1N0Y3UXlPNjE3ZUtBNFk0SHVKVlI5TDRfNXpaakhTdE0?oc=5",
-      "fonte": "Yahoo",
-      "categoria": "🏀 Fantasy NBA",
-      "tipo_fantasy": "Infortuni & Lineup",
-      "italia": false,
-      "data_str": "31/12/2026",
-      "ora_str": "23:23",
-      "ts": 1798755796,
-      "lingua": "EN"
-    },
-    {
       "titolo": "Leafs place Nick Paul on injured reserve",
       "titolo_orig": "",
       "riassunto": "The Toronto Maple Leafs will see their center depth take a hit for at least a week, as they have placed Nick Paul on injured reserve, as reported by The Hockey News’ David Alter. The Maple Leafs have placed Nick Paul on injured reserve, keeping him out of the lineup a minimum of 7 days.",
@@ -210,34 +252,6 @@
       "data_str": "31/12/2026",
       "ora_str": "20:59",
       "ts": 1798747153,
-      "lingua": "EN"
-    },
-    {
-      "titolo": "Who Should I Start for Week 17? Travis Kelce, Brock Bowers, Trey McBride, AJ Barner, Harold Fannin Jr., Kyle Pitts Sr., Tyler Warren, Colby Parkinson, Brenton Strange, George Kittle",
-      "titolo_orig": "",
-      "riassunto": "Who Should I Start? Who Should I Sit? Some of the most common Week 17 fantasy football lineup decisions involve",
-      "url": "https://www.rotoballer.com/who-should-i-start-for-week-17-travis-kelce-brock-bowers-trey-mcbride-aj-barner-harold-fannin-jr-kyle-pitts-sr-tyler-warren-colby-parkinson-brenton-strange-george-kittle-2/2035168",
-      "fonte": "RotoBaller",
-      "categoria": "🏈 Fantasy NFL",
-      "tipo_fantasy": "Statistiche & Analisi",
-      "italia": false,
-      "data_str": "31/12/2026",
-      "ora_str": "20:27",
-      "ts": 1798745250,
-      "lingua": "EN"
-    },
-    {
-      "titolo": "Who Should I Start for Week 17? Tee Higgins, Zay Flowers, Justice Hill, Derrick Henry, Mike Gesicki, Mark Andrews, Chase Brown, Samaje Perine, Ja'Kobi Lane, Ja'Marr Chase, Andrei Iosivas",
-      "titolo_orig": "",
-      "riassunto": "Who Should I Start? Who Should I Sit? Some of the most common Week 17 fantasy football lineup decisions involve",
-      "url": "https://www.rotoballer.com/who-should-i-start-for-week-17-tee-higgins-zay-flowers-justice-hill-derrick-henry-mike-gesicki-mark-andrews-chase-brown-samaje-perine-jakobi-lane-jamarr-chase-andrei-iosivas/2034364",
-      "fonte": "RotoBaller",
-      "categoria": "🏈 Fantasy NFL",
-      "tipo_fantasy": "Statistiche & Analisi",
-      "italia": false,
-      "data_str": "31/12/2026",
-      "ora_str": "20:25",
-      "ts": 1798745122,
       "lingua": "EN"
     },
     {
@@ -353,20 +367,6 @@
       "lingua": "EN"
     },
     {
-      "titolo": "Gabe Perreault: Racks up three points in win",
-      "titolo_orig": "",
-      "riassunto": "Perreault scored a power-play goal on three shots, dished two assists, added two PIM and logged two hits in Thursday's 5-4 win over the Stars.",
-      "url": "https://www.rotowire.com//hockey/player/gabe-perreault-6927",
-      "fonte": "RotoWire • NHL",
-      "categoria": "🏒 Fantasy NHL",
-      "tipo_fantasy": "Statistiche & Analisi",
-      "italia": false,
-      "data_str": "31/12/2026",
-      "ora_str": "11:14",
-      "ts": 1798712040,
-      "lingua": "EN"
-    },
-    {
       "titolo": "Jeremiah Fears: Records five steals in loss",
       "titolo_orig": "",
       "riassunto": "Fears finished with 27 points (12-22 FG, 0-4 3Pt, 3-5 FT), six rebounds, four assists and five steals over 39 minutes in Thursday's 116-111 loss to the Lakers.",
@@ -451,20 +451,6 @@
       "lingua": "EN"
     },
     {
-      "titolo": "Week 17 Fantasy Football Injury Report: The Latest Updates On CeeDee Lamb, Jahmyr Gibbs, And All The Top Stars",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMUJCOGIyNk1oZkxWY0R1V1ZoTVFBVTdVMnZsRGV5bEQtZktReVFXX2RpQ0w5MFRWbWlMNjU5ZnJCcWZvdDFLU3RsYjJtSTZMRnNzeDZZSWhCaktVZnpXNkRTOEpPblJWam5NU1dBVDNtVGhBMlZlTmstRWlhR2pOc2hJVU44d1JNSHlEOGJRNW53Zw?oc=5",
-      "fonte": "Yahoo Sports",
-      "categoria": "🏀 Fantasy NBA",
-      "tipo_fantasy": "Infortuni & Lineup",
-      "italia": false,
-      "data_str": "30/12/2026",
-      "ora_str": "21:50",
-      "ts": 1798663807,
-      "lingua": "EN"
-    },
-    {
       "titolo": "Bijan Robinson gets in full practice Wednesday",
       "titolo_orig": "",
       "riassunto": "Drake London limited he Atlanta Falcons saw running back Bijan Robinson return to full practice participation Wednesday after missing Week 16's game against the Tampa Bay Buccaneers with a knee injury. Head coach Kevin Stefanski said Monday that if Robinson is healthy enough to play, he will.",
@@ -476,20 +462,6 @@
       "data_str": "30/12/2026",
       "ora_str": "20:54",
       "ts": 1798660440,
-      "lingua": "EN"
-    },
-    {
-      "titolo": "Best of BP 2026: Box Score Banter: Left Field, By Teoscar",
-      "titolo_orig": "",
-      "riassunto": "(This piece originally ran on May 15, 2026.) Welcome to Box Score Banter, your daily dose of the previous day’s games, with a preview of what’s to come. All season stats mentioned are entering yesterday’s games. Left Field, by Teoscar Los Angeles N.L. 5, San Francisco 2 AB R H RBI HR J.H.",
-      "url": "https://www.baseballprospectus.com/news/article/111990/best-of-bp-2026-box-score-banter-left-field-by-teoscar/",
-      "fonte": "Baseball Prospectus",
-      "categoria": "⚾ Fantasy MLB",
-      "tipo_fantasy": "Statistiche & Analisi",
-      "italia": false,
-      "data_str": "30/12/2026",
-      "ora_str": "12:03",
-      "ts": 1798628582,
       "lingua": "EN"
     },
     {
@@ -560,6 +532,34 @@
       "data_str": "29/12/2026",
       "ora_str": "16:24",
       "ts": 1798557840,
+      "lingua": "EN"
+    },
+    {
+      "titolo": "Fantasy Basketball Injury Update: Victor Wembanyama's Recovery and Luke Kornet's Short-Term Potential",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYjhWbkxuRGQxN1pzWFlHVDlGMDVMaEw2dkstMmZwbWk5czZIZUdhc2w5V3R4R3NmNGF5WjM3OWc0OU80WHVZZjZVRy1QSWJhOG84c0QxSG5VQjRFSFowLWlXT3QxcmRNSF9kSks1WWxYbVBVLWlYVVJkd3pUNDFSZUdaRm5tR0hnblR5UThIMk1UbzEtZ0VF?oc=5",
+      "fonte": "Yahoo",
+      "categoria": "🏀 Fantasy NBA",
+      "tipo_fantasy": "Infortuni & Lineup",
+      "italia": false,
+      "data_str": "29/12/2026",
+      "ora_str": "14:00",
+      "ts": 1798549204,
+      "lingua": "EN"
+    },
+    {
+      "titolo": "Jalen Johnson Ankle Injury Keeps Hawks Forward Out",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNN1paMnlIRkhkNmVHNlJwQTVFZFlTSjB1RXpWQ21xRHpzb0hjWGQ2dWpEQmkxcmd0R19EbmY4Wkw2VGxid2ptb1FNaE1UaUhaM0lYVDB5MFl4b1VzdzB0V3ZJelc0aEVOa3IxR3FqNlNOYXI1eDRnX2J6WHgzbTVTSVVjNkpwUVk?oc=5",
+      "fonte": "Yahoo",
+      "categoria": "🏀 Fantasy NBA",
+      "tipo_fantasy": "Infortuni & Lineup",
+      "italia": false,
+      "data_str": "29/12/2026",
+      "ora_str": "08:05",
+      "ts": 1798527900,
       "lingua": "EN"
     },
     {

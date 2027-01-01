@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2027-01-01T10:57:55.231245Z",
+  "updated_at_utc": "2027-01-01T13:17:34.118706Z",
   "retention_days": 30,
-  "count": 979,
+  "count": 992,
   "entries": [
     {
       "sig": "hockey su ghiaccio|canada-svizzera|",
@@ -3040,6 +3040,10 @@
       "start_utc": "2027-01-02T02:30:00Z"
     },
     {
+      "sig": "cricket|otago-wellington|",
+      "start_utc": "2027-01-02T03:15:00Z"
+    },
+    {
       "sig": "tennis|grecia-repubblicaceca|",
       "start_utc": "2027-01-02T06:30:00Z"
     },
@@ -3252,6 +3256,10 @@
       "start_utc": "2027-01-02T16:00:00Z"
     },
     {
+      "sig": "calcio|alkhor-almarkhiya|",
+      "start_utc": "2027-01-02T16:00:00Z"
+    },
+    {
       "sig": "calcio|amaltiznit-hassaniaagadir|",
       "start_utc": "2027-01-02T16:00:00Z"
     },
@@ -3320,6 +3328,10 @@
       "start_utc": "2027-01-02T17:00:00Z"
     },
     {
+      "sig": "pallavolo|rinascitalagonegro-svilupposudpalmi|",
+      "start_utc": "2027-01-02T17:00:00Z"
+    },
+    {
       "sig": "rugby|connacht-munster|",
       "start_utc": "2027-01-02T17:15:00Z"
     },
@@ -3333,6 +3345,10 @@
     },
     {
       "sig": "calcio|osasuna-realsociedad|",
+      "start_utc": "2027-01-02T17:30:00Z"
+    },
+    {
+      "sig": "pallavolo|consarravenna-unionnapoli|",
       "start_utc": "2027-01-02T17:30:00Z"
     },
     {
@@ -3436,6 +3452,10 @@
       "start_utc": "2027-01-02T19:30:00Z"
     },
     {
+      "sig": "pallavolo|dazn-vbtv|",
+      "start_utc": "2027-01-02T19:30:00Z"
+    },
+    {
       "sig": "pallavolo|milanovolley-perugia|",
       "start_utc": "2027-01-02T19:30:00Z"
     },
@@ -3473,6 +3493,10 @@
     },
     {
       "sig": "calcio|staderennais-troyes|",
+      "start_utc": "2027-01-02T20:00:00Z"
+    },
+    {
+      "sig": "rugby|bayonne-stadetoulousain|",
       "start_utc": "2027-01-02T20:00:00Z"
     },
     {
@@ -3712,6 +3736,14 @@
       "start_utc": "2027-01-03T14:30:00Z"
     },
     {
+      "sig": "pallavolo|belluno-domotekreggiocalabria|",
+      "start_utc": "2027-01-03T15:00:00Z"
+    },
+    {
+      "sig": "pallavolo|consolisfercbrescia-gruppofisiomedalemaenergymacerata|",
+      "start_utc": "2027-01-03T15:00:00Z"
+    },
+    {
       "sig": "rugby|northamptonsaints-salesharks|",
       "start_utc": "2027-01-03T15:00:00Z"
     },
@@ -3760,6 +3792,10 @@
       "start_utc": "2027-01-03T16:00:00Z"
     },
     {
+      "sig": "pallavolo|dazn-vbtv|",
+      "start_utc": "2027-01-03T16:00:00Z"
+    },
+    {
       "sig": "calcio|lehavre-paris|",
       "start_utc": "2027-01-03T16:15:00Z"
     },
@@ -3780,6 +3816,10 @@
       "start_utc": "2027-01-03T16:30:00Z"
     },
     {
+      "sig": "pallavolo|conadreggioemilia-essencehotelsfano|",
+      "start_utc": "2027-01-03T16:30:00Z"
+    },
+    {
       "sig": "basket|udine-venezia|",
       "start_utc": "2027-01-03T17:00:00Z"
     },
@@ -3788,7 +3828,15 @@
       "start_utc": "2027-01-03T17:00:00Z"
     },
     {
+      "sig": "pallavolo|abbapineto-alvainoxportoviro|",
+      "start_utc": "2027-01-03T17:00:00Z"
+    },
+    {
       "sig": "pallavolo|civitanova-cuneo|",
+      "start_utc": "2027-01-03T17:00:00Z"
+    },
+    {
+      "sig": "pallavolo|grottazzolina-jvgioiadelcolle|",
       "start_utc": "2027-01-03T17:00:00Z"
     },
     {
@@ -3805,6 +3853,10 @@
     },
     {
       "sig": "football americano|nflredzone|",
+      "start_utc": "2027-01-03T17:30:00Z"
+    },
+    {
+      "sig": "pallavolo|raisport-vbtv|",
       "start_utc": "2027-01-03T17:30:00Z"
     },
     {

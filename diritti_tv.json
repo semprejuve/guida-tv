@@ -1,6 +1,6 @@
 {
-  "aggiornato": "01/01/2027 11:59",
-  "totale": 17,
+  "aggiornato": "01/01/2027 14:19",
+  "totale": 20,
   "notizie": [
     {
       "titolo": "Disney+ UK to stream all LaLiga matches",
@@ -35,6 +35,52 @@
         "Disney+",
         "Premier Sports"
       ],
+      "lingua": "EN"
+    },
+    {
+      "titolo": "Serie B 2026/27 - Diretta DAZN 19a Giornata: Palinsesto e Telecronisti",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPb212SVEwZ3pHTXpoZkF0Z2J4YUxTUTdFVWJDd1UtUWdxSkVQdTZib0VFeFpReXhzTWotTEYta3hFaU5ydnNGSUpKcTRJM1FzbUlXM21rVGRlQ19qUl9NdWtyVUNYM1lEZHBrdEk4M1ZzN1A3UUdZUXJ0UVR3X01OS2hRc1RoSXNNRGRxVUphMlROTkV0TW9vU2hMM1hlaVpXYVZ2Y2c0TFJsT1R1RjFfNw?oc=5",
+      "fonte": "Digital-News.it",
+      "categoria": "IT",
+      "italia": true,
+      "data_str": "27/12/2026",
+      "ora_str": "10:53",
+      "ts": 1798365180,
+      "canali": [
+        "DAZN"
+      ],
+      "lingua": "IT"
+    },
+    {
+      "titolo": "DAZN weighs sale and partnerships as rights fees drive steep losses",
+      "titolo_orig": "",
+      "riassunto": "International sports streaming service DAZN is reportedly exploring an outright sale, a merger, or multiple strategic commercial partnerships as mounting sports rights costs continue to exceed subscription income.",
+      "url": "https://www.sportcal.com/news/dazn-weighs-sale-and-partnerships-as-rights-fees-drive-steep-losses/",
+      "fonte": "Sportcal",
+      "categoria": "MEDIA",
+      "italia": false,
+      "data_str": "24/12/2026",
+      "ora_str": "10:47",
+      "ts": 1798105652,
+      "canali": [
+        "DAZN"
+      ],
+      "lingua": "EN"
+    },
+    {
+      "titolo": "EuroLeague nets ‘largest commercial deal’ as Skai lands rights in Greece",
+      "titolo_orig": "",
+      "riassunto": "Euroleague Basketball has secured the \"largest commercial deal in its history\" after agreeing a long-term media rights deal with Greek broadcaster Skai for its top club competitions from the 2028-29 season.",
+      "url": "https://www.sportcal.com/news/euroleague-nets-largest-commercial-deal-as-skai-lands-rights-in-greece/",
+      "fonte": "Sportcal",
+      "categoria": "COPPE",
+      "italia": false,
+      "data_str": "24/12/2026",
+      "ora_str": "10:44",
+      "ts": 1798105484,
+      "canali": [],
       "lingua": "EN"
     },
     {
