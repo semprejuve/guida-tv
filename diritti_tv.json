@@ -1,6 +1,6 @@
 {
-  "aggiornato": "01/01/2027 16:13",
-  "totale": 18,
+  "aggiornato": "01/01/2027 17:28",
+  "totale": 19,
   "notizie": [
     {
       "titolo": "Disney+ UK to stream all LaLiga matches",
@@ -214,6 +214,22 @@
       "ts": 1797062400,
       "canali": [
         "DAZN"
+      ],
+      "lingua": "IT"
+    },
+    {
+      "titolo": "Serie B 2026/27 - Diretta LaB Channel 17a Giornata Palinsesto e Telecronisti (Prime Video / OneFootball)",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNY2tSS1FWeFNZU3BJTTQ0TThKN2NzZENKNU9rS09ta3FsU2xORDdSZm1aSFVlTDU0VVRicG8ybXpjaVVLNFhTY0lKcG01bm4wdlVQT1NUSHUxWWNmWEZkVEJfVGlwalhSSDJoTXloYWFZS3R4Z2JITnlYNk0tR05mU2lFZ1IzZnhZNkJVQXNVVkNTXzE3RnpENWY1Z3M0N2JGeGRJalhsWlBkU2JhQjZUd2M5NXNNcHJ4bkhoanRyTzF5c1pQM0RYUHUzSC1DcEdtc19zU01icmpMZzA?oc=5",
+      "fonte": "Digital-News.it",
+      "categoria": "IT",
+      "italia": true,
+      "data_str": "12/12/2026",
+      "ora_str": "09:00",
+      "ts": 1797062400,
+      "canali": [
+        "Prime Video"
       ],
       "lingua": "IT"
     },

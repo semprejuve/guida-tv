@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2027-01-01T15:11:39.361118Z",
-  "sample_count": 316,
+  "generated_at_utc": "2027-01-01T16:27:02.595384Z",
+  "sample_count": 317,
   "rejected": [
     {
       "date": "2027-01-02",
@@ -593,16 +593,6 @@
       "reason": "strict_no_fixture"
     },
     {
-      "date": "2027-01-03",
-      "time": "06:00",
-      "sport": "Football Americano",
-      "title": "Tennessee Titans @ Las Vegas Raiders",
-      "channel": "TVNZ+",
-      "country": "Nuova Zelanda",
-      "source": "tvnz_nz",
-      "reason": "strict_no_fixture"
-    },
-    {
       "date": "2027-01-01",
       "time": "19:40",
       "sport": "Calcio",
@@ -754,6 +744,16 @@
     },
     {
       "date": "2027-01-01",
+      "time": "20:25",
+      "sport": "Calcio",
+      "title": "Sheva il Re dell'est",
+      "channel": "Sky Sport Calcio",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2027-01-01",
       "time": "08:30",
       "sport": "Sci di Fondo",
       "title": "Sci di fondo, Tour de Ski, Coppa del Mondo a Les Rousses (Francia): sprint maschile e femminile in tecnica classica, qualificazioni",
@@ -864,46 +864,6 @@
     },
     {
       "date": "2027-01-01",
-      "time": "11:20",
-      "sport": "Cricket",
-      "title": "Northern Brave (M) v Central Stags",
-      "channel": "TVNZ+",
-      "country": "Nuova Zelanda",
-      "source": "tvnz_nz",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "15:05",
-      "sport": "Cricket",
-      "title": "Wellington Blaze v Sparks",
-      "channel": "TVNZ+",
-      "country": "Nuova Zelanda",
-      "source": "tvnz_nz",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2027-01-03",
-      "time": "12:50",
-      "sport": "Cricket",
-      "title": "Wellington Firebirds v Volts",
-      "channel": "TVNZ+",
-      "country": "Nuova Zelanda",
-      "source": "tvnz_nz",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2027-01-03",
-      "time": "16:35",
-      "sport": "Cricket",
-      "title": "Canterbury Magicians v Sparks",
-      "channel": "TVNZ+",
-      "country": "Nuova Zelanda",
-      "source": "tvnz_nz",
-      "reason": "venue_or_session_mismatch"
-    },
-    {
-      "date": "2027-01-01",
       "time": "14:15",
       "sport": "Tennis",
       "title": "Sinner - Ruud, Finale Singolare",
@@ -998,6 +958,46 @@
       "sport": "Ciclismo",
       "title": "Pogi Is Back",
       "channel": "Sky Sport Arena",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "06:00",
+      "sport": "Tennis",
+      "title": "News",
+      "channel": "SuperTennis",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "18:55",
+      "sport": "Tennis",
+      "title": "Ljubo - L'uomo Salvato Dal Tennis - Ep. 1 - 1a parte",
+      "channel": "Sky Sport 4K",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "19:35",
+      "sport": "Tennis",
+      "title": "Ljubo - L'uomo Salvato Dal Tennis - Ep. 2 - 2a parte",
+      "channel": "Sky Sport 4K",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "venue_or_session_mismatch"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "10:10",
+      "sport": "Ciclismo",
+      "title": "Ciclocross",
+      "channel": "Rai Sport",
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "venue_or_session_mismatch"
@@ -2007,26 +2007,6 @@
       "reason": "wrong_sport_match"
     },
     {
-      "date": "2027-01-03",
-      "time": "06:00",
-      "sport": "Football Americano",
-      "title": "Indianapolis Colts @ Cleveland Browns",
-      "channel": "TVNZ+",
-      "country": "Nuova Zelanda",
-      "source": "tvnz_nz",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2027-01-03",
-      "time": "09:21",
-      "sport": "Football Americano",
-      "title": "Los Angeles Rams @ Tampa Bay Buccaneers",
-      "channel": "TVNZ+",
-      "country": "Nuova Zelanda",
-      "source": "tvnz_nz",
-      "reason": "outside_fixture_window"
-    },
-    {
       "date": "2027-01-02",
       "time": "23:15",
       "sport": "Calcio",
@@ -2252,6 +2232,26 @@
       "sport": "Calcio",
       "title": "Parma - Napoli",
       "channel": "Sky Sport Arena",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "outside_fixture_window"
+    },
+    {
+      "date": "2027-01-03",
+      "time": "15:30",
+      "sport": "Rugby",
+      "title": "Edinburgh - Benetton Rugby",
+      "channel": "Sky Sport Mix",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "outside_fixture_window"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "14:00",
+      "sport": "Calcio",
+      "title": "Torino - Venezia",
+      "channel": "Sky Sport 251",
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "outside_fixture_window"
@@ -2755,6 +2755,16 @@
       "country": "Estonia",
       "source": "epg:Estonia",
       "reason": "same_day_repeat"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "16:00",
+      "sport": "Calcio",
+      "title": "Al Ahly SC - Suez Petrojet",
+      "channel": "ON Sport 1 (EG)",
+      "country": "Egitto",
+      "source": "fotmob_tv",
+      "reason": "manual_hidden"
     },
     {
       "date": "2027-01-01",

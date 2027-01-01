@@ -1,19 +1,33 @@
 {
-  "aggiornato": "01/01/2027 16:15",
-  "totale": 56,
+  "aggiornato": "01/01/2027 17:28",
+  "totale": 55,
   "notizie": [
     {
-      "titolo": "Svolta epocale: due big italiane programmano già l'estate coi colpi (e le uscite) di gennaio. Una sta andando clamorosamente all-in, una vorrebbe (ma non puo!), e un'altra è in balia del momento",
+      "titolo": "Lecco, rinforzo a centrocampo: preso in prestito il giovane Andrea Bonanomi",
       "titolo_orig": "",
-      "riassunto": "È uno degli anni più difficili e convulsi per il calciomercato mondiale e figuriamoci per quello italiani.",
-      "url": "https://www.tuttomercatoweb.com/editoriale/svolta-epocale-big-italiane-programmano-estate-colpi-e-uscite-gennaio-andando-clamorosamente-all-in-2308219",
+      "riassunto": "La Calcio Lecco 1912 comunica di aver acquisito a titolo temporaneo, fino al 30 giugno 2027, il diritto alle prestazioni sportive del calciatore Andrea Bonanomi da Atalanta Bergamasca Calcio.",
+      "url": "https://www.tuttomercatoweb.com/serie-c/lecco-rinforzo-centrocampo-preso-prestito-giovane-andrea-bonanomi-2308821",
       "fonte": "TuttoMercatoWeb",
       "insider": "TuttoMercatoWeb",
-      "categoria": "🌍 Estero & Altri",
+      "categoria": "🇮🇹 Serie A",
       "italia": true,
       "data_str": "01/01/2027",
-      "ora_str": "16:01",
-      "ts": 1798815660,
+      "ora_str": "17:10",
+      "ts": 1798819848,
+      "lingua": "IT"
+    },
+    {
+      "titolo": "Amorim: “Non importa quale, ma voglio vincere subito un trofeo. Mercato? Non compreremo tanto per comprare”",
+      "titolo_orig": "",
+      "riassunto": "Le parole del tecnico del Milan Ruben Amorim in conferenza stampa: “Avremmo dovuto vincere più partite e avere più punti in entrambe le competizioni, ma stiamo facendo il nostro percorso. Dobbiamo essere più aggressivi e capire che serve vincere un titolo in questa stagione.",
+      "url": "https://www.alfredopedulla.com/amorim-non-importa-quale-ma-voglio-vincere-subito-un-trofeo-mercato-non-compreremo-tanto-per-comprare/",
+      "fonte": "Alfredo Pedullà",
+      "insider": "Alfredo Pedullà",
+      "categoria": "🇮🇹 Serie A",
+      "italia": true,
+      "data_str": "01/01/2027",
+      "ora_str": "16:30",
+      "ts": 1798817424,
       "lingua": "IT"
     },
     {
@@ -56,34 +70,6 @@
       "data_str": "01/01/2027",
       "ora_str": "15:28",
       "ts": 1798813738,
-      "lingua": "IT"
-    },
-    {
-      "titolo": "Inter, il 2027 si apre con otto partite in un mese. Tra campo e mercato ecco le sfide prima del gong",
-      "titolo_orig": "",
-      "riassunto": "Il 2027 dell'Inter comincia subito con un mese particolarmente intenso, nel quale il calendario si intreccerà inevitabilmente con le strategie di mercato della società.",
-      "url": "https://www.tuttomercatoweb.com/serie-a/inter-2027-apre-partite-mese-campo-mercato-sfide-gong-2308386",
-      "fonte": "TuttoMercatoWeb",
-      "insider": "TuttoMercatoWeb",
-      "categoria": "🇮🇹 Serie A",
-      "italia": true,
-      "data_str": "01/01/2027",
-      "ora_str": "15:23",
-      "ts": 1798813380,
-      "lingua": "IT"
-    },
-    {
-      "titolo": "Roma, mistero Robinio Vaz. Il tecnico dell'Hull: \"Non so dove sia, non lo vedo al 19 dicembre\"",
-      "titolo_orig": "",
-      "riassunto": "È diventato un caso il futuro di Robinio Vaz, attaccante francese di 19 anni di proprietà della Roma e attualmente in prestito all'Hull City.",
-      "url": "https://www.tuttomercatoweb.com/serie-a/roma-mistero-robinio-vaz-tecnico-hull-non-so-sia-vedo-19-dicembre-2308804",
-      "fonte": "TuttoMercatoWeb",
-      "insider": "TuttoMercatoWeb",
-      "categoria": "🇮🇹 Serie A",
-      "italia": true,
-      "data_str": "01/01/2027",
-      "ora_str": "15:20",
-      "ts": 1798813237,
       "lingua": "IT"
     },
     {
@@ -381,20 +367,6 @@
       "lingua": "IT"
     },
     {
-      "titolo": "Ora è anche ufficiale: Lorenzo Lucca è un nuovo attaccante del Genoa",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSnRBTmVpZ0UzckM5N2ZsRUV3eHE5aWc1SGNMdlpUM2ptQXFURGgxdTFQaHprdjJfX3dPT1BRY0hPckZOc0VGaUVBWFVuUm5kbUVuQnpUajNQdkJFRWZERmFjd1lteS1rWGJ2Vy15QUo2VW5EMFhsQ0tGVlVmUVBaRGFJRk5VN2FMRmExQ2NNdWFnc2lWR08wdzR6b2RnUHR3?oc=5",
-      "fonte": "Alfredo Pedullà",
-      "insider": "Alfredo Pedullà",
-      "categoria": "✅ Ufficiale",
-      "italia": true,
-      "data_str": "30/12/2026",
-      "ora_str": "19:50",
-      "ts": 1798656649,
-      "lingua": "IT"
-    },
-    {
       "titolo": "Dovbyk vicino al Valencia, Moretto: \"Offerta alla Roma migliorata, ecco cosa manca\"",
       "titolo_orig": "",
       "riassunto": "",
@@ -616,6 +588,20 @@
       "data_str": "29/12/2026",
       "ora_str": "11:33",
       "ts": 1798540380,
+      "lingua": "IT"
+    },
+    {
+      "titolo": "🇹⚠️ Un club di PremierLeague è pronto a presentare un'offerta ufficiale al Monza per tentare di ingaggiare Varela. calciomercato",
+      "titolo_orig": "",
+      "riassunto": "🇵🇹⚠️ Un club di #PremierLeague è pronto a presentare un'offerta ufficiale al #Monza per tentare di ingaggiare #Varela. #calciomercato 📲 @NicoSchira 👇 Come abbiamo detto, quando ci si mette la #PremierLeague poi diventa molto difficile. Altro mondo, ec",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1PNWg1Qk1MTjlYeWM0aThZN1VWQVNSQlhoY3VtMk12TmVpNWlxNHJuWm1CTmxNVkN1VjRvZ3p3cUlMSFNqRHFFdUg4b01JZm5zUXJuYjQ3bkZZMWFHWVhMWXo1QWlYN28?oc=5",
+      "fonte": "Nicolò Schira",
+      "insider": "Nicolò Schira",
+      "categoria": "🇮🇹 Serie A",
+      "italia": true,
+      "data_str": "28/12/2026",
+      "ora_str": "23:11",
+      "ts": 1798495905,
       "lingua": "IT"
     },
     {

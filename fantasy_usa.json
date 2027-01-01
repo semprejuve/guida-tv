@@ -1,5 +1,5 @@
 {
-  "aggiornato": "01/01/2027 16:15",
+  "aggiornato": "01/01/2027 17:29",
   "totale": 45,
   "notizie": [
     {
@@ -13,7 +13,7 @@
       "italia": false,
       "data_str": "31/12/2026",
       "ora_str": "20:00",
-      "ts": 1798816510,
+      "ts": 1798820942,
       "lingua": "IT"
     },
     {
@@ -27,7 +27,7 @@
       "italia": false,
       "data_str": "01/01/2027",
       "ora_str": "01:15",
-      "ts": 1798816500,
+      "ts": 1798820932,
       "lingua": "IT"
     },
     {
@@ -41,13 +41,13 @@
       "italia": false,
       "data_str": "01/01/2027",
       "ora_str": "01:15",
-      "ts": 1798816490,
+      "ts": 1798820922,
       "lingua": "IT"
     },
     {
       "titolo": "🏒 NHL Top Fantasy della notte: Wyatt Johnston (2G 1A)",
       "titolo_orig": "",
-      "riassunto": "1) Wyatt Johnston (DAL): 2G 1A (8,0 FP) · 2) Aliaksei Protas (WSH): 2G 1A (8,0 FP) · 3) Dylan Strome (WSH): 2G 1A (8,0 FP) · 4) Mikael Backlund (CGY): 2G 1A (8,0 FP) · Top Portiere: Michal Postava (DET) — 30/34 parate (88.2%)",
+      "riassunto": "1) Wyatt Johnston (DAL): 2G 1A (8,0 FP) · 2) Mikael Backlund (CGY): 2G 1A (8,0 FP) · 3) Aliaksei Protas (WSH): 2G 1A (8,0 FP) · 4) Dylan Strome (WSH): 2G 1A (8,0 FP) · Top Portiere: Michal Postava (DET) — 30/34 parate (88.2%)",
       "url": "https://www.espn.com/nhl/boxscore/_/gameId/401893041",
       "fonte": "Boxscore ESPN • NHL",
       "categoria": "🏒 Fantasy NHL",
@@ -55,8 +55,36 @@
       "italia": false,
       "data_str": "01/01/2027",
       "ora_str": "02:00",
-      "ts": 1798816480,
+      "ts": 1798820912,
       "lingua": "IT"
+    },
+    {
+      "titolo": "Which G.O.A.T. level milestones are within reach for Oilers’ Connor McDavid?",
+      "titolo_orig": "",
+      "riassunto": "Second youngest and third fastest to 1,300 points. On pace for the most points in a season since 1988-89. Connor McDavid continues to wow us in new ways every year and, as he inches toward his 30 th birthday later this month, his career sample size is large enough that he’s starting to smash through some major milestones.",
+      "url": "https://www.dailyfaceoff.com/news/which-nhl-all-time-records-will-oilers-connor-mcdavid-break-gretzky-most-art-ross-trophies-power-play-points-ted-lindsay-awards",
+      "fonte": "Daily Faceoff",
+      "categoria": "🏒 Fantasy NHL",
+      "tipo_fantasy": "Statistiche & Analisi",
+      "italia": false,
+      "data_str": "01/01/2027",
+      "ora_str": "17:00",
+      "ts": 1798819200,
+      "lingua": "EN"
+    },
+    {
+      "titolo": "Jets will list Geno Smith as questionable for Sunday's game",
+      "titolo_orig": "",
+      "riassunto": "The Jets won't be revealing their starting quarterback for Week 17 on Friday. Head coach Aaron Glenn told reporters at a press conference that Geno Smith will be limited in practice due to a knee injury for the third straight day.",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jets-will-list-geno-smith-as-questionable-for-sundays-game",
+      "fonte": "ProFootballTalk",
+      "categoria": "🏈 Fantasy NFL",
+      "tipo_fantasy": "Infortuni & Lineup",
+      "italia": false,
+      "data_str": "01/01/2027",
+      "ora_str": "16:55",
+      "ts": 1798818901,
+      "lingua": "EN"
     },
     {
       "titolo": "15 Injuries to Know for Week 17 (2026 Fantasy Football)",
@@ -129,6 +157,62 @@
       "lingua": "EN"
     },
     {
+      "titolo": "Charlie Coyle: Lights lamp twice in ugly loss",
+      "titolo_orig": "",
+      "riassunto": "Coyle scored two goals, one on the power play, in Thursday's 8-3 rout at the hands of the Capitals.",
+      "url": "https://www.rotowire.com//hockey/player/charlie-coyle-3535",
+      "fonte": "RotoWire • NHL",
+      "categoria": "🏒 Fantasy NHL",
+      "tipo_fantasy": "Statistiche & Analisi",
+      "italia": false,
+      "data_str": "01/01/2027",
+      "ora_str": "08:32",
+      "ts": 1798788720,
+      "lingua": "EN"
+    },
+    {
+      "titolo": "Desmond Bane: Rebounds with 22-point performance",
+      "titolo_orig": "",
+      "riassunto": "Bane registered 22 points (9-16 FG, 3-9 3Pt, 1-1 FT), two rebounds and three assists over 25 minutes during Thursday's 135-110 win over Indiana.",
+      "url": "https://www.rotowire.com//basketball/player/desmond-bane-5159",
+      "fonte": "RotoWire • NBA",
+      "categoria": "🏀 Fantasy NBA",
+      "tipo_fantasy": "Statistiche & Analisi",
+      "italia": false,
+      "data_str": "01/01/2027",
+      "ora_str": "08:31",
+      "ts": 1798788660,
+      "lingua": "EN"
+    },
+    {
+      "titolo": "Brandon Miller: Struggles with shooting efficiency",
+      "titolo_orig": "",
+      "riassunto": "Miller recorded 14 points (4-15 FG, 1-7 3Pt, 5-5 FT), seven rebounds and two assists across 37 minutes during Thursday's 115-93 loss to the Spurs.",
+      "url": "https://www.rotowire.com//basketball/player/brandon-miller-5896",
+      "fonte": "RotoWire • NBA",
+      "categoria": "🏀 Fantasy NBA",
+      "tipo_fantasy": "Statistiche & Analisi",
+      "italia": false,
+      "data_str": "01/01/2027",
+      "ora_str": "08:24",
+      "ts": 1798788240,
+      "lingua": "EN"
+    },
+    {
+      "titolo": "Stephon Castle: Explodes for 28 points, 14 assists",
+      "titolo_orig": "",
+      "riassunto": "Castle racked up 28 points (7-16 FG, 4-10 3Pt, 10-12 FT), two rebounds, 14 assists and three steals over 34 minutes during Thursday's 115-93 victory over the Hornets.",
+      "url": "https://www.rotowire.com//basketball/player/stephon-castle-6250",
+      "fonte": "RotoWire • NBA",
+      "categoria": "🏀 Fantasy NBA",
+      "tipo_fantasy": "Statistiche & Analisi",
+      "italia": false,
+      "data_str": "01/01/2027",
+      "ora_str": "08:17",
+      "ts": 1798787820,
+      "lingua": "EN"
+    },
+    {
       "titolo": "Dylan Strome: Strikes twice in Thursday's rout",
       "titolo_orig": "",
       "riassunto": "Strome scored two goals and added an assist in Thursday's 8-3 win over the Blue Jackets.",
@@ -154,34 +238,6 @@
       "data_str": "01/01/2027",
       "ora_str": "07:55",
       "ts": 1798786500,
-      "lingua": "EN"
-    },
-    {
-      "titolo": "Claude Giroux: Lights lamp twice against Pittsburgh",
-      "titolo_orig": "",
-      "riassunto": "Giroux scored two goals, one on the power play, in Thursday's 6-3 win over the Penguins.",
-      "url": "https://www.rotowire.com//hockey/player/claude-giroux-2578",
-      "fonte": "RotoWire • NHL",
-      "categoria": "🏒 Fantasy NHL",
-      "tipo_fantasy": "Statistiche & Analisi",
-      "italia": false,
-      "data_str": "01/01/2027",
-      "ora_str": "07:40",
-      "ts": 1798785600,
-      "lingua": "EN"
-    },
-    {
-      "titolo": "Shane Pinto: Pots game-winner in three-point effort",
-      "titolo_orig": "",
-      "riassunto": "Pinto scored the game-winning goal and added two assists in Thursday's 6-3 win over the Penguins.",
-      "url": "https://www.rotowire.com//hockey/player/shane-pinto-5993",
-      "fonte": "RotoWire • NHL",
-      "categoria": "🏒 Fantasy NHL",
-      "tipo_fantasy": "Statistiche & Analisi",
-      "italia": false,
-      "data_str": "01/01/2027",
-      "ora_str": "07:35",
-      "ts": 1798785300,
       "lingua": "EN"
     },
     {
@@ -266,20 +322,6 @@
       "data_str": "31/12/2026",
       "ora_str": "23:44",
       "ts": 1798757077,
-      "lingua": "EN"
-    },
-    {
-      "titolo": "Rhamondre Stevenson downgraded to out of practice Thursday",
-      "titolo_orig": "",
-      "riassunto": "Patriots running back Rhamondre Stevenson's practice participation took a step in the wrong direction on Thursday. Stevenson was limited in Wednesday's practice due to a knee injury and he did not participate at all as the team continued preparing for Sunday night's game against the Broncos.",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rhamondre-stevenson-downgraded-to-out-of-practice-thursday",
-      "fonte": "ProFootballTalk",
-      "categoria": "🏈 Fantasy NFL",
-      "tipo_fantasy": "Infortuni & Lineup",
-      "italia": false,
-      "data_str": "31/12/2026",
-      "ora_str": "23:34",
-      "ts": 1798756458,
       "lingua": "EN"
     },
     {
@@ -434,48 +476,6 @@
       "data_str": "31/12/2026",
       "ora_str": "10:01",
       "ts": 1798707660,
-      "lingua": "EN"
-    },
-    {
-      "titolo": "Trey Murphy: Drains season-high seven triples",
-      "titolo_orig": "",
-      "riassunto": "Murphy ended with 23 points (8-15 FG, 7-12 3Pt), four rebounds and one assist across 31 minutes in Thursday's 129-105 win over Sacramento.",
-      "url": "https://www.rotowire.com//basketball/player/trey-murphy-5401",
-      "fonte": "RotoWire • NBA",
-      "categoria": "🏀 Fantasy NBA",
-      "tipo_fantasy": "Statistiche & Analisi",
-      "italia": false,
-      "data_str": "31/12/2026",
-      "ora_str": "09:34",
-      "ts": 1798706040,
-      "lingua": "EN"
-    },
-    {
-      "titolo": "Jamal Murray: Drops 32 points in win",
-      "titolo_orig": "",
-      "riassunto": "Murray finished with 32 points (11-24 FG, 3-8 3Pt, 7-8 FT), four rebounds, eight assists and one steal across 37 minutes in Thursday's 123-114 win over Minnesota.",
-      "url": "https://www.rotowire.com//basketball/player/jamal-murray-3882",
-      "fonte": "RotoWire • NBA",
-      "categoria": "🏀 Fantasy NBA",
-      "tipo_fantasy": "Statistiche & Analisi",
-      "italia": false,
-      "data_str": "31/12/2026",
-      "ora_str": "09:17",
-      "ts": 1798705020,
-      "lingua": "EN"
-    },
-    {
-      "titolo": "Zach LaVine: Pours in game-high 29 points Thursday",
-      "titolo_orig": "",
-      "riassunto": "LaVine posted 29 points (11-16 FG, 3-7 3Pt, 4-4 FT), six rebounds, one assist and one steal across 36 minutes during Thursday's 129-105 loss to the Nets.",
-      "url": "https://www.rotowire.com//basketball/player/zach-lavine-3597",
-      "fonte": "RotoWire • NBA",
-      "categoria": "🏀 Fantasy NBA",
-      "tipo_fantasy": "Statistiche & Analisi",
-      "italia": false,
-      "data_str": "31/12/2026",
-      "ora_str": "06:57",
-      "ts": 1798696620,
       "lingua": "EN"
     },
     {

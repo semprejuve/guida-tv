@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2027-01-01T15:11:39.361118Z",
+  "generated_at_utc": "2027-01-01T16:27:02.595384Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 230,
+  "count": 214,
   "events": [
     {
       "id": "hockey_su_ghiaccio:2027-01-01:canada-repubblicaceca",
@@ -1182,7 +1182,7 @@
       "home": "Neom SC",
       "away": "Al-Ahli",
       "venue": "King Khalid Sport City Stadium",
-      "note": "Roshn Saudi League: massima serie saudita di calcio • Gratis in Arabia Saudita su Thmanyah • Classifica: Neom SC 8ª (23 pt, +3) vs Al-Ahli 4ª (34 pt, +16) • Impianto: King Khalid Sport City Stadium (Tabuk)",
+      "note": "Roshn Saudi League: massima serie saudita di calcio • Gratis in Arabia Saudita su Thmanyah • Classifica: Neom SC 8ª (24 pt, +3) vs Al-Ahli 4ª (35 pt, +16) • Impianto: King Khalid Sport City Stadium (Tabuk)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -1361,29 +1361,6 @@
       ]
     },
     {
-      "id": "calcio:2027-01-01:alahly-suezpetrojet",
-      "start_utc": "2027-01-01T15:00:00Z",
-      "end_utc_est": "2027-01-01T17:00:00Z",
-      "date_rome": "2027-01-01",
-      "time_rome": "16:00",
-      "sport": "Calcio",
-      "competition": "Cup",
-      "title": "Al Ahly SC - Suez Petrojet",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "egitto_on_sport_1_eg",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        }
-      ]
-    },
-    {
       "id": "calcio:2027-01-01:birmingham-portsmouth",
       "start_utc": "2027-01-01T15:00:00Z",
       "end_utc_est": "2027-01-01T17:00:00Z",
@@ -1409,6 +1386,12 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "pakistan_a_sports",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         }
       ]
     },
@@ -1450,12 +1433,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "pakistan_a_sports",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
         },
         {
           "channel_id": "svezia_v_sport_premium",
@@ -2028,6 +2005,12 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "turchia_ht_spor",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         },
         {
           "channel_id": "turchia_s_sport",
@@ -4195,12 +4178,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "pakistan_a_sports",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
         },
         {
           "channel_id": "portogallo_sport_tv_3",
@@ -6647,29 +6624,6 @@
       ]
     },
     {
-      "id": "pallavolo:2027-01-02:rinascitalagonegro-svilupposudpalmi",
-      "start_utc": "2027-01-02T17:00:00Z",
-      "end_utc_est": "2027-01-02T19:05:00Z",
-      "date_rome": "2027-01-02",
-      "time_rome": "18:00",
-      "sport": "Pallavolo",
-      "competition": "SuperLega",
-      "title": "Sviluppo Sud Palmi - Rinascita Lagonegro",
-      "home": "Sviluppo Sud Palmi",
-      "away": "Rinascita Lagonegro",
-      "venue": "",
-      "note": "Massimo campionato italiano di pallavolo maschile • VBTV / Rai Sport / DAZN • SuperLega Credem Banca: tutte su VBTV, selezioni su Rai Sport e DAZN.",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "italia_vbtv",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
       "id": "rugby:2027-01-02:connacht-munster",
       "start_utc": "2027-01-02T17:15:00Z",
       "end_utc_est": "2027-01-02T19:10:00Z",
@@ -7020,29 +6974,6 @@
         },
         {
           "channel_id": "usa_espn_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
-      "id": "pallavolo:2027-01-02:consarravenna-unionnapoli",
-      "start_utc": "2027-01-02T17:30:00Z",
-      "end_utc_est": "2027-01-02T19:35:00Z",
-      "date_rome": "2027-01-02",
-      "time_rome": "18:30",
-      "sport": "Pallavolo",
-      "competition": "SuperLega",
-      "title": "Union Napoli - Consar Ravenna",
-      "home": "Union Napoli",
-      "away": "Consar Ravenna",
-      "venue": "",
-      "note": "Massimo campionato italiano di pallavolo maschile • VBTV / Rai Sport / DAZN • SuperLega Credem Banca: tutte su VBTV, selezioni su Rai Sport e DAZN.",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "italia_vbtv",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
@@ -7420,70 +7351,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
-      "id": "pallavolo:2027-01-02:dazn-vbtv",
-      "start_utc": "2027-01-02T19:30:00Z",
-      "end_utc_est": "2027-01-02T21:35:00Z",
-      "date_rome": "2027-01-02",
-      "time_rome": "20:30",
-      "sport": "Pallavolo",
-      "competition": "SuperLega",
-      "title": "DAZN - VBTV",
-      "home": "DAZN",
-      "away": "VBTV",
-      "venue": "",
-      "note": "Massimo campionato italiano di pallavolo maschile • VBTV / Rai Sport / DAZN • SuperLega Credem Banca: tutte su VBTV, selezioni su Rai Sport e DAZN.",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "italia_dazn_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "italia_vbtv",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
-      "id": "pallavolo:2027-01-02:milanovolley-perugia",
-      "start_utc": "2027-01-02T19:30:00Z",
-      "end_utc_est": "2027-01-02T21:35:00Z",
-      "date_rome": "2027-01-02",
-      "time_rome": "20:30",
-      "sport": "Pallavolo",
-      "competition": "SuperLega",
-      "title": "Perugia - Milano",
-      "home": "Perugia",
-      "away": "Milano",
-      "venue": "",
-      "note": "Massimo campionato italiano di pallavolo maschile • VBTV / Rai Sport / DAZN • SuperLega Credem Banca: tutte su VBTV, selezioni su Rai Sport e DAZN.",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "albania_supersport_4",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "italia_vbtv",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "serbia_arena_sport_4_rs",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
         }
       ]
     },
@@ -11573,52 +11440,6 @@
       ]
     },
     {
-      "id": "pallavolo:2027-01-03:belluno-domotekreggiocalabria",
-      "start_utc": "2027-01-03T15:00:00Z",
-      "end_utc_est": "2027-01-03T17:05:00Z",
-      "date_rome": "2027-01-03",
-      "time_rome": "16:00",
-      "sport": "Pallavolo",
-      "competition": "SuperLega",
-      "title": "Belluno - Domotek Reggio Calabria",
-      "home": "Belluno",
-      "away": "Domotek Reggio Calabria",
-      "venue": "",
-      "note": "Massimo campionato italiano di pallavolo maschile • VBTV / Rai Sport / DAZN • SuperLega Credem Banca: tutte su VBTV, selezioni su Rai Sport e DAZN.",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "italia_vbtv",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
-      "id": "pallavolo:2027-01-03:consolisfercbrescia-gruppofisiomedalemaenergymacerata",
-      "start_utc": "2027-01-03T15:00:00Z",
-      "end_utc_est": "2027-01-03T17:05:00Z",
-      "date_rome": "2027-01-03",
-      "time_rome": "16:00",
-      "sport": "Pallavolo",
-      "competition": "SuperLega",
-      "title": "Gruppo Fisiomed Alema Energy Macerata - Consoli Sferc Brescia",
-      "home": "Gruppo Fisiomed Alema Energy Macerata",
-      "away": "Consoli Sferc Brescia",
-      "venue": "",
-      "note": "Massimo campionato italiano di pallavolo maschile • VBTV / Rai Sport / DAZN • SuperLega Credem Banca: tutte su VBTV, selezioni su Rai Sport e DAZN.",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "italia_vbtv",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
       "id": "rugby:2027-01-03:northamptonsaints-salesharks",
       "start_utc": "2027-01-03T15:00:00Z",
       "end_utc_est": "2027-01-03T16:55:00Z",
@@ -12008,6 +11829,29 @@
       ]
     },
     {
+      "id": "pallavolo:2027-01-03:cisterna-padova",
+      "start_utc": "2027-01-03T15:50:00Z",
+      "end_utc_est": "2027-01-03T17:50:00Z",
+      "date_rome": "2027-01-03",
+      "time_rome": "16:50",
+      "sport": "Pallavolo",
+      "competition": "CEV Champions League",
+      "title": "Padova - Cisterna",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Massima competizione europea per club di pallavolo",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "italia_dazn_1_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
       "id": "basket:2027-01-03:derthonatortona-trieste",
       "start_utc": "2027-01-03T16:00:00Z",
       "end_utc_est": "2027-01-03T18:05:00Z",
@@ -12085,64 +11929,6 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
-        }
-      ]
-    },
-    {
-      "id": "pallavolo:2027-01-03:dazn-vbtv",
-      "start_utc": "2027-01-03T16:00:00Z",
-      "end_utc_est": "2027-01-03T18:05:00Z",
-      "date_rome": "2027-01-03",
-      "time_rome": "17:00",
-      "sport": "Pallavolo",
-      "competition": "SuperLega",
-      "title": "DAZN - VBTV",
-      "home": "DAZN",
-      "away": "VBTV",
-      "venue": "",
-      "note": "Massimo campionato italiano di pallavolo maschile • VBTV / Rai Sport / DAZN • SuperLega Credem Banca: tutte su VBTV, selezioni su Rai Sport e DAZN.",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "italia_dazn_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "italia_vbtv",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
-      "id": "pallavolo:2027-01-03:cisterna-padova",
-      "start_utc": "2027-01-03T16:00:00Z",
-      "end_utc_est": "2027-01-03T18:05:00Z",
-      "date_rome": "2027-01-03",
-      "time_rome": "17:00",
-      "sport": "Pallavolo",
-      "competition": "SuperLega",
-      "title": "Padova - Cisterna",
-      "home": "Padova",
-      "away": "Cisterna",
-      "venue": "",
-      "note": "Massimo campionato italiano di pallavolo maschile • VBTV / Rai Sport / DAZN • SuperLega Credem Banca: tutte su VBTV, selezioni su Rai Sport e DAZN.",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "italia_dazn_1_it",
-          "tier": "pay",
-          "pre_game_min": 10,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "italia_vbtv",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
         }
       ]
     },
@@ -12557,29 +12343,6 @@
       ]
     },
     {
-      "id": "pallavolo:2027-01-03:conadreggioemilia-essencehotelsfano",
-      "start_utc": "2027-01-03T16:30:00Z",
-      "end_utc_est": "2027-01-03T18:35:00Z",
-      "date_rome": "2027-01-03",
-      "time_rome": "17:30",
-      "sport": "Pallavolo",
-      "competition": "SuperLega",
-      "title": "Essence Hotels Fano - Conad Reggio Emilia",
-      "home": "Essence Hotels Fano",
-      "away": "Conad Reggio Emilia",
-      "venue": "",
-      "note": "Massimo campionato italiano di pallavolo maschile • VBTV / Rai Sport / DAZN • SuperLega Credem Banca: tutte su VBTV, selezioni su Rai Sport e DAZN.",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "italia_vbtv",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
       "id": "basket:2027-01-03:udine-venezia",
       "start_utc": "2027-01-03T17:00:00Z",
       "end_utc_est": "2027-01-03T19:05:00Z",
@@ -12796,98 +12559,6 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
-        }
-      ]
-    },
-    {
-      "id": "pallavolo:2027-01-03:abbapineto-alvainoxportoviro",
-      "start_utc": "2027-01-03T17:00:00Z",
-      "end_utc_est": "2027-01-03T19:05:00Z",
-      "date_rome": "2027-01-03",
-      "time_rome": "18:00",
-      "sport": "Pallavolo",
-      "competition": "SuperLega",
-      "title": "Alva Inox Porto Viro - Abba Pineto",
-      "home": "Alva Inox Porto Viro",
-      "away": "Abba Pineto",
-      "venue": "",
-      "note": "Massimo campionato italiano di pallavolo maschile • VBTV / Rai Sport / DAZN • SuperLega Credem Banca: tutte su VBTV, selezioni su Rai Sport e DAZN.",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "italia_vbtv",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
-      "id": "pallavolo:2027-01-03:civitanova-cuneo",
-      "start_utc": "2027-01-03T17:00:00Z",
-      "end_utc_est": "2027-01-03T19:05:00Z",
-      "date_rome": "2027-01-03",
-      "time_rome": "18:00",
-      "sport": "Pallavolo",
-      "competition": "SuperLega",
-      "title": "Civitanova - Cuneo",
-      "home": "Civitanova",
-      "away": "Cuneo",
-      "venue": "",
-      "note": "Massimo campionato italiano di pallavolo maschile • VBTV / Rai Sport / DAZN • SuperLega Credem Banca: tutte su VBTV, selezioni su Rai Sport e DAZN.",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "italia_vbtv",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
-      "id": "pallavolo:2027-01-03:grottazzolina-jvgioiadelcolle",
-      "start_utc": "2027-01-03T17:00:00Z",
-      "end_utc_est": "2027-01-03T19:05:00Z",
-      "date_rome": "2027-01-03",
-      "time_rome": "18:00",
-      "sport": "Pallavolo",
-      "competition": "SuperLega",
-      "title": "JV Gioia Del Colle - Grottazzolina",
-      "home": "JV Gioia Del Colle",
-      "away": "Grottazzolina",
-      "venue": "",
-      "note": "Massimo campionato italiano di pallavolo maschile • VBTV / Rai Sport / DAZN • SuperLega Credem Banca: tutte su VBTV, selezioni su Rai Sport e DAZN.",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "italia_vbtv",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
-      "id": "pallavolo:2027-01-03:monza-pratadipordenone",
-      "start_utc": "2027-01-03T17:00:00Z",
-      "end_utc_est": "2027-01-03T19:05:00Z",
-      "date_rome": "2027-01-03",
-      "time_rome": "18:00",
-      "sport": "Pallavolo",
-      "competition": "SuperLega",
-      "title": "Monza - Prata di Pordenone",
-      "home": "Monza",
-      "away": "Prata di Pordenone",
-      "venue": "",
-      "note": "Massimo campionato italiano di pallavolo maschile • VBTV / Rai Sport / DAZN • SuperLega Credem Banca: tutte su VBTV, selezioni su Rai Sport e DAZN.",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "italia_vbtv",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
         }
       ]
     },
@@ -13203,58 +12874,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
-      "id": "pallavolo:2027-01-03:raisport-vbtv",
-      "start_utc": "2027-01-03T17:30:00Z",
-      "end_utc_est": "2027-01-03T19:35:00Z",
-      "date_rome": "2027-01-03",
-      "time_rome": "18:30",
-      "sport": "Pallavolo",
-      "competition": "SuperLega",
-      "title": "Rai Sport - VBTV",
-      "home": "Rai Sport",
-      "away": "VBTV",
-      "venue": "",
-      "note": "Massimo campionato italiano di pallavolo maschile • VBTV / Rai Sport / DAZN • SuperLega Credem Banca: tutte su VBTV, selezioni su Rai Sport e DAZN.",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "italia_rai_sport",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "italia_vbtv",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
-      "id": "pallavolo:2027-01-03:trento-verona",
-      "start_utc": "2027-01-03T17:30:00Z",
-      "end_utc_est": "2027-01-03T19:35:00Z",
-      "date_rome": "2027-01-03",
-      "time_rome": "18:30",
-      "sport": "Pallavolo",
-      "competition": "SuperLega",
-      "title": "Trento - Verona",
-      "home": "Trento",
-      "away": "Verona",
-      "venue": "",
-      "note": "Massimo campionato italiano di pallavolo maschile • VBTV / Rai Sport / DAZN • SuperLega Credem Banca: tutte su VBTV, selezioni su Rai Sport e DAZN.",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "italia_vbtv",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
         }
       ]
     },
@@ -13664,35 +13283,6 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
-      "id": "pallavolo:2027-01-03:modena-piacenza",
-      "start_utc": "2027-01-03T18:00:00Z",
-      "end_utc_est": "2027-01-03T20:05:00Z",
-      "date_rome": "2027-01-03",
-      "time_rome": "19:00",
-      "sport": "Pallavolo",
-      "competition": "SuperLega",
-      "title": "Modena - Piacenza",
-      "home": "Modena",
-      "away": "Piacenza",
-      "venue": "",
-      "note": "Massimo campionato italiano di pallavolo maschile • VBTV / Rai Sport / DAZN • SuperLega Credem Banca: tutte su VBTV, selezioni su Rai Sport e DAZN.",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "italia_vbtv",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "serbia_arena_sport_4_rs",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
         }
       ]
     },
