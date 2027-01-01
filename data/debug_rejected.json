@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-31T23:57:08.663429Z",
-  "sample_count": 279,
+  "generated_at_utc": "2027-01-01T00:38:09.605498Z",
+  "sample_count": 280,
   "rejected": [
     {
       "date": "2027-01-02",
@@ -583,6 +583,56 @@
       "reason": "strict_no_fixture"
     },
     {
+      "date": "2027-01-01",
+      "time": "13:30",
+      "sport": "Calcio",
+      "title": "Championship New Year's Day Football",
+      "channel": "Sky Sports Football",
+      "country": "Inghilterra",
+      "source": "wheresthematch",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "16:00",
+      "sport": "Calcio",
+      "title": "Championship New Year's Day Football",
+      "channel": "Sky Sports+",
+      "country": "Inghilterra",
+      "source": "wheresthematch",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "18:30",
+      "sport": "Calcio",
+      "title": "Championship New Year's Day Football",
+      "channel": "Sky Sports Main Event",
+      "country": "Inghilterra",
+      "source": "wheresthematch",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "21:00",
+      "sport": "Calcio",
+      "title": "Premier League New Year's Day Football",
+      "channel": "Sky Sports Main Event",
+      "country": "Inghilterra",
+      "source": "wheresthematch",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "21:00",
+      "sport": "Calcio",
+      "title": "Premier League New Year's Day Football",
+      "channel": "Sky Sports Premier League",
+      "country": "Inghilterra",
+      "source": "wheresthematch",
+      "reason": "strict_no_fixture"
+    },
+    {
       "date": "2027-01-03",
       "time": "15:00",
       "sport": "Calcio",
@@ -697,56 +747,6 @@
       "time": "04:10",
       "sport": "Calcio",
       "title": "Roma - Barcellona 10/04/18",
-      "channel": "Sky Sport Calcio",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "06:00",
-      "sport": "Calcio",
-      "title": "Milan - Inter",
-      "channel": "Sky Sport Calcio",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "09:45",
-      "sport": "Calcio",
-      "title": "Regine D'inghilterra Le Italiane In Wsl",
-      "channel": "Sky Sport Calcio",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "10:15",
-      "sport": "Calcio",
-      "title": "Parte 1",
-      "channel": "Sky Sport Calcio",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "11:15",
-      "sport": "Calcio",
-      "title": "Parte 2",
-      "channel": "Sky Sport Calcio",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "strict_no_fixture"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "18:15",
-      "sport": "Calcio",
-      "title": "Globe Soccer Awards",
       "channel": "Sky Sport Calcio",
       "country": "Italia",
       "source": "epg:Italia",
@@ -1184,6 +1184,36 @@
     },
     {
       "date": "2027-01-01",
+      "time": "16:00",
+      "sport": "Calcio",
+      "title": "League Two New Year's Day Football",
+      "channel": "Sky Sports Football",
+      "country": "Inghilterra",
+      "source": "wheresthematch",
+      "reason": "excluded_division"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "16:00",
+      "sport": "Calcio",
+      "title": "League One New Year's Day Football",
+      "channel": "Sky Sports+",
+      "country": "Inghilterra",
+      "source": "wheresthematch",
+      "reason": "excluded_division"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "16:00",
+      "sport": "Calcio",
+      "title": "League Two New Year's Day Football",
+      "channel": "Sky Sports+",
+      "country": "Inghilterra",
+      "source": "wheresthematch",
+      "reason": "excluded_division"
+    },
+    {
+      "date": "2027-01-01",
       "time": "23:00",
       "sport": "Calcio",
       "title": "Hapoel Beer Sheva - Juventus",
@@ -1403,36 +1433,6 @@
       "reason": "excluded_division"
     },
     {
-      "date": "2027-01-01",
-      "time": "05:30",
-      "sport": "Basket",
-      "title": "NCAA. 2026/2027",
-      "channel": "Go3 Sport 3",
-      "country": "Lettonia",
-      "source": "epg:Lettonia",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "08:00",
-      "sport": "Basket",
-      "title": "NCAA. Gardner-Webb - Kentucky",
-      "channel": "Go3 Sport 1 LT",
-      "country": "Lituania",
-      "source": "epg:Lituania",
-      "reason": "excluded_division"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "10:00",
-      "sport": "Basket",
-      "title": "NCAA. Virginia - Clemson",
-      "channel": "Go3 Sport 1 LT",
-      "country": "Lituania",
-      "source": "epg:Lituania",
-      "reason": "excluded_division"
-    },
-    {
       "date": "2027-01-02",
       "time": "19:00",
       "sport": "Calcio",
@@ -1540,6 +1540,26 @@
       "channel": "NBA TV",
       "country": "USA",
       "source": "livesportsontv",
+      "reason": "block_keyword"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "05:00",
+      "sport": "Calcio",
+      "title": "A-League Men New Year's Day Football",
+      "channel": "TNT Sports 1",
+      "country": "Inghilterra",
+      "source": "wheresthematch",
+      "reason": "block_keyword"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "07:00",
+      "sport": "Calcio",
+      "title": "A-League Women New Year's Day Football",
+      "channel": "TNT Sports 2",
+      "country": "Inghilterra",
+      "source": "wheresthematch",
       "reason": "block_keyword"
     },
     {
@@ -1660,26 +1680,6 @@
       "channel": "MySports 10",
       "country": "Svizzera",
       "source": "epg:Svizzera",
-      "reason": "block_keyword"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "08:00",
-      "sport": "Pallavolo",
-      "title": "Volleyball Match",
-      "channel": "Sharjah Sports",
-      "country": "Emirati Arabi",
-      "source": "epg:Emirati Arabi",
-      "reason": "block_keyword"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "08:00",
-      "sport": "Pallavolo",
-      "title": "Volleyball Match",
-      "channel": "Sharjah Sports",
-      "country": "Emirati Arabi",
-      "source": "epg:Emirati Arabi",
       "reason": "block_keyword"
     },
     {
@@ -2788,6 +2788,16 @@
       "time": "00:00",
       "sport": "Basket",
       "title": "ACB league: Baskonia - Breogán",
+      "channel": "Go3 Sport 1 EE",
+      "country": "Estonia",
+      "source": "epg:Estonia",
+      "reason": "manual_hidden"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "00:00",
+      "sport": "Basket",
+      "title": "Napoli - Neptunas",
       "channel": "Go3 Sport 1 EE",
       "country": "Estonia",
       "source": "epg:Estonia",

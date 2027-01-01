@@ -1,6 +1,6 @@
 {
-  "aggiornato": "01/01/2027 01:05",
-  "totale": 40,
+  "aggiornato": "01/01/2027 01:42",
+  "totale": 41,
   "notizie": [
     {
       "titolo": "🏀 NBA Top Fantasy della notte: Donovan Mitchell (62,1 FP) · Top scorer Donovan Mitchell (42 PT)",
@@ -13,7 +13,7 @@
       "italia": false,
       "data_str": "31/12/2026",
       "ora_str": "20:00",
-      "ts": 1798761940,
+      "ts": 1798764116,
       "lingua": "IT"
     },
     {
@@ -27,7 +27,7 @@
       "italia": false,
       "data_str": "29/12/2026",
       "ora_str": "01:15",
-      "ts": 1798761930,
+      "ts": 1798764106,
       "lingua": "IT"
     },
     {
@@ -41,7 +41,7 @@
       "italia": false,
       "data_str": "29/12/2026",
       "ora_str": "01:15",
-      "ts": 1798761920,
+      "ts": 1798764096,
       "lingua": "IT"
     },
     {
@@ -55,8 +55,22 @@
       "italia": false,
       "data_str": "31/12/2026",
       "ora_str": "19:00",
-      "ts": 1798761910,
+      "ts": 1798764086,
       "lingua": "IT"
+    },
+    {
+      "titolo": "Thursday Night Football: Bud Dupree ufficialmente attivo, farà il suo debutto nei Bengals",
+      "titolo_orig": "Thursday Night Football: Bud Dupree officially active, will make his Bengals debut",
+      "riassunto": "I Bengals hanno elevato il guardalinee difensivo Bud Dupree per il Thursday Night Football. È ufficialmente attivo e farà il suo debutto con i Bengals contro i Ravens. Dupree si è unito alla squadra di allenamento dei Bengals domenica dopo essere stato rilasciato dai Chargers all'inizio di questo mese.",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-bud-dupree-officially-active-will-make-his-bengals-debut",
+      "fonte": "ProFootballTalk",
+      "categoria": "🏈 Fantasy NFL",
+      "tipo_fantasy": "Infortuni & Lineup",
+      "italia": false,
+      "data_str": "01/01/2027",
+      "ora_str": "01:03",
+      "ts": 1798761789,
+      "lingua": "Tradotta IT"
     },
     {
       "titolo": "2027 World Juniors: Hemming e Vanhanen evidenziano i migliori giocatori di Finlandia-Slovacchia",
@@ -154,20 +168,6 @@
       "data_str": "31/12/2026",
       "ora_str": "23:15",
       "ts": 1798755353,
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "DJ Moore e Dawson Knox rimangono fuori dallo studio di Bills",
-      "titolo_orig": "DJ Moore, Dawson Knox remain out of Bills' practice",
-      "riassunto": "Il ricevitore largo di Bills DJ Moore (ginocchio) è rimasto un non partecipante all'allenamento di giovedì. Moore ha evitato un grave infortunio nella vittoria di venerdì scorso sui Broncos, ma sembra probabile che i Bills adotteranno un approccio deliberato al suo ritorno per assicurarsi che sia in buona salute per la postseason. I Bills possono aggiudicarsi il n.",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dj-moore-dawson-knox-remain-out-of-bills-practice",
-      "fonte": "ProFootballTalk",
-      "categoria": "🏈 Fantasy NFL",
-      "tipo_fantasy": "Infortuni & Lineup",
-      "italia": false,
-      "data_str": "31/12/2026",
-      "ora_str": "23:04",
-      "ts": 1798754696,
       "lingua": "Tradotta IT"
     },
     {
@@ -325,6 +325,76 @@
       "lingua": "Tradotta IT"
     },
     {
+      "titolo": "Dejounte Murray: ora elencato come discutibile",
+      "titolo_orig": "Dejounte Murray: Now listed as questionable",
+      "riassunto": "Murray (malattia) è indicato come discutibile per la partita di giovedì contro i Knicks.",
+      "url": "https://www.rotowire.com//basketball/player/dejounte-murray-3856",
+      "fonte": "RotoWire • NBA",
+      "categoria": "🏀 Fantasy NBA",
+      "tipo_fantasy": "Infortuni & Lineup",
+      "italia": false,
+      "data_str": "31/12/2026",
+      "ora_str": "05:26",
+      "ts": 1798691160,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Michael Porter: Di nuovo fuori giovedì",
+      "titolo_orig": "Michael Porter: Out again Thursday",
+      "riassunto": "Porter (malattia) sarà indisponibile per la partita di giovedì contro i Lakers.",
+      "url": "https://www.rotowire.com//basketball/player/michael-porter-4375",
+      "fonte": "RotoWire • NBA",
+      "categoria": "🏀 Fantasy NBA",
+      "tipo_fantasy": "Infortuni & Lineup",
+      "italia": false,
+      "data_str": "31/12/2026",
+      "ora_str": "05:20",
+      "ts": 1798690800,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Jayson Tatum: Discutibile per venerdì",
+      "titolo_orig": "Jayson Tatum: Questionable for Friday",
+      "riassunto": "Tatum (riposo) è discutibile per la partita di venerdì contro lo Utah, riferisce Bobby Krivitsky di Forbes.com.",
+      "url": "https://www.rotowire.com//basketball/player/jayson-tatum-4108",
+      "fonte": "RotoWire • NBA",
+      "categoria": "🏀 Fantasy NBA",
+      "tipo_fantasy": "Infortuni & Lineup",
+      "italia": false,
+      "data_str": "31/12/2026",
+      "ora_str": "05:14",
+      "ts": 1798690440,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Emanuel Wilson: completa l'allenamento di giovedì",
+      "titolo_orig": "Emanuel Wilson: Logs full practice Thursday",
+      "riassunto": "Wilson (spalla) si è allenato intensamente giovedì, riporta John Boyle del sito ufficiale dei Seahawks.",
+      "url": "https://www.rotowire.com//football/player/emanuel-wilson-17593",
+      "fonte": "RotoWire • NFL",
+      "categoria": "🏈 Fantasy NFL",
+      "tipo_fantasy": "Infortuni & Lineup",
+      "italia": false,
+      "data_str": "31/12/2026",
+      "ora_str": "05:05",
+      "ts": 1798689900,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Jusuf Nurkic: Rimane fuori per venerdì",
+      "titolo_orig": "Jusuf Nurkic: Remains sidelined for Friday",
+      "riassunto": "Nurkic (piede) sarà indisponibile per la partita di venerdì contro i Celtics.",
+      "url": "https://www.rotowire.com//basketball/player/jusuf-nurkic-3580",
+      "fonte": "RotoWire • NBA",
+      "categoria": "🏀 Fantasy NBA",
+      "tipo_fantasy": "Infortuni & Lineup",
+      "italia": false,
+      "data_str": "31/12/2026",
+      "ora_str": "05:02",
+      "ts": 1798689720,
+      "lingua": "Tradotta IT"
+    },
+    {
       "titolo": "Zach Charbonnet: Un'altra pratica completa",
       "titolo_orig": "Zach Charbonnet: Another full practice",
       "riassunto": "Charbonnet (commozione cerebrale) ha partecipato giovedì all'allenamento completo, riferisce il sito ufficiale di John Boyle dei Seahawks.",
@@ -336,34 +406,6 @@
       "data_str": "31/12/2026",
       "ora_str": "05:00",
       "ts": 1798689600,
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Joel Embiid: Rapporto infortuni inattivo per venerdì",
-      "titolo_orig": "Joel Embiid: Off injury report for Friday",
-      "riassunto": "Embiid (caviglia) non è elencato nel rapporto sugli infortuni prima della partita di venerdì a Milwaukee.",
-      "url": "https://www.rotowire.com//basketball/player/joel-embiid-3572",
-      "fonte": "RotoWire • NBA",
-      "categoria": "🏀 Fantasy NBA",
-      "tipo_fantasy": "Infortuni & Lineup",
-      "italia": false,
-      "data_str": "31/12/2026",
-      "ora_str": "04:15",
-      "ts": 1798686900,
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "VJ Edgecombe: Incerto per venerdì",
-      "titolo_orig": "VJ Edgecombe: Iffy for Friday",
-      "riassunto": "Edgecombe (contusione della colonna lombare) è discutibile per la partita di venerdì a Milwaukee, riferisce Austin Krell di Vertical 76.",
-      "url": "https://www.rotowire.com//basketball/player/vj-edgecombe-6550",
-      "fonte": "RotoWire • NBA",
-      "categoria": "🏀 Fantasy NBA",
-      "tipo_fantasy": "Infortuni & Lineup",
-      "italia": false,
-      "data_str": "31/12/2026",
-      "ora_str": "04:09",
-      "ts": 1798686540,
       "lingua": "Tradotta IT"
     },
     {
@@ -392,20 +434,6 @@
       "data_str": "31/12/2026",
       "ora_str": "03:50",
       "ts": 1798685400,
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Christian McCaffrey: DNP per problema 'renale'",
-      "titolo_orig": "Christian McCaffrey: DNP due to 'kidney' issue",
-      "riassunto": "McCaffrey non si è allenato giovedì a causa di un problema \"renale\", riferisce Matt Maiocco della NBC Sports Bay Area.",
-      "url": "https://www.rotowire.com//football/player/christian-mccaffrey-11690",
-      "fonte": "RotoWire • NFL",
-      "categoria": "🏈 Fantasy NFL",
-      "tipo_fantasy": "Infortuni & Lineup",
-      "italia": false,
-      "data_str": "31/12/2026",
-      "ora_str": "03:43",
-      "ts": 1798684980,
       "lingua": "Tradotta IT"
     },
     {
@@ -476,20 +504,6 @@
       "data_str": "30/12/2026",
       "ora_str": "12:03",
       "ts": 1798628582,
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Il breakout di Cooper Flagg continua con la storica tripla doppia da 39 punti, ma subisce un infortunio al braccio",
-      "titolo_orig": "Cooper Flagg breakout continues with historic 39-point triple-double, but sustains late arm injury",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOZ1FDMVpyRzRhcENySlhoNFA3SmJCQjV5ZHRwdEZHRHlYRldWTjAyeXREaEhRZGNoeHFFcjByN2dMZTA4R01NXy0xMElIUEp2N3JXdVJGOVJzVk1kYldnMF9zRW1WVUhDSFNrTDdnSENZaHFGZm1tQ0FGT1p1Wk9sTzNqV1RDY1FYUHJNdHEyT2dTbFhRb05HTGFSZm8wbTdKSTlvRkN1VXQzeUlIaERXZnNSU3pEbkxwOUgzTTNBYThqNGcyYnF2NFdvaG5SUkJTSDN5UDJ5c2tFQXJORTdFby1wSF92UQ?oc=5",
-      "fonte": "Yahoo",
-      "categoria": "🏀 Fantasy NBA",
-      "tipo_fantasy": "Infortuni & Lineup",
-      "italia": false,
-      "data_str": "30/12/2026",
-      "ora_str": "05:55",
-      "ts": 1798606500,
       "lingua": "Tradotta IT"
     },
     {
