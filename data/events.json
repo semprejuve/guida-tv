@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2027-01-01T01:23:56.475353Z",
+  "generated_at_utc": "2027-01-01T01:27:26.092018Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
   "count": 210,
@@ -4470,12 +4470,6 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "pakistan_a_sports",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
           "channel_id": "portogallo_sport_tv_3",
           "tier": "pay",
           "pre_game_min": 5,
@@ -7576,12 +7570,6 @@
           "source_kind": "fixture_api"
         },
         {
-          "channel_id": "indonesia_antv",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
           "channel_id": "indonesia_vidio",
           "tier": "pay",
           "pre_game_min": 0,
@@ -9181,7 +9169,7 @@
       "home": "Golden State Warriors",
       "away": "Brooklyn Nets",
       "venue": "Chase Center",
-      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Golden State Warriors (17-17) vs Brooklyn Nets (12-21) • Impianto: Chase Center (San Francisco)",
+      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Golden State Warriors (17-17) vs Brooklyn Nets (13-21) • Impianto: Chase Center (San Francisco)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -10009,12 +9997,6 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "dazn_free_italia_dazn_app_gratis_it",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "estonia_go3_sport_2_ee",
           "tier": "pay",
           "pre_game_min": 0,
@@ -10043,12 +10025,6 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "indonesia_antv",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
         },
         {
           "channel_id": "indonesia_vidio",
@@ -12279,12 +12255,6 @@
           "tier": "pay",
           "pre_game_min": 30,
           "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "indonesia_antv",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
         },
         {
           "channel_id": "indonesia_vidio",

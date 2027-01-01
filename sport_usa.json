@@ -1,7 +1,59 @@
 {
-  "aggiornato": "01/01/2027 02:02",
-  "totale": 48,
+  "aggiornato": "01/01/2027 02:34",
+  "totale": 54,
   "notizie": [
+    {
+      "titolo": "TreVeyon Henderson unable to practice Thursday",
+      "titolo_orig": "",
+      "riassunto": "New England Patriots RB TreVeyon Henderson (illness) did not practice Thursday, Dec. 31. SOURCE: Patriots.com Why it Matters: Henderson is still not practicing due to an illness that has sidelined since Week 7, and a return to action in Week 17 seems unlikely. If Henderson is cleared to return, he could be a RB3 against the Broncos.",
+      "url": "https://sports.yahoo.com/nfl/articles/treveyon-henderson-unable-practice-thursday-011652633.html",
+      "fonte": "Yahoo Sports • NFL",
+      "categoria": "🏈 NFL",
+      "italia": false,
+      "data_str": "01/01/2027",
+      "ora_str": "02:16",
+      "ts": 1798766212,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "10 moments that defined the Patriots’ 2026",
+      "titolo_orig": "",
+      "riassunto": "Between a Super Bowl appearance, some major roster decisions, a tabloid-style off-field saga dominating the offseason, and an on-field product producing a wide range of outcomes, 2026 was an eventful year for the New England Patriots. On Thursday, however, it will come to an end.",
+      "url": "https://sports.yahoo.com/nfl/articles/10-moments-defined-patriots-2026-010417021.html",
+      "fonte": "Yahoo Sports • NFL",
+      "categoria": "🏈 NFL",
+      "italia": false,
+      "data_str": "01/01/2027",
+      "ora_str": "02:04",
+      "ts": 1798765457,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Darius Garland acknowledges trade from Cavs was ‘right decision’ for everyone",
+      "titolo_orig": "",
+      "riassunto": "Dec 31, 2026; Cleveland, Ohio, USA; Los Angeles Clippers guard Darius Garland (10) celebrates after hitting a three point basket against the Cleveland Cavaliers during the first half at Rocket Arena. Mandatoryised by the trade that sent him from the Cleveland Cavaliers to the Los Angeles Clippers last February.",
+      "url": "https://sports.yahoo.com/nba/articles/darius-garland-acknowledges-trade-cavs-010000327.html",
+      "fonte": "Yahoo Sports • NBA",
+      "categoria": "🏀 NBA",
+      "italia": false,
+      "data_str": "01/01/2027",
+      "ora_str": "02:00",
+      "ts": 1798765200,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "NBA on Sportsnet: Heat vs. Thunder",
+      "titolo_orig": "",
+      "riassunto": "On the back of a four-game win streak, the Oklahoma City Thunder play host to the Miami Heat, who are coasting through a four-game slump. Catch the action on Sportsnet ONE and Sportsnet+ at 8 p.m. ET / 6 p.m. PCT.",
+      "url": "https://www.sportsnet.ca/basketball/nba/games/39837328-3b65-4108-bd0a-f1aa43bf6259/",
+      "fonte": "Sportsnet CA",
+      "categoria": "🏀 NBA",
+      "italia": false,
+      "data_str": "01/01/2027",
+      "ora_str": "01:57",
+      "ts": 1798765032,
+      "lingua": "Tradotta IT"
+    },
     {
       "titolo": "Punti di atterraggio di Draymond Green: la classifica si adatta meglio al quattro volte campione NBA dopo lo scambio di Anthony Davis",
       "titolo_orig": "Draymond Green landing spots: Ranking best fits for four-time NBA champion after Anthony Davis trade",
@@ -68,19 +120,6 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Thursday Night Football: discussione tra Baltimore Ravens e Cincinnati Bengals e informazioni sul gioco",
-      "titolo_orig": "Thursday Night Football: Baltimore Ravens Vs Cincinnati Bengals Discussion & Game Information",
-      "riassunto": "Joe Burrow n. 9 dei Cincinnati Bengals si arrampica con la palla contro i Baltimore Ravens durante il primo quarto all'M&T Bank Stadium il 25 ottobre 2026 a Baltimora, nel Maryland. Per i More Ravens di Capodanno, la posta in gioco per l'incontro della Settimana 17 di stasera è chiara.",
-      "url": "https://sports.yahoo.com/nfl/articles/thursday-night-football-baltimore-ravens-001500857.html",
-      "fonte": "Yahoo Sports • NFL",
-      "categoria": "🏈 NFL",
-      "italia": false,
-      "data_str": "01/01/2027",
-      "ora_str": "01:15",
-      "ts": 1798762500,
-      "lingua": "Tradotta IT"
-    },
-    {
       "titolo": "Canadiens, Lightning inizia il nuovo anno su strade divergenti",
       "titolo_orig": "Canadiens, Lightning begin new year on divergent paths",
       "riassunto": "Fino ad ora, i Canadien e i Lightning hanno tracciato percorsi paralleli per arrivare testa a testa in classifica. Ma questa sembrava una partita che ha mandato entrambe le squadre su diversi poli di un bivio.",
@@ -94,16 +133,16 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Mason Rudolph non potrà allenarsi giovedì",
-      "titolo_orig": "Mason Rudolph unable to practice Thursday",
-      "riassunto": "Il quarterback dei Pittsburgh Steelers Mason Rudolph (bicipite femorale) non ha partecipato agli allenamenti giovedì 31 dicembre. FONTE: Teresa Varley – Steelers.com Perché è importante: Rudolph dovrebbe saltare almeno un'altra partita a causa dell'infortunio, quindi Drew Allar è in linea per iniziare nella settimana 17.",
-      "url": "https://sports.yahoo.com/nfl/articles/mason-rudolph-unable-practice-thursday-000940740.html",
-      "fonte": "Yahoo Sports • NFL",
-      "categoria": "🏈 NFL",
+      "titolo": "L'ultimo passo della NHL Winter Classic nella crescita dell'hockey nello Utah",
+      "titolo_orig": "NHL Winter Classic latest step in growing hockey in Utah",
+      "riassunto": "SALT LAKE CITY (AP) – Ospitare la NHL Winter Classic è semplicemente l’ultimo passo nella costruzione di una fiorente comunità di hockey nello Utah. I fan si sono riversati con entusiasmo in massa per assistere a uno scontro chiave di divisione tra Utah Mammoth e Colorado Avalanche al Rice-Eccles Stadium alla vigilia di Capodanno.",
+      "url": "https://sports.yahoo.com/nhl/articles/nhl-winter-classic-latest-step-000712477.html",
+      "fonte": "Yahoo Sports • NHL",
+      "categoria": "🏒 NHL",
       "italia": false,
       "data_str": "01/01/2027",
-      "ora_str": "01:09",
-      "ts": 1798762180,
+      "ora_str": "01:07",
+      "ts": 1798762032,
       "lingua": "Tradotta IT"
     },
     {
@@ -133,6 +172,19 @@
       "lingua": "Tradotta IT"
     },
     {
+      "titolo": "Instant Analysis: I Blues raddoppiano i Golden Knights 4-2 grazie alla forza del solido secondo periodo, bloccando nuovamente la partita nel terzo alla fine del 2026",
+      "titolo_orig": "Instant Analysis: Blues Double Up Golden Knights 4-2 On Strength of Solid Second Period, Locking Game Down Again In Third To End 2026",
+      "riassunto": "C'erano molte somiglianze tra i St. Louis Blues all'inizio della partita contro i Vegas Golden Knights che hai visto martedì. Nella sconfitta per 5-3 contro i Colorado Avalanche, hanno recuperato tre diversi deficit di un gol, ma un quarto era troppo.",
+      "url": "https://sports.yahoo.com/nhl/articles/instant-analysis-blues-double-golden-232351282.html",
+      "fonte": "Yahoo Sports • NHL",
+      "categoria": "🏒 NHL",
+      "italia": false,
+      "data_str": "01/01/2027",
+      "ora_str": "00:23",
+      "ts": 1798759431,
+      "lingua": "Tradotta IT"
+    },
+    {
       "titolo": "Madden Iamaleava, vendicato, guida l'UCLA alla disfatta della SMU al Sun Bowl per l'undicesima vittoria da record scolastico",
       "titolo_orig": "Vindicated Madden Iamaleava leads UCLA to Sun Bowl rout of SMU for school-record 11th win",
       "riassunto": "Il ricevitore largo dell'UCLA Leland Smith, a sinistra, fa una presa davanti al cornerback della SMU Javion Holiday nella prima metà della vittoria per 30-0 dei Bruins al Sun Bowl giovedì. (Ryan Romero / Associated Press) Una vittoria da record per una stagione da record. NO.",
@@ -159,32 +211,6 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Hawks 128, Bucks 111: “I giovani si divertono”",
-      "titolo_orig": "Hawks 128, Bucks 111: “Young guys are balling”",
-      "riassunto": "ent. Avviso di copyright obbligatorio: Copyright 2026 NBAE | NBAE tramite Getty Images I Milwaukee Bucks sono caduti contro gli Atlanta Hawks 128-111 alla vigilia di Capodanno, estendendo la loro serie di sconfitte consecutive a 12 partite.",
-      "url": "https://sports.yahoo.com/nba/articles/hawks-128-bucks-111-young-224915117.html",
-      "fonte": "Yahoo Sports • NBA",
-      "categoria": "🏀 NBA",
-      "italia": false,
-      "data_str": "31/12/2026",
-      "ora_str": "23:49",
-      "ts": 1798757355,
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "L'UCLA ottiene una vittoria storica con l'esclusione della SMU dal Sun Bowl",
-      "titolo_orig": "UCLA notches historic victory with Sun Bowl shutout of SMU",
-      "riassunto": "EL PASO, Texas – L'UCLA ha portato la sua stagione a 11. In una degna conclusione di un 2026 speciale, i Bruins n. 15 hanno dominato l'SMU impoverito di defezioni, 30-0, giovedì al Sun Bowl, ottenendo la loro undicesima vittoria, la più grande di qualsiasi stagione nella storia della scuola.",
-      "url": "https://sports.yahoo.com/college-football/articles/ucla-notches-historic-victory-sun-224620468.html",
-      "fonte": "Yahoo Sports • NFL",
-      "categoria": "🎓 NCAA",
-      "italia": false,
-      "data_str": "31/12/2026",
-      "ora_str": "23:46",
-      "ts": 1798757180,
-      "lingua": "Tradotta IT"
-    },
-    {
       "titolo": "Pronostico Bengals vs Ravens: Baltimora può fare spoiler mentre Cincy spera di conquistare l'AFC North?",
       "titolo_orig": "Bengals vs. Ravens prediction: Can Baltimore play spoiler as Cincy hopes to clinch AFC North?",
       "riassunto": "I Bengals possono aggiudicarsi il titolo della divisione AFC North al \"Thursday Night Football\", ma i Ravens vengono da una vittoria a sorpresa contro gli Steelers",
@@ -195,19 +221,6 @@
       "data_str": "31/12/2026",
       "ora_str": "23:33",
       "ts": 1798756416,
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Recensione giocatore 2026 n. 28: Gerardo Carrillo",
-      "titolo_orig": "2026 Player Review # 28: Gerardo Carrillo",
-      "riassunto": "Gerardo Carrillo esulta dopo aver sconfitto i Pirates al dodicesimo inning.. Voto: 4.49 [distribuzione: scarso (3-), eccellente (8+)] Statistiche 2026: Luglio e Agosto: lanciatore di rilievo in 11 partite, 17 IP, 1.06 ERA, 20 SO, 14 BB Settembre: lanciatore di rilievo in 2 partite, 0.1 IP, 162.00 ERA, 1 SO, 2 BB Data di nascita: 13/09/1998 Guadagno 2026: $73.000 Stato 2027: Pre-arbitrato...",
-      "url": "https://sports.yahoo.com/mlb/articles/2026-player-review-28-gerardo-210000102.html",
-      "fonte": "Yahoo Sports • MLB",
-      "categoria": "⚾ MLB",
-      "italia": false,
-      "data_str": "31/12/2026",
-      "ora_str": "22:00",
-      "ts": 1798750800,
       "lingua": "Tradotta IT"
     },
     {
@@ -328,6 +341,19 @@
       "lingua": "Tradotta IT"
     },
     {
+      "titolo": "FanGraphs Q&A and Sunday Notes: The Best Quotes Of 2026",
+      "titolo_orig": "",
+      "riassunto": "In 2026, I once again had an opportunity to interview numerous people within the game. Many of their words were shared in my Sunday Notes column, while others came via my Talks Hitting series, Challenging Career Quiz series, and an assortment of Q&As and feature stories.",
+      "url": "https://blogs.fangraphs.com/fangraphs-qa-and-sunday-notes-the-best-quotes-of-2026/",
+      "fonte": "FanGraphs",
+      "categoria": "⚾ MLB",
+      "italia": false,
+      "data_str": "31/12/2026",
+      "ora_str": "15:00",
+      "ts": 1798725640,
+      "lingua": "Tradotta IT"
+    },
+    {
       "titolo": "Partita NBA All-Star 2027: scegliamo il roster completo per la Eastern Conference",
       "titolo_orig": "2027 NBA All-Star Game: Picking the full roster for the Eastern Conference",
       "riassunto": "Abbiamo blocchi facili come Giannis Antetokounmpo e Jayson Tatum, ma chi altro completa il campo?",
@@ -351,6 +377,32 @@
       "data_str": "31/12/2026",
       "ora_str": "14:20",
       "ts": 1798723221,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Questa settimana in curiosità sportive: 31 dicembre 2026",
+      "titolo_orig": "This Week in Sports Trivia: Dec. 31, 2026",
+      "riassunto": "Con quanta attenzione hai seguito le notizie sportive questa settimana? Scopri e metti alla prova le tue conoscenze rispondendo al quiz settimanale di The Athletic.",
+      "url": "https://www.nytimes.com/athletic/7898603/2026/12/31/this-week-in-sports-trivia-december-31-2026/",
+      "fonte": "The Athletic • MLB",
+      "categoria": "⚾ MLB",
+      "italia": false,
+      "data_str": "31/12/2026",
+      "ora_str": "13:00",
+      "ts": 1798718417,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Lo mejor de BP 2026: ¿Los Brewers y los Rays son ejemplos del béisbol pequeño?",
+      "titolo_orig": "",
+      "riassunto": "Traducido por Marco Gámez Esta Serie Mundial, más que ninguna otra que se recuerde recientemente, ha estado dominada por dos narrativas: el ascenso de los mercados pequeños (¡espero que Dodgers y Yankees hayan disfrutado viéndola desde sus mansiones!) y el triunfo del beisbol basado en tocar la bola, contacto y velocidad.",
+      "url": "https://www.baseballprospectus.com/en-espanol/article/112020/lo-mejor-de-bp-2026-los-brewers-y-los-rays-son-ejemplos-del-beisbol-pequeno/",
+      "fonte": "Baseball Prospectus",
+      "categoria": "⚾ MLB",
+      "italia": false,
+      "data_str": "31/12/2026",
+      "ora_str": "12:03",
+      "ts": 1798715020,
       "lingua": "Tradotta IT"
     },
     {
@@ -406,19 +458,6 @@
       "lingua": "IT"
     },
     {
-      "titolo": "George Gervin incoraggia Victor Wembanyama a cancellare il suo record",
-      "titolo_orig": "George Gervin encourage Victor Wembanyama à effacer son record",
-      "riassunto": "Victor Wembanyama potrebbe diventare stasera il primo giocatore nella storia degli Spurs a mettere insieme 19 partite con 25 punti o più. E George Gervin, l'attuale co-detentore del record, sta proprio aspettando questo! Con i suoi 25 punti segnati martedì a Memphis, Victor Wembanyama ha eguagliato un record vecchio di quasi 47 anni nella storia degli Spurs.",
-      "url": "https://www.basketusa.com/news/983358/george-gervin-encourage-victor-wembanyama-a-effacer-son-record/",
-      "fonte": "BasketUSA",
-      "categoria": "🏀 NBA",
-      "italia": false,
-      "data_str": "31/12/2026",
-      "ora_str": "08:46",
-      "ts": 1798703202,
-      "lingua": "Tradotta IT"
-    },
-    {
       "titolo": "Un mese perfetto per i Celtics, il primo dal 1959!",
       "titolo_orig": "Un mois parfait pour les Celtics, une première depuis 1959!",
       "riassunto": "NBA – Imbattuti a dicembre, i Celtics hanno appena completato il secondo mese perfetto della loro storia. Uno spettacolo che non eseguivano dal dicembre del 1959! Bisogna tornare indietro all'epoca di Bill Russell e Bob Cousy per trovare tracce di una prestazione del genere tra i Celtics.",
@@ -432,6 +471,19 @@
       "lingua": "Tradotta IT"
     },
     {
+      "titolo": "George Gervin incoraggia Victor Wembanyama a cancellare il suo record",
+      "titolo_orig": "George Gervin encourage Victor Wembanyama à effacer son record",
+      "riassunto": "Victor Wembanyama potrebbe diventare stasera il primo giocatore nella storia degli Spurs a mettere insieme 19 partite con 25 punti o più. E George Gervin, l'attuale co-detentore del record, sta proprio aspettando questo! Con i suoi 25 punti segnati martedì a Memphis, Victor Wembanyama ha eguagliato un record vecchio di quasi 47 anni nella storia degli Spurs.",
+      "url": "https://www.basketusa.com/news/983358/george-gervin-encourage-victor-wembanyama-a-effacer-son-record/",
+      "fonte": "BasketUSA",
+      "categoria": "🏀 NBA",
+      "italia": false,
+      "data_str": "31/12/2026",
+      "ora_str": "07:46",
+      "ts": 1798699602,
+      "lingua": "Tradotta IT"
+    },
+    {
       "titolo": "Girone dei playoff del College Football 2026: programma del campo con punteggi, date, orari del calcio d'inizio nei quarti di finale",
       "titolo_orig": "2026 College Football Playoff bracket: Schedule for field with scores, dates, kickoff times in quarterfinals",
       "riassunto": "Come vengono impostate le 11 partite dei College Football Playoff a 12 squadre all'inizio della postseason",
@@ -442,6 +494,19 @@
       "data_str": "31/12/2026",
       "ora_str": "05:21",
       "ts": 1798690867,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Why Andy Pettitte deserves to be a Hall of Famer",
+      "titolo_orig": "",
+      "riassunto": "Is Andy Pettitte a Hall of Famer? For some, the answer is an immediate no, regardless of any evidence presented. And there are reasons why he hasn't garnered a lot of support on previous Baseball Hall of Fame ballots. Pettitte was consistently good but never otherworldly great during his 18-year",
+      "url": "https://www.mlb.com/news/andy-pettitte-baseball-hall-of-fame-case",
+      "fonte": "MLB.com",
+      "categoria": "⚾ MLB",
+      "italia": false,
+      "data_str": "31/12/2026",
+      "ora_str": "04:16",
+      "ts": 1798686960,
       "lingua": "Tradotta IT"
     },
     {
@@ -471,42 +536,16 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "\"Non siamo mai stati vicini\": BriseBois di Lightning parla dell'estensione di Kucherov",
-      "titolo_orig": "‘We were never close’: Lightning’s BriseBois on Kucherov extension talks",
-      "riassunto": "Il direttore generale dei Tampa Bay Lightning Julien BriseBois discute della sospensione di Nikita Kucherov, affermando che le due parti non sono mai state vicine a un prolungamento, nonostante fosse una priorità.",
-      "url": "https://www.sportsnet.ca/nhl/video/we-were-never-close-lightnings-brisebois-on-kucherov-extension-talks/",
-      "fonte": "Sportsnet CA",
-      "categoria": "🏒 NHL",
-      "italia": false,
-      "data_str": "31/12/2026",
-      "ora_str": "00:35",
-      "ts": 1798673757,
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Cooper di Lightning parla della ripetuta assenza di Kucherov ai rigori",
-      "titolo_orig": "Lightning’s Cooper speaks on Kucherov’s repeated shootout absence",
-      "riassunto": "L'allenatore dei Tampa Bay Lightning Jon Cooper parla di Nikita Kucherov e del motivo per cui la sua squadra ha faticato ai calci di rigore.",
-      "url": "https://www.sportsnet.ca/nhl/video/lightnings-cooper-speaks-on-kucherovs-repeated-shootout-absence/",
-      "fonte": "Sportsnet CA",
+      "titolo": "Nikita Kucherov, MVP in carica della NHL, sospeso senza stipendio da Lightning mentre la squadra cerca uno \"scambio adatto\"",
+      "titolo_orig": "Nikita Kucherov, reigning NHL MVP, suspended without pay by Lightning as team looks for 'suitable trade'",
+      "riassunto": "Kucherov ha richiesto uno scambio all'inizio della stagione e le cose sono precipitate martedì sera",
+      "url": "https://www.cbssports.com/nhl/news/nikita-kucherov-suspension-trade-lightning-landing-spots/",
+      "fonte": "CBS Sports • NHL",
       "categoria": "🏒 NHL",
       "italia": false,
       "data_str": "30/12/2026",
-      "ora_str": "22:56",
-      "ts": 1798667785,
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Voci su Draymond Green: perché uno scambio o un buyout potrebbero non essere le uniche opzioni dopo l'accordo di successo dei Wizards",
-      "titolo_orig": "Draymond Green rumors: Why a trade or a buyout may not be the only options after Wizards blockbuster deal",
-      "riassunto": "Se i Wizards non riescono a trovare una squadra per prendere Green come terza squadra, secondo quanto riferito cercheranno di convincerlo a giocare l'anno a Washington",
-      "url": "https://www.cbssports.com/nba/news/draymond-green-rumors-wizards-trade-buyout/",
-      "fonte": "CBS Sports • NBA",
-      "categoria": "🏀 NBA",
-      "italia": false,
-      "data_str": "30/12/2026",
-      "ora_str": "22:31",
-      "ts": 1798666319,
+      "ora_str": "22:57",
+      "ts": 1798667867,
       "lingua": "Tradotta IT"
     },
     {
@@ -520,32 +559,6 @@
       "data_str": "30/12/2026",
       "ora_str": "21:56",
       "ts": 1798664207,
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Il fulmine sospende Kucherov per comportamento non conforme agli standard della squadra",
-      "titolo_orig": "Lightning suspend Kucherov for behaviour that fell short of team standards",
-      "riassunto": "I Lightning stanno sospendendo Nikita Kucherov dopo un'interazione apparentemente accesa con l'allenatore Jon Cooper nella sconfitta ai rigori di martedì contro i Nashville Predators, ha riferito mercoledì Elliotte Friedman di Sportsnet.",
-      "url": "https://www.sportsnet.ca/nhl/article/lightning-suspend-kucherov-for-behaviour-that-fell-short-of-team-standards/",
-      "fonte": "Sportsnet CA",
-      "categoria": "🏒 NHL",
-      "italia": false,
-      "data_str": "30/12/2026",
-      "ora_str": "21:47",
-      "ts": 1798663657,
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Le fiamme prospettano che i paralleli di Wyttenbach con Gaudreau vadano oltre il ghiaccio",
-      "titolo_orig": "Flames prospect Wyttenbach’s parallels to Gaudreau go beyond the ice",
-      "riassunto": "Ci sono molti paralleli tra Johnny Gaudreau e Ethan Wyttenbach. Ali sottodimensionate con elevata capacità tecnica, selezioni tardive dei Flames e un talento per strappare a qualunque livello si trovino. Ma le loro somiglianze vanno oltre il ghiaccio, scrive Eric Francis.",
-      "url": "https://www.sportsnet.ca/world-juniors/article/flames-prospect-wyttenbachs-parallels-to-gaudreau-go-beyond-the-ice/",
-      "fonte": "Sportsnet CA",
-      "categoria": "🏒 NHL",
-      "italia": false,
-      "data_str": "30/12/2026",
-      "ora_str": "19:40",
-      "ts": 1798656051,
       "lingua": "Tradotta IT"
     },
     {
@@ -588,6 +601,58 @@
       "lingua": "Tradotta IT"
     },
     {
+      "titolo": "Lo mejor de BP 2026: Evaluando a Parker Messick con la curva de los novatos",
+      "titolo_orig": "",
+      "riassunto": "Traducido por Miguel Boada Nájera Kevin McGonigle fue elegido como el Novato del Año de la Liga Americana el 9 de noviembre, y se lo merecía. Por estadísticas, tuvo la meior temporada de un novato en cualquiera de las dos ligas desde la de Aaron Judge en 2017.",
+      "url": "https://www.baseballprospectus.com/en-espanol/article/111998/lo-mejor-de-bp-2026-evaluando-a-parker-messick-con-la-curva-de-los-novatos/",
+      "fonte": "Baseball Prospectus",
+      "categoria": "⚾ MLB",
+      "italia": false,
+      "data_str": "30/12/2026",
+      "ora_str": "12:03",
+      "ts": 1798628597,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Hall of Famer or not, Mark Buehrle was extraordinary",
+      "titolo_orig": "",
+      "riassunto": "Durable left-hander is one of eight pitchers with 14 straight 200-inning seasons",
+      "url": "https://www.mlb.com/news/mark-buehrle-durability-hall-of-fame-ballot",
+      "fonte": "MLB.com",
+      "categoria": "⚾ MLB",
+      "italia": false,
+      "data_str": "30/12/2026",
+      "ora_str": "06:00",
+      "ts": 1798606822,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "How to wake up your team during a losing streak? Try sleeping in the dugout",
+      "titolo_orig": "",
+      "riassunto": "Sometimes the best way to jolt a slumping team awake is simply to fall asleep. At least that’s what Vermont Expos general manager C.J. Knudsen was banking on with his team mired in a losing streak during the 2003 season. The team had just lost five in a row and",
+      "url": "https://www.mlb.com/news/vermont-expos-general-manager-slept-in-dugout-during-losing-streak",
+      "fonte": "MLB.com",
+      "categoria": "⚾ MLB",
+      "italia": false,
+      "data_str": "30/12/2026",
+      "ora_str": "06:00",
+      "ts": 1798606800,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Domande e risposte: Il GM di Canucks Ryan Johnson guarda oltre le perdite per misurare i progressi",
+      "titolo_orig": "Q and A: Canucks GM Ryan Johnson looking beyond losses to measure progress",
+      "riassunto": "Con solo otto vittorie a metà percorso, la prima stagione completa della ricostruzione dei Canucks sono stata più impegnativa di quanto si immaginasse. Il GM di Vancouver Ryan Johnson ha parlato con Iain MacIntyre di come la squadra è arrivata a questo punto e di dove andrà da qui.",
+      "url": "https://www.sportsnet.ca/nhl/article/q-and-a-canucks-gm-ryan-johnson-looking-beyond-losses-to-measure-progress/",
+      "fonte": "Sportsnet CA",
+      "categoria": "🏒 NHL",
+      "italia": false,
+      "data_str": "30/12/2026",
+      "ora_str": "01:13",
+      "ts": 1798589601,
+      "lingua": "Tradotta IT"
+    },
+    {
       "titolo": "Previsioni NFL audaci per il 2027: Bill Belichick ritorna come capo allenatore",
       "titolo_orig": "Bold NFL predictions for 2027: Bill Belichick returns as a head coach",
       "riassunto": "Dal ritorno di Bill Belichick alla scioccante mossa del quarterback nella AFC, Kellen Forrest offre cinque audaci pronostici sulla NFL per il 2027.",
@@ -624,6 +689,19 @@
       "data_str": "27/12/2026",
       "ora_str": "13:00",
       "ts": 1798372809,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "FanGraphs Weekly Mailbag: December 26, 2026",
+      "titolo_orig": "",
+      "riassunto": "Three weeks after locking out the players and initiating the sport’s second work stoppage of the decade, commissioner Rob Manfred and the 30 billionaire team owners have resorted to their favorite tactic when asked to open their books: crying poor.",
+      "url": "https://blogs.fangraphs.com/fangraphs-weekly-mailbag-december-26-2026/",
+      "fonte": "FanGraphs",
+      "categoria": "⚾ MLB",
+      "italia": false,
+      "data_str": "26/12/2026",
+      "ora_str": "15:00",
+      "ts": 1798293622,
       "lingua": "Tradotta IT"
     }
   ]
