@@ -9,6 +9,11 @@ from collections import defaultdict
 from datetime import timedelta
 from urllib.parse import quote_plus
 
+try:
+    import yaml
+except ImportError:
+    yaml = None
+
 from extra import (
     asia_free,
     calciomercato,
@@ -21,7 +26,7 @@ from extra import (
     youtube_free,
 )
 from extra.common import (
-    NOT_FREE_TV_RE,
+    ascii_fold,
     clean_desc,
     dedup_translated,
     detect_lang,
@@ -29,79 +34,244 @@ from extra.common import (
     extract_rss_items,
     http_text,
     is_italia_news,
-    load_transl_cache,
     now_roma,
     parse_pubdate,
-    save_transl_cache,
-    should_translate,
     strip_outlet_suffix,
-    translate_text,
     write_json_atomic,
 )
 
-_FR_FTA_RE = re.compile(r"\b(?:en\s+clair|gratuit\w*|quelle\s+cha[îi]ne|france\s*[2-5]|france\.tv|l['’][eé]quipe|w9\b|m6\b|tf1\b|tmc\b|arte\b)\b", re.I)
-_IT_GUIDE_RE = re.compile(r"\b(?:sport\s+in\s+tv|in\s+chiaro|su\s+che\s+canale|dove\s+vedere|orari\s+e\s+programma|streaming|palinsesto)\b", re.I)
-_IT_FTA_RE = re.compile(r"\b(?:rai\s*(?:1|2|3|sport|play)|raiplay|canale\s*5|italia\s*1|mediaset\s+infinity|tv8\b|cielo\b|nove\b|dmax\b|supertennis|sportitalia|in\s+chiaro|gratis)\b", re.I)
-
-# Blocca OA Sport, pallavolo/basket Grecia, Steam, spam Steady, VPN, scommesse, mercato, 2010-2019
+# Solo spam, scommesse, pirateria, VPN, videogiochi, intrattenimento non sportivo e OA Sport
 _GUIDE_BLOCK_RE = re.compile(
-    r"(?:『|𝐋𝐈𝐕𝐄|𝐍𝐎𝐖|\boa\s*sport\b|oasport\.it|"
-    r"basket\s+league|volley\s+league|novibet\s+volley|ert\s*sports\.gr|betarades|oficrete|sportal\.gr|primesport|"
-    r"παο\b|παναθηνα[ϊι]κ|β[όο]λε[ϊι]|μπ[άα]σκετ|"
+    r"(?:『|𝐋𝐈𝐕𝐄|𝐍𝐎𝐖|\boa\s*sport\b|oasport\.it|betarades|novibet|oficrete|steady\.page|"
+    r"36kr|abvmucet|demokratis\.co\.id|beritajejaring|cwibc\.co\.id|懂球帝|"
     r"\b(?:helene\s+fischer|vaiana|moana|frozen|miss\s+marple|tatort|heute-?show|tagesschau|schlager|krimi|"
-    r"movie|movies|film|series?|cinema|konser|concert|bts\b|free-?scoring|without\s+cable|senza\s+cavo|"
-    r"killed|injured|uccis[eioa]|ferit[eioa]|lightning|fulmine|probemonat|prezzi|come\s+risparmiare|ascolti|auditel|"
-    r"jogos\s+de\s+hoje|jogos\s+hoje|partidas\s+de\s+hoje|programa[cç][aã]o\s+esportiva|"
+    r"concert|konser|bts\b|killed|uccis[eioa]|ferit[eioa]|scandals?,\s*shocks?|tragedies|"
+    r"ascolti|auditel|probemonat|prezzi|come\s+risparmiare|"
     r"steam\b|videogioch\w*|video\s+game|juegos?\s+gratis|pc\s+gamer|ps5|xbox|nintendo|epic\s+games|"
-    r"steady\b|awful\s*announcing|front\s*office\s*sports|sports\s*media\s*watch|"
-    r"tom['’]s\s+guide|modo\s+subdolo|sneaky\s+way|\bvpn\b|gf\s+esporte|"
-    r"most\s+bet\s+on|wagers?|scommess[ea]|politicians?|ex\s+nigerian|scandals?,\s*shocks?|tragedies|"
-    r"tempio\s+dello\s+sport|mercato\b|201[0-9])\b|"
-    + NOT_FREE_TV_RE.pattern + ")",
+    r"tom['’]s\s+guide|modo\s+subdolo|sneaky\s+way|\bvpn\b|"
+    r"codic[ei]\s+sconto|promo\s+code|coupon|black\s+friday|bonus\s+bet|betting\s+promo|sportsbook|"
+    r"parlay|best\s+bets?|most\s+bet\s+on|wagers?|scommess[ea]|casino|bet365|betmgm|bwin|snai|sisal|goldbet|"
+    r"draftkings|fanduel|free\s+bets?|free\s+trial|prova\s+gratuit\w*|prueba\s+gratuit\w*|"
+    r"essai\s+gratuit|kostenlos\s+testen|rojadirecta|pirlotv|tarjetaroja|streameast|crackstreams|"
+    r"vipbox|totalsportek|livetv\.sx|politicians?|ex\s+nigerian)\b)",
     re.I,
 )
+
 _REAL_SPORT_GUIDE_RE = re.compile(
     r"(?:\b(?:sport|calcio|football|soccer|futebol|f[úu]tbol|basket|baloncesto|volley|pallavolo|rugby|tennis|sci|"
-    r"biathlon|ciclismo|cycling|atletica|athletics|nuoto|swimming|pallanuoto|pallamano|handball|hockey|f1|formula\s*1|motogp|darts|"
-    r"snooker|cricket|boxing|boxe|ufc|golf|nfl|nba|nhl|mlb|nwsl|serie\s*[ab]|bundesliga|premier\s+league|laliga|"
-    r"ligue\s*1|champions|europa\s+league|conference|coppa\s+italia|tour\s+de\s+ski|boclassic|quattro\s+trampolini|"
-    r"4\s+trampolini|six\s+nations|sei\s+nazioni|top\s*14|urc|superlega|lba|eurovision\s+sport|fifa\+)\b|"
-    r"αθλητ|ποδόσφαιρο|τένις|σκι|ποδηλασία|χάντμπολ)",
+    r"biathlon|ciclismo|cycling|atletica|athletics|nuoto|swimming|pallanuoto|pallamano|handball|hockey|f1|formula\s*1|"
+    r"motogp|darts|snooker|cricket|boxing|boxe|ufc|golf|nfl|nba|nhl|mlb|afl|nrl|gaa|nwsl|serie\s*[ab]|bundesliga|"
+    r"premier\s+league|laliga|ligue\s*1|champions|europa\s+league|conference|coppa\s+italia|six\s+nations|sei\s+nazioni|"
+    r"top\s*14|urc|superlega|lba|eurovision\s+sport|fifa\+|in\s+chiaro|diretta|streaming|live|free-?to-?air|en\s+clair|"
+    r"en\s+abierto|free-?tv|gratis)\b|αθλητ|ποδόσφαιρο|μπάσκετ|βόλεϊ|τένις|σκι|ποδηλασία|χάντμπολ|спорт|футбол|хокей)",
     re.I,
 )
+
+_IT_GUIDE_RE = re.compile(r"\b(?:sport\s+in\s+tv|in\s+chiaro|su\s+che\s+canale|dove\s+vedere|orari|streaming|palinsesto|diretta|gratis)\b", re.I)
+
+_COUNTRY_META = {
+    "Italia": ("🇮🇹 Italia Free TV", "it", "IT", "IT:it"),
+    "San Marino": ("🇮🇹 Italia Free TV", "it", "IT", "IT:it"),
+    "Europa": ("🇪🇺 Europa Free", "en-GB", "GB", "GB:en"),
+    "Svizzera": ("🇨🇭 Svizzera Free TV", "de", "CH", "CH:de"),
+    "Germania": ("🇩🇪 Germania Free TV", "de", "DE", "DE:de"),
+    "Austria": ("🇦🇹 Austria Free TV", "de", "AT", "AT:de"),
+    "Francia": ("🇫🇷 Francia Free TV", "fr", "FR", "FR:fr"),
+    "Monaco": ("🇫🇷 Francia Free TV", "fr", "FR", "FR:fr"),
+    "Lussemburgo": ("🇱🇺 Benelux Free TV", "fr", "LU", "LU:fr"),
+    "Inghilterra": ("🇬🇧 UK & IE Free TV", "en-GB", "GB", "GB:en"),
+    "Irlanda": ("🇬🇧 UK & IE Free TV", "en-IE", "IE", "IE:en"),
+    "Spagna": ("🇪🇸 Spagna Free TV", "es", "ES", "ES:es"),
+    "Andorra": ("🇪🇸 Spagna Free TV", "es", "ES", "ES:es"),
+    "Portogallo": ("🇵🇹 Portogallo Free TV", "pt-PT", "PT", "PT:pt-150"),
+    "Grecia": ("🇬🇷 Grecia Free TV", "el", "GR", "GR:el"),
+    "Olanda": ("🇳🇱 Benelux Free TV", "nl", "NL", "NL:nl"),
+    "Belgio": ("🇧🇪 Benelux Free TV", "fr", "BE", "BE:fr"),
+    "Svezia": ("🇸🇪 Nordici Free TV", "sv", "SE", "SE:sv"),
+    "Norvegia": ("🇳🇴 Nordici Free TV", "no", "NO", "NO:no"),
+    "Danimarca": ("🇩🇰 Nordici Free TV", "da", "DK", "DK:da"),
+    "Finlandia": ("🇫🇮 Nordici Free TV", "fi", "FI", "FI:fi"),
+    "Islanda": ("🇮🇸 Nordici Free TV", "en-GB", "GB", "GB:en"),
+    "Polonia": ("🇵🇱 Est Europa Free TV", "pl", "PL", "PL:pl"),
+    "Romania": ("🇷🇴 Est Europa Free TV", "ro", "RO", "RO:ro"),
+    "Repubblica Ceca": ("🇨🇿 Est Europa Free TV", "cs", "CZ", "CZ:cs"),
+    "Slovacchia": ("🇸🇰 Est Europa Free TV", "sk", "SK", "SK:sk"),
+    "Ungheria": ("🇭🇺 Est Europa Free TV", "hu", "HU", "HU:hu"),
+    "Bulgaria": ("🇧🇬 Est Europa Free TV", "bg", "BG", "BG:bg"),
+    "Turchia": ("🇹🇷 Turchia Free TV", "tr", "TR", "TR:tr"),
+    "Ucraina": ("🇺🇦 Ucraina Free TV", "uk", "UA", "UA:uk"),
+    "Estonia": ("🇪🇪 Baltici Free TV", "en-US", "US", "US:en"),
+    "Lettonia": ("🇱🇻 Baltici Free TV", "lv", "LV", "LV:lv"),
+    "Lituania": ("🇱🇹 Baltici Free TV", "lt", "LT", "LT:lt"),
+    "MENA": ("🌙 MENA & Africa Free", "en-US", "US", "US:en"),
+    "Emirati Arabi": ("🌙 MENA & Africa Free", "en-US", "US", "US:en"),
+    "Arabia Saudita": ("🌙 MENA & Africa Free", "en-US", "US", "US:en"),
+    "Qatar": ("🌙 MENA & Africa Free", "en-US", "US", "US:en"),
+    "Egitto": ("🌙 MENA & Africa Free", "en-US", "US", "US:en"),
+    "Marocco": ("🌙 MENA & Africa Free", "fr", "MA", "MA:fr"),
+    "Algeria": ("🌙 MENA & Africa Free", "fr", "DZ", "DZ:fr"),
+    "Africa": ("🌍 MENA & Africa Free", "en-US", "US", "US:en"),
+    "Sudafrica": ("🇿🇦 MENA & Africa Free", "en-ZA", "ZA", "ZA:en"),
+    "USA": ("🇺🇸 USA & CA FAST Free", "en-US", "US", "US:en"),
+    "Canada": ("🇨🇦 USA & CA FAST Free", "en-CA", "CA", "CA:en"),
+    "Australia": ("🇦🇺 Oceania Free TV", "en-AU", "AU", "AU:en"),
+    "Nuova Zelanda": ("🇳🇿 Oceania Free TV", "en-NZ", "NZ", "NZ:en"),
+}
+
+_LANG_KW = {
+    "it": '(sport OR diretta OR "in chiaro" OR streaming OR calcio OR tennis OR volley OR basket OR sci)',
+    "fr": '(sport OR direct OR "en clair" OR gratuit OR football OR rugby OR tennis OR basket)',
+    "de": '(sport OR live OR "free-tv" OR kostenlos OR bundesliga OR ski OR biathlon OR handball OR nfl)',
+    "es": '(deporte OR "en abierto" OR directo OR gratis OR fútbol OR tenis OR baloncesto)',
+    "pt-PT": '(desporto OR "em direto" OR grátis OR futebol OR ténis)',
+    "el": '(sport OR live OR ζωντανά OR μετάδοση OR δωρεάν)',
+    "nl": '(sport OR live OR gratis OR voetbal OR wielrennen OR tennis)',
+    "sv": '(sport OR live OR gratis OR skidor OR fotboll OR hockey)',
+    "no": '(sport OR live OR gratis OR ski OR fotball)',
+    "da": '(sport OR live OR gratis OR fodbold OR håndbold)',
+    "fi": '(urheilu OR live OR suora OR jääkiekko OR hiihto)',
+    "pl": '(sport OR transmisja OR live OR mecz)',
+    "ro": '(sport OR live OR transmisie OR fotbal)',
+    "cs": '(sport OR živě OR přenos OR hokej OR fotbal)',
+    "sk": '(šport OR live OR prenos OR hokej OR futbal)',
+    "hu": '(sport OR élő OR közvetítés OR foci)',
+    "bg": '(sport OR live OR пряко)',
+    "tr": '(spor OR canlı OR maç OR yayın)',
+    "uk": '(спорт OR трансляція OR live OR футбол)',
+    "lv": '(sports OR tiešraide OR live)',
+    "lt": '(sportas OR tiesiogiai OR live)',
+    "en-GB": '(sport OR live OR free OR watch OR football OR rugby OR cricket OR snooker OR tennis)',
+    "en-IE": '(sport OR live OR free OR gaa OR rugby OR football)',
+    "en-ZA": '(sport OR live OR free OR rugby OR soccer OR cricket)',
+    "en-AU": '(sport OR live OR free OR watch OR cricket OR afl OR nrl OR tennis)',
+    "en-NZ": '(sport OR live OR free OR rugby OR cricket)',
+    "en-CA": '(sport OR live OR free OR hockey OR soccer OR cbc)',
+    "en-US": '(sport OR live OR free OR stream OR broadcast OR football OR soccer)',
+}
+
+_GENERIC_SKIP = {
+    "live", "free", "sport", "sports", "hd", "tv", "plus", "direct", "streaming", "channel", "open",
+    "news", "play", "player", "youtube", "red button", "iplayer", "freely", "joyn", "awaan", "adtv",
+}
+_SHORT_OK = {"m6", "w9", "e4", "l1", "s4c", "tf1", "la1", "la2", "dr1", "dr2", "svt", "nrk", "yle", "rtp", "rai", "tv8", "df1", "ard", "zdf", "rtl", "itv", "bbc", "srf", "rsi", "rts", "tmc", "tbc", "kbc", "zbc", "nos", "vrt", "vtm", "ert", "etv", "lnk", "sbs", "stv", "cbc"}
+
+
+def _clean_ch_term(name):
+    t = re.sub(r"\s*\([^)]*\)", "", str(name or "")).strip()
+    t = re.sub(r"\s+", " ", t).strip()
+    return t
+
+
+def _valid_term(term):
+    low = ascii_fold(term).replace(" ", "")
+    if not low or low in _GENERIC_SKIP:
+        return False
+    if len(low) >= 4:
+        return True
+    return low in _SHORT_OK
+
+
+def _load_yaml_free_config(path="config/channels.yaml"):
+    if yaml is None or not os.path.exists(path):
+        return [], []
+    with open(path, "r", encoding="utf-8") as f:
+        cfg = yaml.safe_load(f) or {}
+
+    blocked_countries = set(cfg.get("blocked_countries") or [])
+    grouped = defaultdict(list)
+    matchers = []
+
+    for country, info in (cfg.get("countries") or {}).items():
+        if country in blocked_countries or not isinstance(info, dict):
+            continue
+        if info.get("enabled") is False:
+            continue
+        for ch_name, meta in (info.get("channels") or {}).items():
+            if not isinstance(meta, dict) or meta.get("tier") != "free":
+                continue
+            if "dazn app gratis" in ch_name.lower():
+                continue
+            eff_country = meta.get("country_override") or country
+            if eff_country in blocked_countries:
+                continue
+            cat, hl, gl, ceid = _COUNTRY_META.get(eff_country, (f"🌍 {eff_country} Free", "en-US", "US", "US:en"))
+            sport_only = bool(meta.get("sport_only"))
+            term = _clean_ch_term(ch_name)
+            if _valid_term(term):
+                grouped[(cat, hl, gl, ceid)].append((0 if sport_only else 1, term, ch_name))
+
+            terms_m = [term] + [str(a).strip() for a in (meta.get("aliases") or [])]
+            pats = []
+            for tm in terms_m:
+                tc = _clean_ch_term(tm)
+                tf = ascii_fold(tc)
+                if len(tf) >= 4 and tf not in _GENERIC_SKIP:
+                    pats.append(re.escape(tf))
+                elif tf in _SHORT_OK:
+                    pats.append(re.escape(tf))
+            if pats:
+                matchers.append((cat, ch_name, re.compile(r"\b(?:" + "|".join(dict.fromkeys(pats)) + r")\b", re.I)))
+
+    # Genera query brevi (max 5-6 canali per query, sport_only prima!)
+    gn_queries = []
+    priority_prefixes = ("🇮🇹", "🇪🇺", "🇨🇭", "🇩🇪", "🇦🇹", "🇫🇷", "🇬🇧", "🇪🇸", "🇵🇹", "🇬🇷", "🇳🇱", "🇧🇪", "🇱🇺", "🇸🇪", "🇳🇴", "🇩🇰", "🇫🇮", "🇵🇱", "🇷🇴", "🇨🇿", "🇺🇦", "🌙", "🇺🇸", "🇨🇦", "🇦🇺", "🇳🇿")
+    sorted_groups = sorted(
+        grouped.items(),
+        key=lambda kv: (0 if kv[0][0].startswith(priority_prefixes) else 1, kv[0][0]),
+    )
+    for (cat, hl, gl, ceid), items in sorted_groups:
+        items.sort(key=lambda x: x[0])
+        seen_t, terms = set(), []
+        for _, tm, _ in items:
+            k = ascii_fold(tm)
+            if k not in seen_t:
+                seen_t.add(k)
+                terms.append(tm)
+        max_chunks = 4 if cat.startswith(("🇮🇹", "🇬🇧", "🇩🇪", "🇫🇷", "🇪🇸", "🌙", "🇺🇸", "🇨🇦", "🇦🇺")) else 2
+        kw = _LANG_KW.get(hl, _LANG_KW["en-US"])
+        for i in range(0, min(len(terms), max_chunks * 5), 5):
+            chunk = terms[i:i + 5]
+            or_part = " OR ".join(f'"{t}"' if " " in t else t for t in chunk)
+            q = f"({or_part}) {kw} when:14d"
+            url = f"https://news.google.com/rss/search?q={quote_plus(q)}&hl={hl}&gl={gl}&ceid={ceid}"
+            gn_queries.append((cat, url, cat))
+            if len(gn_queries) >= 55:
+                return gn_queries, matchers
+
+    return gn_queries, matchers
+
+
+def _match_yaml_channels(text_fold, cat, matchers):
+    same_cat, other_cat = [], []
+    seen = set()
+    for m_cat, ch_name, rx in matchers:
+        if ch_name in seen:
+            continue
+        if rx.search(text_fold):
+            seen.add(ch_name)
+            if m_cat == cat:
+                same_cat.append(ch_name)
+            else:
+                other_cat.append(ch_name)
+    return (same_cat + other_cat)[:4]
 
 
 def _build_sport_gratis_guides():
     now = now_roma()
-    transl_cache = load_transl_cache()
-    print("🆓 Aggiorno Sport Gratis (senza OA Sport e senza volley/basket Grecia)...")
+    print("🆓 Aggiorno Sport Gratis dai canali free in config/channels.yaml...")
 
     direct_rss = [
         ("🇮🇹 Italia Free TV", "https://www.simonesalvador.it/feed/", "TV in chiaro Italia"),
         ("🇫🇷 Francia Free TV", "https://www.mediasportif.fr/feed/", "TV in chiaro Francia"),
     ]
-    gn_queries = [
-        ("🇮🇹 Italia Free TV", "https://news.google.com/rss/search?q=" + quote_plus('(site:sportinmedia.it OR "in chiaro") (Rai OR RaiPlay OR TV8 OR Cielo OR Nove OR DMAX OR SuperTennis OR Sportitalia OR Mediaset) -site:oasport.it -2017 -2018 -2019 when:10d') + "&hl=it&gl=IT&ceid=IT:it", "TV in chiaro Italia"),
-        ("🇪🇺 Eurovision Sport", "https://news.google.com/rss/search?q=" + quote_plus('"Eurovision Sport" (free OR live OR stream OR biathlon OR ski OR swimming OR athletics OR cycling OR rowing OR gymnastics) when:25d') + "&hl=en-GB&gl=GB&ceid=GB:en", "Eurovision Sport"),
-        ("🇩🇪 Germania / AT / CH Free", "https://news.google.com/rss/search?q=" + quote_plus('("Das Erste" OR ZDF OR ARD OR DF1 OR "ProSieben MAXX" OR "RTL Nitro" OR Sport1 OR ORF OR ServusTV OR SRF OR "RSI La 2" OR "RTS 2") ("Free-TV" OR "im Free-TV" OR kostenlos OR "live im TV") (Bundesliga OR NFL OR Handball OR Ski OR Biathlon OR Darts OR Tennis OR Fußball OR Eishockey OR Sport) -Vaiana -Frozen -Fischer -Probemonat when:12d') + "&hl=de&gl=DE&ceid=DE:de", "Free-TV DACH"),
-        ("🇫🇷 Francia Free TV", "https://news.google.com/rss/search?q=" + quote_plus('("France 2" OR "France 3" OR "France 4" OR "France.tv" OR "L\'Équipe" OR W9 OR M6 OR TF1 OR TMC) ("en clair" OR gratuit OR "quelle chaîne") (football OR rugby OR handball OR basket OR ski OR biathlon OR cyclisme OR tennis OR sport) when:12d') + "&hl=fr&gl=FR&ceid=FR:fr", "TV in chiaro Francia"),
-        ("🇪🇸 Spagna Free TV", "https://news.google.com/rss/search?q=" + quote_plus('(Teledeporte OR "RTVE Play" OR "La 1" OR "La 2" OR "GOL PLAY" OR Esport3 OR Cuatro OR "Be Mad") ("dónde ver" OR "en abierto" OR gratis OR directo) (fútbol OR baloncesto OR tenis OR ciclismo OR balonmano OR motor OR deportes) -Steam -videojuego when:12d') + "&hl=es&gl=ES&ceid=ES:es", "TV in chiaro Spagna"),
-        ("🇵🇹 Portogallo Free TV", "https://news.google.com/rss/search?q=" + quote_plus('("RTP 1" OR "RTP 2" OR "RTP Play" OR "RTP Desporto" OR "Canal 11") ("em direto" OR "em aberto" OR "onde ver" OR grátis) (futebol OR andebol OR basquetebol OR ciclismo OR desporto) when:14d') + "&hl=pt-PT&gl=PT&ceid=PT:pt-150", "TV in chiaro Portogallo"),
-        ("🇬🇷 Grecia Free TV", "https://news.google.com/rss/search?q=" + quote_plus('(ERTFLIX OR "ERT 2" OR ΕΡΤ OR ΕΡΤFLIX) (ζωντανά OR μετάδοση OR live OR δωρεάν OR free) (ποδόσφαιρο OR τένις OR στίβος OR κολύμβηση OR football OR tennis) -μπάσκετ -βόλεϊ -basket -volley -"Basket League" -"Volley League" -ΠΑΟ when:14d') + "&hl=el&gl=GR&ceid=GR:el", "TV in chiaro Grecia"),
-        ("🇳🇱🇧🇪 Benelux Free TV", "https://news.google.com/rss/search?q=" + quote_plus('("NPO 1" OR "NPO 2" OR NOS OR "Ziggo Sport Free" OR "VRT" OR Sporza OR Tipik OR Auvio) (live OR gratis OR "waar te zien" OR "en clair" OR vrij) (voetbal OR wielrennen OR ski OR tennis OR schaatsen OR sport OR football) when:14d') + "&hl=nl&gl=NL&ceid=NL:nl", "TV in chiaro Benelux"),
-        ("🇬🇧🇮🇪 UK / Irlanda Free", "https://news.google.com/rss/search?q=" + quote_plus('("BBC One" OR "BBC Two" OR "BBC iPlayer" OR ITV1 OR ITV4 OR "Channel 4" OR "Channel 5" OR S4C OR "RTÉ2" OR TG4) ("how to watch" OR "free to air" OR "free-to-air" OR "TV channel") (football OR rugby OR tennis OR snooker OR cycling OR F1 OR athletics OR darts OR cricket OR NFL OR boxing) -"free bets" -VPN when:12d') + "&hl=en-GB&gl=GB&ceid=GB:en", "Free-to-air UK/IE"),
-        ("🇸🇪🇳🇴🇩🇰 Nordici Free", "https://news.google.com/rss/search?q=" + quote_plus('(SVT OR "SVT Play" OR NRK OR "NRK TV" OR "DR 1" OR "DR 2" OR "Yle TV2" OR "Yle Areena" OR RÚV) (live OR gratis OR sänds OR sendes OR suora) (skidor OR skidskytte OR ski OR biathlon OR fotboll OR football OR hockey OR handboll OR sport) when:14d') + "&hl=sv&gl=SE&ceid=SE:sv", "TV in chiaro Nordici"),
-        ("🇵🇱🇷🇴🇨🇿 Est Europa Free", "https://news.google.com/rss/search?q=" + quote_plus('("TVP Sport" OR "Digi Sport" OR "TVR Sport" OR "M4 Sport" OR "ČT sport" OR "STVR" OR "JOJ Šport" OR "TRT Spor") (transmisja OR "gdzie oglądać" OR live OR gratis OR "canlı" OR "live stream") -site:steady.page when:14d') + "&hl=en-US&gl=US&ceid=US:en", "TV in chiaro Est Europa"),
-        ("🌙 MENA & Africa Free", "https://news.google.com/rss/search?q=" + quote_plus('(Thmanyah OR Alkass OR "Abu Dhabi Sports" OR "Dubai Sports" OR "ON Sport" OR "SABC Sport" OR SportyTV) (free OR live OR broadcast OR rights OR stream OR football OR "Serie A" OR rugby) -politicians -wagers when:21d') + "&hl=en-US&gl=US&ceid=US:en", "MENA / Africa Free"),
-        ("🇺🇸🇨🇦 USA & CA FAST Free", "https://news.google.com/rss/search?q=" + quote_plus('(Tubi OR "Pluto TV" OR "Roku Sports" OR "CBS Sports Golazo" OR "Destination Calcio" OR "FIFA+" OR "NWSL+" OR "CBC Gem" OR "Fubo Sports") (free OR live OR stream OR broadcast OR sports OR soccer OR "Serie B" OR NFL OR NHL) -site:awfulannouncing.com when:21d') + "&hl=en-US&gl=US&ceid=US:en", "FAST USA / Canada"),
-        ("🇦🇺🇳🇿 Oceania Free", "https://news.google.com/rss/search?q=" + quote_plus('("7mate" OR "7plus" OR "Channel 7" OR "9Now" OR "Channel 9" OR SBS OR "TVNZ+" OR "TVNZ Duke") ("how to watch" OR "free to air" OR "free-to-air" OR "live stream" OR free) (cricket OR rugby OR football OR soccer OR tennis OR basketball OR athletics) -"free bets" -VPN -"sneaky way" when:21d') + "&hl=en-AU&gl=AU&ceid=AU:en", "Free-to-air Oceania"),
-    ]
+    gn_queries, matchers = _load_yaml_free_config("config/channels.yaml")
+    print(f"   → {len(gn_queries)} query generate da {len(matchers)} canali free nel YAML")
 
     all_calls = [(cat, u, ch, False) for cat, u, ch in direct_rss] + [(cat, u, ch, True) for cat, u, ch in gn_queries]
     raw_items = []
-    ex = concurrent.futures.ThreadPoolExecutor(max_workers=10)
+    ex = concurrent.futures.ThreadPoolExecutor(max_workers=12)
     futs = {ex.submit(http_text, u, None, 10, not is_gn): (cat, ch, is_gn) for cat, u, ch, is_gn in all_calls}
-    done, _ = concurrent.futures.wait(futs, timeout=40)
+    done, _ = concurrent.futures.wait(futs, timeout=45)
     for fut in done:
         cat, ch, is_gn = futs[fut]
         try:
@@ -131,53 +301,43 @@ def _build_sport_gratis_guides():
         full = f"{title} {desc_c}".strip()
         if _GUIDE_BLOCK_RE.search(f"{full} {url} {src_lbl}"):
             continue
+
+        matched = _match_yaml_channels(ascii_fold(f"{full} {src_lbl}"), it["_cat"], matchers)
         if not it.get("_is_gn") and it["_cat"] == "🇮🇹 Italia Free TV":
-            if not (_IT_GUIDE_RE.search(title) and _IT_FTA_RE.search(full)):
+            if not (matched or _IT_GUIDE_RE.search(title)):
                 continue
-        elif not it.get("_is_gn") and it["_cat"] == "🇫🇷 Francia Free TV":
-            if not (_FR_FTA_RE.search(full) and not re.search(r"\b(?:mercato|nantes|sans\s+victoire)\b", full, re.I)):
-                continue
-        elif not _REAL_SPORT_GUIDE_RE.search(full):
+        elif not (matched or _REAL_SPORT_GUIDE_RE.search(full)):
             continue
 
         lang = detect_lang(title, url=url, source=src_lbl)
-        is_eu_priority = it["_cat"].startswith(("🇮🇹", "🇪🇺", "🇩🇪", "🇫🇷", "🇪🇸", "🇵🇹", "🇬🇷"))
-        score = (0 if it.get("_is_gn") else 80) + (20 if is_eu_priority else 0) + (20 if len(desc_c) >= 50 else 0) + (10 if lang == "it" else 0)
+        score = (0 if it.get("_is_gn") else 80) + (40 if matched else 0) + (20 if len(desc_c) >= 50 else 0) + (10 if lang == "it" else 0)
         candidates.append({
-            "titolo": title, "titolo_orig": "", "riassunto": desc_c, "url": url, "fonte": src_lbl,
-            "categoria": it["_cat"], "canali": [it["_ch_hint"]],
+            "titolo": title,
+            "titolo_orig": "",
+            "riassunto": desc_c,
+            "url": url,
+            "fonte": src_lbl,
+            "categoria": it["_cat"],
+            "canali": matched if matched else [it["_ch_hint"]],
             "italia": it["_cat"].startswith("🇮🇹") or is_italia_news(title, strict=True),
-            "data_str": dt.strftime("%d/%m/%Y"), "ora_str": dt.strftime("%H:%M"), "ts": int(dt.timestamp()),
-            "lingua": "IT" if lang == "it" else "Tradotta IT",
-            "_score": score, "_is_it_orig": (lang == "it"), "_is_gn": it.get("_is_gn", False),
+            "data_str": dt.strftime("%d/%m/%Y"),
+            "ora_str": dt.strftime("%H:%M"),
+            "ts": int(dt.timestamp()),
+            "lingua": lang.upper() if lang in ("it", "en", "fr", "es", "de", "pt") else "EST",
+            "_score": score,
         })
 
-    candidates.sort(key=lambda x: (0 if x["_is_gn"] else 1, 1 if len(x["riassunto"]) >= 50 else 0, x["_score"], x["ts"]), reverse=True)
+    candidates.sort(key=lambda x: (x["_score"], x["ts"]), reverse=True)
     pre, seen_u = [], set()
     for c in candidates:
         if c["url"] in seen_u:
             continue
         seen_u.add(c["url"])
         pre.append(c)
-        if len(pre) >= 130:
+        if len(pre) >= 260:
             break
 
-    def _tr(item):
-        if not item.get("_is_it_orig"):
-            orig_t = item["titolo"]
-            tr_t = translate_text(orig_t, transl_cache, url=item["url"], source=item["fonte"])
-            if tr_t != orig_t:
-                item["titolo_orig"] = orig_t
-                item["titolo"] = tr_t
-                item["lingua"] = "Tradotta IT"
-        if item["riassunto"] and should_translate(item["riassunto"], url=item["url"], source=item["fonte"]):
-            item["riassunto"] = translate_text(item["riassunto"], transl_cache, url=item["url"], source=item["fonte"])
-        return item
-
-    with concurrent.futures.ThreadPoolExecutor(max_workers=5) as tex:
-        translated = list(tex.map(_tr, pre))
-
-    deduped = dedup_translated(translated, sim_thr=0.45, window_days=4)
+    deduped = dedup_translated(pre, sim_thr=0.50, window_days=4)
 
     for path in (asia_free.OUTPUT_FILE, youtube_free.OUTPUT_FILE, fast_americas.OUTPUT_FILE):
         if not os.path.exists(path):
@@ -194,13 +354,11 @@ def _build_sport_gratis_guides():
         except Exception:
             pass
 
-    caps_default = 6
+    caps_default = 12
     caps_map = {
-        "🇮🇹 Italia Free TV": 10, "🇪🇺 Eurovision Sport": 8, "🇩🇪 Germania / AT / CH Free": 8,
-        "🇫🇷 Francia Free TV": 8, "🇪🇸 Spagna Free TV": 8, "🇵🇹 Portogallo Free TV": 6,
-        "🇬🇷 Grecia Free TV": 4, "🇳🇱🇧🇪 Benelux Free TV": 6, "🇬🇧🇮🇪 UK / Irlanda Free": 8,
-        "🇸🇪🇳🇴🇩🇰 Nordici Free": 6, "🇵🇱🇷🇴🇨🇿 Est Europa Free": 6, "🌙 MENA & Africa Free": 8,
-        "🇺🇸🇨🇦 USA & CA FAST Free": 8, "🇦🇺🇳🇿 Oceania Free": 6,
+        "🇮🇹 Italia Free TV": 20, "🇪🇺 Europa Free": 14, "🇩🇪 Germania Free TV": 14,
+        "🇫🇷 Francia Free TV": 14, "🇪🇸 Spagna Free TV": 14, "🇬🇧 UK & IE Free TV": 16,
+        "🌙 MENA & Africa Free": 16, "🇺🇸 USA & CA FAST Free": 16, "🇦🇺 Oceania Free TV": 12,
     }
     by_cat = defaultdict(list)
     for it in deduped:
@@ -213,12 +371,11 @@ def _build_sport_gratis_guides():
 
     picked = [{k: v for k, v in it.items() if not k.startswith("_")} for it in picked]
     picked.sort(key=lambda x: x.get("ts", 0), reverse=True)
-    results = picked[:130]
+    results = picked[:180]
 
-    enrich_missing_summaries(results, max_fetch=45, transl_cache=transl_cache)
-    save_transl_cache(transl_cache)
+    enrich_missing_summaries(results, max_fetch=35, transl_cache=None)
     write_json_atomic("sport_gratis.json", {"aggiornato": now.strftime("%d/%m/%Y %H:%M"), "totale": len(results), "notizie": results})
-    print(f"🆓 Aggiornato sport_gratis.json: {len(results)} news pulite")
+    print(f"🆓 Aggiornato sport_gratis.json: {len(results)} news sui canali YAML")
 
 
 def main():
