@@ -87,6 +87,12 @@
       "data": "2027-01-01",
       "sport": "Rugby",
       "evento": "Gallagher PREM Rugby"
+    },
+    {
+      "id": "biathlon:2027-01-01:coppa_del_mondo_pokljuka",
+      "data": "2027-01-01",
+      "sport": "Biathlon",
+      "evento": "Biathlon - Pokljuka"
     }
   ]
 }
