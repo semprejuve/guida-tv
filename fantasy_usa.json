@@ -1,5 +1,5 @@
 {
-  "aggiornato": "01/01/2027 03:07",
+  "aggiornato": "01/01/2027 03:12",
   "totale": 45,
   "notizie": [
     {
@@ -13,7 +13,7 @@
       "italia": false,
       "data_str": "31/12/2026",
       "ora_str": "18:00",
-      "ts": 1798769237,
+      "ts": 1798769528,
       "lingua": "IT"
     },
     {
@@ -27,7 +27,7 @@
       "italia": false,
       "data_str": "29/12/2026",
       "ora_str": "01:15",
-      "ts": 1798769227,
+      "ts": 1798769518,
       "lingua": "IT"
     },
     {
@@ -41,7 +41,7 @@
       "italia": false,
       "data_str": "29/12/2026",
       "ora_str": "01:15",
-      "ts": 1798769217,
+      "ts": 1798769508,
       "lingua": "IT"
     },
     {
@@ -55,7 +55,7 @@
       "italia": false,
       "data_str": "31/12/2026",
       "ora_str": "19:00",
-      "ts": 1798769207,
+      "ts": 1798769498,
       "lingua": "IT"
     },
     {
@@ -423,20 +423,6 @@
       "lingua": "EN"
     },
     {
-      "titolo": "Week 17 Fantasy Football Injury Report: The Latest Updates On CeeDee Lamb, Jahmyr Gibbs, And All The Top Stars",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMUJCOGIyNk1oZkxWY0R1V1ZoTVFBVTdVMnZsRGV5bEQtZktReVFXX2RpQ0w5MFRWbWlMNjU5ZnJCcWZvdDFLU3RsYjJtSTZMRnNzeDZZSWhCaktVZnpXNkRTOEpPblJWam5NU1dBVDNtVGhBMlZlTmstRWlhR2pOc2hJVU44d1JNSHlEOGJRNW53Zw?oc=5",
-      "fonte": "Yahoo Sports",
-      "categoria": "🏀 Fantasy NBA",
-      "tipo_fantasy": "Infortuni & Lineup",
-      "italia": false,
-      "data_str": "30/12/2026",
-      "ora_str": "21:50",
-      "ts": 1798663807,
-      "lingua": "EN"
-    },
-    {
       "titolo": "Bijan Robinson gets in full practice Wednesday",
       "titolo_orig": "",
       "riassunto": "Drake London limited he Atlanta Falcons saw running back Bijan Robinson return to full practice participation Wednesday after missing Week 16's game against the Tampa Bay Buccaneers with a knee injury. Head coach Kevin Stefanski said Monday that if Robinson is healthy enough to play, he will.",
@@ -507,20 +493,6 @@
       "lingua": "EN"
     },
     {
-      "titolo": "Fantasy Basketball Injury Update: Coby White's Absence Opens Door for Dennis Schroder",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQLUI4WjYxSGwzc1lwME03Yll5TksyNEI2cGFBLXFYdU9PUGg2bWRudklZZGNXWGY0QnlPUkVJZGE1aE9xNmNjN2ViZjYtd3RUNGJiUjdCQ0F6ZVhsdWl0NHZpeG9pWk9rOElnNjljNjFKNzZlSU1JLXJTODIxUGFMV3JCeUhpN252cF9hTVN3?oc=5",
-      "fonte": "Yahoo",
-      "categoria": "🏀 Fantasy NBA",
-      "tipo_fantasy": "Infortuni & Lineup",
-      "italia": false,
-      "data_str": "30/12/2026",
-      "ora_str": "03:23",
-      "ts": 1798597380,
-      "lingua": "EN"
-    },
-    {
       "titolo": "Fantasy Football Injury Update: Jahmyr Gibbs is Set to Play in Fantasy Championship Following hip Contusion",
       "titolo_orig": "",
       "riassunto": "",
@@ -577,6 +549,20 @@
       "lingua": "EN"
     },
     {
+      "titolo": "Jalen Johnson Ankle Injury Keeps Hawks Forward Out",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNN1paMnlIRkhkNmVHNlJwQTVFZFlTSjB1RXpWQ21xRHpzb0hjWGQ2dWpEQmkxcmd0R19EbmY4Wkw2VGxid2ptb1FNaE1UaUhaM0lYVDB5MFl4b1VzdzB0V3ZJelc0aEVOa3IxR3FqNlNOYXI1eDRnX2J6WHgzbTVTSVVjNkpwUVk?oc=5",
+      "fonte": "Yahoo",
+      "categoria": "🏀 Fantasy NBA",
+      "tipo_fantasy": "Infortuni & Lineup",
+      "italia": false,
+      "data_str": "29/12/2026",
+      "ora_str": "08:05",
+      "ts": 1798527900,
+      "lingua": "EN"
+    },
+    {
       "titolo": "NFL Injury Report, Week 17: Latest news, updates for CeeDee Lamb, Bijan Robinson, Geno Smith and more players for fantasy football championship week",
       "titolo_orig": "",
       "riassunto": "",
@@ -616,6 +602,20 @@
       "data_str": "28/12/2026",
       "ora_str": "18:33",
       "ts": 1798479221,
+      "lingua": "EN"
+    },
+    {
+      "titolo": "Fantasy Football Start 'Em Sit 'Em: Justin Boone's Week 16 lineup advice",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPb3Y2aGYzN2VXeDNuZXp1YmRmaERZMjh1UkZXNGZocTJrU3l2cmdNaTMtdXNXTTRCOTdpaWdFTkRpR29FWlBCWjI0Y0I5R2VWNVV1YVY3dHc2dzIwSkpCZ2psOVNPWTFIM3ZiaVJ1Vlo2ekdSWl9nOW90MlBySHBuMVFnQ1FtdFc2dFpYa2VjVy0ybDhnWnNhUkZxU0dEcEFjb2hhcjh0RExKYjk5RjNpSlI2UG9EMS1YY0xXZzZ3bkFyZw?oc=5",
+      "fonte": "Yahoo Sports",
+      "categoria": "🏀 Fantasy NBA",
+      "tipo_fantasy": "Infortuni & Lineup",
+      "italia": false,
+      "data_str": "27/12/2026",
+      "ora_str": "16:12",
+      "ts": 1798384368,
       "lingua": "EN"
     },
     {

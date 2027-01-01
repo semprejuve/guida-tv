@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2027-01-01T02:04:01.753968Z",
-  "sample_count": 305,
+  "generated_at_utc": "2027-01-01T02:08:36.317248Z",
+  "sample_count": 315,
   "rejected": [
     {
       "date": "2027-01-02",
@@ -174,16 +174,6 @@
     },
     {
       "date": "2027-01-03",
-      "time": "20:00",
-      "sport": "Basket",
-      "title": "Basket",
-      "channel": "Sportitalia",
-      "country": "Italia",
-      "source": "epg:Italia",
-      "reason": "low_quorum"
-    },
-    {
-      "date": "2027-01-03",
       "time": "22:30",
       "sport": "Basket",
       "title": "Domenica Basket",
@@ -247,6 +237,16 @@
       "time": "11:30",
       "sport": "Basket",
       "title": "Thibaut Petit : \"le basket suisse doit revoir ses infrastructures\"",
+      "channel": "blue Zoom",
+      "country": "Svizzera",
+      "source": "epg:Svizzera",
+      "reason": "low_quorum"
+    },
+    {
+      "date": "2027-01-03",
+      "time": "21:25",
+      "sport": "Basket",
+      "title": "Mattia Croci-Torti, l'entraîneur survolté",
       "channel": "blue Zoom",
       "country": "Svizzera",
       "source": "epg:Svizzera",
@@ -2787,10 +2787,70 @@
       "reason": "manual_hidden"
     },
     {
+      "date": "2027-01-03",
+      "time": "20:00",
+      "sport": "Basket",
+      "title": "Basket",
+      "channel": "Sportitalia",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "manual_hidden"
+    },
+    {
+      "date": "2027-01-03",
+      "time": "09:45",
+      "sport": "Basket",
+      "title": "Sports News",
+      "channel": "Kuwait Sport",
+      "country": "Kuwait",
+      "source": "epg:Emirati Arabi",
+      "reason": "manual_hidden"
+    },
+    {
+      "date": "2027-01-03",
+      "time": "09:45",
+      "sport": "Basket",
+      "title": "Sports News",
+      "channel": "ON Sport 1 (EG)",
+      "country": "Egitto",
+      "source": "epg:Emirati Arabi",
+      "reason": "manual_hidden"
+    },
+    {
+      "date": "2027-01-03",
+      "time": "09:45",
+      "sport": "Basket",
+      "title": "Sports News",
+      "channel": "ON Sport 2 (EG)",
+      "country": "Egitto",
+      "source": "epg:Emirati Arabi",
+      "reason": "manual_hidden"
+    },
+    {
+      "date": "2027-01-03",
+      "time": "09:45",
+      "sport": "Basket",
+      "title": "Sports News",
+      "channel": "Al Ahly TV",
+      "country": "Egitto",
+      "source": "epg:Emirati Arabi",
+      "reason": "manual_hidden"
+    },
+    {
       "date": "2027-01-01",
       "time": "00:00",
       "sport": "Basket",
       "title": "ACB league: Baskonia - Breogán",
+      "channel": "Go3 Sport 1 EE",
+      "country": "Estonia",
+      "source": "epg:Estonia",
+      "reason": "manual_hidden"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "22:00",
+      "sport": "Basket",
+      "title": "Ulm - Lietkabelis",
       "channel": "Go3 Sport 1 EE",
       "country": "Estonia",
       "source": "epg:Estonia",
@@ -2804,6 +2864,46 @@
       "channel": "Go3 Sport 1 EE",
       "country": "Estonia",
       "source": "epg:Estonia",
+      "reason": "manual_hidden"
+    },
+    {
+      "date": "2027-01-03",
+      "time": "02:35",
+      "sport": "Basket",
+      "title": "Basket",
+      "channel": "ČT sport",
+      "country": "Rep. Ceca",
+      "source": "epg:Rep. Ceca",
+      "reason": "manual_hidden"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "11:15",
+      "sport": "Biathlon",
+      "title": "Biathlon",
+      "channel": "Eurosport 1 RO",
+      "country": "Romania",
+      "source": "epg:Romania",
+      "reason": "manual_hidden"
+    },
+    {
+      "date": "2027-01-03",
+      "time": "12:00",
+      "sport": "Basket",
+      "title": "MECI Basket ABA LEAGUE",
+      "channel": "Prima Sport 3",
+      "country": "Romania",
+      "source": "epg:Romania",
+      "reason": "manual_hidden"
+    },
+    {
+      "date": "2027-01-03",
+      "time": "13:30",
+      "sport": "Basket",
+      "title": "Anadolou Efes - Karsigiaka",
+      "channel": "Magenta Sport 4",
+      "country": "Grecia",
+      "source": "epg:Grecia",
       "reason": "manual_hidden"
     },
     {
