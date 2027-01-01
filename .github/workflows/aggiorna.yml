@@ -1,5 +1,6 @@
 name: Aggiorna Guida TV Sportiva
 
+
 on:
   push:
     branches:
@@ -42,7 +43,7 @@ env:
 jobs:
   build_and_deploy:
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 25
     permissions:
       contents: write
 
@@ -134,12 +135,15 @@ jobs:
         run: python -u -m pipeline.main
 
       - name: Controllo sintassi ed esecuzione sezioni extra
+        env:
+          DEEPL_API_KEY: ${{ secrets.DEEPL_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           if [ -f sezioni_extra.py ]; then
             if ! python -m py_compile sezioni_extra.py extra/*.py; then
               echo "❌ Errore di sintassi in sezioni_extra.py o extra/*.py (controllare i log)" >> "$GITHUB_STEP_SUMMARY"
-            elif ! python -u sezioni_extra.py; then
-              echo "⚠️ Errore parziale in sezioni_extra.py (controllare i log)" >> "$GITHUB_STEP_SUMMARY"
+            elif ! timeout 900 python -u sezioni_extra.py; then
+              echo "⚠️ Timeout o errore parziale in sezioni_extra.py (controllare i log)" >> "$GITHUB_STEP_SUMMARY"
             fi
           fi
 
