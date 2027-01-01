@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2027-01-01T01:27:26.092018Z",
+  "generated_at_utc": "2027-01-01T01:45:23.384748Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
   "count": 210,
@@ -4470,6 +4470,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "pakistan_a_sports",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
           "channel_id": "portogallo_sport_tv_3",
           "tier": "pay",
           "pre_game_min": 5,
@@ -7570,6 +7576,12 @@
           "source_kind": "fixture_api"
         },
         {
+          "channel_id": "indonesia_antv",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
           "channel_id": "indonesia_vidio",
           "tier": "pay",
           "pre_game_min": 0,
@@ -9997,6 +10009,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "dazn_free_italia_dazn_app_gratis_it",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "estonia_go3_sport_2_ee",
           "tier": "pay",
           "pre_game_min": 0,
@@ -10025,6 +10043,12 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "indonesia_antv",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         },
         {
           "channel_id": "indonesia_vidio",
@@ -10089,12 +10113,6 @@
         {
           "channel_id": "russia_match_tv",
           "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "serbia_arena_premium_2_rs",
-          "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
         },
@@ -10645,12 +10663,6 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "serbia_arena_premium_3_rs",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "slovenia_sportklub_1_si",
           "tier": "pay",
           "pre_game_min": 0,
@@ -11002,12 +11014,6 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "serbia_arena_premium_5_rs",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "svezia_tv4_fotboll",
           "tier": "pay",
           "pre_game_min": 0,
@@ -11104,12 +11110,6 @@
         },
         {
           "channel_id": "portogallo_sport_tv_3",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "serbia_arena_sport_2_rs",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -11236,12 +11236,6 @@
         {
           "channel_id": "russia_match_tv",
           "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "serbia_arena_premium_4_rs",
-          "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
         },
@@ -11691,12 +11685,6 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "serbia_arena_premium_3_rs",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "slovenia_sportklub_1_si",
           "tier": "pay",
           "pre_game_min": 0,
@@ -11997,12 +11985,6 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "serbia_arena_sport_2_rs",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "slovenia_arena_sport_3_si",
           "tier": "pay",
           "pre_game_min": 0,
@@ -12093,12 +12075,6 @@
         },
         {
           "channel_id": "rep_ceca_nova_sport_3_cz",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "serbia_arena_sport_3_rs",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -12255,6 +12231,12 @@
           "tier": "pay",
           "pre_game_min": 30,
           "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "indonesia_antv",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         },
         {
           "channel_id": "indonesia_vidio",
@@ -12525,12 +12507,6 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "serbia_arena_premium_4_rs",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "slovenia_arena_sport_4_si",
           "tier": "pay",
           "pre_game_min": 0,
@@ -12714,12 +12690,6 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "serbia_arena_sport_1_rs",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "spagna_dazn_laliga",
           "tier": "pay",
           "pre_game_min": 0,
@@ -12859,12 +12829,6 @@
         {
           "channel_id": "russia_match_tv",
           "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "serbia_arena_premium_3_rs",
-          "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
         },
@@ -13586,12 +13550,6 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "serbia_arena_premium_3_rs",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "slovenia_arena_sport_1_si",
           "tier": "pay",
           "pre_game_min": 0,
@@ -13910,12 +13868,6 @@
         {
           "channel_id": "russia_match_tv",
           "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "serbia_arena_sport_1_rs",
-          "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
         },

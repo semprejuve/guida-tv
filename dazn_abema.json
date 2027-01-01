@@ -1,5 +1,806 @@
 {
-  "aggiornato": "01/01/2027 02:33",
-  "totale": 0,
-  "notizie": []
+  "aggiornato": "01/01/2027 02:47",
+  "totale": 50,
+  "notizie": [
+    {
+      "titolo": "NFL Week 17 on TV: Free NITRO RedZone and Five RTL Games",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPblRTSnoyVzg5TTZzWDRvV2RzNXB2TmYwWExKQ25JWmhMSHlLNlM4aF9YbHBzX0VHaWxrZG5XcGVwWlQ1MEFhRFMtTVliNWhEYTNfRWpXUzBRUVBodWtmRkFCVjdLQ0RhczM1bUhhTTBPcVRaRWY4Mk5vd2tPNXlCbXJQMEt5cnpwWTJndG9Zcw?oc=5",
+      "fonte": "footballr.at",
+      "categoria": "🇩🇪 DAZN DE",
+      "canali": [
+        "DAZN App Gratis (DE)"
+      ],
+      "italia": false,
+      "data_str": "31/12/2026",
+      "ora_str": "15:17",
+      "ts": 1798726666,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "NFL Week 17 à la TV: conférence gratuite sur NITRO et cinq matchs sur RTL",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4zTm9JREZzT2huUG1wZ1NSNk8xZ3R0ZHRGWHQzWUpYUFJCRDNjdEtIOXN1YTNVcy1EenBGbF94TUU4WHZhQzhTX05XOVE1eEtZa25nSm1SWDdCZmVXWU5XUzE0YXFLT1ppQ1VIUjZOQXpPTzZjb0RqdQ?oc=5",
+      "fonte": "www.footballr.at",
+      "categoria": "🇫🇷 DAZN FR",
+      "canali": [
+        "DAZN Free FR"
+      ],
+      "italia": false,
+      "data_str": "31/12/2026",
+      "ora_str": "15:03",
+      "ts": 1798725831,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "DAZN emite gratis hoy miércoles 30 de diciembre los cinco partidos de la jornada 15",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5WNmRzVXNmU3VGMVdqUGVoaTI4MVp2T3kxNW9MY1N1eEJjTDh0ZEU0RnJKbFJvUW9nTDRUZmdNMnZfYkhVYmpxYUcwZHI3cnpscm1TeXdENFZvRTBpYkJvbVpyZ0lsVHp1U2xUT2lPRnUzMnZoYlNyRVlyUQ?oc=5",
+      "fonte": "Gigantes del Basket",
+      "categoria": "🇪🇸 DAZN ES",
+      "canali": [
+        "DAZN App Gratis (ES)"
+      ],
+      "italia": false,
+      "data_str": "31/12/2026",
+      "ora_str": "03:07",
+      "ts": 1798682831,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "All-Star Game LNB 2027: l'évènement à suivre gratuitement sur DAZN le 2 janvier dès 17h",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBLMHExNldXLWhwWi1BMEMtQWptYXdyOUxMdkM0TkswWFZvVDliU1RVWlQzSnR0LXoyQ2J5OXU0UTNubTAzdEs4ZDk1TzdpVHJ3aE0tUEJaWUJlemFaZ1dvdWQyUUNnN2JWaU14T2F5Y3JCUQ?oc=5",
+      "fonte": "BeBasket",
+      "categoria": "🇫🇷 DAZN FR",
+      "canali": [
+        "DAZN Free FR"
+      ],
+      "italia": false,
+      "data_str": "30/12/2026",
+      "ora_str": "17:00",
+      "ts": 1798646400,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "NFL gratis: cómo ver el partido de la semana en DAZN",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNemtTVHdwRzV6OGxtbzBRb3h2SzRteTJ6bEYtcEVfd0RSS2hnMENhaUZVc0c3Nm9VOEpNc1JibDV5RnRxcExYWHM5QjlXYndXdUJ3VzdpRkhDZmJ1d1pJTVJxajR2MkxPdVdXSUhGR282Qkw5dlg5Mi1UdmlKRWF4ZXB1VjVMdk8zclV2Ni1RTVE0RTRMd0E?oc=5",
+      "fonte": "DAZN",
+      "categoria": "🇪🇸 DAZN ES",
+      "canali": [
+        "DAZN App Gratis (ES)"
+      ],
+      "italia": false,
+      "data_str": "30/12/2026",
+      "ora_str": "14:24",
+      "ts": 1798637096,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "NFL gratuit: le match à regarder sur DAZN cette semaine",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORWN6U1E3ZVk3VzcwXzJ5dkhVNVdNVUlFQTVvLWQ0MlJuaWd5S2tCNWRaUEItT1h5VlVsR2xaV2ZkUldMdE92aWdJSUhoamp1aVVkemZyaG5XX1J5cXJja1ppcGhldzYzQmVRazFYVDg5YmZTRFhtRTJoZkZvaFNwVlpOdTZaZDQ4Wmhn?oc=5",
+      "fonte": "DAZN",
+      "categoria": "🇧🇪 DAZN BE",
+      "canali": [
+        "DAZN App Gratis (BE)"
+      ],
+      "italia": false,
+      "data_str": "30/12/2026",
+      "ora_str": "14:21",
+      "ts": 1798636897,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Ipswich vs Chelsea en vivo: canales, streaming y horarios de la Premier League 2026/27 para México, Latinoamérica y USA",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaU5TVE1qemNDZ2EzSHFpUWo4WlY5SDg0c3kxenZkMHhPLXpZU1QtUHl2OVhjSEpYNDYxREwtNlBDQmtWX1FfWUU0RlQydlZUWVVmXzVoNnVUeFpyT1k0VHRoWmlnb3RLZUVVVG93Q3NVTlFFa2RFanlJLUR2elV2bFAxU2U4MnpQOXEyT3EzZy1BOUNtOVpRQW1qMllkSkFPWGNjNmRmbTNNQXJmU1Q4aENPRGdCaVU3OWwxcDUyWkNpb3E3aGt4R29RUmM2UTRQ?oc=5",
+      "fonte": "DAZN",
+      "categoria": "🇪🇸 DAZN ES",
+      "canali": [
+        "DAZN App Gratis (ES)"
+      ],
+      "italia": false,
+      "data_str": "30/12/2026",
+      "ora_str": "13:45",
+      "ts": 1798634722,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Cómo ver DAZN gratis: programación DAZN España, guía TV y qué ver hoy online con solo registrarte de forma gratuita",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeU9RcTBBNU1jdFBSSnpXeUY0RnRPWlFDNElUWTg2OGgwQTFoUUh0RGRXdlctNjZyZ3d1N1RjWUh0cDk4RXBaRlpkeEg4aUkwUE9BdWpRdGxZQWwxMmpKcGFaZDdaTWJGVVY4ZW5wSXk4WUlEUi1wQ0Vpa2pWQlJyZ1JIM2FFZmR6S0RnVlY1My1MbnJsMFFoWnh4dGxQRG1jWXFTbGwzeXppeTJFOEtWN09WTllIZVE0QU8wQnNjLWI?oc=5",
+      "fonte": "DAZN",
+      "categoria": "🇪🇸 DAZN ES",
+      "canali": [
+        "DAZN App Gratis (ES)"
+      ],
+      "italia": false,
+      "data_str": "29/12/2026",
+      "ora_str": "17:33",
+      "ts": 1798562004,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Darts-WM TV-Überraschung: Neuer Sender zeigt alle Partien kostenlos",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTGNZbXhUVUQzcGZRd1FKY2N6S3dsU29seGZ4UVQ0Mk9uZ1ByNmo1bU9xaV9qY09WSTJUYmJYSkNSSFpLVnVIS3ZtOExXd004cDBJaGN3REtWdWcyRng1OGRYcHdQdjhqdlRDZlJhS1pjUnVvN0lvWVM0T0JoLXJPLXl5T0lYa0dQaWxr?oc=5",
+      "fonte": "Yahoo Nachrichten",
+      "categoria": "🇩🇪 DAZN DE",
+      "canali": [
+        "DAZN App Gratis (DE)"
+      ],
+      "italia": false,
+      "data_str": "29/12/2026",
+      "ora_str": "16:50",
+      "ts": 1798559400,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Everton vs Manchester City: horario y dónde ver hoy gratis por TV y online el partido de la Premier League 2026/27 a través de DAZN",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOUVpOLWFMVkVtSThUY3NzYUlFU203RVJjaWpWa0luQWNNMm5fZUhibDEzWGo4MldqMVBuRXMxeG1iXzNuVUIwTWVfck1scW1vU3dpdXRLTFA2RjFBNVNPdnNkOWpkQ2kxTl9UUEhfbklPaTlzV3piZDVKb3A5eTdHUldMSlZaUmxnTkR4VEtBODdvYzZqM28wR0toYWxhcmVwUXNDU1ZKYmhGNFJFX1psc0o2QVg5dldJWU5BZjNMLTM0bHZ4aXJBYU1kMG1XemVLTFQ4LXpEYVBReGk4TUpkOVJwdzBvOGF6TU1PZFY1QkZEd2M?oc=5",
+      "fonte": "DAZN",
+      "categoria": "🇪🇸 DAZN ES",
+      "canali": [
+        "DAZN App Gratis (ES)"
+      ],
+      "italia": false,
+      "data_str": "29/12/2026",
+      "ora_str": "15:00",
+      "ts": 1798552850,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "How to watch NFL 2026 for FREE: Live Streams & TV Channels for Week 17",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE00Q2otdmQxUjJnY01nQ0xIMmlwQktqY1hHNU1HbG0zT3QydmdzR2IyNWJXTkNMRGhnT1NVMWRIVkUyaHZtQ0kyMjQyZ2phTHhDdUlZTVZQOENZWHJWRXd2dDY5eHhkWlZxRzBBc180M01tQnpxUE54VEJn?oc=5",
+      "fonte": "TechRadar",
+      "categoria": "🇬🇧 DAZN UK",
+      "canali": [
+        "DAZN Free UK"
+      ],
+      "italia": false,
+      "data_str": "29/12/2026",
+      "ora_str": "13:35",
+      "ts": 1798547755,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Darts WM heute live: Jetzt Max Hopp, Beau Greaves und Luke Littler kostenlos live streamen",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYVBUek1NT1NyTzFxZnlXMXRMMkxSUlpoYkFRbUVSU2txRXA3WE95TkNCTUwzY3dqUVZlZFZjemd0NXhBRW1JU2ZYczA4M25vVUNfdFhReHAzZkVJRGtjTUktblUwd2ZIYTZOLVZFWU5VS0JhUnZKT2RlOTRyT2RscExJdWxrcGs2X3dLNVZCYUEtR3RRTUNTd0hfaHVvS21lUm0zbnVzaGR3bE4tSnpvRG5DclpaYkV2eTVhbjdEQQ?oc=5",
+      "fonte": "dslweb",
+      "categoria": "🇩🇪 DAZN DE",
+      "canali": [
+        "DAZN App Gratis (DE)"
+      ],
+      "italia": false,
+      "data_str": "29/12/2026",
+      "ora_str": "13:32",
+      "ts": 1798547520,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "NFL: Welche Spiele laufen im Free-TV?",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSThtRjd5UkJ1ckpDdXZVdkhVOXBjeXUyaUhoZVd1SWFMNjhoT2RWbGVRMGc1cTNWakRnQ3VXUkV0UU5SZUx2bklUQ0JkNml3VUtjV2Z5TDRGM0stQl9zUXBNY1BVdHd0SzZLTlcxajJpRjIyNm4tbE9yYmhYOUw5aVlpVjEtVzNhemVWelpUMWM5bHRRLUJfeU5IcEpmNVpWN19qbDNPWkVCVVpP?oc=5",
+      "fonte": "DAZN",
+      "categoria": "🇩🇪 DAZN DE",
+      "canali": [
+        "DAZN App Gratis (DE)"
+      ],
+      "italia": false,
+      "data_str": "29/12/2026",
+      "ora_str": "13:20",
+      "ts": 1798546815,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Dónde ver el Detroit Lions vs New York Giants gratis en España: cuándo se juega, horario y canal de TV de la NFL 2026",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQWTFfUVBBd2h4SDQ3R2ZsdVRGSmJ5Z3dPYkU1eG5vUzBTR2VzOUphXzBQUm04VFFsWkJhdUtUZkY0RFF4X3pVOUpNYkVSN3kwZE9aRDMtanNsNkdMSEdPMnZVMXFwMHZuTlo4cFZLZzBzcWFLZE05Z1V3Q0lFYWp5VVA1c0xSbzZQdHFDdHFSLW5EY1huTmVYajNwMnlJeWF1NFdPLXhRc2Vub0QtMWtBaWtrQl9uUlRSWXVtYkhuUXNmY3JSbl9heVN2ODZxbmZYTVRPOGtZRUdEYXgxMllVS3k3LXBpdXZXeDhTYUZteW43WEZHMjJoQ2FDeVFKT0lS?oc=5",
+      "fonte": "DAZN",
+      "categoria": "🇪🇸 DAZN ES",
+      "canali": [
+        "DAZN App Gratis (ES)"
+      ],
+      "italia": false,
+      "data_str": "28/12/2026",
+      "ora_str": "19:15",
+      "ts": 1798481700,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "【久保建英所属】レアル・ソシエダの視聴方法を徹底解説 リーグ戦・ヨーロッパリーグは無料で観られる？",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14X252aVhYTXlWNWN4cGtja2tNM2pnb0J5SzRRMXVCUDZGX2hOMkg1eWN5eURnT25jaXZyak41SVA5eTVnZ1ZGV0oyOVlhOEhlYXdZQmZQVndXQQ?oc=5",
+      "fonte": "スポカレ",
+      "categoria": "🇯🇵 DAZN JP",
+      "canali": [
+        "DAZN App Gratis (JP)"
+      ],
+      "italia": false,
+      "data_str": "28/12/2026",
+      "ora_str": "09:00",
+      "ts": 1798444800,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Darts-WM heute live: Spielplan und Übertragung der 3. Runde im Free-TV und Stream",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaFktRUxxaVZWUzZzQWdQZ2RnbG9RbF9ueEhoWExDRFB1QklxUUpoNmRMVmpzT0FNLXhnbGxOOWZycEg5NkN2Z1NNb3E1bTc3VU00RUpEOE1rSlFSTDZrM0pCTkR1dXBpaVdlTnMtX0h3V2RrVDFXRUdpNnQ5TDdnampzNUJKcHIzT0pzSTdhUENHbzRxZXp6bXEzOFQ0dWh2VFd2WmU1M0pVa1RnUTNsU09YS3ZsRlE2MmNwX256VW9sRWJvQldscw?oc=5",
+      "fonte": "swp.de",
+      "categoria": "🇩🇪 DAZN DE",
+      "canali": [
+        "DAZN App Gratis (DE)"
+      ],
+      "italia": false,
+      "data_str": "28/12/2026",
+      "ora_str": "08:49",
+      "ts": 1798444162,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Le programme TV: Le All-Star Game LNB diffusé gratuitement",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYTRFbEk3OHVkcHpjRXRLOEhhdXNJY0xuN0dONFRMRTVUVEFMc095R3M3Rk9WWnlXWGJ2aVdrVF91cF9RS3hISWZvQ1duU2NTYzFDd3hfNUNxUFp4V01CcXN0NXVzLTlZZURCRjZZT1hTNG9NbmJFcGQ1bnVUcXphNGEwWE85OVR3ekFCcExOWjk?oc=5",
+      "fonte": "BasketEurope.com",
+      "categoria": "🇫🇷 DAZN FR",
+      "canali": [
+        "DAZN Free FR"
+      ],
+      "italia": false,
+      "data_str": "28/12/2026",
+      "ora_str": "08:36",
+      "ts": 1798443414,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "¿Se puede ver gratis el Monbus Obradoiro-UCAM Murcia hoy? Cómo seguir el partido de la Liga Endesa sin pagar",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPUjhDYXNWTnBTVXU3dG1scktHZkVpWGp5aWlJT1lZNDFqTFpnZW0zUDNFTmRFYWZGa0NDNDloU0dNZnFsb0lSMFVMTFUzc3hqTXMtbWMyeUlIYUR6dFZRV0lnQUNidWRYZkZNZHBjcHV1RThZNkFuREktZkxIb1hBcTlQNUQ2bW8wMnZxTTRMWVQ2REpWdDdwZUtYcnpJaXBQZnhjVHBlTmliN1VzLTN5YlVsX1dMbEV1ckMxQW92M3hHM1ZkaDF3ZTVNNDZoWFd4eXE3Ri1zWVAwYzFwM0JIVUFDcTVlME9nRUd6V2R4Qk1HNi1LQ1hxQmF3?oc=5",
+      "fonte": "El Pespunte",
+      "categoria": "🇪🇸 DAZN ES",
+      "canali": [
+        "DAZN App Gratis (ES)"
+      ],
+      "italia": false,
+      "data_str": "27/12/2026",
+      "ora_str": "17:58",
+      "ts": 1798390722,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Barça Basket vs Real Madrid: horario y dónde ver gratis EL CLÁSICO hoy por TV y online la Liga Endesa 2026/27 a través de DAZN",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQY1l0OUNsUXZqaUI0ekRzYnpkQm1IMUNwS1JMd1pNWjlBck9CYVo3amd4YWpXTGp4S05PSlhQb29JXzFMNDhvSWEyNFBzWFcycHBDTDQydWtvc09GZE5ZT1ZUWXhkS2tSSVlUczNIdFVRMzZiTHRCcVh1SWU1UnNNVm8zSWlBLVFWM3FZMDdyN2ViY0VYWG9wNkZvd1ZsS1RxeVR0MHlkX25BMkxKdFZYTk1waUZ0SV9sc2x3eVNlTF9WY3kzSG82R19XS01qUHlDSVMyNVZNMUttT2s4eVlyNGIxOE52Wnc0bnhtR1ZkTW9ncDhESzRMOUM3QVFjOTNPVWVfYmd5Zw?oc=5",
+      "fonte": "DAZN",
+      "categoria": "🇪🇸 DAZN ES",
+      "canali": [
+        "DAZN App Gratis (ES)"
+      ],
+      "italia": false,
+      "data_str": "27/12/2026",
+      "ora_str": "13:00",
+      "ts": 1798372849,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Liga Endesa J14: nueve partidos gratis en DAZN y un 9-4 contra 9-4",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdTB6NlFjV0YyampRZm1YSjVNOEF6R1BoTG51VnNjeDJGYVFpcWRZUFlFWGFnRUhHZ2NUR2Fya3JXU2RHbVRaX1luWFdqdGxOU0hkcDNHcmxnb2hFNmJlN3V3S1dlQTBtcVluS3dKaktTZ09sQldJVWtFbUhvNmItQVQtZ3ktcXc?oc=5",
+      "fonte": "Solobasket",
+      "categoria": "🇪🇸 DAZN ES",
+      "canali": [
+        "DAZN App Gratis (ES)"
+      ],
+      "italia": false,
+      "data_str": "27/12/2026",
+      "ora_str": "08:52",
+      "ts": 1798357920,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "El Clásico Barça-Real Madrid se verá gratis en DAZN: horarios de los 14 partidos de Liga Endesa en abierto",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbGJjZnpqLVkzRVpHZ2NhTGxKUXlzdF9KcjFyTlU3RVVJeGljNWxUUlBjZngxeHZnTHdSUVh6RzFtcnZaTTdsdTYyeFk0TFl5dlV6SVQ5eXcyRW93LW16V20tY3VQNTNzMFJnU3QydXpXeVNPVzZnV01VTjFLUkh2NXhPUXRKOEJSNk9z?oc=5",
+      "fonte": "Dxtadaptado",
+      "categoria": "🇪🇸 DAZN ES",
+      "canali": [
+        "DAZN App Gratis (ES)"
+      ],
+      "italia": false,
+      "data_str": "26/12/2026",
+      "ora_str": "16:30",
+      "ts": 1798299000,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Vê grátis o Crystal Palace x Arsenal: data, hora, antevisão, favorito e como ver o jogo do 'Boxing Day' da Premier League",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPeUhRMWlucllhLWUtbG1IQ0RodnZhZzl3dEg5aU50ZjNZMXEtXzU5TzhxbV8wNmVGdlNqeXZlZzFDU2dOVWdGdlBWRWtTTFQtMElmcTctNWVHcUxkSEZzZVJUQzlTOTZUcVJRZnAtd0tlNWNSVVlYTVh4UWgzUWlQYmlCaWd6N1A3NFBrZ2pKR3licEJrOFBleTZCbk1fazBsZEdTTC12ZEtrWTMxbHZOaUI3dXZ6OVZzZmJESEdweVBzZk5XUnFuTG91Vm93TERFTEstNzBnX3JzYjBaem9UMGNJbHZPVmhQajg2VGN4WHBGSWJEVFF3OFF4THBIcWJWWVlmdWVpcG5wMWcw?oc=5",
+      "fonte": "DAZN",
+      "categoria": "🇵🇹 DAZN PT",
+      "canali": [
+        "DAZN App Gratis (PT)"
+      ],
+      "italia": false,
+      "data_str": "26/12/2026",
+      "ora_str": "14:04",
+      "ts": 1798290247,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Boxing Day da Premier League: onde ver os 7 jogos de hoje grátis",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBDTnlBUURKbHBTYXBhZ0d1dl9nVy10UVdwb01lS2tkc2QyZWhMT3dwS21QR0p3ajdYSzExUEszNmVTbDktYXB5QlRzWmh1Yk91bFVvdVNkSG9LVi1ndGkyaHVKa2NfeHBheWgyRGFXRl9iMWVBaEN4RnozR25pNWc?oc=5",
+      "fonte": "CA Notícias",
+      "categoria": "🇵🇹 DAZN PT",
+      "canali": [
+        "DAZN App Gratis (PT)"
+      ],
+      "italia": false,
+      "data_str": "26/12/2026",
+      "ora_str": "11:17",
+      "ts": 1798280265,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Dónde ver la NBA en directo: TV en España baloncesto en 2026",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUmtpcm13bk5Dc2xFbUZkOFNXeWZRQ3o0UHRrNHdfU2ZDb0k0RTltWjFMVXdRbGxrSWU2Ym8tWFhiNFZjSXgyYUpnMGNDMkQ0WTBJeWJ0MjhSSGZQWFBiZkZXdllXQ0pzRVlHMjV6aDR6cTVuOFBaRm1OTkk2WUI5eFFGVWt2eDhrNWxETXowa3JUbWhkaHVFNTNtcUZEaG1FR2NvdWpZVGpqY3hRZ2llbThtbWdaMGVhbDNJemd3?oc=5",
+      "fonte": "DAZN",
+      "categoria": "🇪🇸 DAZN ES",
+      "canali": [
+        "DAZN App Gratis (ES)"
+      ],
+      "italia": false,
+      "data_str": "25/12/2026",
+      "ora_str": "20:08",
+      "ts": 1798225681,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "El Obradoiro, gratis en Navidad por DAZN: 14 partidos de la Liga Endesa en abierto en dos jornadas de locura",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVUNpQlN1V0NFZzJ2Wkc5X0tUXzV2cHd0a0dLaDhmOVhYYmhnM3o5YkVsUG5mdU16c3hnY1UzeUlHTTlvSkhhTzhjOWs4djE4RmRLc055ZkhpMDc3Y3ZobDlMamFlNzBEbU9DS2x6TDhPSUN6WWVGNWFGd3lzNDBNS05nT0xxWlhpbmJocXc0ZzVtc0lNbm9ySTJfMk9fdFlaZXF6SWJJa3ZfTlczUEpjR05GZWpNVENwal8wU19iejZnQXJIVW5MbHNDYjJtX1Nka3RDbQ?oc=5",
+      "fonte": "Diario de Santiago",
+      "categoria": "🇪🇸 DAZN ES",
+      "canali": [
+        "DAZN App Gratis (ES)"
+      ],
+      "italia": false,
+      "data_str": "25/12/2026",
+      "ora_str": "13:43",
+      "ts": 1798202612,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "🔥 Serie B, ecco la partita trasmessa gratis da DAZN nella 19ª giornata: partita ATTESISSIMA",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1KdkJWc3VBZDNDM3pvaEtwNDE2QldUSEJNQU82Y1VHWWpVNkZxcm8weHB2Z2QyVU9iVEtRblRaR0Vmal96eFBEcTgzZnB6N2NsdTQxZ09IVnZXS2ZHWVZLOEpZN1h5MzdoQ290T1cyTjI?oc=5",
+      "fonte": "Pianeta Serie B",
+      "categoria": "🇮🇹 DAZN IT",
+      "canali": [
+        "DAZN App Gratis (IT)"
+      ],
+      "italia": true,
+      "data_str": "25/12/2026",
+      "ora_str": "09:00",
+      "ts": 1798185600,
+      "lingua": "IT"
+    },
+    {
+      "titolo": "DAZN gratis Christmas Day NBA: cinco partidos solo con registro",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE56TUxqTGVxZnRKMmc2T3ZHTXNHRkRQSmVDX2Voc2VQQ3NqVnRsaFJWQmVMem9QZGJoQlN6SDBfUm5Ia1U5VW5WZWRoWEVrX1RnajZhZWpEbHp4TFNzdGdKT2NCX2x4cEc1WFhF?oc=5",
+      "fonte": "Gigantes del Basket",
+      "categoria": "🇪🇸 DAZN ES",
+      "canali": [
+        "DAZN App Gratis (ES)"
+      ],
+      "italia": false,
+      "data_str": "25/12/2026",
+      "ora_str": "09:00",
+      "ts": 1798185600,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "NFL Week 16 en televisión: partidazos navideños en Netflix y cinco partidos gratis",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTHh3NkhfV0stSF9lcy1KT3RGdzBaWndla1U2enI3VWtnb2JIY0lDdWl3Slg1bVE0YTAyXzFBeDktRjZ0cFdwdGxKT094UU4tUTRfbEt4S3FjTDdTUFNzeEpmYjg5d2hocEpOazYzdnFrbWRvaU8tbFgteElhaGxMSGI5T1FwMUZHVG9uLTFTdm5zRlFlc0xtY0JhdGI?oc=5",
+      "fonte": "www.footballr.at",
+      "categoria": "🇪🇸 DAZN ES",
+      "canali": [
+        "DAZN App Gratis (ES)"
+      ],
+      "italia": false,
+      "data_str": "23/12/2026",
+      "ora_str": "22:36",
+      "ts": 1798061808,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "NFL Week 16 in TV: il grande spettacolo di Natale su Netflix e cinque partite gratis",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQak1ybTNDOEZPbjFubmpVdjJSTnV0bFoyZU0yNWhvc2lSNnVEeWFBNzZFRGNmdWYtdHAxTGMwNEViTEJGTmlQZzd5N2RWT1VxWUdWd0ZOS1hhWUxCbUtzSFBSbXNVdHlFaXJoOWpPcTBTTmFFaC1zWXF2OC1wQVloQnJSRXJta3M?oc=5",
+      "fonte": "www.footballr.at",
+      "categoria": "🇮🇹 DAZN IT",
+      "canali": [
+        "DAZN App Gratis (IT)"
+      ],
+      "italia": false,
+      "data_str": "23/12/2026",
+      "ora_str": "22:27",
+      "ts": 1798061267,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "NFL Week 16 im TV: Weihnachts-Kracher bei Netflix und fünf Spiele kostenlos - FootballR",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNa0V4R1J2M2JMWDZ2aDRHNnBuQ2dsemRaSnNaMmFSM296VGwzcXVwa3JYUkFqMXRXUnBUbmxPVUpOR3ozbXktQURzZDlyNzFCVEoyQTFVQ3JpdG4wRTh4LVNZVHg5SC1uYUpYYktlVndIZmcxT2FyYU1fa2FabEdEUmdYZ0ZTTVZWMHJua0hhbjBEeEQzYzAwLWJn?oc=5",
+      "fonte": "FootballR - American Football News",
+      "categoria": "🇩🇪 DAZN DE",
+      "canali": [
+        "DAZN App Gratis (DE)"
+      ],
+      "italia": false,
+      "data_str": "23/12/2026",
+      "ora_str": "21:18",
+      "ts": 1798057131,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "DAZN ofrecerá gratis la jornada 17 de la Premier League por el Boxing Day",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYkM5eG1LTTFOd3lFOWRZRHRfM1hOd0MwWHZPUmFCX0V2WWVfcG9FSHdjTndySEZJVV9FcEVKME1GMWZDcU5NY3otNkJNSjhrZkF4THJCdGpGaGRKUU54TjBWVl83X0hwbUpOTG1hUXdvQW5OdWQ0NUl3d21IWkoxYl9Md3pYVzdVd2RDNV91cnlNdWpEdXQ5VXdUZFNYemREa2tvcUgzRjA?oc=5",
+      "fonte": "Neeo",
+      "categoria": "🇪🇸 DAZN ES",
+      "canali": [
+        "DAZN App Gratis (ES)"
+      ],
+      "italia": false,
+      "data_str": "23/12/2026",
+      "ora_str": "16:18",
+      "ts": 1798039088,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "El Boxing Day de la Premier League, gratis en DAZN: partidos, horarios y cómo ver de manera gratuita en TV y online",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPaFNCS3ZGeHJsd2lVNnE3U1J5MFdJRzNaUnZVRDMzZHMzUEo5b0RNZVUta1hFUHJsaGZzNThqVndKcGY4N1hVUldRN284UE53Zzk1UWppQUV1LVJoQnJIbjBWMUp0ZURGcHpJWGRJQzAzNzVHMFRscnkxWVBHQ3NRMUhpNTlMWEk5b3pXQVlISzVXdUhQSXllU0hSaXNFeWJyYkVQdXJOVldZX1hXVmpjMGE5c20yLXc4QWoxU2ZyTG8xVTQ4UDlQNnVUSEZkWHByVW9WaFlGdkNtT0xzRG5qLUd4N3h6OHMzWF8wWQ?oc=5",
+      "fonte": "DAZN",
+      "categoria": "🇪🇸 DAZN ES",
+      "canali": [
+        "DAZN App Gratis (ES)"
+      ],
+      "italia": false,
+      "data_str": "23/12/2026",
+      "ora_str": "12:48",
+      "ts": 1798026501,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "El Unicaja, gratis en DAZN esta Navidad: partidos, horarios y cómo verlos",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOFphb3JMVkQzZ1Q0TGtQZ2dCMVhHMmtzSFhTZHhRcU9MaFFLV29LWHZ2ZXBYWjUweGhIcmd6bnA5MENMQVdRblhTMnFwZzN2U2hwTTZvUlphUE1wOHl2Y3FNNkpmZGpNSnVhSUpCQzNkQy1ZY0lIdTZ3UFJ1QmFXaFhDaXZ0SmlUVHFZeWdiTFI?oc=5",
+      "fonte": "Málaga Hoy",
+      "categoria": "🇪🇸 DAZN ES",
+      "canali": [
+        "DAZN App Gratis (ES)"
+      ],
+      "italia": false,
+      "data_str": "23/12/2026",
+      "ora_str": "12:44",
+      "ts": 1798026252,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "DAZN regala Unicaja y Liga Endesa por Navidad: ¿Qué hay que hacer para ver todos los partidos en directo y gratis?",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZE9CQVNtNUk0Z1l1d0wtRko3cVlwaUduUl9NRzdISEc2bEFycDJsTkp1LXAyNUtSbHpYcUwtNXU1ZmNjWjBWY2kwdFBVNEVjUkJZZTFqX3Y2QzAwOWtzYjdLM3JHcXNpcE1ZT0k2Q1B2NFZwczhabHRvd0poMEJNYVdYRXdTejBDZkI4NEpIRWpIRmUtYVpNQlUtdG1lVngzcm9DVGU3WGNEUdIBrwFBVV95cUxPNkhoSFdzSjZaaUMtQ2VZVFExSWt4Z3R2UHpXQ2R3cjVOcmUzaGNGS0hiRGo2U21FWkU4VjZMelBWeFZQb2RaM0VBMVNfRTY1Q25uSy1jaXVrZENUWWN6VTdtMUR2NUNkS3RqNDJqYWJqc252aGpPQ3Z5Ty12RnRJck9Hd3RfdlRBOEF2TFBlRkJ5X2NFakNOZEFYVlh5akNoRUc0LUt6QmtER2FhSVZF?oc=5",
+      "fonte": "La Opinión de Málaga",
+      "categoria": "🇪🇸 DAZN ES",
+      "canali": [
+        "DAZN App Gratis (ES)"
+      ],
+      "italia": false,
+      "data_str": "23/12/2026",
+      "ora_str": "11:35",
+      "ts": 1798022130,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "La Liga Endesa y DAZN emiten gratis los partidos del 27 y 30 de diciembre, incluido el Clásico",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQN3lGSlVYN09xemp5WXd6QlRCT2NRbTJfcllJb3B5YmgxWDFjbHJHTElqTzhISmZFcU5vT3A2QnAwTU8zdXNHZmZDVVhncDd2QV81ZTBlRXZyTEw4Skcyc19XcG4xTE15ZDkybkU5MGlFX19wdVRlMUVuSlN0VGFEYks0VnRzVFcyVmZwZ1RBTXE4MkJ6VDFaOVpYMExlSVpacU5HeUhGQjJpcVV1TTFfdWZ6dEtJWVdmelg3YlNsOFNQcjd5azRxMkNCbHZEV2xCR2J1VENmem5RVHhMOTRz?oc=5",
+      "fonte": "Europa Press",
+      "categoria": "🇪🇸 DAZN ES",
+      "canali": [
+        "DAZN App Gratis (ES)"
+      ],
+      "italia": false,
+      "data_str": "23/12/2026",
+      "ora_str": "10:38",
+      "ts": 1798018727,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "DAZN regala el mejor deporte por Navidad: más de 100 eventos totalmente gratis para disfrutar desde el sofá",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1wMDcxSGJiUThHdjlGNzg1TkIwSVVFdlU5b0w3THowUUY0UXRnYU5rRTFSU2pxZFJxcHdlZ0ZJUWVkZkdoMGdQcHp4N1pBQ3c2ako5Y0RnYzhBZVA0NFZGV3FNRlVXUXN3Mm1kcTgtdWFya3d00gGIAUFVX3lxTE42ZXllS0tqb1RkUUpTR1FqX0xySzM1RjEwMGtONDMtdng0REEyWGhhVmRKMGlpa2lLQXFicEJUSi1UaFdWQkZLMGlSRXk0MlJtVWRiT004cDZrdGJVS09FZmIyUXdKWXVRbHIwSE5lRU9Ha0owdWNrRlZFRkhhZ202dDU0WXgtNTY?oc=5",
+      "fonte": "Diario AS",
+      "categoria": "🇪🇸 DAZN ES",
+      "canali": [
+        "DAZN App Gratis (ES)"
+      ],
+      "italia": false,
+      "data_str": "23/12/2026",
+      "ora_str": "09:20",
+      "ts": 1798014000,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "LaLiga se toma un descanso, pero DAZN tiene un regalo de Navidad: así puedes ver gratis los partidos de la Premier League",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQS2VDR0tvbW1lWTBUT0dvU2lhby1HWDdMYm1RUnZzMzVJRG5lamFTYVBfdmp1TzhkZmdiOVZsUUVFbldBX1RWd3NnZHBVRU1YdUdGa0JBcmM3Y0l1VEhRZXE3WnJaY0ZqaTBrMzhiRi1udzE0aW9OR1R2aHZoTHJacVdGdk43aHVhdWwtcFhuaFczTldsckotLTh2MGJfQzkxaTI3elozWENEd2N4cFJUWkl4YmpneVBieTA3MVo1NzVhQkFGODkyV1VaRUFxN3JsSmhhMkNIbDlyUHF10gHiAUFVX3lxTE12TWt1cldqMkZlUHptMEFtQ3VRWE5Bblp1bFVNVGhpNWc0M2dFTWZDTHpsWUZsd2RGYkNpMnUwUUVUT04tczlKS2huTzdWNDBndzgtMzRVajZDUVVKaGVYNVdqTGNQUnlmbzJ4cklOb1NHb2ZRZ1k5VV8yRUlkX2p3SkpWYVgyT1VBVWhneExMeUdHS2p3dGo0XzM2T3VnTXBtbk82aVJJZ1kwS2UwdFdwSFQ1ZWdQbTA3VUVMUUJFaEZOQTR2UVlYY1F3WTRzOEFQcDZTZkhJeWpBZC1tZHhiTmc?oc=5",
+      "fonte": "Xataka Smart Home",
+      "categoria": "🇪🇸 DAZN ES",
+      "canali": [
+        "DAZN App Gratis (ES)"
+      ],
+      "italia": false,
+      "data_str": "23/12/2026",
+      "ora_str": "09:18",
+      "ts": 1798013934,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "How to Watch Every 2026 NFL Game Live (Even for Free)",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeE5XdGRpMTdLSFg4NExNYllyQ0tjR2VFdF94Z1Fvb2dScW9VZHNNa0l6Wkh5YVAxMk8yN2tabzdOeHpmRnRJYzEzOW9yUlUyVnJETV9IS3gyc3dLc09wd3RWWHgxbTdTeGhrbkR1ajUwaWxlYXQ5aWszd2RJUE9QZGw0Y3JPY1N5?oc=5",
+      "fonte": "PCMag",
+      "categoria": "🇬🇧 DAZN UK",
+      "canali": [
+        "DAZN Free UK"
+      ],
+      "italia": false,
+      "data_str": "23/12/2026",
+      "ora_str": "09:00",
+      "ts": 1798012800,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Qué deporte ver gratis en la semana de Navidad 2026 en DAZN: Boxing Day de la Premier League, NBA... | DAZN News España",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxNOGpYQzBXRHF5d0ZLXzRUdzFGU0tJeVNWR0lNbUExZExoYTRZQjRlSUNTVzI3ZmJweUFubXk3VXlCUzVfNzJWaUdpVkJIYUIyNkVjVE9JdkxwZkNLWk5yMjNiNUpnYjBNU3FJdE5tWE9GVnlrS3I2R294WDM0MUpxbWRpWl9RR0tZOC02d2ZWd2xHRWdLc0ZYVFdyYzV4c3dvQzhJcmVTVkJFMllwRWJ3TmVxdUhMSVRTZVpyMEVmdllKa29UN29jbnJzSEdBOHotX2NBd3hqZEpURjNDV2lfWXlxdFcwekI5UDBwRGdmT0lWX3dsZUR2ODBBOE9LUVlOT3Nud1pBdGRJY3AwSGI4eFZBNlZLYXVhenpwYy16NWlGTmR0QVF4ay1mNi0xclAydi1ELV9Zell3Yk5WbVFrdEVtWFd6Vjg?oc=5",
+      "fonte": "DAZN",
+      "categoria": "🇪🇸 DAZN ES",
+      "canali": [
+        "DAZN App Gratis (ES)"
+      ],
+      "italia": false,
+      "data_str": "23/12/2026",
+      "ora_str": "09:00",
+      "ts": 1798012800,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Barça y Real Madrid se ven las caras gratis este domingo: dónde ver el Clásico de baloncesto",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBJMERXRWRoV0I1TFJlbGFCemY4SGhkSTF0S2UtOFlPOHNQVlRKelpqajJiQWFuZnRPNkVsaThIVVBLS1dDNTNPZGRGaUJZOUVKTnh0bmFFNlgxc0JISkRRNi02REs3cUpIMGwyV0VFWFhaYXlHWHY3My1B?oc=5",
+      "fonte": "estenerife.com",
+      "categoria": "🇪🇸 DAZN ES",
+      "canali": [
+        "DAZN App Gratis (ES)"
+      ],
+      "italia": false,
+      "data_str": "23/12/2026",
+      "ora_str": "09:00",
+      "ts": 1798012800,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Globe Soccer Awards 2026 gratis su DAZN | DAZN News Italia",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNS3NBSVJKck1ILWRfdldxSFl5OUVNUFFfdEktTnpMQ0ZjX2QxdzFZeWVpMDZrd2M3ZGJjbmtHQ3o0NGJtVnp6VFhnV1hBZmUwcHhLdUFLT0RnTGo1MnRWU2ZpeFVDVXI0NUJieHdvSzdlandBcTRiMmNYWHJBU3dZOERWRkw0WVdvWng4ZWFzTXFsV1BHZU9iY29xemdIN3Y4ZGp6dkc0U1J5dVdqeU9lcmIyMDltVHVrV0JNbFB4SElTaFg1Tk43d3Z1bEkyUkNCV0RiV1pIOWlDSXhURzlMX21IMjVWQUFWdDRBTXNWZ01tTVI2X0NETDRtNA?oc=5",
+      "fonte": "DAZN",
+      "categoria": "🇮🇹 DAZN IT",
+      "canali": [
+        "DAZN App Gratis (IT)"
+      ],
+      "italia": true,
+      "data_str": "23/12/2026",
+      "ora_str": "09:00",
+      "ts": 1798012800,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Deutscher Rekord im Ally Pally: So sehen Sie Littler, Schindler und Co. bei der Darts-WM kostenlos",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPMy1uMUdfN252d3BUZ1NaWER4MTJBWU84N19hU2NMUWNwM2FZMXZoRUtWZWNEc0FiUnREaklXWlpuOC1HZktFWW9lZ0ozeGthbHVjZUpNbTFYM1haRWtKMkt6TFNJdVk4X2x5ZVVKT3F5V0tRYkhmbTJONGtlMU9qdFZ3dExlZXprMm9jbXpITkRJZ3hnNWlVc29xQjBjWkpJSFVKdFR6aHZ5UG51QTNsSmZNQk8wLUd6MzJkUDUxUXNJQTBZcVVQVUQyYzlCWWthNTVQSEJ1V1pDR1lsaWRNMkhETFNmWThwU3RfSWVaQzJBdl9oMFE?oc=5",
+      "fonte": "TV Spielfilm",
+      "categoria": "🇩🇪 DAZN DE",
+      "canali": [
+        "DAZN App Gratis (DE)"
+      ],
+      "italia": false,
+      "data_str": "22/12/2026",
+      "ora_str": "17:14",
+      "ts": 1797956040,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "NFL gratuito: o jogo a ver no DAZN esta semana",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaUExWUJLVEIzSkRhYVJ6MXhoMjdWRHh3RVNSWTJIS3JZZVVFUFlxWUdzekxjSVFGTGlXYXdKRjUzaC1UcVh0ZEl5TmZIZkdNNzI2QkRNZklMTGlwdGdOa20tRzg4azd3RGh5aTRNWUtJV2lBWG9OZ0Vqb3pMYVBYazNmdVl2WDNjaThYZE5yOG5jcTg3OUdXbg?oc=5",
+      "fonte": "DAZN",
+      "categoria": "🇵🇹 DAZN PT",
+      "canali": [
+        "DAZN App Gratis (PT)"
+      ],
+      "italia": false,
+      "data_str": "22/12/2026",
+      "ora_str": "14:31",
+      "ts": 1797946293,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "'Boxing Week': como ver a DAZN grátis hoje | DAZN News Portugal",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZHpHUm55WFZ6UGJ3NDhtc0p4dVRpWjNxbGx1UHE4aE5TbkZMMWVZTlRueUVlNEFIcWNUY1ZZOU9KTjUyckxQVkh4T1ItRVM1LTl5WTVMaWNOaExzVmFaSndmem5PQTVtN1FQM3dFWVFkMlRmZ2VHM195RHVMOUItVloxMDE3cHNreWdnSTRnczdWQTZSTEN1YlZKSE51WWtJNkVZMTNLUVgtNlZoc1hBMHRnMDJndkdfSko1MmV3NUptdllscDFIbUFDNzlrNUx6NEZLTTdOZw?oc=5",
+      "fonte": "DAZN",
+      "categoria": "🇵🇹 DAZN PT",
+      "canali": [
+        "DAZN App Gratis (PT)"
+      ],
+      "italia": false,
+      "data_str": "21/12/2026",
+      "ora_str": "19:28",
+      "ts": 1797877730,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Chelsea vs Aston Villa: horario y dónde ver gratis hoy por TV y online el partido de la Premier League 2026/27 a través de DAZN",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOS3ZnUURhMk5rbFl1bXM0STgxdWJiOHNCVGJSSUlaU2l0NjE2QTJPSW9oeHd6X2F0cDJ1bnVISlR0b0gwMVkzS1ZNdDhWVUdYZ2Z5X1NwbFZwQ3E2Q1ZrVGM5SVBfdE01Z0RvUU02dld6Y2ZaempvRl9qTlM0cHl3azFaYmVORUxmcFV2amtWUk5MeE15U1NpenZKQ1dNb2hfa19JaHJ6eFFoaFRheHlfS3R0NlpENHJjb08yZkM3cFFhcUhhS0RZVW9xY2p5dUtRTHpjaVpxaTFPMDdGMGxHaWdEVUpKZ0VMMjhLNA?oc=5",
+      "fonte": "DAZN",
+      "categoria": "🇪🇸 DAZN ES",
+      "canali": [
+        "DAZN App Gratis (ES)"
+      ],
+      "italia": false,
+      "data_str": "21/12/2026",
+      "ora_str": "14:34",
+      "ts": 1797860096,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Ascolti DAZN, Milan-Como non sfonda neanche gratis: la Serie A resta sotto i 6 milioni",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1fRDA4TmwxcFJUUXB6elRIU0lsZTNwV0w4WjZ4YnJqOGdfbGs3S3RRV0NJdERNZHRvb2xXajFjT3NWeXBSd3FBSXQ1b2FlSkpHNUIxYnBEc1NPTFdobE9NalVyME9DdTBUaU5KVWZ1S3BmYXZM0gF6QVVfeXFMTmVCdV9lYURyZWJ0d21PdnFvLWRfTjRSczlna2RYbEQ0Q1dWaUkxSjlBeGhMWWhHMVpmLThlWDZud1UwT0o1eC1vekdIVTFJanF5a3JwbFFTLVhmTUNpNmlrUDM2OHBaZlA0YUdfMnEzazhUcmEzMVBLOXc?oc=5",
+      "fonte": "FC Inter 1908",
+      "categoria": "🇮🇹 DAZN IT",
+      "canali": [
+        "DAZN App Gratis (IT)"
+      ],
+      "italia": true,
+      "data_str": "21/12/2026",
+      "ora_str": "13:40",
+      "ts": 1797856824,
+      "lingua": "IT"
+    },
+    {
+      "titolo": "Milan-Como gratis su DAZN: come vederla senza abbonamento, orario e telecronisti",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1KcVp2N1NYREJGd2x1LXJ1UVkwblpiY3lHOFdpemd2c1JtZ3k5UEhiWElEUC1WM0tOZlgwSUs0bFhpbmlvZS1tNE1obkFmc1ZRQ01NWElQTTVXdVA5a1JGekNaOW9tT1JvWm05SHFta01ZODFmS2NzZmtKMFg3QQ?oc=5",
+      "fonte": "SPORTinMEDIA",
+      "categoria": "🇮🇹 DAZN IT",
+      "canali": [
+        "DAZN App Gratis (IT)"
+      ],
+      "italia": true,
+      "data_str": "21/12/2026",
+      "ora_str": "12:16",
+      "ts": 1797851801,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Bundesliga kostenlos im Free-TV: RTL und Sat.1 zeigen im Januar drei Spiele live",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZnZ2blNHTG1fTFVwd01McVk3WWZsR3VVUE1LbS1ZWG5uLW5WRUZ5bEo4bDliSjlaTVRlYVFTdVl6OU1ROGEwWHBUTUpybUVlRmU4M0hJeWtwZDBlS0Zab3Fza2RrREdwbWhFOHZlZlBQemFXM3JmTTBtYzBBMlpTSlhGM2NuSm1yaXkwSWQyZTdMZUtkODZaeFZWZVJfcURzcWZIZDFYVXJ0YW9vU3c?oc=5",
+      "fonte": "Netzwelt",
+      "categoria": "🇩🇪 DAZN DE",
+      "canali": [
+        "DAZN App Gratis (DE)"
+      ],
+      "italia": false,
+      "data_str": "21/12/2026",
+      "ora_str": "09:00",
+      "ts": 1797840000,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "DAZN vai transmitir 20 jogos da Premier League de forma gratuita até final do ano",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPMTR0VmtSRnVUZHRpTU1rMkVLY0NXdzM4NDA1UzJmSl9PbHJ5dWlyeHRPb2tycFJ1ZHF6NEpmY0xLRFFPeWxJWDdocUUzbi1nSXdTRDhsUWNDX3l1eVctXzRwX3VGcWRQZ09XRDBIZWh2SUU2SDA2ZFlLX0pQQlZQWFhkcHhKTi1LTG5lT241WHFvWldkbFdrc1dYY1Vub2pkZXl0aWc1TjdITldlSkU2Ui11UEp2cklQd1BEaF8wVnozTGIzM3RDazBBZGNIN3NyRzY2ZGVKZ2M2c1nSAdYBQVVfeXFMT045eDZydVN1ZklibHYyck8tclN2RmIwSHZSanFRTGQtZXBoeUFGWDVUcGFLd3dlWlJFR3psOTdiUmdyXzd0eTVfZ2RsTkNWVFJnNk85WmJKTVNySjNGLThRMG96UlQ1THY4ZDBxQ1BRUGNPZkJLM3ZiTExEeEJXSklKV1BaTlVNTGJNZHMwQjZzQ3M2QVpyMlhYcG5yRURRNmY1MmhwM3B6TDNpdDc4NFcwM0RtY0hYSlJFTlVKUG45eVBUTy1scmJVWF83bjVFYjZHSnJydw?oc=5",
+      "fonte": "Record",
+      "categoria": "🇵🇹 DAZN PT",
+      "canali": [
+        "DAZN App Gratis (PT)"
+      ],
+      "italia": false,
+      "data_str": "21/12/2026",
+      "ora_str": "09:00",
+      "ts": 1797840000,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "DAZNでサッカーを無料で見る方法｜見られる試合・番組とフリーミアムの登録手順",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORThQSTFPOW5DaUJJbklUN1JhemxYWEY4TXEyWmgyWF9hVkxPNzkyNHd0czVRRUNoREd3cVRWTDl3emx1Zm5oTTlUX280LU1JQnJJUW5OVzBjZEFOOWdBMEJjX01zaWtvS1lScVNwczhBVTNUNmwxVlcxYzY0eTZxR0pYR2sxQXFQaHRSX0UxS3QxUTMtTUNRaERCcFNLZThhc0U1dldGcnBXNXZBdXNodQ?oc=5",
+      "fonte": "DAZN",
+      "categoria": "🇯🇵 DAZN JP",
+      "canali": [
+        "DAZN App Gratis (JP)"
+      ],
+      "italia": false,
+      "data_str": "21/12/2026",
+      "ora_str": "09:00",
+      "ts": 1797840000,
+      "lingua": "Tradotta IT"
+    }
+  ]
 }
