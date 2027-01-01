@@ -135,6 +135,12 @@
       "data": "2027-01-01",
       "sport": "Basket",
       "evento": "Real Madrid - Dubai"
+    },
+    {
+      "id": "calcio:2027-01-01:alkharaitiyat-alwaab",
+      "data": "2027-01-01",
+      "sport": "Calcio",
+      "evento": "Al-Kharaitiyat SC - Al-Waab SC"
     }
   ]
 }
