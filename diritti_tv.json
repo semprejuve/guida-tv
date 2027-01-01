@@ -1,6 +1,6 @@
 {
-  "aggiornato": "01/01/2027 17:28",
-  "totale": 19,
+  "aggiornato": "01/01/2027 22:05",
+  "totale": 21,
   "notizie": [
     {
       "titolo": "Disney+ UK to stream all LaLiga matches",
@@ -38,6 +38,22 @@
       "lingua": "EN"
     },
     {
+      "titolo": "Diritti TV Serie A, Lotito propone il rinnovo con DAZN fino al 2031 senza nuova asta",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNX0I2dVJmNVhiQXpyLUxPeHB1em1ralFYamFHeDFOZzgzSnkyVnZjc0hpMmdSb0VEbElGX2FQX0pTNVBRSjhKSllJRFF6N1RlU0FDelBaeG9vSklFbzRWUVZ4T0NUa3lWUWN4LVVDWW1qZTJDZWhNVnNiMWpCV1RwTGtiVE1aUVVFdFVzdElESHNNeHpBamhYSzVLX2VfM0ZlcUFjNVVxSmxiaGFDbkF2X3lzbFVhcDYwUGtKWlJveUhKMF9ZcHdKU0FkYw?oc=5",
+      "fonte": "Digital-News.it",
+      "categoria": "IT",
+      "italia": true,
+      "data_str": "28/12/2026",
+      "ora_str": "16:21",
+      "ts": 1798471260,
+      "canali": [
+        "DAZN"
+      ],
+      "lingua": "IT"
+    },
+    {
       "titolo": "Serie B 2026/27 - Diretta DAZN 19a Giornata: Palinsesto e Telecronisti",
       "titolo_orig": "",
       "riassunto": "",
@@ -52,6 +68,36 @@
         "DAZN"
       ],
       "lingua": "IT"
+    },
+    {
+      "titolo": "DAZN weighs sale and partnerships as rights fees drive steep losses",
+      "titolo_orig": "",
+      "riassunto": "International sports streaming service DAZN is reportedly exploring an outright sale, a merger, or multiple strategic commercial partnerships as mounting sports rights costs continue to exceed subscription income.",
+      "url": "https://www.sportcal.com/news/dazn-weighs-sale-and-partnerships-as-rights-fees-drive-steep-losses/",
+      "fonte": "Sportcal",
+      "categoria": "MEDIA",
+      "italia": false,
+      "data_str": "24/12/2026",
+      "ora_str": "10:47",
+      "ts": 1798105652,
+      "canali": [
+        "DAZN"
+      ],
+      "lingua": "EN"
+    },
+    {
+      "titolo": "EuroLeague nets ‘largest commercial deal’ as Skai lands rights in Greece",
+      "titolo_orig": "",
+      "riassunto": "Euroleague Basketball has secured the \"largest commercial deal in its history\" after agreeing a long-term media rights deal with Greek broadcaster Skai for its top club competitions from the 2028-29 season.",
+      "url": "https://www.sportcal.com/news/euroleague-nets-largest-commercial-deal-as-skai-lands-rights-in-greece/",
+      "fonte": "Sportcal",
+      "categoria": "COPPE",
+      "italia": false,
+      "data_str": "24/12/2026",
+      "ora_str": "10:44",
+      "ts": 1798105484,
+      "canali": [],
+      "lingua": "EN"
     },
     {
       "titolo": "Telenet secures Belgian Premier League rights through 2032",
@@ -214,22 +260,6 @@
       "ts": 1797062400,
       "canali": [
         "DAZN"
-      ],
-      "lingua": "IT"
-    },
-    {
-      "titolo": "Serie B 2026/27 - Diretta LaB Channel 17a Giornata Palinsesto e Telecronisti (Prime Video / OneFootball)",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNY2tSS1FWeFNZU3BJTTQ0TThKN2NzZENKNU9rS09ta3FsU2xORDdSZm1aSFVlTDU0VVRicG8ybXpjaVVLNFhTY0lKcG01bm4wdlVQT1NUSHUxWWNmWEZkVEJfVGlwalhSSDJoTXloYWFZS3R4Z2JITnlYNk0tR05mU2lFZ1IzZnhZNkJVQXNVVkNTXzE3RnpENWY1Z3M0N2JGeGRJalhsWlBkU2JhQjZUd2M5NXNNcHJ4bkhoanRyTzF5c1pQM0RYUHUzSC1DcEdtc19zU01icmpMZzA?oc=5",
-      "fonte": "Digital-News.it",
-      "categoria": "IT",
-      "italia": true,
-      "data_str": "12/12/2026",
-      "ora_str": "09:00",
-      "ts": 1797062400,
-      "canali": [
-        "Prime Video"
       ],
       "lingua": "IT"
     },

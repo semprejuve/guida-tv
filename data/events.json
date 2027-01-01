@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2027-01-01T16:27:02.595384Z",
+  "generated_at_utc": "2027-01-01T21:03:20.069197Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 214,
+  "count": 212,
   "events": [
     {
       "id": "hockey_su_ghiaccio:2027-01-01:canada-repubblicaceca",
@@ -674,7 +674,7 @@
           "channel_id": "inghilterra_tnt_sports_3",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "editorial"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "italia_dazn_it",
@@ -741,12 +741,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "ungheria_eurosport_1_hu",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
         }
       ]
     },
@@ -762,7 +756,7 @@
       "home": "Millwall",
       "away": "Wolverhampton",
       "venue": "The Den",
-      "note": "Seconda divisione inglese (24 squadre, 46 giornate + playoff promozione a Wembley) • Classifica: Millwall 13ª (33 pt, -1) vs Wolverhampton 3ª (44 pt, +12) • Impianto: The Den (London)",
+      "note": "Seconda divisione inglese (24 squadre, 46 giornate + playoff promozione a Wembley) • Classifica: Millwall 14ª (33 pt, -1) vs Wolverhampton 4ª (44 pt, +12) • Impianto: The Den (London)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -805,7 +799,7 @@
           "channel_id": "portogallo_sport_tv_3",
           "tier": "pay",
           "pre_game_min": 6,
-          "source_kind": "editorial"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "serbia_arena_premium_1_rs",
@@ -855,16 +849,10 @@
           "source_kind": "epg_live"
         },
         {
-          "channel_id": "inghilterra_sky_sports_darts",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
           "channel_id": "inghilterra_sky_sports_main_event",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "editorial"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "italia_dazn_1_it",
@@ -935,7 +923,7 @@
           "channel_id": "inghilterra_tnt_sports_1",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "editorial"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "italia_dazn_it",
@@ -1041,29 +1029,6 @@
       ]
     },
     {
-      "id": "calcio:2027-01-01:almesaimeer-muaither",
-      "start_utc": "2027-01-01T13:15:00Z",
-      "end_utc_est": "2027-01-01T15:15:00Z",
-      "date_rome": "2027-01-01",
-      "time_rome": "14:15",
-      "sport": "Calcio",
-      "competition": "Amir of Qatar Cup - Preliminary Round",
-      "title": "Muaither SC - Al Mesaimeer",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "qatar_shoof_alkass",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        }
-      ]
-    },
-    {
       "id": "sci_di_fondo:2027-01-01:tour_de_ski_sprint_finali_cl_les_rousses_fin",
       "start_utc": "2027-01-01T13:15:00Z",
       "end_utc_est": "2027-01-01T14:45:00Z",
@@ -1100,7 +1065,7 @@
           "channel_id": "inghilterra_tnt_sports_3",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "editorial"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "italia_eurosport_1_it",
@@ -1161,12 +1126,6 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "ungheria_eurosport_1_hu",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
         }
       ]
     },
@@ -1192,52 +1151,16 @@
           "source_kind": "fixture_api"
         },
         {
-          "channel_id": "brasile_canal_goat_youtube",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "brasile_xsports_youtube",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "croazia_sportklub_1_hr",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "germania_sportdigital",
           "tier": "pay",
           "pre_game_min": 5,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "israele_sport_5_stars",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "portogallo_sport_tv_1",
           "tier": "pay",
           "pre_game_min": 6,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "serbia_arena_premium_2_rs",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "slovenia_sportklub_1_si",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         }
       ]
     },
@@ -1278,7 +1201,7 @@
           "channel_id": "inghilterra_tnt_sports_1",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "editorial"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "italia_dazn_it",
@@ -1372,15 +1295,9 @@
       "home": "Birmingham City",
       "away": "Portsmouth",
       "venue": "St. Andrew's Stadium",
-      "note": "Seconda divisione inglese (24 squadre, 46 giornate + playoff promozione a Wembley) • Classifica: Birmingham City 5ª (39 pt, +12) vs Portsmouth 17ª (30 pt, -3) • Impianto: St. Andrew's Stadium (Birmingham)",
+      "note": "Seconda divisione inglese (24 squadre, 46 giornate + playoff promozione a Wembley) • Classifica: Birmingham City 5ª (42 pt, +13) vs Portsmouth 17ª (30 pt, -4) • Impianto: St. Andrew's Stadium (Birmingham)",
       "validation": "fixture_exact",
       "broadcasts": [
-        {
-          "channel_id": "finlandia_viaplay_fi",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
         {
           "channel_id": "inghilterra_sky_sports_plus",
           "tier": "pay",
@@ -1407,41 +1324,17 @@
       "home": "Bristol City",
       "away": "West Ham United",
       "venue": "Ashton Gate",
-      "note": "Seconda divisione inglese (24 squadre, 46 giornate + playoff promozione a Wembley) • Classifica: Bristol City 23ª (20 pt, -24) vs West Ham United 6ª (38 pt, +19) • Impianto: Ashton Gate (Bristol)",
+      "note": "Seconda divisione inglese (24 squadre, 46 giornate + playoff promozione a Wembley) • Classifica: Bristol City 23ª (20 pt, -25) vs West Ham United 6ª (41 pt, +20) • Impianto: Ashton Gate (Bristol)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
           "channel_id": "danimarca_tv3_max_dk",
           "tier": "pay",
           "pre_game_min": 5,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "finlandia_v_sport_premium_fi",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "finlandia_viaplay_fi",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "inghilterra_sky_sports_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "svezia_v_sport_premium",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "usa_cbs_sports_network",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -1460,15 +1353,9 @@
       "home": "Derby County",
       "away": "Blackburn Rovers",
       "venue": "Pride Park",
-      "note": "Seconda divisione inglese (24 squadre, 46 giornate + playoff promozione a Wembley) • Classifica: Derby County 21ª (21 pt, -17) vs Blackburn Rovers 15ª (32 pt, -4) • Impianto: Pride Park (Derby)",
+      "note": "Seconda divisione inglese (24 squadre, 46 giornate + playoff promozione a Wembley) • Classifica: Derby County 21ª (22 pt, -17) vs Blackburn Rovers 15ª (33 pt, -4) • Impianto: Pride Park (Derby)",
       "validation": "fixture_exact",
       "broadcasts": [
-        {
-          "channel_id": "finlandia_viaplay_fi",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
         {
           "channel_id": "inghilterra_sky_sports_plus",
           "tier": "pay",
@@ -1489,29 +1376,11 @@
       "home": "Middlesbrough",
       "away": "Preston North End",
       "venue": "Riverside Stadium",
-      "note": "Seconda divisione inglese (24 squadre, 46 giornate + playoff promozione a Wembley) • Classifica: Middlesbrough 1ª (48 pt, +17) vs Preston North End 24ª (19 pt, -10) • Impianto: Riverside Stadium (Middlesbrough)",
+      "note": "Seconda divisione inglese (24 squadre, 46 giornate + playoff promozione a Wembley) • Classifica: Middlesbrough 1ª (51 pt, +23) vs Preston North End 24ª (19 pt, -16) • Impianto: Riverside Stadium (Middlesbrough)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
-          "channel_id": "finlandia_v_sport_football_fi",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "finlandia_viaplay_fi",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "inghilterra_sky_sports_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "svezia_v_sport_football",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -1530,15 +1399,9 @@
       "home": "Norwich City",
       "away": "Lincoln City",
       "venue": "Carrow Road",
-      "note": "Seconda divisione inglese (24 squadre, 46 giornate + playoff promozione a Wembley) • Classifica: Norwich City 8ª (36 pt, +12) vs Lincoln City 20ª (22 pt, -16) • Impianto: Carrow Road (Norwich)",
+      "note": "Seconda divisione inglese (24 squadre, 46 giornate + playoff promozione a Wembley) • Classifica: Norwich City 8ª (39 pt, +15) vs Lincoln City 22ª (22 pt, -19) • Impianto: Carrow Road (Norwich)",
       "validation": "fixture_exact",
       "broadcasts": [
-        {
-          "channel_id": "finlandia_viaplay_fi",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
         {
           "channel_id": "inghilterra_sky_sports_plus",
           "tier": "pay",
@@ -1559,15 +1422,9 @@
       "home": "Southampton",
       "away": "Cardiff City",
       "venue": "St. Mary's Stadium",
-      "note": "Seconda divisione inglese (24 squadre, 46 giornate + playoff promozione a Wembley) • Classifica: Southampton 10ª (35 pt, +9) vs Cardiff City 16ª (31 pt, -1) • Impianto: St. Mary's Stadium (Southampton)",
+      "note": "Seconda divisione inglese (24 squadre, 46 giornate + playoff promozione a Wembley) • Classifica: Southampton 9ª (38 pt, +10) vs Cardiff City 16ª (31 pt, -2) • Impianto: St. Mary's Stadium (Southampton)",
       "validation": "fixture_exact",
       "broadcasts": [
-        {
-          "channel_id": "finlandia_viaplay_fi",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
         {
           "channel_id": "inghilterra_sky_sports_plus",
           "tier": "pay",
@@ -1594,15 +1451,9 @@
       "home": "Swansea City",
       "away": "Charlton Athletic",
       "venue": "Swansea.com Stadium",
-      "note": "Seconda divisione inglese (24 squadre, 46 giornate + playoff promozione a Wembley) • Classifica: Swansea City 7ª (37 pt, +7) vs Charlton Athletic 18ª (28 pt, -9) • Impianto: Swansea.com Stadium",
+      "note": "Seconda divisione inglese (24 squadre, 46 giornate + playoff promozione a Wembley) • Classifica: Swansea City 7ª (40 pt, +9) vs Charlton Athletic 18ª (28 pt, -11) • Impianto: Swansea.com Stadium",
       "validation": "fixture_exact",
       "broadcasts": [
-        {
-          "channel_id": "finlandia_viaplay_fi",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
         {
           "channel_id": "inghilterra_sky_sports_plus",
           "tier": "pay",
@@ -1623,23 +1474,11 @@
       "home": "Watford",
       "away": "Queens Park Rangers",
       "venue": "Vicarage Road",
-      "note": "Seconda divisione inglese (24 squadre, 46 giornate + playoff promozione a Wembley) • Classifica: Watford 19ª (22 pt, -16) vs Queens Park Rangers 12ª (34 pt, +5) • Impianto: Vicarage Road (Watford)",
+      "note": "Seconda divisione inglese (24 squadre, 46 giornate + playoff promozione a Wembley) • Classifica: Watford 20ª (22 pt, -17) vs Queens Park Rangers 10ª (37 pt, +6) • Impianto: Vicarage Road (Watford)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
-          "channel_id": "finlandia_viaplay_fi",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "inghilterra_sky_sports_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "svezia_v_sport_extra",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -1658,31 +1497,13 @@
       "home": "West Bromwich Albion",
       "away": "Stoke City",
       "venue": "The Hawthorns",
-      "note": "Seconda divisione inglese (24 squadre, 46 giornate + playoff promozione a Wembley) • Classifica: West Bromwich Albion 4ª (43 pt, +8) vs Stoke City 2ª (45 pt, +9) • Sfida di vertice • Impianto: The Hawthorns (West Bromwich)",
+      "note": "Seconda divisione inglese (24 squadre, 46 giornate + playoff promozione a Wembley) • Classifica: West Bromwich Albion 2ª (46 pt, +9) vs Stoke City 3ª (45 pt, +8) • Sfida di vertice • Impianto: The Hawthorns (West Bromwich)",
       "validation": "fixture_exact",
       "broadcasts": [
-        {
-          "channel_id": "finlandia_viaplay_1_urheilu",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "finlandia_viaplay_fi",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
         {
           "channel_id": "inghilterra_sky_sports_plus",
           "tier": "pay",
           "pre_game_min": 10,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "svezia_v_sport_1_se",
-          "tier": "pay",
-          "pre_game_min": 0,
           "source_kind": "tv_agg"
         }
       ]
@@ -1699,38 +1520,14 @@
       "home": "Wrexham",
       "away": "Bolton Wanderers",
       "venue": "STōK Cae Ras",
-      "note": "Seconda divisione inglese (24 squadre, 46 giornate + playoff promozione a Wembley) • Classifica: Wrexham 11ª (35 pt, +2) vs Bolton Wanderers 14ª (33 pt, -6) • Scontro diretto • Impianto: STōK Cae Ras (Wrexham)",
+      "note": "Seconda divisione inglese (24 squadre, 46 giornate + playoff promozione a Wembley) • Classifica: Wrexham 13ª (35 pt, +1) vs Bolton Wanderers 12ª (36 pt, -5) • Scontro diretto • Impianto: STōK Cae Ras (Wrexham)",
       "validation": "fixture_exact",
       "broadcasts": [
-        {
-          "channel_id": "bosnia_arena_sport_1_ba",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
         {
           "channel_id": "croazia_arena_sport_1_hr",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "finlandia_viaplay_2_urheilu",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "finlandia_viaplay_fi",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "francia_bein_sports_max_5",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "germania_sky_sport_premier_league",
@@ -1751,76 +1548,22 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "israele_sport_1_il",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "mena_bein_sports_1_mena",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "norvegia_v_sport_2_no",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "pakistan_a_sports",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
           "channel_id": "polonia_tvp_sport",
           "tier": "free",
           "pre_game_min": 5,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "portogallo_sport_tv_3",
           "tier": "pay",
           "pre_game_min": 6,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "rep_ceca_nova_sport_3_cz",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "romania_digi_sport_1",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "serbia_arena_premium_1_rs",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "slovenia_arena_sport_1_si",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "thailandia_mono29",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "turchia_s_sport",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         }
       ]
     },
@@ -1867,7 +1610,7 @@
           "channel_id": "inghilterra_tnt_sports_2",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "editorial"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "italia_eurosport_1_it",
@@ -1925,26 +1668,14 @@
       "home": "Al Nassr",
       "away": "Al Hilal",
       "venue": "Al-Awwal Park",
-      "note": "Roshn Saudi League: massima serie saudita di calcio • Gratis in Arabia Saudita su Thmanyah • Derby di Riyadh: la rivalità principale del calcio saudita. • Classifica: Al Nassr 2ª (40 pt, +20) vs Al Hilal 1ª (43 pt, +33) • Sfida di vertice • Impianto: Al-Awwal Park (King Fahd International Stadium)",
+      "note": "Roshn Saudi League: massima serie saudita di calcio • Gratis in Arabia Saudita su Thmanyah • Derby di Riyadh: la rivalità principale del calcio saudita. • Classifica: Al Nassr 2ª (40 pt, +19) vs Al Hilal 1ª (46 pt, +34) • Sfida di vertice • Impianto: Al-Awwal Park (King Fahd International Stadium)",
       "validation": "fixture_exact",
       "broadcasts": [
-        {
-          "channel_id": "africa_sportytv_africa",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
         {
           "channel_id": "arabia_saudita_thmanyah",
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "brasile_canal_goat_youtube",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
         },
         {
           "channel_id": "brasile_sbt",
@@ -1953,88 +1684,22 @@
           "source_kind": "editorial"
         },
         {
-          "channel_id": "brasile_xsports_youtube",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "bulgaria_max_sport_1",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "germania_sportdigital",
           "tier": "pay",
           "pre_game_min": 5,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "israele_sport_5_stars",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "polonia_polsat_sport_3",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "portogallo_sport_tv_1",
           "tier": "pay",
           "pre_game_min": 6,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "slovenia_arena_sport_2_si",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "slovenia_sportklub_1_si",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "spagna_m_plus_vamos",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "turchia_ht_spor",
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "editorial"
-        },
-        {
-          "channel_id": "turchia_s_sport",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "turchia_tv8_5",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
-          "channel_id": "usa_fox_deportes",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "usa_fs2",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
         }
       ]
     },
@@ -2050,7 +1715,7 @@
       "home": "Notre Dame Fighting Irish",
       "away": "Iowa Hawkeyes",
       "venue": "AT&T Stadium",
-      "note": "Football americano universitario USA • Bowl e Playoff CFP • Bowl/Playoff: College Football Playoff Quarterfinal at the Goodyear Cotton Bowl Classic • Record: #3 Notre Dame Fighting Irish (11-1) vs #11 Iowa Hawkeyes (11-2) • Impianto: AT&T Stadium (Arlington)",
+      "note": "Football americano universitario USA • Bowl e Playoff CFP • Bowl/Playoff: College Football Playoff Quarterfinal at the Goodyear Cotton Bowl Classic • Record: #3 Notre Dame Fighting Irish (12-1) vs #11 Iowa Hawkeyes (11-3) • Impianto: AT&T Stadium (Arlington)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -2079,56 +1744,20 @@
       "home": "Burnley",
       "away": "Sheffield United",
       "venue": "Turf Moor",
-      "note": "Seconda divisione inglese (24 squadre, 46 giornate + playoff promozione a Wembley) • Classifica: Burnley 22ª (20 pt, -13) vs Sheffield United 9ª (36 pt, +8) • Impianto: Turf Moor (Burnley)",
+      "note": "Seconda divisione inglese (24 squadre, 46 giornate + playoff promozione a Wembley) • Classifica: Burnley 19ª (23 pt, -11) vs Sheffield United 11ª (36 pt, +6) • Impianto: Turf Moor (Burnley)",
       "validation": "fixture_exact",
       "broadcasts": [
-        {
-          "channel_id": "albania_supersport_3",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "bosnia_arena_sport_1_ba",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
         {
           "channel_id": "croazia_arena_sport_1_hr",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "danimarca_tv3_max_dk",
           "tier": "pay",
           "pre_game_min": 5,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "finlandia_v_sport_premium_fi",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "finlandia_viaplay_2_urheilu",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "finlandia_viaplay_fi",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "francia_bein_sports_max_4",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "germania_sky_sport_premier_league",
@@ -2161,76 +1790,16 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "israele_sport_1_il",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "mena_bein_sports_2_english",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "mena_bein_sports_2_mena",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "norvegia_v_sport_2_no",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "portogallo_sport_tv_2",
           "tier": "pay",
           "pre_game_min": 6,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "rep_ceca_nova_sport_4_cz",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "romania_digi_sport_1",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "serbia_arena_premium_1_rs",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "slovenia_arena_sport_1_si",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "svezia_v_sport_premium",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "turchia_s_sport",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "usa_cbs_sports_golazo",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         }
       ]
     },
@@ -2414,6 +1983,12 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "brasile_sbt",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         },
         {
           "channel_id": "croazia_arena_sport_1_hr",
@@ -2966,41 +2541,6 @@
         },
         {
           "channel_id": "italia_nba_league_pass",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
-      "id": "football_americano:2027-01-02:texaslonghorns-wakeforestdemondeacons",
-      "start_utc": "2027-01-02T01:00:00Z",
-      "end_utc_est": "2027-01-02T04:20:00Z",
-      "date_rome": "2027-01-02",
-      "time_rome": "02:00",
-      "sport": "Football Americano",
-      "competition": "NCAA Football • Bowl / Playoff",
-      "title": "Wake Forest Demon Deacons - Texas Longhorns",
-      "home": "Wake Forest Demon Deacons",
-      "away": "Texas Longhorns",
-      "venue": "Rose Bowl",
-      "note": "Football americano universitario USA • Bowl e Playoff CFP • Bowl/Playoff: College Football Playoff Quarterfinal at the Rose Bowl Game Pres. by Prudential • Record: #4 Wake Forest Demon Deacons (12-1) vs #5 Texas Longhorns (11-3) • Impianto: Rose Bowl (Pasadena)",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "italia_disney_plus_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "olanda_espn_4_nl",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "usa_espn",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
@@ -4229,29 +3769,6 @@
       ]
     },
     {
-      "id": "calcio:2027-01-02:ajman-aldhafra",
-      "start_utc": "2027-01-02T12:55:00Z",
-      "end_utc_est": "2027-01-02T14:55:00Z",
-      "date_rome": "2027-01-02",
-      "time_rome": "13:55",
-      "sport": "Calcio",
-      "competition": "Pro League",
-      "title": "Al-Dhafra - Ajman",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "emirati_arabi_abu_dhabi_sports_1",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        }
-      ]
-    },
-    {
       "id": "calcio:2027-01-02:atleticomadrid-rayovallecano",
       "start_utc": "2027-01-02T13:00:00Z",
       "end_utc_est": "2027-01-02T15:00:00Z",
@@ -4562,6 +4079,12 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "turchia_tv8_5",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         }
       ]
     },
@@ -7876,6 +7399,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "norvegia_tv_2_sport_1_no",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "olanda_ziggo_sport_1",
           "tier": "pay",
           "pre_game_min": 5,
@@ -8370,41 +7899,6 @@
       ]
     },
     {
-      "id": "football_americano:2027-01-02:louisianatechbulldogs-memphistigers",
-      "start_utc": "2027-01-02T20:30:00Z",
-      "end_utc_est": "2027-01-02T23:50:00Z",
-      "date_rome": "2027-01-02",
-      "time_rome": "21:30",
-      "sport": "Football Americano",
-      "competition": "NCAA Football • Bowl / Playoff",
-      "title": "Louisiana Tech Bulldogs - Memphis Tigers",
-      "home": "Louisiana Tech Bulldogs",
-      "away": "Memphis Tigers",
-      "venue": "Gerald J. Ford Stadium",
-      "note": "Football americano universitario USA • Bowl e Playoff CFP • Bowl/Playoff: SERVPRO First Responder Bowl • Record: Louisiana Tech Bulldogs (9-4) vs Memphis Tigers (8-4) • Impianto: Gerald J. Ford Stadium (Dallas)",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "italia_disney_plus_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "olanda_espn_4_nl",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "usa_abc",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
       "id": "hockey_su_ghiaccio:2027-01-02:detroitredwings-edmontonoilers",
       "start_utc": "2027-01-02T20:30:00Z",
       "end_utc_est": "2027-01-02T23:05:00Z",
@@ -8440,6 +7934,70 @@
         {
           "channel_id": "usa_espn_plus",
           "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "football_americano:2027-01-02:louisianatechbulldogs-memphistigers",
+      "start_utc": "2027-01-02T21:00:00Z",
+      "end_utc_est": "2027-01-03T00:20:00Z",
+      "date_rome": "2027-01-02",
+      "time_rome": "22:00",
+      "sport": "Football Americano",
+      "competition": "NCAA Football • Bowl / Playoff",
+      "title": "Louisiana Tech Bulldogs - Memphis Tigers",
+      "home": "Louisiana Tech Bulldogs",
+      "away": "Memphis Tigers",
+      "venue": "Gerald J. Ford Stadium",
+      "note": "Football americano universitario USA • Bowl e Playoff CFP • Bowl/Playoff: SERVPRO First Responder Bowl • Record: Louisiana Tech Bulldogs (9-4) vs Memphis Tigers (8-4) • Impianto: Gerald J. Ford Stadium (Dallas)",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_disney_plus_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "olanda_espn_4_nl",
+          "tier": "pay",
+          "pre_game_min": 30,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "usa_espn",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "football_americano:2027-01-02:texaslonghorns-wakeforestdemondeacons",
+      "start_utc": "2027-01-02T21:00:00Z",
+      "end_utc_est": "2027-01-03T00:20:00Z",
+      "date_rome": "2027-01-02",
+      "time_rome": "22:00",
+      "sport": "Football Americano",
+      "competition": "NCAA Football • Bowl / Playoff",
+      "title": "Wake Forest Demon Deacons - Texas Longhorns",
+      "home": "Wake Forest Demon Deacons",
+      "away": "Texas Longhorns",
+      "venue": "Rose Bowl",
+      "note": "Football americano universitario USA • Bowl e Playoff CFP • Bowl/Playoff: College Football Playoff Quarterfinal at the Rose Bowl Game Pres. by Prudential • Record: #4 Wake Forest Demon Deacons (12-1) vs #5 Texas Longhorns (11-3) • Impianto: Rose Bowl (Pasadena)",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_disney_plus_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "usa_abc",
+          "tier": "free",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
         }
@@ -10286,18 +9844,6 @@
           "source_kind": "epg_live"
         },
         {
-          "channel_id": "spagna_rtve_play",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
-          "channel_id": "spagna_teledeporte",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
           "channel_id": "ungheria_eurosport_2_hu",
           "tier": "pay",
           "pre_game_min": 0,
@@ -11272,18 +10818,6 @@
           "source_kind": "epg_live"
         },
         {
-          "channel_id": "spagna_rtve_play",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
-          "channel_id": "spagna_teledeporte",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
           "channel_id": "ungheria_eurosport_2_hu",
           "tier": "pay",
           "pre_game_min": 0,
@@ -12222,6 +11756,12 @@
         },
         {
           "channel_id": "francia_canal_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "francia_canal_plus_foot",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -13197,12 +12737,6 @@
       "validation": "fixture_exact",
       "broadcasts": [
         {
-          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
           "channel_id": "inghilterra_sky_sports_plus",
           "tier": "pay",
           "pre_game_min": 30,
@@ -13792,6 +13326,12 @@
         },
         {
           "channel_id": "mena_bein_sports_3_mena",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "norvegia_tv_2_sport_1_no",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"

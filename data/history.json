@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2027-01-01T16:27:02.595384Z",
+  "updated_at_utc": "2027-01-01T21:03:20.069197Z",
   "retention_days": 30,
-  "count": 992,
+  "count": 994,
   "entries": [
     {
       "sig": "hockey su ghiaccio|canada-svizzera|",
@@ -3521,6 +3521,14 @@
     },
     {
       "sig": "basket|kentuckywildcats-oklahomasooners|",
+      "start_utc": "2027-01-02T21:00:00Z"
+    },
+    {
+      "sig": "football americano|louisianatechbulldogs-memphistigers|",
+      "start_utc": "2027-01-02T21:00:00Z"
+    },
+    {
+      "sig": "football americano|texaslonghorns-wakeforestdemondeacons|",
       "start_utc": "2027-01-02T21:00:00Z"
     },
     {
