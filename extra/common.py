@@ -702,8 +702,7 @@ def save_transl_cache(cache):
 
 def translate_text(text, cache, *, url="", source="", force=False):
     txt = re.sub(r"\s+", " ", html_lib.unescape(text or "")).strip()
-    if not txt:
-        return txt
+    return txt
     lang = detect_lang(txt, url=url, source=source)
     if not force and lang == "it":
         return txt
