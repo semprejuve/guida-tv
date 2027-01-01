@@ -1,5 +1,5 @@
 {
-  "aggiornato": "01/01/2027 03:16",
+  "aggiornato": "01/01/2027 03:57",
   "totale": 50,
   "notizie": [
     {
@@ -232,9 +232,9 @@
       "riassunto": "",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14X252aVhYTXlWNWN4cGtja2tNM2pnb0J5SzRRMXVCUDZGX2hOMkg1eWN5eURnT25jaXZyak41SVA5eTVnZ1ZGV0oyOVlhOEhlYXdZQmZQVndXQQ?oc=5",
       "fonte": "スポカレ",
-      "categoria": "🇯🇵 DAZN JP",
+      "categoria": "🇯🇵 ABEMA JP",
       "canali": [
-        "DAZN App Gratis (JP)"
+        "ABEMA (JP)"
       ],
       "italia": false,
       "data_str": "28/12/2026",
@@ -448,6 +448,22 @@
       "data_str": "23/12/2026",
       "ora_str": "22:36",
       "ts": 1798061808,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "NFL Week 16 in TV: il grande spettacolo di Natale su Netflix e cinque partite gratis",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQak1ybTNDOEZPbjFubmpVdjJSTnV0bFoyZU0yNWhvc2lSNnVEeWFBNzZFRGNmdWYtdHAxTGMwNEViTEJGTmlQZzd5N2RWT1VxWUdWd0ZOS1hhWUxCbUtzSFBSbXNVdHlFaXJoOWpPcTBTTmFFaC1zWXF2OC1wQVloQnJSRXJta3M?oc=5",
+      "fonte": "www.footballr.at",
+      "categoria": "🇮🇹 DAZN IT",
+      "canali": [
+        "DAZN App Gratis (IT)"
+      ],
+      "italia": false,
+      "data_str": "23/12/2026",
+      "ora_str": "22:27",
+      "ts": 1798061267,
       "lingua": "Tradotta IT"
     },
     {
@@ -784,22 +800,6 @@
       "data_str": "21/12/2026",
       "ora_str": "09:00",
       "ts": 1797840000,
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Darts WM heute live streamen: Jetzt Gabriel Clemens und Luke Littler kostenlos live",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWEpwU2s0a0EzYmJ3ckw0bmw0T21YYjJ0N3F6cUJkMWllbjJnc2ZyNS1CQW9qdXpsZG5CdEFfQlI4NmlsOTAxNndRdTZBUkV3dVNlcklBZUlVY1d6OXBQY2Z4QjcyWlNMZWhzaUNHOW9PRlZEMmp1cmZZTVUxam9fNUpHQTAxc3c3TTAyRlk0QW42WmtpVVMwb1phb0Q3b1VxeGtrSjlobXRMdjMzSGdnZ3RWRWxMMEk?oc=5",
-      "fonte": "dslweb",
-      "categoria": "🇩🇪 DAZN DE",
-      "canali": [
-        "DAZN App Gratis (DE)"
-      ],
-      "italia": false,
-      "data_str": "20/12/2026",
-      "ora_str": "20:04",
-      "ts": 1797793440,
       "lingua": "Tradotta IT"
     }
   ]

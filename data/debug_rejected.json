@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2027-01-01T02:13:55.073520Z",
+  "generated_at_utc": "2027-01-01T02:55:36.232917Z",
   "sample_count": 316,
   "rejected": [
     {
@@ -663,16 +663,6 @@
       "reason": "strict_no_fixture"
     },
     {
-      "date": "2027-01-03",
-      "time": "06:00",
-      "sport": "Football Americano",
-      "title": "Tennessee Titans @ Las Vegas Raiders",
-      "channel": "TVNZ+",
-      "country": "Nuova Zelanda",
-      "source": "tvnz_nz",
-      "reason": "strict_no_fixture"
-    },
-    {
       "date": "2027-01-01",
       "time": "19:40",
       "sport": "Calcio",
@@ -747,6 +737,16 @@
       "time": "01:20",
       "sport": "Calcio",
       "title": "Tutti i gol di Del Piero in Champions",
+      "channel": "Sky Sport Calcio",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "strict_no_fixture"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "03:30",
+      "sport": "Calcio",
+      "title": "Champions League: Messi tutti i gol",
       "channel": "Sky Sport Calcio",
       "country": "Italia",
       "source": "epg:Italia",
@@ -1997,26 +1997,6 @@
       "reason": "wrong_sport_match"
     },
     {
-      "date": "2027-01-03",
-      "time": "06:00",
-      "sport": "Football Americano",
-      "title": "Indianapolis Colts @ Cleveland Browns",
-      "channel": "TVNZ+",
-      "country": "Nuova Zelanda",
-      "source": "tvnz_nz",
-      "reason": "outside_fixture_window"
-    },
-    {
-      "date": "2027-01-03",
-      "time": "09:21",
-      "sport": "Football Americano",
-      "title": "Los Angeles Rams @ Tampa Bay Buccaneers",
-      "channel": "TVNZ+",
-      "country": "Nuova Zelanda",
-      "source": "tvnz_nz",
-      "reason": "outside_fixture_window"
-    },
-    {
       "date": "2027-01-02",
       "time": "23:15",
       "sport": "Calcio",
@@ -2242,6 +2222,26 @@
       "sport": "Calcio",
       "title": "Parma - Napoli",
       "channel": "Sky Sport Arena",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "outside_fixture_window"
+    },
+    {
+      "date": "2027-01-03",
+      "time": "15:30",
+      "sport": "Rugby",
+      "title": "Edinburgh - Benetton Rugby",
+      "channel": "Sky Sport Mix",
+      "country": "Italia",
+      "source": "epg:Italia",
+      "reason": "outside_fixture_window"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "14:00",
+      "sport": "Calcio",
+      "title": "Torino - Venezia",
+      "channel": "Sky Sport 251",
       "country": "Italia",
       "source": "epg:Italia",
       "reason": "outside_fixture_window"

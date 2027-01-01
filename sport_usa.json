@@ -1,7 +1,46 @@
 {
-  "aggiornato": "01/01/2027 03:17",
+  "aggiornato": "01/01/2027 03:58",
   "totale": 56,
   "notizie": [
+    {
+      "titolo": "NHL Highlights: Mammoth 2, Avalanche 1",
+      "titolo_orig": "",
+      "riassunto": "The Utah Mammoth rallied for a 2-1 comeback victory over the Colorado Avalanche in the Winter Classic, with MacKenzie Weegar tying the game before Vincent Trocheck scored the late game-winner.",
+      "url": "https://www.sportsnet.ca/nhl/video/nhl-highlights-mammoth-2-avalanche-1/",
+      "fonte": "Sportsnet CA",
+      "categoria": "🏒 NHL",
+      "italia": false,
+      "data_str": "01/01/2027",
+      "ora_str": "03:48",
+      "ts": 1798771705,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Gotta See It: Mammoth’s Trocheck scores dramatic late Winter Classic winner",
+      "titolo_orig": "",
+      "riassunto": "With the Winter Classic tied 1-1 late in the third period, Vincent Trocheck redirects a shot past Scott Wedgewood at 19:16 to give the Utah Mammoth a dramatic 2-1 lead over the Colorado Avalanche and complete the comeback.",
+      "url": "https://www.sportsnet.ca/nhl/video/gotta-see-it-mammoths-trocheck-scores-dramatic-late-winter-classic-winner/",
+      "fonte": "Sportsnet CA",
+      "categoria": "🏒 NHL",
+      "italia": false,
+      "data_str": "01/01/2027",
+      "ora_str": "03:27",
+      "ts": 1798770442,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "With Anthony Davis trade to Warriors official, Wizards will continue weighing next steps for Draymond Green",
+      "titolo_orig": "",
+      "riassunto": "The Wizards have reportedly given Green permission to stay away from the team as they continue to explore their options",
+      "url": "https://www.cbssports.com/nba/news/anthony-davis-trade-draymond-green-next-steps-landing-spots-warriors-wizards/",
+      "fonte": "CBS Sports • NBA",
+      "categoria": "🏀 NBA",
+      "italia": false,
+      "data_str": "01/01/2027",
+      "ora_str": "03:25",
+      "ts": 1798770352,
+      "lingua": "Tradotta IT"
+    },
     {
       "titolo": "Mammoth’s Weegar snipes it from the point to tie Winter Classic late",
       "titolo_orig": "",
@@ -29,16 +68,29 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "With Anthony Davis trade to Warriors official, Wizards will continue weighing next steps for Draymond Green",
+      "titolo": "Derrick Henry passes Jamal Lewis for most rushing TDs in team history",
       "titolo_orig": "",
-      "riassunto": "The Wizards have reportedly given Green permission to stay away from the team as they continue to explore their options",
-      "url": "https://www.cbssports.com/nba/news/anthony-davis-trade-draymond-green-next-steps-landing-spots-warriors-wizards/",
-      "fonte": "CBS Sports • NBA",
+      "riassunto": "Derrick Henry was stopped on fourth down on the Ravens' first drive. He was not to be denied on the second. The running back's 9-yard touchdown run has tied Baltimore with Cincinnati at 7-7. Henry passed Jamal Lewis for the most rushing touchdowns in team history with his 46th. He is in only his third season in Baltimore.",
+      "url": "https://sports.yahoo.com/nfl/articles/derrick-henry-passes-jamal-lewis-020637503.html",
+      "fonte": "Yahoo Sports • NFL",
+      "categoria": "🏈 NFL",
+      "italia": false,
+      "data_str": "01/01/2027",
+      "ora_str": "03:06",
+      "ts": 1798769197,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Mikel Brown Jr. leads Nets to rout of Kings as rookie grabs first NBA meeting with rival",
+      "titolo_orig": "",
+      "riassunto": "SACRAMENTO, Calif. — Brooklyn rookie Mikel Brown Jr.’s rivalry with Darius Acuff Jr. goes all the way back to middle school. It’s come all the way to the NBA, and Brown got the first leg up in the league. Brown led the Nets to a convincing rout of Acuff’s Kings on Thursday, guiding a 129-105 blowout in front of 15,455 at Golden 1 Center.",
+      "url": "https://sports.yahoo.com/nba/articles/mikel-brown-jr-leads-nets-020040371.html",
+      "fonte": "Yahoo Sports • NBA",
       "categoria": "🏀 NBA",
       "italia": false,
       "data_str": "01/01/2027",
-      "ora_str": "02:56",
-      "ts": 1798768607,
+      "ora_str": "03:00",
+      "ts": 1798768840,
       "lingua": "Tradotta IT"
     },
     {
@@ -52,19 +104,6 @@
       "data_str": "01/01/2027",
       "ora_str": "02:40",
       "ts": 1798767657,
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Mike Brown’s referee meltdown gives struggling Knicks an unexpected boost",
-      "titolo_orig": "",
-      "riassunto": "New York Knicks head coach Mike Brown reacts during the first quarter against the Utah Jazz in Salt Lake City on Wednesday, Dec. 30, 2026. PHOENIX — A funny thing happened after Mike Brown went ballistic and tried to fight a referee. His meltdown became a boost to the locker-room mood.",
-      "url": "https://sports.yahoo.com/nba/articles/mike-brown-referee-meltdown-gives-013612875.html",
-      "fonte": "Yahoo Sports • NBA",
-      "categoria": "🏀 NBA",
-      "italia": false,
-      "data_str": "01/01/2027",
-      "ora_str": "02:36",
-      "ts": 1798767372,
       "lingua": "Tradotta IT"
     },
     {
@@ -91,19 +130,6 @@
       "data_str": "01/01/2027",
       "ora_str": "02:16",
       "ts": 1798766212,
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Shakespeare’s Resolutions: 3 Observations as Golden Knights Drop New Year’s Eve Game to Blues",
-      "titolo_orig": "",
-      "riassunto": "Las Vegas, N.V.– Something is rotten in Las Vegas, and it is the current state of the Golden Knights. On paper, this team should be getting thoroughly outplayed by the Chicago Blackhawks. They shouldn’t be losing two games to the San Jose Sharks in 10 days; they shouldn’t be giving Jim Hiller his final win as head coach of the Toronto Maple Leafs.",
-      "url": "https://sports.yahoo.com/nhl/articles/shakespeare-resolutions-3-observations-golden-011024235.html",
-      "fonte": "Yahoo Sports • NHL",
-      "categoria": "🏒 NHL",
-      "italia": false,
-      "data_str": "01/01/2027",
-      "ora_str": "02:10",
-      "ts": 1798765824,
       "lingua": "Tradotta IT"
     },
     {
@@ -143,19 +169,6 @@
       "data_str": "01/01/2027",
       "ora_str": "01:49",
       "ts": 1798764574,
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Thursday Night Football: Ravens vs. Bengals discussion",
-      "titolo_orig": "",
-      "riassunto": "arted on New Years Eve with a Thursday Night Football matchup between the Baltimore Ravens (5-9-1) and the Cincinnati Bengals (10-5). The Ravens lead the all-time regular season series between these teams, 33-28, and the away team has won four of their five most-recent meetings.",
-      "url": "https://sports.yahoo.com/nfl/articles/thursday-night-football-ravens-vs-004500093.html",
-      "fonte": "Yahoo Sports • NFL",
-      "categoria": "🏈 NFL",
-      "italia": false,
-      "data_str": "01/01/2027",
-      "ora_str": "01:45",
-      "ts": 1798764300,
       "lingua": "Tradotta IT"
     },
     {
@@ -234,19 +247,6 @@
       "data_str": "31/12/2026",
       "ora_str": "20:18",
       "ts": 1798744701,
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Why Raptors need Barrett to keep scoring rhythm against beatable teams",
-      "titolo_orig": "",
-      "riassunto": "Amit Mann and Matt Bonner discuss RJ Barrett’s recent stretch of high-scoring games, how he’s found his rhythm as of late, and why the Raptors need him to keep playing at a high level on offence with winnable games on the horizon.",
-      "url": "https://www.sportsnet.ca/nba/video/why-raptors-need-barrett-to-keep-scoring-rhythm-against-beatable-teams/",
-      "fonte": "Sportsnet CA",
-      "categoria": "🏀 NBA",
-      "italia": false,
-      "data_str": "31/12/2026",
-      "ora_str": "19:08",
-      "ts": 1798740510,
       "lingua": "Tradotta IT"
     },
     {
@@ -536,16 +536,16 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Nikita Kucherov, reigning NHL MVP, suspended without pay by Lightning as team looks for 'suitable trade'",
+      "titolo": "Draymond Green rumors: Why a trade or a buyout may not be the only options after Wizards blockbuster deal",
       "titolo_orig": "",
-      "riassunto": "Kucherov requested a trade earlier in the season, and things came to a head on Tuesday night",
-      "url": "https://www.cbssports.com/nhl/news/nikita-kucherov-suspension-trade-lightning-landing-spots/",
-      "fonte": "CBS Sports • NHL",
-      "categoria": "🏒 NHL",
+      "riassunto": "If the Wizards can't find a team to take Green as a third team, they will reportedly try to convince him to play the year out in Washington",
+      "url": "https://www.cbssports.com/nba/news/draymond-green-rumors-wizards-trade-buyout/",
+      "fonte": "CBS Sports • NBA",
+      "categoria": "🏀 NBA",
       "italia": false,
       "data_str": "30/12/2026",
-      "ora_str": "22:57",
-      "ts": 1798667867,
+      "ora_str": "22:31",
+      "ts": 1798666319,
       "lingua": "Tradotta IT"
     },
     {

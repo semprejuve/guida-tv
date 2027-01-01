@@ -1,19 +1,19 @@
 {
-  "aggiornato": "01/01/2027 03:17",
+  "aggiornato": "01/01/2027 03:58",
   "totale": 45,
   "notizie": [
     {
-      "titolo": "🏀 NBA Top Fantasy della notte: Victor Wembanyama (62,1 FP) · Top scorer Donovan Mitchell (42 PT)",
+      "titolo": "🏀 NBA Top Fantasy della notte: Donovan Mitchell (62,1 FP) · Top scorer Donovan Mitchell (42 PT)",
       "titolo_orig": "",
-      "riassunto": "1) Victor Wembanyama (SA): 31 PT, 13 REB, 3 AST, 4 BLK — 62,1 FP (Doppia Doppia) · 2) Donovan Mitchell (CLE): 42 PT, 3 REB, 9 AST, 2 STL — 62,1 FP · 3) Stephon Castle (SA): 28 PT, 2 REB, 14 AST, 3 STL — 59,4 FP (Doppia Doppia) · 4) Kel'el Ware (MIL): 29 PT, 13 REB, 4 AST, 2 BLK — 56,6 FP (Doppia Doppia) · 5) Rudy Gobert (MIN): 20 PT, 16 REB, 4 AST, 4 BLK — 56,2 FP (Doppia Doppia)",
-      "url": "https://www.espn.com/nba/boxscore/_/gameId/401910226",
+      "riassunto": "1) Donovan Mitchell (CLE): 42 PT, 3 REB, 9 AST, 2 STL — 62,1 FP · 2) Victor Wembanyama (SA): 31 PT, 13 REB, 3 AST, 4 BLK — 62,1 FP (Doppia Doppia) · 3) Stephon Castle (SA): 28 PT, 2 REB, 14 AST, 3 STL — 59,4 FP (Doppia Doppia) · 4) Kel'el Ware (MIL): 29 PT, 13 REB, 4 AST, 2 BLK — 56,6 FP (Doppia Doppia) · 5) Rudy Gobert (MIN): 20 PT, 16 REB, 4 AST, 4 BLK — 56,2 FP (Doppia Doppia)",
+      "url": "https://www.espn.com/nba/boxscore/_/gameId/401910228",
       "fonte": "Boxscore ESPN • NBA",
       "categoria": "🏀 Fantasy NBA",
       "tipo_fantasy": "Top Performer",
       "italia": false,
       "data_str": "31/12/2026",
-      "ora_str": "18:00",
-      "ts": 1798769818,
+      "ora_str": "20:00",
+      "ts": 1798772325,
       "lingua": "IT"
     },
     {
@@ -27,7 +27,7 @@
       "italia": false,
       "data_str": "29/12/2026",
       "ora_str": "01:15",
-      "ts": 1798769808,
+      "ts": 1798772315,
       "lingua": "IT"
     },
     {
@@ -41,7 +41,7 @@
       "italia": false,
       "data_str": "29/12/2026",
       "ora_str": "01:15",
-      "ts": 1798769798,
+      "ts": 1798772305,
       "lingua": "IT"
     },
     {
@@ -55,8 +55,22 @@
       "italia": false,
       "data_str": "31/12/2026",
       "ora_str": "19:00",
-      "ts": 1798769788,
+      "ts": 1798772295,
       "lingua": "IT"
+    },
+    {
+      "titolo": "Report: Christian McCaffrey is not expected to play this week",
+      "titolo_orig": "",
+      "riassunto": "The 49ers listed Christian McCaffrey with a kidney issue on Thursday's practice report. The running back did not practice. Ian Rapoport of NFL Media reports that McCaffrey is undergoing further testing but is not expected to play in Sunday's game against the Eagles.",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-christian-mccaffrey-is-not-expected-to-play-this-week",
+      "fonte": "ProFootballTalk",
+      "categoria": "🏈 Fantasy NFL",
+      "tipo_fantasy": "Infortuni & Lineup",
+      "italia": false,
+      "data_str": "01/01/2027",
+      "ora_str": "03:20",
+      "ts": 1798770022,
+      "lingua": "EN"
     },
     {
       "titolo": "Myles Garrett remains a non-participant in practice",
@@ -140,48 +154,6 @@
       "data_str": "31/12/2026",
       "ora_str": "23:34",
       "ts": 1798756458,
-      "lingua": "EN"
-    },
-    {
-      "titolo": "Josh Jacobs did not practice on Thursday",
-      "titolo_orig": "",
-      "riassunto": "The Packers were missing running back Josh Jacobs at their first practice ahead of Monday night's game against the Texans. Jacobs sat out with a quad injury. Jacobs was on the injury report due to his quad in Week 15, but was only listed with a finger injury and an illness last week.",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/josh-jacobs-did-not-practice-on-thursday",
-      "fonte": "ProFootballTalk",
-      "categoria": "🏈 Fantasy NFL",
-      "tipo_fantasy": "Infortuni & Lineup",
-      "italia": false,
-      "data_str": "31/12/2026",
-      "ora_str": "23:25",
-      "ts": 1798755914,
-      "lingua": "EN"
-    },
-    {
-      "titolo": "Jalen Duren is not listed on tomorrow's injury report vs the Magic",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOLVdlWWNCd05FU3lyQm9JRlZxbURzcHhuQTVlMWthdS1sdlJzeGZIcFd6LW1qTFo1b1RYenRqV1NPNmZCb2l3T01iRGJfb01MeWxyWEhYdEMydGE2dy1CcF95UkZBU0s1N0Y3UXlPNjE3ZUtBNFk0SHVKVlI5TDRfNXpaakhTdE0?oc=5",
-      "fonte": "Yahoo",
-      "categoria": "🏀 Fantasy NBA",
-      "tipo_fantasy": "Infortuni & Lineup",
-      "italia": false,
-      "data_str": "31/12/2026",
-      "ora_str": "23:23",
-      "ts": 1798755796,
-      "lingua": "EN"
-    },
-    {
-      "titolo": "Christian McCaffrey expected to miss Week 17",
-      "titolo_orig": "",
-      "riassunto": "Kidney injury Sources: #49ers RB Christian McCaffrey, who missed practice today with a kidney issue, is expected to miss this week's game against the #Eagles. Tests are ongoing and more information is coming. But that's the immediate news.",
-      "url": "https://www.fftoday.com/news/index.php?Item=17268",
-      "fonte": "FFToday",
-      "categoria": "🏈 Fantasy NFL",
-      "tipo_fantasy": "Infortuni & Lineup",
-      "italia": false,
-      "data_str": "31/12/2026",
-      "ora_str": "23:18",
-      "ts": 1798755480,
       "lingua": "EN"
     },
     {
@@ -311,6 +283,20 @@
       "lingua": "EN"
     },
     {
+      "titolo": "Jake Guentzel: Tenth straight 20-goal season",
+      "titolo_orig": "",
+      "riassunto": "Guentzel (head) scored a shorthanded goal Thursday in a 4-1 loss to Montreal.",
+      "url": "https://www.rotowire.com//hockey/player/jake-guentzel-4225",
+      "fonte": "RotoWire • NHL",
+      "categoria": "🏒 Fantasy NHL",
+      "tipo_fantasy": "Statistiche & Analisi",
+      "italia": false,
+      "data_str": "31/12/2026",
+      "ora_str": "07:49",
+      "ts": 1798699740,
+      "lingua": "EN"
+    },
+    {
       "titolo": "Zach LaVine: Pours in game-high 29 points Thursday",
       "titolo_orig": "",
       "riassunto": "LaVine posted 29 points (11-16 FG, 3-7 3Pt, 4-4 FT), six rebounds, one assist and one steal across 36 minutes during Thursday's 129-105 loss to the Nets.",
@@ -367,20 +353,6 @@
       "lingua": "EN"
     },
     {
-      "titolo": "Maple Leafs' Nick Paul Won't Return Against Kings, Suffering A Lower-Body Injury",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9CRWFBQTJQa1djUkotSFVEcTQxU0NETnJKMmUwa0M1bGpNYkxCbEVKaGQ3dElUV3NvN2Qzb0JnZ3FTWnBpNlZ1c2s0dmhGcktSWFczcGpkNkpPcXFGYXJkYmROeXRKVnkxbzI4a2t1RkIwNGxhVW1XcTIwN3RxZHc?oc=5",
-      "fonte": "Yahoo",
-      "categoria": "🏒 Fantasy NHL",
-      "tipo_fantasy": "Infortuni & Lineup",
-      "italia": false,
-      "data_str": "31/12/2026",
-      "ora_str": "05:17",
-      "ts": 1798690620,
-      "lingua": "EN"
-    },
-    {
       "titolo": "Emanuel Wilson: Logs full practice Thursday",
       "titolo_orig": "",
       "riassunto": "Wilson (shoulder) practiced fully Thursday, John Boyle of the Seahawks' official site reports.",
@@ -434,6 +406,20 @@
       "data_str": "31/12/2026",
       "ora_str": "03:50",
       "ts": 1798685400,
+      "lingua": "EN"
+    },
+    {
+      "titolo": "Week 17 Fantasy Football Injury Report: The Latest Updates On CeeDee Lamb, Jahmyr Gibbs, And All The Top Stars",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMUJCOGIyNk1oZkxWY0R1V1ZoTVFBVTdVMnZsRGV5bEQtZktReVFXX2RpQ0w5MFRWbWlMNjU5ZnJCcWZvdDFLU3RsYjJtSTZMRnNzeDZZSWhCaktVZnpXNkRTOEpPblJWam5NU1dBVDNtVGhBMlZlTmstRWlhR2pOc2hJVU44d1JNSHlEOGJRNW53Zw?oc=5",
+      "fonte": "Yahoo Sports",
+      "categoria": "🏀 Fantasy NBA",
+      "tipo_fantasy": "Infortuni & Lineup",
+      "italia": false,
+      "data_str": "30/12/2026",
+      "ora_str": "21:50",
+      "ts": 1798663807,
       "lingua": "EN"
     },
     {
@@ -507,6 +493,20 @@
       "lingua": "EN"
     },
     {
+      "titolo": "Fantasy Basketball Injury Update: Coby White's Absence Opens Door for Dennis Schroder",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQLUI4WjYxSGwzc1lwME03Yll5TksyNEI2cGFBLXFYdU9PUGg2bWRudklZZGNXWGY0QnlPUkVJZGE1aE9xNmNjN2ViZjYtd3RUNGJiUjdCQ0F6ZVhsdWl0NHZpeG9pWk9rOElnNjljNjFKNzZlSU1JLXJTODIxUGFMV3JCeUhpN252cF9hTVN3?oc=5",
+      "fonte": "Yahoo",
+      "categoria": "🏀 Fantasy NBA",
+      "tipo_fantasy": "Infortuni & Lineup",
+      "italia": false,
+      "data_str": "30/12/2026",
+      "ora_str": "03:23",
+      "ts": 1798597380,
+      "lingua": "EN"
+    },
+    {
       "titolo": "Fantasy Football Injury Update: Jahmyr Gibbs is Set to Play in Fantasy Championship Following hip Contusion",
       "titolo_orig": "",
       "riassunto": "",
@@ -549,6 +549,20 @@
       "lingua": "EN"
     },
     {
+      "titolo": "Thumb injury for J.J. McCarthy, Jameis Winston in at QB",
+      "titolo_orig": "",
+      "riassunto": "Giants face Dallas in Week 17 Giants QB J.J. McCarthy has a fractured thumb that will sideline him and could require surgery, sources tell ESPN and NFL Network. He is out Sunday and likely beyond. Medical evaluations are ongoing, but it will be Giants QB Jameis Winston against the Cowboys.",
+      "url": "https://www.fftoday.com/news/index.php?Item=17265",
+      "fonte": "FFToday",
+      "categoria": "🏈 Fantasy NFL",
+      "tipo_fantasy": "Infortuni & Lineup",
+      "italia": false,
+      "data_str": "29/12/2026",
+      "ora_str": "16:24",
+      "ts": 1798557840,
+      "lingua": "EN"
+    },
+    {
       "titolo": "Fantasy Basketball Injury Update: Victor Wembanyama's Recovery and Luke Kornet's Short-Term Potential",
       "titolo_orig": "",
       "riassunto": "",
@@ -560,6 +574,20 @@
       "data_str": "29/12/2026",
       "ora_str": "14:00",
       "ts": 1798549204,
+      "lingua": "EN"
+    },
+    {
+      "titolo": "Jalen Johnson Ankle Injury Keeps Hawks Forward Out",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNN1paMnlIRkhkNmVHNlJwQTVFZFlTSjB1RXpWQ21xRHpzb0hjWGQ2dWpEQmkxcmd0R19EbmY4Wkw2VGxid2ptb1FNaE1UaUhaM0lYVDB5MFl4b1VzdzB0V3ZJelc0aEVOa3IxR3FqNlNOYXI1eDRnX2J6WHgzbTVTSVVjNkpwUVk?oc=5",
+      "fonte": "Yahoo",
+      "categoria": "🏀 Fantasy NBA",
+      "tipo_fantasy": "Infortuni & Lineup",
+      "italia": false,
+      "data_str": "29/12/2026",
+      "ora_str": "08:05",
+      "ts": 1798527900,
       "lingua": "EN"
     },
     {
@@ -588,34 +616,6 @@
       "data_str": "28/12/2026",
       "ora_str": "19:32",
       "ts": 1798482756,
-      "lingua": "EN"
-    },
-    {
-      "titolo": "Fantasy Basketball High Score Perfect Lineup: Cooper Flagg leads the way for second straight week",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOcXkwaVlFbm1BeHlVaTJhZjBsbWhaa29TYzFySktUcXdRdDlTYmhKTlNkcmxiTDJlVHlfSEN2SlhwcWk2Wm9QSmlPdk56aU5XQllxV1dKNEw5SlJ4emlNaDdQTk5JVEF3NUhLSmVvSUwzM1lnYWxIcF85ZXMyejBPc0VYZkNhTDg2d2dqMGRMLTZWSDhiRUh0LTBxME43ZTJXS1ZjNnpnZ3ZYc0UxZkJoNUdwRTczOFdLRG1SWmpLQWZmeWROTzlyUG9UZDNOeHAwVzd0OVY1ZWw1NVVhMERKS3QtRGhKT28?oc=5",
-      "fonte": "Yahoo Sports",
-      "categoria": "🏀 Fantasy NBA",
-      "tipo_fantasy": "Infortuni & Lineup",
-      "italia": false,
-      "data_str": "28/12/2026",
-      "ora_str": "18:33",
-      "ts": 1798479221,
-      "lingua": "EN"
-    },
-    {
-      "titolo": "Fantasy Football Start 'Em Sit 'Em: Justin Boone's Week 16 lineup advice",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPb3Y2aGYzN2VXeDNuZXp1YmRmaERZMjh1UkZXNGZocTJrU3l2cmdNaTMtdXNXTTRCOTdpaWdFTkRpR29FWlBCWjI0Y0I5R2VWNVV1YVY3dHc2dzIwSkpCZ2psOVNPWTFIM3ZiaVJ1Vlo2ekdSWl9nOW90MlBySHBuMVFnQ1FtdFc2dFpYa2VjVy0ybDhnWnNhUkZxU0dEcEFjb2hhcjh0RExKYjk5RjNpSlI2UG9EMS1YY0xXZzZ3bkFyZw?oc=5",
-      "fonte": "Yahoo Sports",
-      "categoria": "🏀 Fantasy NBA",
-      "tipo_fantasy": "Infortuni & Lineup",
-      "italia": false,
-      "data_str": "27/12/2026",
-      "ora_str": "16:12",
-      "ts": 1798384368,
       "lingua": "EN"
     },
     {

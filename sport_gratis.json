@@ -1,22 +1,23 @@
 {
-  "aggiornato": "01/01/2027 03:16",
-  "totale": 127,
+  "aggiornato": "01/01/2027 03:58",
+  "totale": 140,
   "notizie": [
     {
-      "titolo": "La spada nella roccia",
+      "titolo": "L'Anno che Verrà - S2026 - L'Anno che Verrà - 31/12/2026 - in diretta su Rai 1 31/12/2026 alle 21:00",
       "titolo_orig": "",
       "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSW40WmNsWFQ1Nkk0NG9xUlZTdDY2SHdpRlpxMFJkTHdjdHhLRHluS1c0clh6dDFPSEw4REJUaWUyYjU5SU5fQjd2cFN6RFgwbE9wLTQ2LWlQUUp2Yy03NFdLdXJOV0g2UXg2SlNUNmJwVXFqQmJiMVhGVlh2U0FnNS0yMHpBUzM5aDhWVEZBaG41aGZZWUN0NkVOQ3BwUVQ0?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZWpNNEhXdDVVVnJJZ3pQYUstV0JPUUpsaGM2cWpyOGwtQ1o3aWJ5eXZ0Vi0tanp0dzR0ZjlWaUVDSkNDWjRDMUdzWGdzQ2VlZWdKeVNoV2prWndqOElvcjJKM1ZNNkV0b1dacDZadUpHdDRBdG84MF96Q2RIaTMtSks2NVJzcHVsY2oxWkYtX1NRZjk3X1kxNFNDU2hnWnFITFQ2UWdyWQ?oc=5",
       "fonte": "RaiPlay",
       "categoria": "🇮🇹 Italia Free TV",
       "canali": [
+        "Rai 1",
         "RaiPlay"
       ],
       "italia": true,
       "data_str": "01/01/2027",
-      "ora_str": "02:28",
-      "ts": 1798766936,
-      "lingua": "EST"
+      "ora_str": "03:29",
+      "ts": 1798770547,
+      "lingua": "IT"
     },
     {
       "titolo": "France 2 en direct",
@@ -31,8 +32,24 @@
       ],
       "italia": false,
       "data_str": "01/01/2027",
-      "ora_str": "02:27",
-      "ts": 1798766822,
+      "ora_str": "03:25",
+      "ts": 1798770311,
+      "lingua": "EST"
+    },
+    {
+      "titolo": "La spada nella roccia",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSW40WmNsWFQ1Nkk0NG9xUlZTdDY2SHdpRlpxMFJkTHdjdHhLRHluS1c0clh6dDFPSEw4REJUaWUyYjU5SU5fQjd2cFN6RFgwbE9wLTQ2LWlQUUp2Yy03NFdLdXJOV0g2UXg2SlNUNmJwVXFqQmJiMVhGVlh2U0FnNS0yMHpBUzM5aDhWVEZBaG41aGZZWUN0NkVOQ3BwUVQ0?oc=5",
+      "fonte": "RaiPlay",
+      "categoria": "🇮🇹 Italia Free TV",
+      "canali": [
+        "RaiPlay"
+      ],
+      "italia": true,
+      "data_str": "01/01/2027",
+      "ora_str": "02:28",
+      "ts": 1798766936,
       "lingua": "EST"
     },
     {
@@ -68,20 +85,20 @@
       "lingua": "DE"
     },
     {
-      "titolo": "Musicians push plane after brake ices up during northern Ontario stopover",
+      "titolo": "Watch 9News Latest Stories - Season 2027 - Gold Coast altercation caught on camera",
       "titolo_orig": "",
       "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVkdfX0RGYmZiNV95UHVyYUZzZk1kMlV6OHBkcExLQnFKWE9ZTFJ2bjhhV24xck1qMHBNbF9iX3FZSm84WXoxczZBaEVyQVE4cU1MTE9WbF8zTjlLOXBETnBSUEg2VHV1RkNERkluUDIweFhMVTA2MXFiZWt0WlB1UVFYTE1YeU10UVE2Mkg1Q0Q4Zw?oc=5",
-      "fonte": "CBC",
-      "categoria": "🇨🇦 USA & CA FAST Free",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdFY2XzBhX1BkbC1hQlZVWFZrZjBlekZvOTR0amM5S09WM1FQOHNQcU1MTFU5YXdHT21VcnFuUC1iVGJXb0U1bWprM3pRd2RDdmEyZFk3MmdyeEd4Q0hhbzlyTkt5TVZtSGVQeXpNWEVOR0ZzUnNKVXZCNm85TUVWbEI2YVZYczBWQmxoTA?oc=5",
+      "fonte": "9Now",
+      "categoria": "🇦🇺 Oceania Free TV",
       "canali": [
-        "CBC"
+        "9Now"
       ],
       "italia": false,
       "data_str": "01/01/2027",
-      "ora_str": "02:10",
-      "ts": 1798765804,
-      "lingua": "EST"
+      "ora_str": "02:04",
+      "ts": 1798765475,
+      "lingua": "EN"
     },
     {
       "titolo": "José Mota presenta - T3 - E4",
@@ -100,37 +117,20 @@
       "lingua": "EST"
     },
     {
-      "titolo": "EuroNews on RTE One +1: full details and when it's on",
+      "titolo": "Olivier, 52 ans, cherche un homme dans « L’amour est dans le pré » sur M6",
       "titolo_orig": "",
       "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVURuSWgyclBtVnpmV1BId3RUSjV4THY5QUdDdnBqNVhWakhjM3FDcnRVeElsanZwZHZlLV8teWV6d2lMdUJfTWhfbXNUbHRYb1JpTWpjTkFkQnVqTzZKVHZlSHFyVmFjRkgzcDdBMWdHU1g5ZkxpeWRlR21jUHF2cEt3UlMtWk0?oc=5",
-      "fonte": "TVGuide.co.uk",
-      "categoria": "🇬🇧 UK & IE Free TV",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeDVNOEFMRmIwbV9qc2RvaEN0eVd1STMtVkZ0Q2pJbVA4ZWFQR3lSbnlwTGVfRnY2bmF5WkQwUFF1aUx4Z2NDdzlUckhyN0c5a3NUcnkwRG5fQ1FVT20zUVNSY2o2Y1Y5Z0pvcVhOemJYTkd2WGtVZVB3VDRiamtYSUx6SUFwcVdTVy1TSjZDbkI0NG1UcGVEWkZn?oc=5",
+      "fonte": "Stéphane Larue News",
+      "categoria": "🇫🇷 Francia Free TV",
       "canali": [
-        "RTÉ One"
+        "M6"
       ],
       "italia": false,
       "data_str": "01/01/2027",
-      "ora_str": "01:58",
-      "ts": 1798765132,
-      "lingua": "EN"
-    },
-    {
-      "titolo": "L'Anno che Verrà - S2026 - L'Anno che Verrà - 31/12/2026 - in diretta su Rai 1 31/12/2026 alle 21:00",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZWpNNEhXdDVVVnJJZ3pQYUstV0JPUUpsaGM2cWpyOGwtQ1o3aWJ5eXZ0Vi0tanp0dzR0ZjlWaUVDSkNDWjRDMUdzWGdzQ2VlZWdKeVNoV2prWndqOElvcjJKM1ZNNkV0b1dacDZadUpHdDRBdG84MF96Q2RIaTMtSks2NVJzcHVsY2oxWkYtX1NRZjk3X1kxNFNDU2hnWnFITFQ2UWdyWQ?oc=5",
-      "fonte": "RaiPlay",
-      "categoria": "🇮🇹 Italia Free TV",
-      "canali": [
-        "Rai 1",
-        "RaiPlay"
-      ],
-      "italia": true,
-      "data_str": "01/01/2027",
-      "ora_str": "01:57",
-      "ts": 1798765074,
-      "lingua": "IT"
+      "ora_str": "01:59",
+      "ts": 1798765165,
+      "lingua": "FR"
     },
     {
       "titolo": "Sport Stories: Joe Brolly on Virgin Media Four HD: full details and when it's on",
@@ -178,6 +178,22 @@
       "data_str": "01/01/2027",
       "ora_str": "01:55",
       "ts": 1798764900,
+      "lingua": "EN"
+    },
+    {
+      "titolo": "The Football Interview on BBC One Scotland: full details and when it's on",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZVlZMndLcGZ1aGo1dDc5b0U4cXc4b01CakNGNnVTVkVHek81VVE4MmFHMGRMU1puWGl3QW82TjBsS3hKNEo5ZlhUbHNzRGFCNU4wUkJkSk5RelcwWjlLRGYzdWpIdmlfOE5iTXBnZVpVZTRZX2N1YTMtTWpQc1d6MHA0UnBQOG5UY2ZpVEZFTFY3eHFHMEhVTjB3?oc=5",
+      "fonte": "TVGuide.co.uk",
+      "categoria": "🇬🇧 UK & IE Free TV",
+      "canali": [
+        "BBC One"
+      ],
+      "italia": false,
+      "data_str": "01/01/2027",
+      "ora_str": "01:53",
+      "ts": 1798764786,
       "lingua": "EN"
     },
     {
@@ -229,19 +245,35 @@
       "lingua": "EN"
     },
     {
-      "titolo": "The Football Interview on BBC One Wales: full details and when it's on",
+      "titolo": "Watch NBN News Newcastle - Season 2027 - Your World Your News",
       "titolo_orig": "",
       "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMk8yQURlejV0dklJTkpOdXpob29TaXRUaUNoRDc1TTAxQzA2b1UzM1BnWTFNS1NFTWNZY2xwQlItMGhCSnotLTdxbEpGMVdlWHFVaXpETm1XMmFiSmJibDVIa2k5UXhhZ29KU2ZKZlNRUjZCN2x3TnBvNlhvS0huZjNQVzRZT3RFQ1RzLWt3VGJNZm12WXluZkpR?oc=5",
-      "fonte": "TVGuide.co.uk",
-      "categoria": "🇬🇧 UK & IE Free TV",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORHp3SHVZUTcxaVFHbWktNldvODFIblBKVWVteXpkSHpYVm83MVFWckQ4d1lQa2hGRDlCMkJuTFRaQ2h4X3J5X00wN1N3dkJmUDdNczRRWmZ0Z21rVDJiRGNRMzFZVnUxcktadkhYMDhnMUR4VkRVMWNlSjBWUDRSVGgxdV83YnQ4SE8wRU5GNA?oc=5",
+      "fonte": "9Now",
+      "categoria": "🇦🇺 Oceania Free TV",
       "canali": [
-        "BBC One"
+        "9Now"
+      ],
+      "italia": false,
+      "data_str": "01/01/2027",
+      "ora_str": "01:46",
+      "ts": 1798764394,
+      "lingua": "EN"
+    },
+    {
+      "titolo": "Watch Weekend TODAY - Season 2027 - Today: Start Together",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdE5pQ1U0N042QXUwcF9MY1hCNWppMlBoNjlIdjF1TUNWemdSVk9IRWNraFp5ZlZKem0xWEJqemE0c1VpWUphcl9qQ0VQQUt2SG9fLWN4ZTFGUnpBUHpJcnBhU050OTFFSVpPdVI0Q21PVy1wX2JQZmFZQ3N4VEFQNTViU0xQb2M?oc=5",
+      "fonte": "9Now",
+      "categoria": "🇦🇺 Oceania Free TV",
+      "canali": [
+        "9Now"
       ],
       "italia": false,
       "data_str": "01/01/2027",
       "ora_str": "01:44",
-      "ts": 1798764289,
+      "ts": 1798764252,
       "lingua": "EN"
     },
     {
@@ -290,6 +322,23 @@
       "data_str": "01/01/2027",
       "ora_str": "01:25",
       "ts": 1798763100,
+      "lingua": "EN"
+    },
+    {
+      "titolo": "RTÉ News: Nine O'Clock and Weather on RTE One: full details and when it's on",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVHRTN2FNVi1yakRNb0xZNWZncFVwZWNOT1dVR085TlRrNXBGMDZIWFFmTGFQSlhkMG5BSlROdjdNQnMzZFFSdjdUaTVZWEhRNXJ5cFBnazZHNlFuLXNzT01Mb2FRTlduS1dvTlFsODFzeUtxV0tCbFNkVkNEOHg1RVZ2TTdlejkxeW9HQlNibHk1RkZjOW9JOWlERDZmbDVlRnBOVTVR?oc=5",
+      "fonte": "TVGuide.co.uk",
+      "categoria": "🇬🇧 UK & IE Free TV",
+      "canali": [
+        "RTÉ One",
+        "Channel 9"
+      ],
+      "italia": false,
+      "data_str": "01/01/2027",
+      "ora_str": "01:14",
+      "ts": 1798762483,
       "lingua": "EN"
     },
     {
@@ -489,22 +538,6 @@
       "lingua": "EST"
     },
     {
-      "titolo": "Charlotte Hornets reveal remaining game schedule on Channel 9, TV64",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVkk4dHI2c3FhQnVpQTRZNDk0OUUtMDRYaE5SX3dNbE0tNTgzbHRjS1h0ZldEQUdsemF4SkQyeGU5LVFTc2JXSGNqdHNJenkxVzZzbHN5R2VPOW9yYVJOS3FKRURtM3psV1hHUVpFOEtodTJWSDVGUU9TYl95SkxSdkxDbjdsaUFNMDdUMmRQd2I4YmpKWHZZamN6d0N4Q2N6QlJpbS0tUk5Dcm11djdVeUpxTVlIOV9neG9DTEpJLUl4MkXSAdcBQVVfeXFMT05SamNzR1pCMGhCTmUxTG1OREUwMzAtYUhOOWo4blVKM09TbHVEQndVcUpaY3hkc3o1OFQ1dXJHWFpUb2tNYnJyN3ROdzdWNVVZeW5EMlRHZ0RKaHBTYjViMXpQZGp0N1dnMEo2MU5VeGRqWWp4WFBXbnIxNjc5ZmNtS1JKeTlRdGRybV9GYjBBRUV4Q3QtdVkzbzJuN1lMOU5qNDE5aVZwbWctZlV1ZjVvLWs1cHhGbEMwb184V1JRNnhZVmwyZmNiSTNJeFR5YVI2SS0tenM?oc=5",
-      "fonte": "WSOC TV",
-      "categoria": "🇦🇺 Oceania Free TV",
-      "canali": [
-        "Channel 9"
-      ],
-      "italia": false,
-      "data_str": "31/12/2026",
-      "ora_str": "23:04",
-      "ts": 1798754691,
-      "lingua": "EN"
-    },
-    {
       "titolo": "Idrettsgalla 2027",
       "titolo_orig": "",
       "riassunto": "",
@@ -540,7 +573,7 @@
       "titolo": "Vea en directo las campanadas con Cristina Pedroche y Alberto Chicote en laSexta",
       "titolo_orig": "",
       "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWHk3NmJmZFZFYUNJZVdBdHRPRzl3akRLUFJEWjhWLWM2bmJ3ZkdzUXEwRjM5ZUlCRlZVQ2FwcnVRd0JrZ3RTYkJQZVhDc2dnZzJXMUZ3cVIzaExJWUJybHdqZ3VRNHBsQTlWNjVSdFJrdzRPS2JvbG1xWHVVbWQwRHlsUWZDRW4wdDB2R2g1NFh3TmZ3WnpIOEowY3FxeXc1UE8xbTVpZFNadnpzY0l0LWZiRFFCQVY0NjYyR1pNYktXenhnSExZQnJaYWRCSlFkMG80WWNrSzR3X2hidXfSAd4BQVVfeXFMTUxQZF9sSGtqZ1hYY0t1OTl0QXh3UVQ4emQ4MmtOLUZEdl96YlRqTm9neXFWY2ZXX0dDN3Rna2t4T25VUTBNVmNVelJjMVFOU1V1MUtlNGhBTXVUV21hRThTVmFlVDFBTldwUzR6dldXeVFBTHJfb05XcWYxOXoxRTJoZ00zTDBqQzRLLTNxLWxYWTV2TzNCaHR4YlEzaGxwX1lhU3F5b01MNWVSWEt6dkI4aEQ0MTdRbnlFWnlLNW1vSVR6RzFsR0pKR0IxdHczWG5scUwyY0RyTXNsc01R?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWHk3NmJmZFZFYUNJZVdBdHRPRzl3akRLUFJEWjhWLWM2bmJ3ZkdzUXEwRjM5ZUlCRlZVQ2FwcnVRd0JrZ3RTYkJQZVhDc2dnZzJXMUZ3cVIzaExJWUJybHdqZ3VRNHBsQTlWNjVSdFJrdzRPS2JvbG1xWHVVbWQwRHlsUWZDRW4wdDB2R2g1NFh3TmZ3WnpIOEowY3FxeXc1UE8xbTVpZFNadnpzY0l0LWZiRFFCQVY0NjYyR1pNYktXenhnSExZQnJaYWRCSlFkMG80WWNrSzR3X2hidXc?oc=5",
       "fonte": "LaSexta",
       "categoria": "🇪🇸 Spagna Free TV",
       "canali": [
@@ -700,6 +733,22 @@
       "lingua": "EN"
     },
     {
+      "titolo": "Watch 9News Latest Stories - Season 2027 - Cuban diplomat denies talks underway",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYWxWZXl1VzZtbjM4Q29pTzgteWd5ZG83ZlhYQ0RTYThTQ1ZQVU9jVDVGeGpvRE52VTZNMWNWY21yRU42T01RejRzR0xyMWxFdlR3Ui00dy01a2tFdW9ObDhPVmowR3ZUbE4wSll0aklEcWxnbVV2TFdVdEZTRU1HTFpkV3VOQ3E5MUZEcg?oc=5",
+      "fonte": "9Now",
+      "categoria": "🇦🇺 Oceania Free TV",
+      "canali": [
+        "9Now"
+      ],
+      "italia": false,
+      "data_str": "31/12/2026",
+      "ora_str": "21:40",
+      "ts": 1798749651,
+      "lingua": "EN"
+    },
+    {
       "titolo": "La petite histoire de France: Alban Ivanov mène la distribution sur W9 ce soir",
       "titolo_orig": "",
       "riassunto": "",
@@ -714,22 +763,6 @@
       "ora_str": "21:40",
       "ts": 1798749600,
       "lingua": "EST"
-    },
-    {
-      "titolo": "Watch 9News Latest Stories - Season 2027 - Cuban diplomat denies talks underway",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYWxWZXl1VzZtbjM4Q29pTzgteWd5ZG83ZlhYQ0RTYThTQ1ZQVU9jVDVGeGpvRE52VTZNMWNWY21yRU42T01RejRzR0xyMWxFdlR3Ui00dy01a2tFdW9ObDhPVmowR3ZUbE4wSll0aklEcWxnbVV2TFdVdEZTRU1HTFpkV3VOQ3E5MUZEcg?oc=5",
-      "fonte": "9Now",
-      "categoria": "🇦🇺 Oceania Free TV",
-      "canali": [
-        "9Now"
-      ],
-      "italia": false,
-      "data_str": "31/12/2026",
-      "ora_str": "21:37",
-      "ts": 1798749450,
-      "lingua": "EN"
     },
     {
       "titolo": "Do Not Watch This Show (Auslan)",
@@ -810,6 +843,22 @@
       "ora_str": "19:10",
       "ts": 1798740600,
       "lingua": "FR"
+    },
+    {
+      "titolo": "La spada nella roccia: tutto quello che c’è da sapere sul film su Rai 2 - TPI",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZkstUExjOHRyVWpQQW4tN2tpLV92RHRGR00zMTVaOTJGa2p2RUFENWk2TW55azE0dDJ4YUlxSnFtMUl5aUJicUJGcE1MdDQxUzJlTXBwZWpTaG5iWWpsWlJ6dmp6b3V3OVZORnhYRm5lUVF3NDNGTmhWVWVtbWJIdjFyMjBjWV8zR0N1eU5qbHRlMGxvZ1FhSNIBngFBVV95cUxOM1FaR0NBd3NGd0JQdkFTQkREZTFRekVMVTIycGdyazZsSjFCYlNGc2hKQmtJNFBuQkhZUXFhcTJ1eW1xQlpyNkZQOVBBR2pIZ3ZaZjNLa1k0QkpBTUZqTnJTeDNObV9xZDFVMHJLRThWQkRyOE50UVRkN1AwSXA0eXB6aDRIcnBYQWZWMkhaWUpIUTUxTUJlNDVDNXJ4UQ?oc=5",
+      "fonte": "TPI - The Post Internazionale",
+      "categoria": "🇮🇹 Italia Free TV",
+      "canali": [
+        "Rai 2"
+      ],
+      "italia": true,
+      "data_str": "31/12/2026",
+      "ora_str": "17:35",
+      "ts": 1798734926,
+      "lingua": "IT"
     },
     {
       "titolo": "“L’anno che verrà” su Rai 1: gli ospiti e le anticipazioni sulla scaletta",
@@ -1037,22 +1086,6 @@
       "lingua": "IT"
     },
     {
-      "titolo": "RAI 2 * \"RATATOUILLE\" - 02/01(21.30): «IL CAPOLAVORO DISNEY PIXAR TORNA IN TV, LA FAVOLA MODERNA CHE CELEBRA IL TALENTO E LA CREATIVITÀ» (VEDI-SEGUI DIRETTA VIDEO - LINK / RIVEDI STREAMING)",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxQb1VseWEtQmxBdHZtaFhrY3hLZGtydXNZRVJ0Um9NYndlbHZtUjN6MERVcWsta3k0dElQX2JwWDdiRTdkd3N0cUNEc3dIeDUtaE5MYWVLWm9kVWtqTGlmV042UXRxUlBYNnN6Qzc3Uzd5Y0NId2dSSk5saTlmb0xfaFJ6cnhmMXFyRTcyVWhfM1BieUNkNk8xNXdQbTM3MVNZQXFMQjBrOEJQZlpmd3g4ZEtiTDMzbHhlbFg0T28xejhMNTRFTFUzN2tLdExiaUpTTW9zMU0wa0ZVNzZURnZ1YmQtZU5ncW9xTDRlal91VDRMam50REMzcjVKTjhnZVZJYnpyXzJ6VDYwb2dYTWtaYkhPcmtzMnZkVG44YU9OdjEzd3JBYURiRkVWdVVUMU42WjYxMG9UVUsxdGpsLXM3eUlCYTU0aWZwbk00UFF2Z25sX25HY19wdVdGaERKaUtYNWV3?oc=5",
-      "fonte": "agenzia giornalistica opinione",
-      "categoria": "🇮🇹 Italia Free TV",
-      "canali": [
-        "Rai 2"
-      ],
-      "italia": true,
-      "data_str": "31/12/2026",
-      "ora_str": "12:45",
-      "ts": 1798717542,
-      "lingua": "IT"
-    },
-    {
       "titolo": "Jadwal Siaran Langsung Serie A di ANTV Minggu 3 Januari 2027, Fans Duo Milan Merapat!",
       "titolo_orig": "",
       "riassunto": "",
@@ -1261,20 +1294,20 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "RC Lens: 53 points en 32 matches, le 5e bilan de Ligue 1 en 2026",
+      "titolo": "TVer!【公式!!LIVE配信】富士山女子駅伝2026ライブ放送 ライ ブ配信 放送 生放送 生中継 無料 @見る放送",
       "titolo_orig": "",
-      "riassunto": "Le RC Lens affiche le 5e bilan de Ligue 1 sur l’année civile 2026 avec 53 points. Le club artésien a remporté la Coupe de France au cours de l’année 2026. Les Sang et Or ont été dauphins du PSG en Ligue 1 lors de la saison 2025-2026. Le bilan annuel du RC Lens en Ligue 1 se lit comme une saison pleine, étalée sur deux exercices.",
-      "url": "https://www.mediasportif.fr/2026/12/30/rc-lens-53-points-en-32-matches-le-5e-bilan-de-ligue-1-en-2026/",
-      "fonte": "🇫🇷 Francia Free TV",
-      "categoria": "🇫🇷 Francia Free TV",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOU3BfSVdrSlhzdmxsclhxZVRLQ2d0bTFfRTM2dmFSc0c2LTlBaVhGcEcyUDJsLVF4bnJYanFEY2pWZWxoYnV5UDU0TmhESUlEZkVBRUhKVEdnTlhwWU9KVkNNZWpkaFAybkxtQVBxWVpST3VqTk9jT09KUDRDcUF2LXlvSkJDQkJnUHVNNXR2YUUzaEpYTWVR?oc=5",
+      "fonte": "Steady",
+      "categoria": "🇯🇵 TVer JP",
       "canali": [
-        "TV in chiaro Francia"
+        "TVer (JP)"
       ],
       "italia": false,
       "data_str": "30/12/2026",
-      "ora_str": "11:52",
-      "ts": 1798627920,
-      "lingua": "FR"
+      "ora_str": "10:14",
+      "ts": 1798622052,
+      "lingua": "Tradotta IT"
     },
     {
       "titolo": "Álvaro Fidalgo 2027: cuatro clubes de Europa lo siguen",
@@ -1370,6 +1403,86 @@
       "data_str": "27/12/2026",
       "ora_str": "13:33",
       "ts": 1798374780,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Tutto pronto a Dubai per i Globe Soccer Awards 2026: i candidati e dove seguire l'evento in tv e in streaming",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNV0NvQXpzalNmNWh3dmtPVElTNloyajZ6R2hEVjZTSllGUmxyVjduT1J0by1ySWY0a2FkVVJadWlPZTZzNzFJZ1M2eGhxMFU3OEZXZUNSLUcySFh5UmxUZkVWMmdDLURZTG1TY2R2MWFJVW9pNVNIQnRPaUt2Tjc4X0VYWjdGQ2ZxeFNnbUZtNFp3ZS1rT0g4U29vOTVRMlc3ald1QzlsbkNyY3VpVW9xSENzVTFBYmRmVWlwTDUtZHFGRFh1TUN3S01iRk1MT0xhdmUtanF5WEpyRW5SSEFxel9lNGcwNmRVZkd0S1Vib1owd3c5MzUtSXRLQUxlY211Q3lJUktB0gGIAkFVX3lxTE9GWm5aMFVWdVppTGxJdXoyV0JSdzN3Z3VfRm91N293WnV4WWwtUDlTWGZhSk1teS1ZRDZjRzJJNTZnVXVXWXNEVDYyUUtUQVBjWklhTTFBREZpYTZWdjZ4Y1RncjFoNHRtTEd3Rm9KMno5c2lRYkNyWHdUem9JVVJScnJ0cThSOTBxbHRrZTY1dmpOOE5XeWlIQ2oyOEt5YmlCeENSYUppVjBxdTNIWlZRX2lqQ3JLdE5Gd2pZaV9xWnhBLW9YZzZXXzFjRUtmMDVVazlKWjZqRHhMSGxTclkyY1JBTklUNDJyTVJtU3h0a3ViVVh2czg0SXpvUmRVQ1ZqaW9aa3NSNw?oc=5",
+      "fonte": "Corriere dello Sport",
+      "categoria": "🇮🇹 Italia YT",
+      "canali": [
+        "YouTube Italia"
+      ],
+      "italia": false,
+      "data_str": "27/12/2026",
+      "ora_str": "12:03",
+      "ts": 1798369380,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Olimpia Milano-Maxima Roma, Serie A di basket: dove vedere la partita in tv e in streaming",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPTzB5dzFEOXk5ZzBGM0JrMjJGYWtOQWxWSTFYaUR0UXowMC1tZ0dwRElfWjlYcUJhUjhBa09CcTdUMmV6WGU3TWg1UVUtdDltWUR0bnVFNmVhU0Y3WkhNZ05QbE5UUmQzMFFmV3YwcU9UbUo2U0tzOXNPSFBFOXpLLVNyZG1TYktqZ1VrbUs0ZW8tSk9QOGdDLVBrUWVoWnpuZ0R1OEVjT0VDQlQ2R1hNTEVGbW1OS2hkQUpEOU1JaE9mUUtMS3JLZ3NXUm5xU28xMFRaM08wT0hLY05sNWdwc2Nac1l0QVlGT1NjN3IteGQ1eHp5V3fSAfgBQVVfeXFMUHktZzh0VFBaZzlxcTZlZW1PZVZTSkVhZUtVQWlqbXYyOHBCV3UtcE5SdzFicTh1TWZTN0hLN1BZazhEMnpiX1FwaV8yU2NWZ2hNMEpMNGItVnF1V0MtNFlUeUw2VGFOUTQ1cmtIa3BZdWt4ZEZDbllkZ0E5Y0QydGZXX3NUV0xDdFdMR3VhT2wzNWE5bHFFWk9MeWlTWDIyMkJxZllTcEJpTmFkY0xuRWdVeWxLZnpUei1peEo3R0lDQVVQandlblFtQUpVUjNQaU16dGRyd0l5b3VpdUZIdTJlUlc1aW9kZFo1cVIweGFPWkZDX1dfMVI?oc=5",
+      "fonte": "Corriere dello Sport",
+      "categoria": "🇮🇹 Italia YT",
+      "canali": [
+        "YouTube Italia"
+      ],
+      "italia": true,
+      "data_str": "27/12/2026",
+      "ora_str": "11:43",
+      "ts": 1798368180,
+      "lingua": "IT"
+    },
+    {
+      "titolo": "BC Roma-Cantù, Serie A di basket: dove vedere la partita in tv e in streaming",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPWW1Oa2lFdG9Ha3VFbW9ZdE5aREU4SzQ0cE1SU2VfU3U0QnRYMWwtbDdSTlFIUjJqQlM2anNJU01Wc1hWS3phc3ZXQUJuWklsZHIwYVZXTEd2a0l4ejM2VGhkSFJCeDdMakdKNzd4TXI5bF9NT3Rpc0lBdnMtRWJxWU5hTmphZ19FWHJGRkRodHdwQlo0X05PeTVkMklzek5lS3dJQjhwc053dXdOT1lBSUxLZ2lIRElnQ29ON1RqWFg3YlhiZ205N0J6aHc1UjVmTmF4b091YXViOVhRVE1xamM5SdIB5gFBVV95cUxPZDdEY2l5QVpEMUU2UFphUTFfakRBX21GMkIyQmd1d0RkU0pVTWNhbllvM0ZBQUR1WlEyaEJSb3EzRXdmWkN6R2dYbmdaM2lOTmJXYjU3S0pvRDVxcjI4elMtRk1YVFVFSUZETUNfZzJDU003ODhPa3hrNEZzZ2gxQWZ0cjVubW9MZmtabnB4bWlLNUVBWVZYU1NaZDF3d0VZUzBKa1pib0o2OUEwTklCekJDQm8tcTMzdVB5UUJTNFduVkg1T2EtVzdwaHFjbFg4cV9xVTBfUXJCUW5nUWxHWmM4bEItZw?oc=5",
+      "fonte": "Corriere dello Sport",
+      "categoria": "🇮🇹 Italia YT",
+      "canali": [
+        "YouTube Italia"
+      ],
+      "italia": true,
+      "data_str": "27/12/2026",
+      "ora_str": "11:29",
+      "ts": 1798367340,
+      "lingua": "IT"
+    },
+    {
+      "titolo": "Sport in TV e streaming oggi, domenica 27 dicembre: gli orari di tutti gli eventi",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNk82bGVfdktBWWZObFNSLXdXNGRnb1NyMW9CcFpvYUhEV2lrQV8xVkhSZjR6c0JCSnJ3Tk0wcF8yZExmUlF2bTVKT1JhWHlkZHBHdzB4OFJHWFZQLTV3aUlTMjRNYTNMRnd3c3VVVGVvelcwT2NaRUdmRnVMbldjSXNMS2JGdEVtOGZ2OWM4Sm1fQVBjT21lTG9jSUNsQVd3QVlJS3NaUXJzYTQ4VVHSAbMBQVVfeXFMTnU4anc0VUNDVWFFQlhsNmM5Q01MdlNjTVNCb2xva1kwWGl5aWhTcXBaSUs4Ry0yNUVFUWlUTllqVHRGMURFTXFwTkY0TTlqOTRMYTd4eXhnXzc4QlE2cWY3ZXU0WDI2NTVGUno4bHl6S1V0MEcyTFpPUVRBMzhRZ3hxLXdBSUFJMWd2Zks3R1pad0JEWW9DRE5yeG5YZEtEcjNMd1BEWUFoQ0VEcF9KSDEwTWM?oc=5",
+      "fonte": "Datasport.it",
+      "categoria": "🇮🇹 Italia YT",
+      "canali": [
+        "YouTube Italia"
+      ],
+      "italia": false,
+      "data_str": "27/12/2026",
+      "ora_str": "09:12",
+      "ts": 1798359120,
+      "lingua": "IT"
+    },
+    {
+      "titolo": "LIVE Bergamo - Busto Arsizio | 16^ Round, Serie A1 Fineco | Lega Volley Femminile 2026/27",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBnRWpoWktQX3k1X081RVhqbnhPYWJSd1pZM0FVYi1tQjVjWGZaanlDd3BoZWt5ZTRqWmlNUHp2N3QzQ1h1dy1wSnVZb25qYzNYN05BdU9R?oc=5",
+      "fonte": "YouTube",
+      "categoria": "🇮🇹 Italia YT",
+      "canali": [
+        "YouTube Italia"
+      ],
+      "italia": false,
+      "data_str": "26/12/2026",
+      "ora_str": "21:31",
+      "ts": 1798317102,
       "lingua": "Tradotta IT"
     },
     {
@@ -1469,6 +1582,22 @@
       "lingua": "Tradotta IT"
     },
     {
+      "titolo": "LIVE Chieri - Novara | Quarter Finals Coppa Italia Frecciarossa | Lega Volley Femminile 2026/27",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1WYUVvVEpVV3hSRk1LN0w1cHpObFpQdkIyYXhOQ2NycWNPWGMwajJqTU9TdUM3aEJSMTJibnNWT3VEYlRCbC1kSGRramJROUc3SXNkZ3J3?oc=5",
+      "fonte": "YouTube",
+      "categoria": "🇮🇹 Italia YT",
+      "canali": [
+        "YouTube Italia"
+      ],
+      "italia": true,
+      "data_str": "23/12/2026",
+      "ora_str": "22:12",
+      "ts": 1798060331,
+      "lingua": "Tradotta IT"
+    },
+    {
       "titolo": "箱根駅伝2027の生中継はスマホで見れる？ネット・地上波の視聴方法を紹介",
       "titolo_orig": "",
       "riassunto": "",
@@ -1533,6 +1662,22 @@
       "lingua": "Tradotta IT"
     },
     {
+      "titolo": "Il volley dove non si era mai visto: Chieri-Novara di Coppa Italia Frecciarossa live anche sul canale TikTok della pallavolista Eggleston",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQQVctR0w1UUEzZTBLWm90dVhEM3g0bTFGMHhBbEEzYTNBT19TUjA2Wko1ZUlQM3FUd2p5VHV0MWRSMl9naG9ScndDM1lFQnBrSHdtWElfUTMycnMzSVR3R1dwWlVod2hUVDdQekFhVGYwRlQ1MzF2X0xuTC1pdEFyU2dIR0ZZcXBVRjl6cFZwWHhiZ3pWbGpuRnNDb1dZZmMzcUt1RkhUTlk4Q2lNbzZTaXJHSkRVdVdYalVsb0xzLVotSkFnUGJBbks3aFdxdDhYZ3g1VGgtVjVoVzVLVS1veEZuZTJUOG9YZE1WdnRPMC16Ql9ialhTZmpfeXg3UXM1N1E?oc=5",
+      "fonte": "Lega Volley Femminile",
+      "categoria": "🇮🇹 Italia YT",
+      "canali": [
+        "YouTube Italia"
+      ],
+      "italia": true,
+      "data_str": "22/12/2026",
+      "ora_str": "10:32",
+      "ts": 1797931952,
+      "lingua": "IT"
+    },
+    {
       "titolo": "Jadwal Siaran Langsung Final Livoli Divisi 1 Hari Ini di MOJI, Cek Jam Tayang dan Link Streaming - Suara Merdeka",
       "titolo_orig": "",
       "riassunto": "",
@@ -1594,6 +1739,22 @@
       "data_str": "21/12/2026",
       "ora_str": "09:00",
       "ts": 1797840000,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "LIVE Milano - Macerata | 15^ Round, Serie A1 Fineco | Lega Volley Femminile 2026/27",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9oNmEza1BxTGdzTmRCYXFQY2tRbG9GU0ZDYWdqdVJGQkJTemdqTkJ6dHhmX0lHV0psZ3RsbXp1Ny1rZlpxNWhMVmJ1aHNvd3F6ZzNJd3hB?oc=5",
+      "fonte": "YouTube",
+      "categoria": "🇮🇹 Italia YT",
+      "canali": [
+        "YouTube Italia"
+      ],
+      "italia": false,
+      "data_str": "20/12/2026",
+      "ora_str": "18:19",
+      "ts": 1797787180,
       "lingua": "Tradotta IT"
     },
     {
@@ -1853,6 +2014,22 @@
       "lingua": "Tradotta IT"
     },
     {
+      "titolo": "LIVE San Giovanni in M.no - Vallefoglia | 14^ Round, Serie A1 Fineco | Lega Volley Femminile 2026/27",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5tcEFySWNkV1BqNFBXOTBNd09CeWtiTUhLUVAyRUltU0czM09MRTlFR0pTSmxnemxBekhDQ20xNG9wcnRtcTV2aDVhYmxwRVFMa3RKTEtn?oc=5",
+      "fonte": "YouTube",
+      "categoria": "🇮🇹 Italia YT",
+      "canali": [
+        "YouTube Italia"
+      ],
+      "italia": false,
+      "data_str": "13/12/2026",
+      "ora_str": "20:34",
+      "ts": 1797190448,
+      "lingua": "Tradotta IT"
+    },
+    {
       "titolo": "Brighton vs. Everton en vivo: dónde ver por TV y streaming online, por la jornada 15 de la Premier League",
       "titolo_orig": "",
       "riassunto": "",
@@ -1899,6 +2076,22 @@
       "ora_str": "09:00",
       "ts": 1797062400,
       "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "📺📽 WARMUP CHIERI-SCANDICCI ⭐️ Live now @Chieri ‘76 vs @SDB Volley Scandicci su RaiPlay (RaiSport a fine dello sci), DAZN 🇮🇹 e sul canale Youtube LVF 🌎 #Ilovevolley #volley #volleyball",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB3WndGSWRZSVFXRU5yY2pBdndUVEExVkd1UkFWVnNTRUViY0xYbEtCdnJKQ01leXc3aG5DZkRES1FZOGhfTTFmdHlZNVl6Z2ZCcEx4ZDNyMU5tVU1Kb0JhRUlGeEZiWlpudjY5SmZrYW1JQ0lnU255dg?oc=5",
+      "fonte": "TikTok",
+      "categoria": "🇮🇹 Italia YT",
+      "canali": [
+        "YouTube Italia"
+      ],
+      "italia": true,
+      "data_str": "12/12/2026",
+      "ora_str": "09:00",
+      "ts": 1797062400,
+      "lingua": "IT"
     },
     {
       "titolo": "UFC 335: Horarios y dónde ver EN VIVO la función con Brandon Moreno y Diego Lopes",
@@ -2010,6 +2203,22 @@
       "data_str": "07/12/2026",
       "ora_str": "09:00",
       "ts": 1796630400,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "LIVE Melendugno - Marsala | 12^ Round, Serie A2 Fineco | Lega Volley Femminile 2026/27",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9UQ3BYNVVpNFc1OWRIM0hpS0Z2b0ZhZkM5OUdXazlPWWxXVFVCeWlPUGw3VGZmaGR0eXBTTi1JRHpSOHh5eWlHTzMwN2U1bmFWVEl1UnJn?oc=5",
+      "fonte": "YouTube",
+      "categoria": "🇮🇹 Italia YT",
+      "canali": [
+        "YouTube Italia"
+      ],
+      "italia": true,
+      "data_str": "07/12/2026",
+      "ora_str": "07:17",
+      "ts": 1796624279,
       "lingua": "Tradotta IT"
     },
     {
