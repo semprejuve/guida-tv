@@ -39,7 +39,7 @@ TRUSTED_USA_DOMAINS = {
 
 BAD_USA_RE = re.compile(
     r"(?:hoopsrumors\.com|hoops\s+rumors|/betting/|/podcast/|/podcasts/|"
-    r"^\s*video\s*:|\bbest\s+of\s+bp\b|\beffectively\s+wild\s+episode\b|\bepisode\s+\d+\b|\bpatreon\b|"
+    r"\bbest\s+of\s+bp\b|\beffectively\s+wild\s+episode\b|\bepisode\s+\d+\b|\bpatreon\b|"
     r"\b(?:codic[ei]\s+sconto|promo\s+code|bonus\s+code|betting\s+promo\w*|sportsbooks?|coupon|black\s+friday|"
     r"paywall|abbonati\s+ora|best\s+bets?|parlay|prop\s+bets?|pronostic\w*|paris\s+joueurs|odds\b|betting\s+guide|"
     r"bonus\s+bets?|draftkings|fanduel|betmgm|caesars|fanatics|hard\s+rock\s+bet|dfs\s+lineup|"
@@ -53,7 +53,7 @@ BAD_USA_RE = re.compile(
     re.I,
 )
 
-# Infortuni di routine (incluso plurale "injuries") restano esclusivamente nella tab Fantasy USA
+# Infortuni e allenamenti di routine restano esclusivamente nella tab Fantasy USA
 _INJURY_NOISE_RE = re.compile(
     r"\b(?:injury|injuries|injury\s+report|injury\s+update|injured\s+reserve|on\s+ir\b|placed\s+on\s+ir|"
     r"ruled\s+out|out\s+(?:indefinitely|for\s+the\s+season|tonight|wednesday|thursday|friday|saturday|sunday|monday|tuesday|\d+\s+weeks?)|"
@@ -61,7 +61,7 @@ _INJURY_NOISE_RE = re.compile(
     r"shut\s+down\s+.*injur\w*|concussion\s+protocol|undergo(?:es|ing)?\s+surgery|had\s+surgery|"
     r"torn\s+(?:acl|achilles|mcl|pcl|lcl|labrum)|fracture[ds]?\b|sprain(?:ed)?\b|"
     r"game-?time\s+decision|gtd\b|questionable\s+(?:for|to\s+play|with)|doubtful\s+(?:for|to\s+play)|"
-    r"limited\s+(?:in\s+)?practice|full\s+practice|did\s+not\s+practice|dnp\b|minute\s+restriction|"
+    r"player\s+practice\s+today|practice\s+today|misses?\s+practice|limited\s+(?:in\s+)?practice|full\s+practice|did\s+not\s+practice|dnp\b|minute\s+restriction|"
     r"infortuni[oa]\b|infortuni\b|salter[àa]\s+(?:alcune\s+settimane|il\s+resto)|fuori\s+per\s+infortunio|"
     r"verletzt|verletzung|bless[eé]\w*|blessure|forfait|lesi[oó]n|lesionado|baja\s+por)\b",
     re.I,
@@ -78,31 +78,11 @@ USA_QUALITY_BOOST_RE = re.compile(
 )
 
 _TIER_USA = {
-    "Huddle Magazine": 52,
-    "Play.it USA": 50,
-    "NBAPassion": 48,
-    "Dunkest": 46,
-    "PianetaBasket": 46,
-    "The Ringer": 48,
-    "TrashTalk": 46,
-    "BasketUSA": 46,
-    "FanGraphs": 44,
-    "Baseball Prospectus": 42,
-    "Sky Sports UK": 40,
-    "The Guardian": 40,
-    "Sportsnet CA": 38,
-    "MLB.com": 38,
-    "CBS Sports": 36,
-    "Yahoo Sports": 35,
-    "Marca": 35,
-    "AS": 35,
-    "Gigantes": 35,
-    "ran.de": 35,
-    "SPORT1": 35,
-    "SPOX": 34,
-    "kicker": 34,
-    "ESPN": 33,
-    "The Athletic": 32,
+    "Huddle Magazine": 52, "Play.it USA": 50, "NBAPassion": 48, "Dunkest": 46, "PianetaBasket": 46,
+    "The Ringer": 48, "TrashTalk": 46, "BasketUSA": 46, "FanGraphs": 44, "Baseball Prospectus": 42,
+    "Sky Sports UK": 40, "The Guardian": 40, "Sportsnet CA": 38, "MLB.com": 38,
+    "CBS Sports": 36, "Yahoo Sports": 35, "Marca": 35, "AS": 35, "Gigantes": 35,
+    "ran.de": 35, "SPORT1": 35, "SPOX": 34, "kicker": 34, "ESPN": 33, "The Athletic": 32,
 }
 
 _LEAGUE_CAPS = {"🏈 NFL": 14, "🏀 NBA": 14, "🏒 NHL": 12, "⚾ MLB": 10, "🎓 NCAA": 8}
@@ -111,7 +91,6 @@ _MAX_PER_SOURCE_FAMILY = {"The Athletic": 7, "CBS Sports": 10, "TrashTalk": 6, "
 
 def _categorizza(title, desc, url=""):
     u = (url or "").lower()
-    # Controlla SEMPRE NCAA nell'URL prima di NFL/feed hint (es. Yahoo /college-football/!)
     if any(x in u for x in ("/college-football/", "/ncaa-mens-football/", "/college-basketball/", "/world-juniors/")):
         return "🏒 NHL" if "/world-juniors/" in u else "🎓 NCAA"
     if any(x in u for x in ("/tennis/", "/soccer/", "/football/", "/golf/", "/cfl/", "/eurolega/", "/futbol/", "/fussball/", "/f1/", "/darts/", "/cricket/", "/rugby/", "/boxing/")):
@@ -160,7 +139,7 @@ def _event_cap_key(item):
 
 def aggiorna():
     now, transl_cache = now_roma(), load_transl_cache()
-    print("🇺🇸 Aggiorno Sport USA (IT/EU/USA, fix NCAA/infortuni/podcast, traduzioni IT curate)...")
+    print("🇺🇸 Aggiorno Sport USA (traduzioni IT curate, fix NCAA/infortuni/video/practice)...")
     sources = [
         ("Huddle Magazine", "https://www.huddle.org/feed/", "🏈 NFL", False, True),
         ("GN Play.it USA", "https://news.google.com/rss/search?q=" + quote_plus('site:playitusa.com (NBA OR NFL OR MLB OR NHL OR NCAA) when:10d') + "&hl=it&gl=IT&ceid=IT:it", "", True, False),
@@ -229,11 +208,12 @@ def aggiorna():
             continue
         title, _ = strip_outlet_suffix(it["title"], is_gn=it.get("_is_gn", False))
         desc_c = clean_desc(it["desc"], title, it["source"], max_len=350)
+        if re.match(r"^\s*video\s*:", title, re.I):
+            continue
         if BAD_USA_RE.search(f"{url} {it['source']} {title} {desc_c}"):
             continue
         if _INJURY_NOISE_RE.search(title):
             continue
-        # _categorizza controlla prima URL reale (es. /college-football/ -> NCAA) poi fallback hint
         cat = _categorizza(title, desc_c, url) or it.get("_cat_hint")
         if not cat:
             continue
@@ -250,7 +230,7 @@ def aggiorna():
             "_raw_title": title, "_raw_desc": desc_c, "url": url, "fonte": it["source"],
             "categoria": cat, "italia": is_italia_news(title, strict=True),
             "data_str": dt.strftime("%d/%m/%Y"), "ora_str": dt.strftime("%H:%M"), "ts": int(dt.timestamp()),
-            "_score": score, "_lang": lang, "_is_it": (lang == "it"), "_is_gn": it.get("_is_gn", False),
+            "_score": score, "_is_it": (lang == "it"), "_is_gn": it.get("_is_gn", False),
         })
 
     candidates.sort(key=lambda x: (0 if x["_is_gn"] else 1, 1 if len(x["_raw_desc"]) >= 55 else 0, x["_score"], x["ts"]), reverse=True)
@@ -262,12 +242,11 @@ def aggiorna():
         t_raw, d_raw = item["_raw_title"], item["_raw_desc"]
         tr_t = t_raw if item["_is_it"] else translate_text(t_raw, transl_cache, url=item["url"], source=item["fonte"])
         tr_d = d_raw if (not d_raw or not should_translate(d_raw, url=item["url"], source=item["fonte"])) else translate_text(d_raw, transl_cache, url=item["url"], source=item["fonte"])
-        lingua_out = "IT" if item["_is_it"] else ("Tradotta IT" if tr_t != t_raw else ("EN" if item["_lang"] == "en" else "Tradotta IT"))
         translated.append({
             "titolo": tr_t, "titolo_orig": "" if tr_t == t_raw else t_raw, "riassunto": tr_d,
             "url": item["url"], "fonte": item["fonte"], "categoria": item["categoria"],
             "italia": item["italia"], "data_str": item["data_str"], "ora_str": item["ora_str"],
-            "ts": item["ts"], "lingua": lingua_out, "_score": item["_score"],
+            "ts": item["ts"], "lingua": "IT" if item["_is_it"] else "Tradotta IT", "_score": item["_score"],
         })
         if len(translated) >= 150:
             break
