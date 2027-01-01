@@ -1,6 +1,6 @@
 {
-  "aggiornato": "01/01/2027 01:53",
-  "totale": 40,
+  "aggiornato": "01/01/2027 02:02",
+  "totale": 43,
   "notizie": [
     {
       "titolo": "🏀 NBA Top Fantasy della notte: Donovan Mitchell (62,1 FP) · Top scorer Donovan Mitchell (42 PT)",
@@ -13,7 +13,7 @@
       "italia": false,
       "data_str": "31/12/2026",
       "ora_str": "20:00",
-      "ts": 1798764815,
+      "ts": 1798765357,
       "lingua": "IT"
     },
     {
@@ -27,7 +27,7 @@
       "italia": false,
       "data_str": "29/12/2026",
       "ora_str": "01:15",
-      "ts": 1798764805,
+      "ts": 1798765347,
       "lingua": "IT"
     },
     {
@@ -41,7 +41,7 @@
       "italia": false,
       "data_str": "29/12/2026",
       "ora_str": "01:15",
-      "ts": 1798764795,
+      "ts": 1798765337,
       "lingua": "IT"
     },
     {
@@ -55,7 +55,7 @@
       "italia": false,
       "data_str": "31/12/2026",
       "ora_str": "19:00",
-      "ts": 1798764785,
+      "ts": 1798765327,
       "lingua": "IT"
     },
     {
@@ -353,20 +353,6 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Jayson Tatum: Discutibile per venerdì",
-      "titolo_orig": "Jayson Tatum: Questionable for Friday",
-      "riassunto": "Tatum (riposo) è discutibile per la partita di venerdì contro lo Utah, riferisce Bobby Krivitsky di Forbes.com.",
-      "url": "https://www.rotowire.com//basketball/player/jayson-tatum-4108",
-      "fonte": "RotoWire • NBA",
-      "categoria": "🏀 Fantasy NBA",
-      "tipo_fantasy": "Infortuni & Lineup",
-      "italia": false,
-      "data_str": "31/12/2026",
-      "ora_str": "05:14",
-      "ts": 1798690440,
-      "lingua": "Tradotta IT"
-    },
-    {
       "titolo": "Emanuel Wilson: completa l'allenamento di giovedì",
       "titolo_orig": "Emanuel Wilson: Logs full practice Thursday",
       "riassunto": "Wilson (spalla) si è allenato intensamente giovedì, riporta John Boyle del sito ufficiale dei Seahawks.",
@@ -428,7 +414,7 @@
       "riassunto": "",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMUJCOGIyNk1oZkxWY0R1V1ZoTVFBVTdVMnZsRGV5bEQtZktReVFXX2RpQ0w5MFRWbWlMNjU5ZnJCcWZvdDFLU3RsYjJtSTZMRnNzeDZZSWhCaktVZnpXNkRTOEpPblJWam5NU1dBVDNtVGhBMlZlTmstRWlhR2pOc2hJVU44d1JNSHlEOGJRNW53Zw?oc=5",
       "fonte": "Yahoo Sports",
-      "categoria": "🏒 Fantasy NHL",
+      "categoria": "🏀 Fantasy NBA",
       "tipo_fantasy": "Infortuni & Lineup",
       "italia": false,
       "data_str": "30/12/2026",
@@ -462,6 +448,20 @@
       "data_str": "30/12/2026",
       "ora_str": "20:13",
       "ts": 1798657995,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Gli aggiornamenti sugli infortuni della settimana 17 di Bijan Robinson e Drake London dei Falcons sono musica per le orecchie dei fantasy manager",
+      "titolo_orig": "Falcons’ Bijan Robinson, Drake London Week 17 injury updates are music to fantasy managers’ ears",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWkdnUnhiTkJZSHM2Yk9aQXpaRzY2N1NXSDVzbDYxTFp2NGN6N1htdDJsQkZ3aUdnZ0xNTmNIUFZHR1FMSHpuWk5OeWhkWExtZWE5SFJ2ajBaTUVkRWI5c2xiN0xTZkVnXzYxMV82OUQxaG5DUmRXcldVbnhZZU1OUXFHOFVtRndkbjk2X1hLZnZRRXB1ZXVv?oc=5",
+      "fonte": "Yahoo Sports",
+      "categoria": "🏒 Fantasy NHL",
+      "tipo_fantasy": "Infortuni & Lineup",
+      "italia": false,
+      "data_str": "30/12/2026",
+      "ora_str": "19:10",
+      "ts": 1798654221,
       "lingua": "Tradotta IT"
     },
     {
@@ -507,31 +507,73 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "Fantasy Basketball Trade Impact: L'effetto a catena dell'unione di Anthony Davis con Steph Curry e Golden State Warriors",
-      "titolo_orig": "Fantasy Basketball Trade Impact: The Ripple Effect of Anthony Davis Joining Steph Curry and Golden State Warriors",
+      "titolo": "Fantasy Basketball Injury Update: L'assenza di Coby White apre le porte a Dennis Schroder",
+      "titolo_orig": "Fantasy Basketball Injury Update: Coby White's Absence Opens Door for Dennis Schroder",
       "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTnZYWVRnZXNRT2VUMDhLRVJUalpmYjJqVktVcTJ3dmFyeFpCZzRlOTZScHdDMG9URnVrTVBfOXA1dmZqWGFETkk0MVZyY2JFNVQ0X1dEZk9HYzRyaHd1V0JacldKZGxzMzdoNUdMV0cxcnNkZzdrSnJtRDd4VzlDcC1ka18xelBSR0stME9aNA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQLUI4WjYxSGwzc1lwME03Yll5TksyNEI2cGFBLXFYdU9PUGg2bWRudklZZGNXWGY0QnlPUkVJZGE1aE9xNmNjN2ViZjYtd3RUNGJiUjdCQ0F6ZVhsdWl0NHZpeG9pWk9rOElnNjljNjFKNzZlSU1JLXJTODIxUGFMV3JCeUhpN252cF9hTVN3?oc=5",
       "fonte": "Yahoo",
       "categoria": "🏀 Fantasy NBA",
-      "tipo_fantasy": "Mercato & Waiver",
+      "tipo_fantasy": "Infortuni & Lineup",
       "italia": false,
-      "data_str": "29/12/2026",
-      "ora_str": "23:05",
-      "ts": 1798581923,
+      "data_str": "30/12/2026",
+      "ora_str": "03:23",
+      "ts": 1798597380,
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "L'infortunio alla caviglia di Jalen Johnson tiene i Hawks in avanti",
-      "titolo_orig": "Jalen Johnson Ankle Injury Keeps Hawks Forward Out",
+      "titolo": "Fantasy Football Injury Update: Jahmyr Gibbs è pronto a giocare nel Fantasy Championship dopo una contusione all'anca",
+      "titolo_orig": "Fantasy Football Injury Update: Jahmyr Gibbs is Set to Play in Fantasy Championship Following hip Contusion",
       "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNN1paMnlIRkhkNmVHNlJwQTVFZFlTSjB1RXpWQ21xRHpzb0hjWGQ2dWpEQmkxcmd0R19EbmY4Wkw2VGxid2ptb1FNaE1UaUhaM0lYVDB5MFl4b1VzdzB0V3ZJelc0aEVOa3IxR3FqNlNOYXI1eDRnX2J6WHgzbTVTSVVjNkpwUVk?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMExRMXR1Tmd4enV1YkczQ016NVdFVl9wdUM1VS1yRk9mdjd3VnpwUHpRLXNNMk5JR193ZkhQRmdSdE1zeGMwLXZtNTRtbDBTYS1ZQkdFeGNPWUhLbE1lUUx3el9JbHA2aHA4ZWM1eFlaV01mTWgxM2ZXSGZQeG9ySnZ3SEx5bFViX1AwaA?oc=5",
       "fonte": "Yahoo",
       "categoria": "🏀 Fantasy NBA",
       "tipo_fantasy": "Infortuni & Lineup",
       "italia": false,
       "data_str": "29/12/2026",
-      "ora_str": "08:05",
-      "ts": 1798527900,
+      "ora_str": "21:16",
+      "ts": 1798575399,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Fantasy Basketball Injury Update: Stephen Curry ottiene risultati MRI incoraggianti",
+      "titolo_orig": "Fantasy Basketball Injury Update: Stephen Curry Gets Encouraging MRI Results",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONE1Ya095anNySTNBMVJOVW1ON2xMV1N1cjNEUjA3cVNzclJNcXhDRE9qcm1yeEhrWGhPbU1DWUtzX3ljX29TVnlyZmVHMmNmMXVueC1FZm1QTDFDYXBFa3RwMFZzMkc0a2NyUTR6a3ktRXFudExmWjl2aDdCOEF6LTF4TVpNZjI0aFhLQlJ1b1Q?oc=5",
+      "fonte": "Yahoo",
+      "categoria": "🏀 Fantasy NBA",
+      "tipo_fantasy": "Infortuni & Lineup",
+      "italia": false,
+      "data_str": "29/12/2026",
+      "ora_str": "19:30",
+      "ts": 1798569007,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Fantasy Basketball Injury Update: il recupero di Victor Wembanyama e il potenziale a breve termine di Luke Kornet",
+      "titolo_orig": "Fantasy Basketball Injury Update: Victor Wembanyama's Recovery and Luke Kornet's Short-Term Potential",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYjhWbkxuRGQxN1pzWFlHVDlGMDVMaEw2dkstMmZwbWk5czZIZUdhc2w5V3R4R3NmNGF5WjM3OWc0OU80WHVZZjZVRy1QSWJhOG84c0QxSG5VQjRFSFowLWlXT3QxcmRNSF9kSks1WWxYbVBVLWlYVVJkd3pUNDFSZUdaRm5tR0hnblR5UThIMk1UbzEtZ0VF?oc=5",
+      "fonte": "Yahoo",
+      "categoria": "🏀 Fantasy NBA",
+      "tipo_fantasy": "Infortuni & Lineup",
+      "italia": false,
+      "data_str": "29/12/2026",
+      "ora_str": "14:00",
+      "ts": 1798549204,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Fantasy Football Injury Update: Le stagioni di Davante Adams e Rams sono probabilmente finite",
+      "titolo_orig": "Fantasy Football Injury Update: Davante Adams', Rams' Seasons are Likely Over",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORFRVdXAzWVRjY1pYVDQ0enNIeENmQ0NPMU80WlBXX3hiWE9WQ21HenNybFFYVXlxRWZ0VFQwNmJtV0QweFJPaEQzN3RadHg5TmVnVDlHajRuMjBPbGVzeng0Nm9VcVRsTHhlS1g4Y3ZhY3JjdzYzNmhyMlYxRHlwTFFrT0VuVzk2YnYwZzRtX2w1azNodE5scDR3?oc=5",
+      "fonte": "Yahoo Sports",
+      "categoria": "🏀 Fantasy NBA",
+      "tipo_fantasy": "Infortuni & Lineup",
+      "italia": false,
+      "data_str": "28/12/2026",
+      "ora_str": "19:32",
+      "ts": 1798482756,
       "lingua": "Tradotta IT"
     },
     {

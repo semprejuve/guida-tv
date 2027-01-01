@@ -1,5 +1,5 @@
 {
-  "aggiornato": "01/01/2027 01:53",
+  "aggiornato": "01/01/2027 02:01",
   "totale": 95,
   "notizie": [
     {
@@ -17,22 +17,6 @@
       "data_str": "01/01/2027",
       "ora_str": "01:31",
       "ts": 1798763478
-    },
-    {
-      "titolo": "Il 21° Tour de Ski parte da Les Rousses. Klaebo favorito, Graz e Barp le speranze azzurre: startlist della sprint TC",
-      "titolo_orig": "",
-      "riassunto": "Il 2027 dello sci di fondo inizierà sulle nevi della Borgogna, con la sprint in alternato che venerdì 1° gennaio aprirà le danze dell'edizione n° 21 della kermesse di metà inverno. L'asso norge punta al terzo centro consecutivo, mentre l'Italia crede in Davide Graz ed Elia Barp, mentre le svedesi sono le favorite in ambito rosa.",
-      "url": "https://www.neveitalia.it/sport/scinordico/scidifondo/news/il-21-tour-de-ski-parte-da-les-rousses-klaebo-favorito-graz-e-barp-le-speranze-azzurre-startlist-della-sprint-tc",
-      "fonte": "NeveItalia",
-      "categoria": "🏅 Sport Individuali",
-      "sotto_categoria": "Sport Invernali",
-      "italia": true,
-      "lingua": "IT",
-      "lente_italiana": false,
-      "evidenza": "Italia",
-      "data_str": "31/12/2026",
-      "ora_str": "20:45",
-      "ts": 1798746300
     },
     {
       "titolo": "L’Italia cerca una nuova stabilità in attesa di Sinner: Musetti al bivio, Cobolli per la riconferma, gli acciacchi di Berrettini",
@@ -131,6 +115,22 @@
       "ts": 1798738654
     },
     {
+      "titolo": "Tournée 4 Trampolini: Domen Prevc risorge e guida la qualificazione a Garmisch-Partenkirchen",
+      "titolo_orig": "",
+      "riassunto": "Continua la resurrezione di Domen Prevc, che realmente può essere definita tale a seguito sia del secondo posto di Oberstdorf che, soprattutto, dell’essere leader al termine della qualificazione in quel di Garmisch-Partenkirchen. Lo sloveno ha trovato la forma, o meglio l’ha ritrovata, proprio nell’ultima gara dell’anno.",
+      "url": "https://www.oasport.it/2026/12/tournee-4-trampolini-domen-prevc-risorge-e-guida-la-qualificazione-a-garmisch-partenkirchen/",
+      "fonte": "OA Sport • Invernali",
+      "categoria": "🏅 Sport Individuali",
+      "sotto_categoria": "Sport Invernali",
+      "italia": false,
+      "lingua": "IT",
+      "lente_italiana": false,
+      "evidenza": "Big Estero",
+      "data_str": "31/12/2026",
+      "ora_str": "18:20",
+      "ts": 1798737643
+    },
+    {
       "titolo": "Basket femminile, l’Italia vuole alzare l’asticella e provare a sognare le Olimpiadi",
       "titolo_orig": "",
       "riassunto": "C’è un sogno che l’Italbasket femminile ha nel cassetto e può legittimamente provare a mettere in conto. Quello delle Olimpiadi. Ci sarebbe anche una coincidenza particolare: dagli USA agli USA, da Atlanta a Los Angeles, da una partecipazione a un’altra, da una generazione a una totalmente differente.",
@@ -145,22 +145,6 @@
       "data_str": "31/12/2026",
       "ora_str": "18:00",
       "ts": 1798736440
-    },
-    {
-      "titolo": "E' un Domen Prevc d'annata a Garmisch-Partenkirchen: vittoria in qualificazione e segnali a Lindvik in ottica Tournée",
-      "titolo_orig": "",
-      "riassunto": "Nella qualificazione verso il secondo appuntamento della 75^ edizione della Tournée dei quattro trampolini torna a brillare il detentore dell'aquila d'oro.",
-      "url": "https://www.neveitalia.it/sport/scinordico/salto/news/e-un-domen-prevc-d-annata-a-garmisch-partenkirchen-vittoria-in-qualificazione-e-segnali-a-lindvik-in-ottica-tournee",
-      "fonte": "NeveItalia",
-      "categoria": "🏅 Sport Individuali",
-      "sotto_categoria": "Sport Invernali",
-      "italia": true,
-      "lingua": "IT",
-      "lente_italiana": false,
-      "evidenza": "Italia",
-      "data_str": "31/12/2026",
-      "ora_str": "17:53",
-      "ts": 1798736003
     },
     {
       "titolo": "Basket: Paolo Galbiati potrebbe allenare il Barcellona. Sekulic in bilico",
@@ -193,22 +177,6 @@
       "data_str": "31/12/2026",
       "ora_str": "17:27",
       "ts": 1798734479
-    },
-    {
-      "titolo": "Alla ricerca della vera Holdener e con Rast che aprì la doppietta del 2025: ufficiale la Svizzera per Flachau",
-      "titolo_orig": "",
-      "riassunto": "Dopo l'ultimo allenamento dell'anno a Reiteralm, la federsci rossocrociata ha annunciato le convocate per la due giorni sulle nevi salisburghesi; lunedì nel quarto gigante di coppa sarà interessante vedere l'approccio di Kasper dopo il primo podio, otto le selezionate per lo slalom con il ritorno di Good.",
-      "url": "https://www.neveitalia.it/sport/scialpino/femminile/news/alla-ricerca-della-vera-holdener-e-con-rast-che-apri-la-doppietta-del-2025-ufficiale-la-svizzera-per-flachau",
-      "fonte": "NeveItalia",
-      "categoria": "🏅 Sport Individuali",
-      "sotto_categoria": "Sport Invernali",
-      "italia": true,
-      "lingua": "IT",
-      "lente_italiana": false,
-      "evidenza": "Italia",
-      "data_str": "31/12/2026",
-      "ora_str": "16:55",
-      "ts": 1798732500
     },
     {
       "titolo": "Tournée 4 Trampolini: Stroem batte Prevc a Garmisch-Partenkirchen. Podio-miracolo di Scharfenberg, italiane in ombra",
@@ -275,22 +243,6 @@
       "ts": 1798721906
     },
     {
-      "titolo": "L'appuntamento di Garmisch-Partenkirchen si apre nel segno di Nika Prevc, eliminate le azzurre",
-      "titolo_orig": "",
-      "riassunto": "Un inizio complicato per la seconda tappa della Tournée dei quattro trampolini: meteo avverso e ritardo nel programma, ma alla fine la qualificazione verso la gara in programma dalle 14.00 è stata completata con successo.",
-      "url": "https://www.neveitalia.it/sport/scinordico/salto/news/l-appuntamento-di-garmisch-partenkirchen-si-apre-nel-segno-di-nika-prevc-eliminate-le-azzurre",
-      "fonte": "NeveItalia",
-      "categoria": "🏅 Sport Individuali",
-      "sotto_categoria": "Sport Invernali",
-      "italia": true,
-      "lingua": "IT",
-      "lente_italiana": false,
-      "evidenza": "Italia",
-      "data_str": "31/12/2026",
-      "ora_str": "13:48",
-      "ts": 1798721281
-    },
-    {
       "titolo": "ATP Brisbane 2027: chi parteciperà? Inizia la difesa di Zverev al n.1",
       "titolo_orig": "",
       "riassunto": "Il 2026 tennistico è andato in archivio con un doppio trionfo italiano: prima la Coppa Davis e poi la vittoria di Lorenzo Musetti al Six Kings Slam. Terminata questa stagione è già tempo di pensare alla prossima, che comincerà ovviamente dall’Australia.",
@@ -305,22 +257,6 @@
       "data_str": "31/12/2026",
       "ora_str": "13:00",
       "ts": 1798718402
-    },
-    {
-      "titolo": "Constantini e Mosaner vogliono riconquistare il titolo mondiale: dal 4 gennaio la sfida di Lohja, il cammino degli azzurri",
-      "titolo_orig": "",
-      "riassunto": "Curling: il primo grande evento del nuovo anno sarà la kermesse iridata di doppio misto, con gli olimpionici 2022 e campioni del mondo nel 2025 (prima di chiudere 4^ lo scorso maggio a Ginevra nell'ultima edizione) a rappresentare l'Italia sul ghiaccio finlandese.",
-      "url": "https://www.neveitalia.it/sport/curling/news/constantini-e-mosaner-vogliono-riconquistare-il-titolo-mondiale-dal-4-gennaio-la-sfida-di-lohja-il-cammino-degli-azzurri",
-      "fonte": "NeveItalia",
-      "categoria": "🏅 Sport Individuali",
-      "sotto_categoria": "Sport Invernali",
-      "italia": true,
-      "lingua": "IT",
-      "lente_italiana": false,
-      "evidenza": "Italia",
-      "data_str": "31/12/2026",
-      "ora_str": "12:35",
-      "ts": 1798716900
     },
     {
       "titolo": "Mathieu van der Poel aggiunge al programma un'apparizione a sorpresa nel ciclocross di Capodanno",
@@ -355,11 +291,11 @@
       "ts": 1798716155
     },
     {
-      "titolo": "Via libera per Adelboden, il regno di \"Odi\" e del gigante: tanta neve in arrivo e controllo FIS già superato",
+      "titolo": "Quanti soldi guadagnano gli sciatori? Colturi e Pinheiro Braathen al comando: tutte le cifre e gli assegni degli italiani",
       "titolo_orig": "",
-      "riassunto": "Ufficialmente confermate le gare tecniche maschili del prossimo 9-10 gennaio, con il gigante-simbolo conquistato nelle ultime cinque edizioni da Marco Odermatt; lo slalom, ad inizio 2026, venne firmato da Paco Rassat che ha appena vinto a Campiglio. Il primo giorno dell'anno il controllo neve a Wengen. Sci Alpino Maschile",
-      "url": "https://www.neveitalia.it/sport/scialpino/maschile/news/via-libera-per-adelboden-il-regno-di-odi-e-del-gigante-tanta-neve-in-arrivo-e-controllo-fis-gia-superato",
-      "fonte": "NeveItalia",
+      "riassunto": "L’anno solare volge al termine e la Coppa del Mondo si è presa qualche giorno di riposo dopo le gare maschili disputate a Bormio e le prove femminili andate in scena a Gosau.",
+      "url": "https://www.oasport.it/2026/12/quanti-soldi-guadagnano-gli-sciatori-colturi-e-pinheiro-braathen-al-comando-tutte-le-cifre-e-gli-assegni-degli-italiani/",
+      "fonte": "OA Sport • Invernali",
       "categoria": "🏅 Sport Individuali",
       "sotto_categoria": "Sport Invernali",
       "italia": true,
@@ -367,8 +303,8 @@
       "lente_italiana": false,
       "evidenza": "Italia",
       "data_str": "31/12/2026",
-      "ora_str": "11:20",
-      "ts": 1798712400
+      "ora_str": "11:40",
+      "ts": 1798713605
     },
     {
       "titolo": "Mikel Landa rimugina: “Hanno preferito Fabio Aru, mi hanno frenato al Giro d’Italia 2015. Ero il migliore, l’hanno detto”",
@@ -385,6 +321,22 @@
       "data_str": "31/12/2026",
       "ora_str": "11:14",
       "ts": 1798712063
+    },
+    {
+      "titolo": "Sci di fondo, l’Italia femminile può essere la sorpresa del Tour de Ski? Si affilano le unghie e si sogna la preda podio",
+      "titolo_orig": "",
+      "riassunto": "L’ edizione 2027 del Tour de Ski avrà luogo nei primi dieci giorni di gennaio, sviluppandosi tra la Francia (Les Rousses), la Germania (Oberstdorf) e l’Italia (Val di Fiemme). Proprio di Italia si parla, seppur concentrandosi sul settore femminile.",
+      "url": "https://www.oasport.it/2026/12/sci-di-fondo-tour-de-ski-femminile-les-rousses-2027-skistad-unica-con-due-vittorie-ma-e-assente/",
+      "fonte": "OA Sport • Invernali",
+      "categoria": "🏅 Sport Individuali",
+      "sotto_categoria": "Sport Invernali",
+      "italia": true,
+      "lingua": "IT",
+      "lente_italiana": false,
+      "evidenza": "Italia",
+      "data_str": "31/12/2026",
+      "ora_str": "11:00",
+      "ts": 1798711215
     },
     {
       "titolo": "Alex Corretja sulla crescita di Alcaraz: “Ha trovato un buon equilibrio tra tennis e vita privata”",
@@ -483,6 +435,22 @@
       "ts": 1798704746
     },
     {
+      "titolo": "Biathlon, Coppa del Mondo femminile Pokljuka 2027. Per l’Italia 10 podi, ma nessuna vittoria!",
+      "titolo_orig": "",
+      "riassunto": "Il primo appuntamento del nuovo anno solare della Coppa del Mondo femminile di biathlon si terrà a Pokljuka, località che conferma il proprio ruolo di “jolly”. Il borgo sloveno è difatti entrato nel circuito maggiore nel 1992, senza però mai assumere collocazione fissa.",
+      "url": "https://www.oasport.it/2026/12/biathlon-coppa-del-mondo-femminile-pokljuka-2027-per-litalia-10-podi-ma-nessuna-vittoria/",
+      "fonte": "OA Sport • Invernali",
+      "categoria": "🏅 Sport Individuali",
+      "sotto_categoria": "Sport Invernali",
+      "italia": true,
+      "lingua": "IT",
+      "lente_italiana": false,
+      "evidenza": "Italia",
+      "data_str": "31/12/2026",
+      "ora_str": "09:00",
+      "ts": 1798704008
+    },
+    {
       "titolo": "Musetti batte Djokovic in finale al Six Kings Slam 2026: sintesi e highlights della finale",
       "titolo_orig": "",
       "riassunto": "Trionfo azzurro alla ANB Arena di Riad, ma questa volta non è Jannik Sinner ad imporsi nel Six Kings Slam dopo la doppietta 2024-2025.",
@@ -513,6 +481,38 @@
       "data_str": "31/12/2026",
       "ora_str": "08:16",
       "ts": 1798701367
+    },
+    {
+      "titolo": "Sci di fondo, l’Italia maschile approccia il Tour de Ski con l’ambizione di essere protagonista. Senza cedere mai",
+      "titolo_orig": "",
+      "riassunto": "Il Tour de Ski 2027 si svolgerà dal primo al dieci gennaio, dipanandosi fra Les Rousses (Francia), Oberstdorf (Germania) e la Val di Fiemme (Italia). Quali sono le ambizioni del settore azzurro maschile? Francamente, tornare su quanto già scritto sarebbe stucchevole, banale e avvilente.",
+      "url": "https://www.oasport.it/2026/12/sci-di-fondo-tour-de-ski-maschile-les-rousses-2027-sei-gare-e-sei-vincitori-differenti/",
+      "fonte": "OA Sport • Invernali",
+      "categoria": "🏅 Sport Individuali",
+      "sotto_categoria": "Sport Invernali",
+      "italia": true,
+      "lingua": "IT",
+      "lente_italiana": false,
+      "evidenza": "Italia",
+      "data_str": "31/12/2026",
+      "ora_str": "08:00",
+      "ts": 1798700418
+    },
+    {
+      "titolo": "Biathlon, Coppa del Mondo maschile Pokljuka 2027. Si riparte da un contesto ostile agli italiani",
+      "titolo_orig": "",
+      "riassunto": "La quarta tappa della Coppa del Mondo maschile di biathlon andrà in scena a Pokljuka, borgo che ribadisce la propria attitudine a essere un “coltellino svizzero”. La location delle Alpi Giulie è difatti entrata nel giro del massimo circuito nel 1992, senza tuttavia avere mai una collocazione fissa.",
+      "url": "https://www.oasport.it/2026/12/biathlon-coppa-del-mondo-maschile-pokljuka-2027-si-riparte-da-un-contesto-ostile-agli-italiani/",
+      "fonte": "OA Sport • Invernali",
+      "categoria": "🏅 Sport Individuali",
+      "sotto_categoria": "Sport Invernali",
+      "italia": true,
+      "lingua": "IT",
+      "lente_italiana": false,
+      "evidenza": "Italia",
+      "data_str": "31/12/2026",
+      "ora_str": "07:00",
+      "ts": 1798696806
     },
     {
       "titolo": "Modena, Perugia, Civitanova e Trento: ecco le semifinaliste della Coppa Italia di Roma",
@@ -1203,9 +1203,9 @@
       "ts": 1798544193
     },
     {
-      "titolo": "Remco Evenepoel scouts Paris-Roubaix cobbles - is another surprise debut coming?",
-      "titolo_orig": "",
-      "riassunto": "This year, Remco Evenepoel made a surprise late decision to race in the Tour of Flanders, despite De Ronde not being on his official calendar, and finished on the podium in third. Now, he has already scouted the toughest pavé, including the five-star Arenberg Forest and Mons-en-Pévèle sectors.",
+      "titolo": "Remco Evenepoel esplora il pavè della Parigi-Roubaix: è in arrivo un altro debutto a sorpresa?",
+      "titolo_orig": "Remco Evenepoel scouts Paris-Roubaix cobbles - is another surprise debut coming?",
+      "riassunto": "Quest'anno, Remco Evenepoel ha preso a sorpresa la decisione tardiva di correre il Giro delle Fiandre, nonostante De Ronde non fosse nel suo calendario ufficiale, ed è finito sul podio al terzo posto. Adesso ha già esplorato i pavé più difficili, compresi i settori a cinque stelle della Foresta di Arenberg e di Mons-en-Pévèle.",
       "url": "https://www.cyclingnews.com/pro-cycling/racing/remco-evenepoel-scouts-paris-roubaix-cobbles-is-another-surprise-debut-coming/",
       "fonte": "Cyclingnews",
       "categoria": "🏅 Sport Individuali",
@@ -1217,6 +1217,22 @@
       "data_str": "28/12/2026",
       "ora_str": "18:13",
       "ts": 1798478022
+    },
+    {
+      "titolo": "Coppa del mondo di sci, Ljutic vince il gigante femminile a Gosau. Anna Trocker quarta",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcmhvVkFsT3JBbXlyU0NWRDdXRFVmSnM0Rmx6WTlsVVRMaVY5MjM4MDdkTXg2YzJpZU0wOVVrSWpPeDJ1ekh1LW4tMTNoZ04ydksyNWdUYVVhOEtTcGRXaHdnTE9JVjFxM3BqZ3EwaTlYYnkwT3NKS0RvV2lwZzFJM1c3RmtvTmNCQ2JrS0NpVWdQajR2RDIyVGdoVVZjcm1RNWx3WTF3?oc=5",
+      "fonte": "Sky Sport",
+      "categoria": "🏅 Sport Individuali",
+      "sotto_categoria": "Sport Invernali",
+      "italia": true,
+      "lingua": "Tradotta IT",
+      "lente_italiana": false,
+      "evidenza": "Italia",
+      "data_str": "28/12/2026",
+      "ora_str": "09:14",
+      "ts": 1798445667
     },
     {
       "titolo": "\"È ancora più divertente se puoi competere per vincere\" - Wout van Aert sulla fine di quasi due anni di siccità di vittorie nel ciclocross alla Coppa del Mondo di Namur",
@@ -1235,9 +1251,9 @@
       "ts": 1798390473
     },
     {
-      "titolo": "World Cup Namur: Wout van Aert overcomes a crash and broken shoe to take solo victory",
-      "titolo_orig": "",
-      "riassunto": "Wout van Aert claimed his first cyclo-cross victory this season on the legendary Namur course for the seventh round of the UCI Cyclo-cross World Cup on Sunday. The Visma-Lease a Bike rider made the winning move on the penultimate lap, dropping rivals to solo to victory, eight seasons after he first won in Namur in 2017.",
+      "titolo": "World Cup Namur: Wout van Aert supera un incidente e si rompe una scarpa e vince in solitaria",
+      "titolo_orig": "World Cup Namur: Wout van Aert overcomes a crash and broken shoe to take solo victory",
+      "riassunto": "Wout van Aert ha ottenuto domenica la sua prima vittoria di ciclocross in questa stagione sul leggendario percorso di Namur per il settimo round della Coppa del mondo di ciclocross UCI. Il pilota della Visma-Lease a Bike ha fatto la mossa vincente al penultimo giro, lasciando i rivali in solitaria alla vittoria, otto stagioni dopo la sua prima vittoria a Namur nel 2017.",
       "url": "https://www.cyclingnews.com/races/uci-cyclo-cross-world-cup-namur-2026/elite-men/results/",
       "fonte": "Cyclingnews",
       "categoria": "🏅 Sport Individuali",
@@ -1283,9 +1299,9 @@
       "ts": 1798368958
     },
     {
-      "titolo": "‘It was just about surviving’ - Wout van Aert on his fifth place at Gavere Cyclo-cross World Cup",
-      "titolo_orig": "",
-      "riassunto": "After surging from the fifth row in the start grid to finish on the podium in his first two cyclo-cross World Cups this season, Wout van Aert had finally moved to a better starting position, on the same row as Thibau Nys (Baloise Verzekeringen-Het Poetsbureau Lions) and eternal rival Mathieu van der Poel (Alpecin-Premier Tech).",
+      "titolo": "\"Si trattava solo di sopravvivere\" - Wout van Aert al suo quinto posto alla Coppa del mondo di ciclocross Gavere",
+      "titolo_orig": "‘It was just about surviving’ - Wout van Aert on his fifth place at Gavere Cyclo-cross World Cup",
+      "riassunto": "Dopo essere risalito dalla quinta fila nella griglia di partenza per finire sul podio nelle sue prime due Coppe del Mondo di ciclocross in questa stagione, Wout van Aert si era finalmente spostato in una posizione di partenza migliore, sulla stessa fila di Thibau Nys (Baloise Verzekeringen-Het Poetsbureau Lions) e dell'eterno rivale Mathieu van der Poel (Alpecin-Premier Tech).",
       "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/it-was-just-about-surviving-wout-van-aert-on-his-fifth-place-at-gavere-cyclo-cross-world-cup/",
       "fonte": "Cyclingnews",
       "categoria": "🏅 Sport Individuali",
@@ -1297,22 +1313,6 @@
       "data_str": "26/12/2026",
       "ora_str": "18:12",
       "ts": 1798305162
-    },
-    {
-      "titolo": "World Cup Gavere: Mathieu van der Poel drops Thibau Nys in thrilling final lap battle to keep winning streak alive",
-      "titolo_orig": "",
-      "riassunto": "Mathieu van der Poel added another victory to his winning streak, now up to 27th, at the sixth round of the UCI Cyclo-cross World Cup in Gavere on Saturday. It was his third win in three World Cup races this season.",
-      "url": "https://www.cyclingnews.com/races/uci-cyclo-cross-world-cup-gavere-2026/elite-men/results/",
-      "fonte": "Cyclingnews",
-      "categoria": "🏅 Sport Individuali",
-      "sotto_categoria": "Ciclismo",
-      "italia": false,
-      "lingua": "Tradotta IT",
-      "lente_italiana": false,
-      "evidenza": "Big Estero",
-      "data_str": "26/12/2026",
-      "ora_str": "16:31",
-      "ts": 1798299083
     },
     {
       "titolo": "Scherma, il Presidente Mazzone commenta il 2026 dell’Italia: “Un anno da nove in pagella”",

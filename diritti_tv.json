@@ -1,6 +1,6 @@
 {
-  "aggiornato": "01/01/2027 01:52",
-  "totale": 23,
+  "aggiornato": "01/01/2027 02:01",
+  "totale": 25,
   "notizie": [
     {
       "titolo": "JioStar finalizza la vendita di sette canali al consorzio guidato da Rahul Johri",
@@ -67,6 +67,36 @@
       "canali": [
         "StarzPlay / Thmanyah"
       ],
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "DAZN valuta la vendita e le partnership poiché le commissioni sui diritti comportano forti perdite",
+      "titolo_orig": "DAZN weighs sale and partnerships as rights fees drive steep losses",
+      "riassunto": "Secondo quanto riferito, il servizio di streaming sportivo internazionale DAZN sta esplorando una vendita definitiva, una fusione o molteplici partnership commerciali strategiche poiché i crescenti costi dei diritti sportivi continuano a superare le entrate degli abbonamenti.",
+      "url": "https://www.sportcal.com/news/dazn-weighs-sale-and-partnerships-as-rights-fees-drive-steep-losses/",
+      "fonte": "Sportcal",
+      "categoria": "MEDIA",
+      "italia": false,
+      "data_str": "24/12/2026",
+      "ora_str": "10:47",
+      "ts": 1798105652,
+      "canali": [
+        "DAZN"
+      ],
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "EuroLeague sigla il “più grande accordo commerciale” con Skai che ottiene i diritti in Grecia",
+      "titolo_orig": "EuroLeague nets ‘largest commercial deal’ as Skai lands rights in Greece",
+      "riassunto": "Euroleague Basketball si è assicurata il “più grande accordo commerciale della sua storia” dopo aver siglato un accordo a lungo termine sui diritti mediatici con l’emittente greca Skai per le sue principali competizioni per club della stagione 2028-29.",
+      "url": "https://www.sportcal.com/news/euroleague-nets-largest-commercial-deal-as-skai-lands-rights-in-greece/",
+      "fonte": "Sportcal",
+      "categoria": "COPPE",
+      "italia": false,
+      "data_str": "24/12/2026",
+      "ora_str": "10:44",
+      "ts": 1798105484,
+      "canali": [],
       "lingua": "Tradotta IT"
     },
     {
