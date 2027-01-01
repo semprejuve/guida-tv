@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2027-01-01T13:17:34.118706Z",
+  "generated_at_utc": "2027-01-01T15:11:39.361118Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
   "count": 230,
@@ -24,12 +24,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "rep_ceca_ct_sport",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
         },
         {
           "channel_id": "rep_ceca_ct_sport_plus_ivysilani",
@@ -77,12 +71,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "rep_ceca_nova_sport_1_cz",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
         },
         {
           "channel_id": "usa_tnt",
@@ -278,12 +266,6 @@
         },
         {
           "channel_id": "portogallo_dazn_1_pt",
-          "tier": "pay",
-          "pre_game_min": 5,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "rep_ceca_nova_sport_2_cz",
           "tier": "pay",
           "pre_game_min": 5,
           "source_kind": "epg_live"
@@ -544,13 +526,13 @@
           "channel_id": "inghilterra_sky_sports_cricket",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "editorial"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "inghilterra_sky_sports_plus",
           "tier": "pay",
           "pre_game_min": 5,
-          "source_kind": "editorial"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "usa_willow_tv",
@@ -780,44 +762,20 @@
       "home": "Millwall",
       "away": "Wolverhampton",
       "venue": "The Den",
-      "note": "Seconda divisione inglese (24 squadre, 46 giornate + playoff promozione a Wembley) • Classifica: Millwall 16ª (30 pt, -3) vs Wolverhampton 3ª (44 pt, +14) • Impianto: The Den (London)",
+      "note": "Seconda divisione inglese (24 squadre, 46 giornate + playoff promozione a Wembley) • Classifica: Millwall 13ª (33 pt, -1) vs Wolverhampton 3ª (44 pt, +12) • Impianto: The Den (London)",
       "validation": "fixture_exact",
       "broadcasts": [
-        {
-          "channel_id": "bosnia_arena_sport_1_ba",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
         {
           "channel_id": "croazia_arena_sport_1_hr",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "danimarca_tv3_max_dk",
           "tier": "pay",
           "pre_game_min": 5,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "finlandia_v_sport_premium_fi",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "finlandia_viaplay_2_urheilu",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "finlandia_viaplay_fi",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "germania_sky_sport_premier_league",
@@ -838,70 +796,22 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "israele_sport_1_il",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "mena_bein_sports_1_mena",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "norvegia_v_sport_2_no",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "polonia_tvp_sport",
           "tier": "free",
           "pre_game_min": 5,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "portogallo_sport_tv_3",
           "tier": "pay",
           "pre_game_min": 6,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "romania_digi_sport_1",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "editorial"
         },
         {
           "channel_id": "serbia_arena_premium_1_rs",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "slovenia_arena_sport_1_si",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "svezia_v_sport_premium",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "turchia_s_sport",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "usa_cbs_sports_network",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "epg_live"
         }
       ]
     },
@@ -1113,7 +1023,7 @@
       "home": "Abha",
       "away": "Al-Fateh",
       "venue": "Prince Sultan bin Abdulaziz Sports City Stadium",
-      "note": "Roshn Saudi League: massima serie saudita di calcio • Gratis in Arabia Saudita su Thmanyah • Classifica: Abha 18ª (5 pt, -15) vs Al-Fateh 17ª (9 pt, -18) • Scontro salvezza • Impianto: Prince Sultan bin Abdulaziz Sports City Stadium (Abha)",
+      "note": "Roshn Saudi League: massima serie saudita di calcio • Gratis in Arabia Saudita su Thmanyah • Classifica: Abha 18ª (8 pt, -13) vs Al-Fateh 17ª (9 pt, -20) • Scontro salvezza • Impianto: Prince Sultan bin Abdulaziz Sports City Stadium (Abha)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -1123,10 +1033,10 @@
           "source_kind": "fixture_api"
         },
         {
-          "channel_id": "hong_kong_hoy_tv",
+          "channel_id": "turchia_tv8_5",
           "tier": "free",
           "pre_game_min": 0,
-          "source_kind": "tv_agg"
+          "source_kind": "editorial"
         }
       ]
     },
@@ -1219,12 +1129,6 @@
         {
           "channel_id": "portogallo_eurosport_1_pt",
           "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "rep_ceca_ct_sport",
-          "tier": "free",
           "pre_game_min": 0,
           "source_kind": "epg_live"
         },
@@ -1548,6 +1452,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "pakistan_a_sports",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
           "channel_id": "svezia_v_sport_premium",
           "tier": "pay",
           "pre_game_min": 0,
@@ -1573,7 +1483,7 @@
       "home": "Derby County",
       "away": "Blackburn Rovers",
       "venue": "Pride Park",
-      "note": "Seconda divisione inglese (24 squadre, 46 giornate + playoff promozione a Wembley) • Classifica: Derby County 21ª (21 pt, -17) vs Blackburn Rovers 14ª (32 pt, -4) • Impianto: Pride Park (Derby)",
+      "note": "Seconda divisione inglese (24 squadre, 46 giornate + playoff promozione a Wembley) • Classifica: Derby County 21ª (21 pt, -17) vs Blackburn Rovers 15ª (32 pt, -4) • Impianto: Pride Park (Derby)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -1672,7 +1582,7 @@
       "home": "Southampton",
       "away": "Cardiff City",
       "venue": "St. Mary's Stadium",
-      "note": "Seconda divisione inglese (24 squadre, 46 giornate + playoff promozione a Wembley) • Classifica: Southampton 10ª (35 pt, +9) vs Cardiff City 15ª (31 pt, -1) • Impianto: St. Mary's Stadium (Southampton)",
+      "note": "Seconda divisione inglese (24 squadre, 46 giornate + playoff promozione a Wembley) • Classifica: Southampton 10ª (35 pt, +9) vs Cardiff City 16ª (31 pt, -1) • Impianto: St. Mary's Stadium (Southampton)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -1812,7 +1722,7 @@
       "home": "Wrexham",
       "away": "Bolton Wanderers",
       "venue": "STōK Cae Ras",
-      "note": "Seconda divisione inglese (24 squadre, 46 giornate + playoff promozione a Wembley) • Classifica: Wrexham 11ª (35 pt, +2) vs Bolton Wanderers 13ª (33 pt, -6) • Scontro diretto • Impianto: STōK Cae Ras (Wrexham)",
+      "note": "Seconda divisione inglese (24 squadre, 46 giornate + playoff promozione a Wembley) • Classifica: Wrexham 11ª (35 pt, +2) vs Bolton Wanderers 14ª (33 pt, -6) • Scontro diretto • Impianto: STōK Cae Ras (Wrexham)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -1880,6 +1790,12 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "pakistan_a_sports",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         },
         {
           "channel_id": "polonia_tvp_sport",
@@ -2052,6 +1968,12 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "brasile_sbt",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         },
         {
           "channel_id": "brasile_xsports_youtube",
@@ -8082,12 +8004,6 @@
         },
         {
           "channel_id": "mena_bein_sports_2_mena",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "norvegia_tv_2_sport_1_no",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -14291,12 +14207,6 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "norvegia_tv_2_sport_1_no",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "olanda_ziggo_sport_2",
           "tier": "pay",
           "pre_game_min": 0,
@@ -14621,6 +14531,12 @@
           "source_kind": "epg_live"
         },
         {
+          "channel_id": "rep_ceca_nova_sport_5_cz",
+          "tier": "pay",
+          "pre_game_min": 5,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "usa_fox",
           "tier": "free",
           "pre_game_min": 0,
@@ -14733,6 +14649,12 @@
         },
         {
           "channel_id": "lettonia_go3_sport_1",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "rep_ceca_nova_sport_6_cz",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"

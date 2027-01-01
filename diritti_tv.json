@@ -1,6 +1,6 @@
 {
-  "aggiornato": "01/01/2027 14:19",
-  "totale": 20,
+  "aggiornato": "01/01/2027 16:13",
+  "totale": 18,
   "notizie": [
     {
       "titolo": "Disney+ UK to stream all LaLiga matches",
@@ -52,36 +52,6 @@
         "DAZN"
       ],
       "lingua": "IT"
-    },
-    {
-      "titolo": "DAZN weighs sale and partnerships as rights fees drive steep losses",
-      "titolo_orig": "",
-      "riassunto": "International sports streaming service DAZN is reportedly exploring an outright sale, a merger, or multiple strategic commercial partnerships as mounting sports rights costs continue to exceed subscription income.",
-      "url": "https://www.sportcal.com/news/dazn-weighs-sale-and-partnerships-as-rights-fees-drive-steep-losses/",
-      "fonte": "Sportcal",
-      "categoria": "MEDIA",
-      "italia": false,
-      "data_str": "24/12/2026",
-      "ora_str": "10:47",
-      "ts": 1798105652,
-      "canali": [
-        "DAZN"
-      ],
-      "lingua": "EN"
-    },
-    {
-      "titolo": "EuroLeague nets ‘largest commercial deal’ as Skai lands rights in Greece",
-      "titolo_orig": "",
-      "riassunto": "Euroleague Basketball has secured the \"largest commercial deal in its history\" after agreeing a long-term media rights deal with Greek broadcaster Skai for its top club competitions from the 2028-29 season.",
-      "url": "https://www.sportcal.com/news/euroleague-nets-largest-commercial-deal-as-skai-lands-rights-in-greece/",
-      "fonte": "Sportcal",
-      "categoria": "COPPE",
-      "italia": false,
-      "data_str": "24/12/2026",
-      "ora_str": "10:44",
-      "ts": 1798105484,
-      "canali": [],
-      "lingua": "EN"
     },
     {
       "titolo": "Telenet secures Belgian Premier League rights through 2032",
@@ -218,6 +188,20 @@
       "lingua": "EN"
     },
     {
+      "titolo": "F1 - Il Film, su Sky Cinema e in streaming NOW arriva il blockbuster con Brad Pitt",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWUlUZDVtWktmendiYk1wb28tSlZnS0xPcWhGRkNlaC1BNEFMS3VJQUNfUGM3ZXBuOVplaHFDWEJtM0s3YmxNY3k5YTN0Q0NXdk5MeW9yczRNOWFJcXgzekxhZF9Id05HU3l4SE9ET0FMRm16LVRLRl9XNlZhSWFoT0o0WG9wREZvYm1uM0dsOFJTN19uRGhwVG03RzFSZDZUZGJ2M3hBeW9tZ1M3UlZxYzZoRjBKaTB4NzdhdkFseUU0OHh1NEg0NA?oc=5",
+      "fonte": "Digital-News.it",
+      "categoria": "IT",
+      "italia": true,
+      "data_str": "14/12/2026",
+      "ora_str": "09:00",
+      "ts": 1797235200,
+      "canali": [],
+      "lingua": "EN"
+    },
+    {
       "titolo": "Guida TV DAZN 1: Canale 214 Sky, Palinsesto dall'11 al 17 Dicembre 2026",
       "titolo_orig": "",
       "riassunto": "",
@@ -230,22 +214,6 @@
       "ts": 1797062400,
       "canali": [
         "DAZN"
-      ],
-      "lingua": "IT"
-    },
-    {
-      "titolo": "Serie B 2026/27 - Diretta LaB Channel 17a Giornata Palinsesto e Telecronisti (Prime Video / OneFootball)",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNY2tSS1FWeFNZU3BJTTQ0TThKN2NzZENKNU9rS09ta3FsU2xORDdSZm1aSFVlTDU0VVRicG8ybXpjaVVLNFhTY0lKcG01bm4wdlVQT1NUSHUxWWNmWEZkVEJfVGlwalhSSDJoTXloYWFZS3R4Z2JITnlYNk0tR05mU2lFZ1IzZnhZNkJVQXNVVkNTXzE3RnpENWY1Z3M0N2JGeGRJalhsWlBkU2JhQjZUd2M5NXNNcHJ4bkhoanRyTzF5c1pQM0RYUHUzSC1DcEdtc19zU01icmpMZzA?oc=5",
-      "fonte": "Digital-News.it",
-      "categoria": "IT",
-      "italia": true,
-      "data_str": "12/12/2026",
-      "ora_str": "09:00",
-      "ts": 1797062400,
-      "canali": [
-        "Prime Video"
       ],
       "lingua": "IT"
     },

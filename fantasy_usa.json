@@ -1,6 +1,6 @@
 {
-  "aggiornato": "01/01/2027 14:20",
-  "totale": 42,
+  "aggiornato": "01/01/2027 16:15",
+  "totale": 45,
   "notizie": [
     {
       "titolo": "🏀 NBA Top Fantasy della notte: Donovan Mitchell (62,1 FP) · Top scorer Donovan Mitchell (42 PT)",
@@ -13,7 +13,7 @@
       "italia": false,
       "data_str": "31/12/2026",
       "ora_str": "20:00",
-      "ts": 1798809596,
+      "ts": 1798816510,
       "lingua": "IT"
     },
     {
@@ -27,27 +27,27 @@
       "italia": false,
       "data_str": "01/01/2027",
       "ora_str": "01:15",
-      "ts": 1798809586,
+      "ts": 1798816500,
       "lingua": "IT"
     },
     {
       "titolo": "🏈 NFL Leader Yard (Passaggi & Corsa): Jacoby Brissett (545 YDS) · Zay Flowers (218 YDS scrimmage)",
       "titolo_orig": "",
       "riassunto": "Miglior QB: Jacoby Brissett (BAL): 545 pass YDS, 2 TD, 1 INT · 13 rush YDS — 29,1 FP | Miglior RB/WR/TE per yard totali: Zay Flowers (BAL): 39 rush YDS · 12 ric, 179 YDS — 27,8 FP",
-      "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873149",
+      "url": "https://www.espn.com/nfl/boxscore/_/gameId/401873156",
       "fonte": "Boxscore ESPN • NFL",
       "categoria": "🏈 Fantasy NFL",
       "tipo_fantasy": "Top Performer",
       "italia": false,
       "data_str": "01/01/2027",
       "ora_str": "01:15",
-      "ts": 1798809576,
+      "ts": 1798816490,
       "lingua": "IT"
     },
     {
       "titolo": "🏒 NHL Top Fantasy della notte: Wyatt Johnston (2G 1A)",
       "titolo_orig": "",
-      "riassunto": "1) Wyatt Johnston (DAL): 2G 1A (8,0 FP) · 2) Mikael Backlund (CGY): 2G 1A (8,0 FP) · 3) Aliaksei Protas (WSH): 2G 1A (8,0 FP) · 4) Dylan Strome (WSH): 2G 1A (8,0 FP) · Top Portiere: Michal Postava (DET) — 30/34 parate (88.2%)",
+      "riassunto": "1) Wyatt Johnston (DAL): 2G 1A (8,0 FP) · 2) Aliaksei Protas (WSH): 2G 1A (8,0 FP) · 3) Dylan Strome (WSH): 2G 1A (8,0 FP) · 4) Mikael Backlund (CGY): 2G 1A (8,0 FP) · Top Portiere: Michal Postava (DET) — 30/34 parate (88.2%)",
       "url": "https://www.espn.com/nhl/boxscore/_/gameId/401893041",
       "fonte": "Boxscore ESPN • NHL",
       "categoria": "🏒 Fantasy NHL",
@@ -55,7 +55,7 @@
       "italia": false,
       "data_str": "01/01/2027",
       "ora_str": "02:00",
-      "ts": 1798809566,
+      "ts": 1798816480,
       "lingua": "IT"
     },
     {
@@ -112,6 +112,76 @@
       "data_str": "01/01/2027",
       "ora_str": "12:03",
       "ts": 1798801399,
+      "lingua": "EN"
+    },
+    {
+      "titolo": "Week 17 Fantasy Football Injury Update: What Trey McBride's Limited Practices Mean for Fantasy Managers",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQV2lWZE9MYUE2TUozc3VmMmZKQ3hiS1BOSWRDUWxkaDZoUjBhYURjQXhtYlpLQ0QxM1RpekRIQm1NNmUzNGFtZUFtQWV2cTRGUVpVZXZhQjQ5dTRDZnM2Z1ZZY0xuUU9fZldBMktoM2s5dE9wSTA2Y1BpWjhPbmk1ZDFEd2NuaUNzTk9INXVJYjBfQQ?oc=5",
+      "fonte": "Yahoo Sports",
+      "categoria": "🏀 Fantasy NBA",
+      "tipo_fantasy": "Infortuni & Lineup",
+      "italia": false,
+      "data_str": "01/01/2027",
+      "ora_str": "11:43",
+      "ts": 1798800209,
+      "lingua": "EN"
+    },
+    {
+      "titolo": "Dylan Strome: Strikes twice in Thursday's rout",
+      "titolo_orig": "",
+      "riassunto": "Strome scored two goals and added an assist in Thursday's 8-3 win over the Blue Jackets.",
+      "url": "https://www.rotowire.com//hockey/player/dylan-strome-4747",
+      "fonte": "RotoWire • NHL",
+      "categoria": "🏒 Fantasy NHL",
+      "tipo_fantasy": "Statistiche & Analisi",
+      "italia": false,
+      "data_str": "01/01/2027",
+      "ora_str": "08:00",
+      "ts": 1798786800,
+      "lingua": "EN"
+    },
+    {
+      "titolo": "Aliaksei Protas: Three points including GWG on Thursday",
+      "titolo_orig": "",
+      "riassunto": "Protas scored two goals, one the game-winner, and added an assist in Thursday's 8-3 win over Columbus.",
+      "url": "https://www.rotowire.com//hockey/player/aliaksei-protas-6097",
+      "fonte": "RotoWire • NHL",
+      "categoria": "🏒 Fantasy NHL",
+      "tipo_fantasy": "Statistiche & Analisi",
+      "italia": false,
+      "data_str": "01/01/2027",
+      "ora_str": "07:55",
+      "ts": 1798786500,
+      "lingua": "EN"
+    },
+    {
+      "titolo": "Claude Giroux: Lights lamp twice against Pittsburgh",
+      "titolo_orig": "",
+      "riassunto": "Giroux scored two goals, one on the power play, in Thursday's 6-3 win over the Penguins.",
+      "url": "https://www.rotowire.com//hockey/player/claude-giroux-2578",
+      "fonte": "RotoWire • NHL",
+      "categoria": "🏒 Fantasy NHL",
+      "tipo_fantasy": "Statistiche & Analisi",
+      "italia": false,
+      "data_str": "01/01/2027",
+      "ora_str": "07:40",
+      "ts": 1798785600,
+      "lingua": "EN"
+    },
+    {
+      "titolo": "Shane Pinto: Pots game-winner in three-point effort",
+      "titolo_orig": "",
+      "riassunto": "Pinto scored the game-winning goal and added two assists in Thursday's 6-3 win over the Penguins.",
+      "url": "https://www.rotowire.com//hockey/player/shane-pinto-5993",
+      "fonte": "RotoWire • NHL",
+      "categoria": "🏒 Fantasy NHL",
+      "tipo_fantasy": "Statistiche & Analisi",
+      "italia": false,
+      "data_str": "01/01/2027",
+      "ora_str": "07:35",
+      "ts": 1798785300,
       "lingua": "EN"
     },
     {
@@ -213,6 +283,20 @@
       "lingua": "EN"
     },
     {
+      "titolo": "Jalen Duren is not listed on tomorrow's injury report vs the Magic",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOLVdlWWNCd05FU3lyQm9JRlZxbURzcHhuQTVlMWthdS1sdlJzeGZIcFd6LW1qTFo1b1RYenRqV1NPNmZCb2l3T01iRGJfb01MeWxyWEhYdEMydGE2dy1CcF95UkZBU0s1N0Y3UXlPNjE3ZUtBNFk0SHVKVlI5TDRfNXpaakhTdE0?oc=5",
+      "fonte": "Yahoo",
+      "categoria": "🏀 Fantasy NBA",
+      "tipo_fantasy": "Infortuni & Lineup",
+      "italia": false,
+      "data_str": "31/12/2026",
+      "ora_str": "23:23",
+      "ts": 1798755796,
+      "lingua": "EN"
+    },
+    {
       "titolo": "Leafs place Nick Paul on injured reserve",
       "titolo_orig": "",
       "riassunto": "The Toronto Maple Leafs will see their center depth take a hit for at least a week, as they have placed Nick Paul on injured reserve, as reported by The Hockey News’ David Alter. The Maple Leafs have placed Nick Paul on injured reserve, keeping him out of the lineup a minimum of 7 days.",
@@ -297,20 +381,6 @@
       "lingua": "EN"
     },
     {
-      "titolo": "Michal Postava: Strong even in loss",
-      "titolo_orig": "",
-      "riassunto": "Postava made 30 saves in a 5-3 loss to Carolina on Thursday. He allowed four goals.",
-      "url": "https://www.rotowire.com//hockey/player/michal-postava-7474",
-      "fonte": "RotoWire • NHL",
-      "categoria": "🏒 Fantasy NHL",
-      "tipo_fantasy": "Statistiche & Analisi",
-      "italia": false,
-      "data_str": "31/12/2026",
-      "ora_str": "12:19",
-      "ts": 1798715940,
-      "lingua": "EN"
-    },
-    {
       "titolo": "Best of BP 2026: The Stash List: Big Picture Numbers",
       "titolo_orig": "",
       "riassunto": "(This piece originally ran on November 25, 2026.) The end of the fantasy season always provides a welcome break to what, at that point, has become a well-worn routine. Stepping back and being able to think in a different lane, or from a different perspective, is a tiny but real relief.",
@@ -336,34 +406,6 @@
       "data_str": "31/12/2026",
       "ora_str": "12:03",
       "ts": 1798714996,
-      "lingua": "EN"
-    },
-    {
-      "titolo": "Wyatt Johnston: Continues hot run of scoring",
-      "titolo_orig": "",
-      "riassunto": "Johnston tallied twice on three shots and added an assist in Thursday's 5-4 loss to the Rangers.",
-      "url": "https://www.rotowire.com//hockey/player/wyatt-johnston-6542",
-      "fonte": "RotoWire • NHL",
-      "categoria": "🏒 Fantasy NHL",
-      "tipo_fantasy": "Statistiche & Analisi",
-      "italia": false,
-      "data_str": "31/12/2026",
-      "ora_str": "11:26",
-      "ts": 1798712760,
-      "lingua": "EN"
-    },
-    {
-      "titolo": "Pyotr Kochetkov: Season-long brilliance continues",
-      "titolo_orig": "",
-      "riassunto": "Kochetkov made 26 saves in a 5-3 win over Detroit on Thursday.",
-      "url": "https://www.rotowire.com//hockey/player/pyotr-kochetkov-6006",
-      "fonte": "RotoWire • NHL",
-      "categoria": "🏒 Fantasy NHL",
-      "tipo_fantasy": "Statistiche & Analisi",
-      "italia": false,
-      "data_str": "31/12/2026",
-      "ora_str": "11:16",
-      "ts": 1798712160,
       "lingua": "EN"
     },
     {
@@ -437,17 +479,17 @@
       "lingua": "EN"
     },
     {
-      "titolo": "Leafs’ Nick Paul leaves game with lower-body injury",
+      "titolo": "Fantasy Football Injury Update: Chase Brown has no Injury Designation in Fantasy Championship Week",
       "titolo_orig": "",
-      "riassunto": "The Toronto Maple Leafs announced that forward Nick Paul left Wednesday’s game against the Los Angeles Kings with a lower-body injury and would not return. Nick Paul officially ruled out with lower-body injury per Leafs.",
-      "url": "https://www.dailyfaceoff.com/news/nick-paul-injury-toronto-maple-leafs-leaves-game-los-angeles-kings-roslovic-marchenko-gallant",
-      "fonte": "Daily Faceoff",
-      "categoria": "🏒 Fantasy NHL",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSk02NzRpQllJMTZFWnFROXMxYjY2bnRneXF2M0kzczdlaURtdHRaWTFodk52WkNuVGxRTExYYy1hbVJkaS1yZXZCR0pXMlBKLWxPYmRkakR0elBBdENoSElQRVBTVVc0aXBieWJDRk1oWkNTai1KTDNacU5hM19HdkNuN2trRjkxazRPSTRpM2psOWRXQlBr?oc=5",
+      "fonte": "Yahoo Sports",
+      "categoria": "🏀 Fantasy NBA",
       "tipo_fantasy": "Infortuni & Lineup",
       "italia": false,
       "data_str": "31/12/2026",
-      "ora_str": "05:53",
-      "ts": 1798692784,
+      "ora_str": "01:23",
+      "ts": 1798676580,
       "lingua": "EN"
     },
     {
@@ -462,6 +504,34 @@
       "data_str": "30/12/2026",
       "ora_str": "20:54",
       "ts": 1798660440,
+      "lingua": "EN"
+    },
+    {
+      "titolo": "Top 10 Shortstop Prospect Rankings for Fantasy Baseball (2027)",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQb01VdnRPYUV5ZDJMclZrWF9HY0RNSWVVRnRTUkk5RmlVOG40bkQzZzN0OGNRRWRuYTJ0ajZRZEJzWkhGUUlPZEl3amVsWjFXU3BzQ25COS1xUG1pcThtTHk0ckZOZktYcHZoMnRiQ0Rwc2d4bjNjT3FTaHFSYkFRUlY4NjFjX3RqdVp6TE01N3RZUQ?oc=5",
+      "fonte": "RotoBaller",
+      "categoria": "⚾ Fantasy MLB",
+      "tipo_fantasy": "Statistiche & Analisi",
+      "italia": false,
+      "data_str": "30/12/2026",
+      "ora_str": "16:06",
+      "ts": 1798643182,
+      "lingua": "EN"
+    },
+    {
+      "titolo": "5 Infield Dynasty Fantasy Baseball Prospects to Stash for 2027",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcFJDQ0RURW96OVhjY0R3eXl1bktiMm9WdHVhajFKNkdoQkFna0lYajNBYTFfak9GLUJmak5uMDk4WktEbTB0VUhONGFoeTU1LWFHdlJEZlY2NnNQdjN5SkpwdmpxaTFVY1Vhc0pidzhUU0Z4WVdITjNnc2VkWmhTR0l3NFJPM3U3Q0c2cHR1QTN3UkJMSzYzUmF5MW16QQ?oc=5",
+      "fonte": "RotoBaller",
+      "categoria": "⚾ Fantasy MLB",
+      "tipo_fantasy": "Mercato & Waiver",
+      "italia": false,
+      "data_str": "30/12/2026",
+      "ora_str": "15:11",
+      "ts": 1798639893,
       "lingua": "EN"
     },
     {
@@ -507,17 +577,17 @@
       "lingua": "EN"
     },
     {
-      "titolo": "Fantasy Basketball Injury Update: Stephen Curry Gets Encouraging MRI Results",
+      "titolo": "Through the Wire 2026: Top Waiver Wire Adds for Week 17",
       "titolo_orig": "",
       "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONE1Ya095anNySTNBMVJOVW1ON2xMV1N1cjNEUjA3cVNzclJNcXhDRE9qcm1yeEhrWGhPbU1DWUtzX3ljX29TVnlyZmVHMmNmMXVueC1FZm1QTDFDYXBFa3RwMFZzMkc0a2NyUTR6a3ktRXFudExmWjl2aDdCOEF6LTF4TVpNZjI0aFhLQlJ1b1Q?oc=5",
-      "fonte": "Yahoo",
-      "categoria": "🏀 Fantasy NBA",
-      "tipo_fantasy": "Infortuni & Lineup",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeTZsdllpd1JSemxNbzU5YUlkQ2RPYTlnVjhCY0FuLUdud25vNV9lZm16cGU5bnc3Ti1iaEZxM1JTdVpsTDk2TXdiZXEwNXRzOWdXdDNUUHdiWmYtNTQ2ZVRtUVVUZk5KN3I2M3pkUDBlOGt5Y2xycF9EdDJhbWhSREVleHRKVmdJVHlXXzUxR1VNdw?oc=5",
+      "fonte": "QB List",
+      "categoria": "⚾ Fantasy MLB",
+      "tipo_fantasy": "Mercato & Waiver",
       "italia": false,
       "data_str": "29/12/2026",
-      "ora_str": "19:30",
-      "ts": 1798569007,
+      "ora_str": "20:30",
+      "ts": 1798572613,
       "lingua": "EN"
     },
     {
@@ -532,34 +602,6 @@
       "data_str": "29/12/2026",
       "ora_str": "16:24",
       "ts": 1798557840,
-      "lingua": "EN"
-    },
-    {
-      "titolo": "Fantasy Basketball Injury Update: Victor Wembanyama's Recovery and Luke Kornet's Short-Term Potential",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYjhWbkxuRGQxN1pzWFlHVDlGMDVMaEw2dkstMmZwbWk5czZIZUdhc2w5V3R4R3NmNGF5WjM3OWc0OU80WHVZZjZVRy1QSWJhOG84c0QxSG5VQjRFSFowLWlXT3QxcmRNSF9kSks1WWxYbVBVLWlYVVJkd3pUNDFSZUdaRm5tR0hnblR5UThIMk1UbzEtZ0VF?oc=5",
-      "fonte": "Yahoo",
-      "categoria": "🏀 Fantasy NBA",
-      "tipo_fantasy": "Infortuni & Lineup",
-      "italia": false,
-      "data_str": "29/12/2026",
-      "ora_str": "14:00",
-      "ts": 1798549204,
-      "lingua": "EN"
-    },
-    {
-      "titolo": "Jalen Johnson Ankle Injury Keeps Hawks Forward Out",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNN1paMnlIRkhkNmVHNlJwQTVFZFlTSjB1RXpWQ21xRHpzb0hjWGQ2dWpEQmkxcmd0R19EbmY4Wkw2VGxid2ptb1FNaE1UaUhaM0lYVDB5MFl4b1VzdzB0V3ZJelc0aEVOa3IxR3FqNlNOYXI1eDRnX2J6WHgzbTVTSVVjNkpwUVk?oc=5",
-      "fonte": "Yahoo",
-      "categoria": "🏀 Fantasy NBA",
-      "tipo_fantasy": "Infortuni & Lineup",
-      "italia": false,
-      "data_str": "29/12/2026",
-      "ora_str": "08:05",
-      "ts": 1798527900,
       "lingua": "EN"
     },
     {
