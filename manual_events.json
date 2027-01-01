@@ -69,6 +69,12 @@
       "data": "2027-01-01",
       "sport": "Basket",
       "evento": "Baskonia - Breogán"
+    },
+    {
+      "id": "basket:2027-01-02:napoli-neptunas",
+      "data": "2027-01-02",
+      "sport": "Basket",
+      "evento": "Napoli - Neptunas"
     }
   ]
 }
