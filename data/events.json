@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2027-01-01T21:03:20.069197Z",
+  "generated_at_utc": "2027-01-01T21:06:58.606830Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 212,
+  "count": 210,
   "events": [
     {
       "id": "hockey_su_ghiaccio:2027-01-01:canada-repubblicaceca",
@@ -5628,29 +5628,6 @@
       ]
     },
     {
-      "id": "calcio:2027-01-02:alnasr-alwasl",
-      "start_utc": "2027-01-02T15:45:00Z",
-      "end_utc_est": "2027-01-02T17:45:00Z",
-      "date_rome": "2027-01-02",
-      "time_rome": "16:45",
-      "sport": "Calcio",
-      "competition": "Pro League",
-      "title": "Al-Wasl - Al-Nasr SC",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "emirati_arabi_abu_dhabi_sports_1",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        }
-      ]
-    },
-    {
       "id": "basket:2027-01-02:olimpiamilano-varese",
       "start_utc": "2027-01-02T16:00:00Z",
       "end_utc_est": "2027-01-02T18:05:00Z",
@@ -6552,35 +6529,6 @@
           "tier": "pay",
           "pre_game_min": 5,
           "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
-      "id": "calcio:2027-01-02:mattetouan-renaissanceclubzemamra",
-      "start_utc": "2027-01-02T18:00:00Z",
-      "end_utc_est": "2027-01-02T20:00:00Z",
-      "date_rome": "2027-01-02",
-      "time_rome": "19:00",
-      "sport": "Calcio",
-      "competition": "Botola Pro",
-      "title": "Renaissance Club Zemamra - MAT Tetouan",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "marocco_arryadia",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "marocco_snrt_live",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
         }
       ]
     },
@@ -9844,6 +9792,18 @@
           "source_kind": "epg_live"
         },
         {
+          "channel_id": "spagna_rtve_play",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "spagna_teledeporte",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
           "channel_id": "ungheria_eurosport_2_hu",
           "tier": "pay",
           "pre_game_min": 0,
@@ -10816,6 +10776,18 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "spagna_rtve_play",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "spagna_teledeporte",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         },
         {
           "channel_id": "ungheria_eurosport_2_hu",
@@ -12736,6 +12708,12 @@
       "note": "Campionato professionistico USA di football americano • Record: New York Jets (6-9) vs Minnesota Vikings (10-5) • Impianto: MetLife Stadium (East Rutherford)",
       "validation": "fixture_exact",
       "broadcasts": [
+        {
+          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
         {
           "channel_id": "inghilterra_sky_sports_plus",
           "tier": "pay",

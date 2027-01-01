@@ -1,5 +1,5 @@
 {
-  "aggiornato": "01/01/2027 22:05",
+  "aggiornato": "01/01/2027 22:10",
   "totale": 56,
   "notizie": [
     {
@@ -280,7 +280,7 @@
       "titolo_orig": "",
       "riassunto": "Shohei Ohtani, Victor Wembanyama, Cooper Flagg, Aaron Judge, Kobe Bryant and LeBron James all had 1/1 cards sell for big money in 2026.",
       "url": "https://www.nytimes.com/athletic/7901158/2027/01/01/one-of-one-sports-card-draft-ohtani-flagg-wembanyama/",
-      "fonte": "The Athletic • MLB",
+      "fonte": "The Athletic • NBA",
       "categoria": "⚾ MLB",
       "italia": false,
       "data_str": "01/01/2027",
@@ -497,19 +497,6 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "GM Steve Staios likes Senators’ progress but will ‘keep pushing forward’",
-      "titolo_orig": "",
-      "riassunto": "Sitting atop the Atlantic Division, the Senators have come a long way from the rebuilding team Steve Staios inherited. But you won’t hear the GM get ahead of himself, writes Wayne Scanlan.",
-      "url": "https://www.sportsnet.ca/nhl/article/gm-steve-staios-likes-senators-progress-but-will-keep-pushing-forward/",
-      "fonte": "Sportsnet CA",
-      "categoria": "🏒 NHL",
-      "italia": false,
-      "data_str": "31/12/2026",
-      "ora_str": "20:18",
-      "ts": 1798744701,
-      "lingua": "Tradotta IT"
-    },
-    {
       "titolo": "The Bounce: Does NBA All-Star voting still make sense?",
       "titolo_orig": "",
       "riassunto": "Zach Harper catches you up on the latest NBA news in our newsletter.",
@@ -549,6 +536,19 @@
       "lingua": "Tradotta IT"
     },
     {
+      "titolo": "NHL Power Rankings: Every team’s reason for optimism in 2027",
+      "titolo_orig": "",
+      "riassunto": "The entire world gets a refresh on Friday as we flip to 2027. And as any hockey player or fan can tell you, a fresh sheet always carries possibilities. Ryan Dixon gives one reason for New Year’s optimism for every team in his latest power rankings.",
+      "url": "https://www.sportsnet.ca/nhl/article/nhl-power-rankings-every-teams-reason-for-optimism-in-2027/",
+      "fonte": "Sportsnet CA",
+      "categoria": "🏒 NHL",
+      "italia": false,
+      "data_str": "31/12/2026",
+      "ora_str": "16:14",
+      "ts": 1798730045,
+      "lingua": "Tradotta IT"
+    },
+    {
       "titolo": "FanGraphs Q&A and Sunday Notes: The Best Quotes Of 2026",
       "titolo_orig": "",
       "riassunto": "In 2026, I once again had an opportunity to interview numerous people within the game. Many of their words were shared in my Sunday Notes column, while others came via my Talks Hitting series, Challenging Career Quiz series, and an assortment of Q&As and feature stories.",
@@ -559,19 +559,6 @@
       "data_str": "31/12/2026",
       "ora_str": "15:00",
       "ts": 1798725640,
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "This Week in Sports Trivia: Dec. 31, 2026",
-      "titolo_orig": "",
-      "riassunto": "How closely were you following the sports news this week? Find out and test your knowledge by taking The Athletic's weekly quiz.",
-      "url": "https://www.nytimes.com/athletic/7898603/2026/12/31/this-week-in-sports-trivia-december-31-2026/",
-      "fonte": "The Athletic • MLB",
-      "categoria": "⚾ MLB",
-      "italia": false,
-      "data_str": "31/12/2026",
-      "ora_str": "13:00",
-      "ts": 1798718417,
       "lingua": "Tradotta IT"
     },
     {
@@ -663,6 +650,19 @@
       "data_str": "30/12/2026",
       "ora_str": "12:03",
       "ts": 1798628597,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Hall of Famer or not, Mark Buehrle was extraordinary",
+      "titolo_orig": "",
+      "riassunto": "Durable left-hander is one of eight pitchers with 14 straight 200-inning seasons",
+      "url": "https://www.mlb.com/news/mark-buehrle-durability-hall-of-fame-ballot",
+      "fonte": "MLB.com",
+      "categoria": "⚾ MLB",
+      "italia": false,
+      "data_str": "30/12/2026",
+      "ora_str": "06:00",
+      "ts": 1798606822,
       "lingua": "Tradotta IT"
     },
     {

@@ -1,7 +1,23 @@
 {
-  "aggiornato": "01/01/2027 22:05",
+  "aggiornato": "01/01/2027 22:09",
   "totale": 30,
   "notizie": [
+    {
+      "titolo": "UNA Hotels Reggio Emilia, Priftis: “La BC Roma ha tanti punti nelle mani”",
+      "titolo_orig": "",
+      "riassunto": "Sabato 2 gennaio alle 20:00 la UNA Hotels Reggio Emilia ospita al PalaBigi la BC Roma. È la prima gara del 2027 e la penultima giornata del girone d’andata della Serie A SisalClub. La partita sarà trasmessa in diretta su Sky Sport e su LBATV.",
+      "url": "https://sportando.basketball/una-hotels-reggio-emilia-priftis-la-bc-roma-ha-tanti-punti-nelle-mani/",
+      "fonte": "Sportando",
+      "categoria": "🤝 Sport di Squadra",
+      "sotto_categoria": "Basket (Serie A & Eurolega)",
+      "italia": true,
+      "lingua": "IT",
+      "lente_italiana": false,
+      "evidenza": "Italia",
+      "data_str": "01/01/2027",
+      "ora_str": "22:07",
+      "ts": 1798837654
+    },
     {
       "titolo": "Basket femminile, il 2027 parte in salita per le big: Schio a Sesto, Venezia contro la rivelazione Broni",
       "titolo_orig": "",
@@ -465,22 +481,6 @@
       "data_str": "30/12/2026",
       "ora_str": "16:00",
       "ts": 1798642814
-    },
-    {
-      "titolo": "Olimpia Milano, Banchi: «Non ha senso invocare il mercato a ogni infortunio. Il derby? Mi sarebbe piaciuto sfidare Bologna nella nostra migliore espressione»",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQQ2JMTWtHQzVEZW5MTHE1bVJINWZhcXY5MXo5RTg0cFFnZ0tJZ19FV1lMdjBPTFh3bjNfTUZ6LVd6eDdKbldsYzc3d2FoUWVJT0lSazdZcjlkeGhlR3d5OExRRGdjQ1RyWk5YYTJlVzNkSE1ObHl3NXhNdFZnclpzTloyZDA1ekN2QU1KS3dMZlBhd2FleWQ1NWI4ZEQxbl9vQUJCcTByTDU2NmdPeEI0bTB0cVYwQUdhLXRIRWJPVkVWaDA1WnFUNGRuekVvSWl3cTNCMkFMVVg2V3NKTGtLNlp6bGhmUXpBWUtmSDA1MzVlYzVRWDV2bnJGZWNXcy1ENWF6VXQ2c0h4RTRZWFF6U2VYQnZoV3M3?oc=5",
-      "fonte": "Pianeta Basket",
-      "categoria": "🤝 Sport di Squadra",
-      "sotto_categoria": "Basket (Serie A & Eurolega)",
-      "italia": true,
-      "lingua": "IT",
-      "lente_italiana": false,
-      "evidenza": "Italia",
-      "data_str": "30/12/2026",
-      "ora_str": "12:21",
-      "ts": 1798629660
     }
   ]
 }
