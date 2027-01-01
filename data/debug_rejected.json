@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2027-01-01T00:38:09.605498Z",
-  "sample_count": 280,
+  "generated_at_utc": "2027-01-01T00:50:56.969797Z",
+  "sample_count": 286,
   "rejected": [
     {
       "date": "2027-01-02",
@@ -1683,6 +1683,36 @@
       "reason": "block_keyword"
     },
     {
+      "date": "2027-01-01",
+      "time": "10:00",
+      "sport": "Tennis",
+      "title": "ATP World Tour",
+      "channel": "Sky Sports Main Event",
+      "country": "Inghilterra",
+      "source": "wheresthematch",
+      "reason": "history_replay"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "10:00",
+      "sport": "Tennis",
+      "title": "ATP World Tour",
+      "channel": "Sky Sports Tennis",
+      "country": "Inghilterra",
+      "source": "wheresthematch",
+      "reason": "history_replay"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "10:00",
+      "sport": "Tennis",
+      "title": "ATP World Tour",
+      "channel": "Sky Sports+",
+      "country": "Inghilterra",
+      "source": "wheresthematch",
+      "reason": "history_replay"
+    },
+    {
       "date": "2027-01-03",
       "time": "11:20",
       "sport": "Biathlon",
@@ -2665,6 +2695,56 @@
     },
     {
       "date": "2027-01-02",
+      "time": "00:00",
+      "sport": "Tennis",
+      "title": "ATP World Tour",
+      "channel": "Sky Sports Main Event",
+      "country": "Inghilterra",
+      "source": "wheresthematch",
+      "reason": "manual_hidden"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "00:00",
+      "sport": "Tennis",
+      "title": "ATP World Tour",
+      "channel": "Sky Sports Tennis",
+      "country": "Inghilterra",
+      "source": "wheresthematch",
+      "reason": "manual_hidden"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "00:00",
+      "sport": "Tennis",
+      "title": "ATP World Tour",
+      "channel": "Sky Sports+",
+      "country": "Inghilterra",
+      "source": "wheresthematch",
+      "reason": "manual_hidden"
+    },
+    {
+      "date": "2027-01-01",
+      "time": "00:00",
+      "sport": "Basket",
+      "title": "ACB league: Baskonia - Breogán",
+      "channel": "Go3 Sport 1 EE",
+      "country": "Estonia",
+      "source": "epg:Estonia",
+      "reason": "manual_hidden"
+    },
+    {
+      "date": "2027-01-02",
+      "time": "00:00",
+      "sport": "Basket",
+      "title": "Napoli - Neptunas",
+      "channel": "Go3 Sport 1 EE",
+      "country": "Estonia",
+      "source": "epg:Estonia",
+      "reason": "manual_hidden"
+    },
+    {
+      "date": "2027-01-02",
       "time": "23:00",
       "sport": "Sci Alpino",
       "title": "FIS Sci alpino Coppa del Mondo: Kranjska Gora, Uomini, Slalom Gigante: 1a manche",
@@ -2782,26 +2862,6 @@
       "country": "Ungheria",
       "source": "epg:Ungheria",
       "reason": "winter_off_hours"
-    },
-    {
-      "date": "2027-01-01",
-      "time": "00:00",
-      "sport": "Basket",
-      "title": "ACB league: Baskonia - Breogán",
-      "channel": "Go3 Sport 1 EE",
-      "country": "Estonia",
-      "source": "epg:Estonia",
-      "reason": "manual_hidden"
-    },
-    {
-      "date": "2027-01-02",
-      "time": "00:00",
-      "sport": "Basket",
-      "title": "Napoli - Neptunas",
-      "channel": "Go3 Sport 1 EE",
-      "country": "Estonia",
-      "source": "epg:Estonia",
-      "reason": "manual_hidden"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
-  "aggiornato": "01/01/2027 01:42",
-  "totale": 41,
+  "aggiornato": "01/01/2027 01:53",
+  "totale": 40,
   "notizie": [
     {
       "titolo": "🏀 NBA Top Fantasy della notte: Donovan Mitchell (62,1 FP) · Top scorer Donovan Mitchell (42 PT)",
@@ -13,7 +13,7 @@
       "italia": false,
       "data_str": "31/12/2026",
       "ora_str": "20:00",
-      "ts": 1798764116,
+      "ts": 1798764815,
       "lingua": "IT"
     },
     {
@@ -27,7 +27,7 @@
       "italia": false,
       "data_str": "29/12/2026",
       "ora_str": "01:15",
-      "ts": 1798764106,
+      "ts": 1798764805,
       "lingua": "IT"
     },
     {
@@ -41,7 +41,7 @@
       "italia": false,
       "data_str": "29/12/2026",
       "ora_str": "01:15",
-      "ts": 1798764096,
+      "ts": 1798764795,
       "lingua": "IT"
     },
     {
@@ -55,8 +55,22 @@
       "italia": false,
       "data_str": "31/12/2026",
       "ora_str": "19:00",
-      "ts": 1798764086,
+      "ts": 1798764785,
       "lingua": "IT"
+    },
+    {
+      "titolo": "Myles Garrett rimane in pratica un non partecipante",
+      "titolo_orig": "Myles Garrett remains a non-participant in practice",
+      "riassunto": "Il linebacker esterno dei Rams Myles Garrett (ginocchio) ha saltato nuovamente l'allenamento giovedì. Garrett non si è allenato molto in questa stagione. Il Difensore dell'anno in carica ha svolto un allenamento completo in questa stagione, avvenuto nella settimana 1. In otto partite, Garrett ha messo a segno 12 contrasti, cinque sack e sei valide quarterback.",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/myles-garrett-remains-a-non-participant-in-practice",
+      "fonte": "ProFootballTalk",
+      "categoria": "🏈 Fantasy NFL",
+      "tipo_fantasy": "Infortuni & Lineup",
+      "italia": false,
+      "data_str": "01/01/2027",
+      "ora_str": "01:40",
+      "ts": 1798764015,
+      "lingua": "Tradotta IT"
     },
     {
       "titolo": "Thursday Night Football: Bud Dupree ufficialmente attivo, farà il suo debutto nei Bengals",
@@ -154,20 +168,6 @@
       "data_str": "31/12/2026",
       "ora_str": "23:18",
       "ts": 1798755480,
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Jahmyr Gibbs non si è allenato giovedì a causa di un infortunio alla caviglia",
-      "titolo_orig": "Jahmyr Gibbs did not practice on Thursday due to ankle injury",
-      "riassunto": "C’è più chiarezza sull’assenza di Jahmyr Gibbs dall’allenamento di giovedì. I Lions hanno indicato Gibbs come non partecipante a causa di un infortunio alla caviglia nel rapporto sugli infortuni del club. Secondo Ian Rapoport di NFL Network, la convinzione è che Gibbs stia affrontando giorno per giorno l'infortunio e che non sia peggio di così.",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-did-not-practice-on-thursday-due-to-ankle-injury",
-      "fonte": "ProFootballTalk",
-      "categoria": "🏈 Fantasy NFL",
-      "tipo_fantasy": "Infortuni & Lineup",
-      "italia": false,
-      "data_str": "31/12/2026",
-      "ora_str": "23:15",
-      "ts": 1798755353,
       "lingua": "Tradotta IT"
     },
     {
@@ -378,20 +378,6 @@
       "data_str": "31/12/2026",
       "ora_str": "05:05",
       "ts": 1798689900,
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Jusuf Nurkic: Rimane fuori per venerdì",
-      "titolo_orig": "Jusuf Nurkic: Remains sidelined for Friday",
-      "riassunto": "Nurkic (piede) sarà indisponibile per la partita di venerdì contro i Celtics.",
-      "url": "https://www.rotowire.com//basketball/player/jusuf-nurkic-3580",
-      "fonte": "RotoWire • NBA",
-      "categoria": "🏀 Fantasy NBA",
-      "tipo_fantasy": "Infortuni & Lineup",
-      "italia": false,
-      "data_str": "31/12/2026",
-      "ora_str": "05:02",
-      "ts": 1798689720,
       "lingua": "Tradotta IT"
     },
     {

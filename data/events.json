@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2027-01-01T00:38:09.605498Z",
+  "generated_at_utc": "2027-01-01T00:50:56.969797Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 207,
+  "count": 206,
   "events": [
     {
       "id": "hockey_su_ghiaccio:2027-01-01:canada-repubblicaceca",
@@ -831,10 +831,28 @@
           "source_kind": "editorial"
         },
         {
+          "channel_id": "italia_dazn_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_discovery_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
           "channel_id": "italia_eurosport_1_it",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "epg_live"
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_hbo_max_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         },
         {
           "channel_id": "olanda_eurosport_1_nl",
@@ -1081,6 +1099,12 @@
           "source_kind": "epg_live"
         },
         {
+          "channel_id": "italia_dazn_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
           "channel_id": "polonia_canal_plus_sport_5_pl",
           "tier": "pay",
           "pre_game_min": 0,
@@ -1140,10 +1164,28 @@
           "source_kind": "editorial"
         },
         {
+          "channel_id": "italia_dazn_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_discovery_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
           "channel_id": "italia_eurosport_2_it",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "epg_live"
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_hbo_max_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         },
         {
           "channel_id": "italia_rai_sport",
@@ -1264,16 +1306,40 @@
           "source_kind": "editorial"
         },
         {
+          "channel_id": "italia_dazn_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_discovery_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
           "channel_id": "italia_eurosport_1_it",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "epg_live"
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_hbo_max_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         },
         {
           "channel_id": "italia_rai_sport",
           "tier": "free",
           "pre_game_min": 0,
-          "source_kind": "epg_live"
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_raiplay",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         },
         {
           "channel_id": "olanda_eurosport_2_nl",
@@ -1448,10 +1514,28 @@
           "source_kind": "editorial"
         },
         {
+          "channel_id": "italia_dazn_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_discovery_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
           "channel_id": "italia_eurosport_2_it",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "epg_live"
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_hbo_max_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         },
         {
           "channel_id": "italia_rai_sport",
@@ -2001,16 +2085,40 @@
           "source_kind": "editorial"
         },
         {
+          "channel_id": "italia_dazn_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_discovery_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
           "channel_id": "italia_eurosport_1_it",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "epg_live"
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_hbo_max_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         },
         {
           "channel_id": "italia_rai_sport",
           "tier": "free",
           "pre_game_min": 0,
-          "source_kind": "epg_live"
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_raiplay",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         },
         {
           "channel_id": "rep_ceca_ct_sport",
@@ -2456,6 +2564,12 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_dazn_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         },
         {
           "channel_id": "polonia_canal_plus_sport_5_pl",
@@ -3010,41 +3124,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
-      "id": "tennis:2027-01-02:atpworldtour_",
-      "start_utc": "2027-01-01T23:00:00Z",
-      "end_utc_est": "2027-01-02T02:00:00Z",
-      "date_rome": "2027-01-02",
-      "time_rome": "00:00",
-      "sport": "Tennis",
-      "competition": "Tennis",
-      "title": "ATP World Tour",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Circuito mondiale maschile di tennis",
-      "validation": "editorial_live",
-      "broadcasts": [
-        {
-          "channel_id": "inghilterra_sky_sports_main_event",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
-          "channel_id": "inghilterra_sky_sports_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
-          "channel_id": "inghilterra_sky_sports_tennis",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
         }
       ]
     },
