@@ -99,6 +99,12 @@
       "data": "2027-01-01",
       "sport": "Basket",
       "evento": "Ulm - Lietkabelis"
+    },
+    {
+      "id": "biathlon:2027-01-02:coppa_del_mondo_biathlon_pokljuka_m",
+      "data": "2027-01-02",
+      "sport": "Biathlon",
+      "evento": "Biathlon Pokljuka: Men 4x7.5km Relay"
     }
   ]
 }
