@@ -1,7 +1,444 @@
 {
-  "aggiornato": "01/01/2027 23:23",
-  "totale": 142,
+  "aggiornato": "02/01/2027 03:49",
+  "totale": 140,
   "notizie": [
+    {
+      "titolo": "【高校サッカー選手権】3回戦の地上波TV放送、ネット無料配信は？ 日本代表の上田綺世と佐野海舟の母校対決",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1ueFA5ZkFybXNmdmNOQkpuU3A4X0dwNHlELWxIV01sRG0yQm9vUFc1NmVTeDBJaUxIaTdJdkpmUVdoNDBUZjBUQg?oc=5",
+      "fonte": "サカノワ",
+      "categoria": "🇯🇵 TVer JP",
+      "canali": [
+        "TVer (JP)"
+      ],
+      "italia": false,
+      "data_str": "02/01/2027",
+      "ora_str": "03:40",
+      "ts": 1798857631,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "'Indiana Jones' y 'Todos están bien', entre los estrenos que llegan esta semana a RTVE Play",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeXdkWG1faHdCbkdIamNGQmNjSEZpcEFOTzlxZFF5MlkyR19aUk81ejFEVThia0ZMN2V6R2tqMlFsb01iY1FTV19aTC1Va21VdFFONHZ6bXVsaTFCaUFmWnJsZ3Ixc1NmZThMcFk3ZWhkekFaMkVIZV9jcWFOZHhGU1dwbmNhZ3I1YWRZY0pKNnBXOFU3bEhrWF9ocjM5WmJhakF5NXRheFp3UQ?oc=5",
+      "fonte": "RTVE.es",
+      "categoria": "🇪🇸 Spagna Free TV",
+      "canali": [
+        "RTVE Play"
+      ],
+      "italia": false,
+      "data_str": "02/01/2027",
+      "ora_str": "03:26",
+      "ts": 1798856798,
+      "lingua": "EST"
+    },
+    {
+      "titolo": "La Rochelle - Pau, Top 14 2026-2027, match en direct le 02-01-2027",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYUlqcm5UTUlfbVlfTGVLb19XNTU3RXIyNEI4MkxycmZsRmkxd3Q1Z3o1MHhOUnBKaDFhYnRoSDNHaTFfSXNTR0h2Z1BUYjZENlpGTDYtSEZadUQtZG5tUEJtY2dwYkViNm9jejFHeVdJeWNFMXV1bnJ6bjRuZG03cXd2WWQ2YnRYRm8tOXpB?oc=5",
+      "fonte": "L'Équipe",
+      "categoria": "🇫🇷 Francia Free TV",
+      "canali": [
+        "L'Équipe"
+      ],
+      "italia": false,
+      "data_str": "02/01/2027",
+      "ora_str": "02:51",
+      "ts": 1798854702,
+      "lingua": "EST"
+    },
+    {
+      "titolo": "Sverige Live – Mån 1 feb",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1fMEMzQlpoelREbHJ2aGdHMFFGWThQRUNDLUpmbUROZVBHeDY4c05wR3FrRFZPbmlKVUg1R1Q3WFg4SHBGYjF5c25LZXZaaC0yU05iaWxCdFZwbllDcnktMGZHcE9ueUc2bklxTUxR?oc=5",
+      "fonte": "SVT Play",
+      "categoria": "🇸🇪 Nordici Free TV",
+      "canali": [
+        "SVT Play"
+      ],
+      "italia": false,
+      "data_str": "02/01/2027",
+      "ora_str": "02:08",
+      "ts": 1798852100,
+      "lingua": "EST"
+    },
+    {
+      "titolo": "France 3 Paris Île-de-France en direct",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBTbjNMZ3VzcjNneVBCeXVsVDg1N2Q2Z3NKMzZfbkVSVi1SWnVaVnBoakZkNHdhMHF0SU5QNnk4cUZvanVyaXJzQkFMMEdBMW9zQmg5MlI3alc3Um9kZl9FX3puNGIweE1hbWZTaUluRQ?oc=5",
+      "fonte": "France TV",
+      "categoria": "🇫🇷 Francia Free TV",
+      "canali": [
+        "France 3",
+        "France.tv"
+      ],
+      "italia": false,
+      "data_str": "02/01/2027",
+      "ora_str": "02:06",
+      "ts": 1798851963,
+      "lingua": "EST"
+    },
+    {
+      "titolo": "Sverige Live – Lör 13 mar",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0yeEdJaXRfOHZ2Zm5tUHgwVC1QdGs3aXhzYm1VLV8tdmR0eXprUXZXY3VlZEpUVjc4dExXQlZyQ1pMdTMxeFpRZ051bzdWakJtUGlQX0lmU2xMcUtuMDMyS1lZcjdjOHh3OUNwQ0x6cw?oc=5",
+      "fonte": "SVT Play",
+      "categoria": "🇸🇪 Nordici Free TV",
+      "canali": [
+        "SVT Play"
+      ],
+      "italia": false,
+      "data_str": "02/01/2027",
+      "ora_str": "02:03",
+      "ts": 1798851825,
+      "lingua": "EST"
+    },
+    {
+      "titolo": "Football | Toulon – Montpellier: Chaîne, streaming, où voir le match et à quelle heure en France?",
+      "titolo_orig": "",
+      "riassunto": "Le rendez-vous est fixé à ce vendredi 2 janvier pour une affiche de Top 14 qui met aux prises Toulon et Montpellier. La rencontre est programmée à 21h05, heure de Paris, et s’inscrit dans le cadre de la journée de championnat de rugby. Une affiche à suivre en direct. Pour la retransmission, c’est Canal+ qui est aux commandes.",
+      "url": "https://www.mediasportif.fr/2027/01/02/football-toulon-montpellier-chaine-streaming-ou-voir-le-match-et-a-quelle-heure-en-france-7/",
+      "fonte": "🇫🇷 Francia Free TV",
+      "categoria": "🇫🇷 Francia Free TV",
+      "canali": [
+        "TV in chiaro Francia"
+      ],
+      "italia": false,
+      "data_str": "02/01/2027",
+      "ora_str": "02:00",
+      "ts": 1798851600,
+      "lingua": "FR"
+    },
+    {
+      "titolo": "Bundesliga on Sky Sports Football: full details and when it's on",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMGpkSGJJR19XUjhfZGsxaXl1VkpoS3RJYjRld01KUGtfVlFWX3BjT2hpa052MEJsZ1o0b0RuVXgxaXNRbV9rc0Q2RXNyREctUWYtU2d4ckxfNTJiaXN6RW9YSVNIdVp6c3ljaXdjS0ZycEpKZzRuTjVCTmxKVHJ1bXJsRFhyNkVlQ1E?oc=5",
+      "fonte": "TVGuide.co.uk",
+      "categoria": "🇬🇧 UK & IE Free TV",
+      "canali": [
+        "Bundesliga (YouTube UK)",
+        "Bundesliga (YouTube IE)",
+        "Bundesliga (YouTube MM)"
+      ],
+      "italia": false,
+      "data_str": "02/01/2027",
+      "ora_str": "01:54",
+      "ts": 1798851273,
+      "lingua": "EN"
+    },
+    {
+      "titolo": "Sverige Live – Tis 6 apr",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ueXVPRVRNdU9RVWtkS1ppU1g3eHc0RzlxaWlkcVdFdnNzWC1GaUJxRTN1VXBfY1pxYUZlTUZJT0NnbHJvWFhQX1AzY0dJVmJiTTZpb0NzMlIxdmdlekV4NVR5S0F2OGxBeUFRY0pR?oc=5",
+      "fonte": "SVT Play",
+      "categoria": "🇸🇪 Nordici Free TV",
+      "canali": [
+        "SVT Play"
+      ],
+      "italia": false,
+      "data_str": "02/01/2027",
+      "ora_str": "01:51",
+      "ts": 1798851061,
+      "lingua": "EST"
+    },
+    {
+      "titolo": "The Football Interview on BBC One South West: full details and when it's on",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVkk4SzRkWUpSTEQ1Si1najlIdWdEWkY2M01lR2c4OWthRy04MHFSc2hOUVNsOFFqYUYwRzRVTkVSMlhqY3hnNVg5YWlZZjdSRjJ4b1FOQlFKSnE5RDN3MkZQY2V6RlZTODc2SnRmOVBmT1F3VVF0dHZWVWZYTDFUejF3RUxSQW1SaldVNTUxUkpPTHAweWlGejRR?oc=5",
+      "fonte": "TVGuide.co.uk",
+      "categoria": "🇬🇧 UK & IE Free TV",
+      "canali": [
+        "BBC One"
+      ],
+      "italia": false,
+      "data_str": "02/01/2027",
+      "ora_str": "01:50",
+      "ts": 1798851038,
+      "lingua": "EN"
+    },
+    {
+      "titolo": "Sverige Live – Fre 29 jan",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1WWnpmSEp1NEJMazZJaUctV1JQTXdDNWdVbVY3RmNMVmNFZmFjak9rb0YtVmNoM2VvQ01XWElfRUo3eXNRVlJTc1pSeHMzenpERmExUEdBWXZUaXVRT0VXd25TeXpraW1FVTR0NDVFQQ?oc=5",
+      "fonte": "SVT Play",
+      "categoria": "🇸🇪 Nordici Free TV",
+      "canali": [
+        "SVT Play"
+      ],
+      "italia": false,
+      "data_str": "02/01/2027",
+      "ora_str": "01:46",
+      "ts": 1798850814,
+      "lingua": "EST"
+    },
+    {
+      "titolo": "EuroNews on RTE One: full details and when it's on",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbmlkSXFKRkU2UUpqanFZbFRoalpqZnZHdDhoNWhYbG9SMkZNb1VOV2xmNzhmVHJaZ1prNjRSSEJ1VHAxV0lhQnJKSjU0R3RpcEZ0SHo4WlRxalAtbUhEeFdHT09NOEhJQjU2eW1xUHl2bm81aEhoTVRIYVZURnpTSzhRRU9VUE0?oc=5",
+      "fonte": "TVGuide.co.uk",
+      "categoria": "🇬🇧 UK & IE Free TV",
+      "canali": [
+        "RTÉ One"
+      ],
+      "italia": false,
+      "data_str": "02/01/2027",
+      "ora_str": "01:40",
+      "ts": 1798850443,
+      "lingua": "EN"
+    },
+    {
+      "titolo": "L'orchestra stonata",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNM2xYUlVBdnJxNW9EZUVldFVlYWFCdnZZR3kyOUxCRk83RGhSX2JzdEg2VEU4MG9GUGdic2NyN1lQM0pVM3RiSTNCMlcxaF84aTMtWFhQM2UzN2NZUmUyWE9FTWR1cG9NdTJsZ3FPVl9HbjNQTEdRbXpIeC1qcVZqaDVyaklnNkFvR0dhWkFhbEhXYjFNb2JRd29zcnc?oc=5",
+      "fonte": "RaiPlay",
+      "categoria": "🇮🇹 Italia Free TV",
+      "canali": [
+        "RaiPlay"
+      ],
+      "italia": true,
+      "data_str": "02/01/2027",
+      "ora_str": "01:17",
+      "ts": 1798849030,
+      "lingua": "EST"
+    },
+    {
+      "titolo": "Sport Stories: Ian McKinley on Virgin Media Four HD: full details and when it's on",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNT0M2MU9fZE53clFBNVBpalBkNW9CRzJNNk4tV1BtWWp0UzRWT1hLNHAycjd2bTdxeFVTakhXSmxtd3ZvckFKX21kN1VuSFhsc1YwX05FUTFKLUdGdjVNa0wycUZPQUxNeEtNR2R4VGRmX0ZzNFlSLWUyTUV1dTVKcTNnS3kyWTlCUFVUemZtdFZhMXljVTNITU8yUlpjeVE?oc=5",
+      "fonte": "TVGuide.co.uk",
+      "categoria": "🇬🇧 UK & IE Free TV",
+      "canali": [
+        "Virgin Media Four"
+      ],
+      "italia": false,
+      "data_str": "02/01/2027",
+      "ora_str": "01:17",
+      "ts": 1798849027,
+      "lingua": "EN"
+    },
+    {
+      "titolo": "Luke Thomas & The Swing Cats: Live in Cork on Virgin Media Four HD: full details and when it's on",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMzVPSFdyMWFfSFI5VURPTThaMmFZeFp2dWJHMTlEUGoxWkZSYWRPUzF2R1VNVDZQWS0tLS1nZFNqX2pYeDV3WE85dUlmUm83eG1wemI5ay1CRkhDWnlNUXRXMXNqMUZDTFhRMTRaSmc0WnI0eUlFRUtoVmpRMWNuVWl4eGdMT3VrMVlTY2Q1dzhxMHBlOEd2ZDRYUzVLclJMd0FHUmQ1N1JYaHR3OGo3Z1hVQTNGdw?oc=5",
+      "fonte": "TVGuide.co.uk",
+      "categoria": "🇬🇧 UK & IE Free TV",
+      "canali": [
+        "Virgin Media Four"
+      ],
+      "italia": false,
+      "data_str": "02/01/2027",
+      "ora_str": "01:17",
+      "ts": 1798849026,
+      "lingua": "EN"
+    },
+    {
+      "titolo": "The Proclaimers: Live at Stirling Castle on BBC Scotland HD (Freeview): full details and when it's on",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcXBFU3d1NHVya1JzbGFERm10d0ZpVTcyN1p0LVEwY2JXNXdqZjhWSkY1RDFzQ1NENkpkcENWaDBWLUtINnFqMmVIdGVFQ21Qalg5WF92MXhnQm9GYWpIWG1qS3UxT0JMX1FOeXRwSVQ4ZjVYekQtTkpITXhDQ0wwaXZVNUR3eGpkQVJaLWRJTUF6ZnM2d0UzVDVSODZJbHhVa3J5MWJOOHlRMWpvaURnRw?oc=5",
+      "fonte": "TVGuide.co.uk",
+      "categoria": "🇬🇧 UK & IE Free TV",
+      "canali": [
+        "BBC Scotland"
+      ],
+      "italia": false,
+      "data_str": "02/01/2027",
+      "ora_str": "01:14",
+      "ts": 1798848898,
+      "lingua": "EN"
+    },
+    {
+      "titolo": "Calciomercato LIVE: tutte le trattative da Yildiz a Scamacca",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTjh4enI5VTFielg1OHhycDNTUm9kSDQtSXUySG5nckswX0dQd2VNeVJVNVJBY2JlVFQ3Q0hFUERqUUxydmRVZE5mQUNfUFFnMUYxN0dDR0gwblJJZFpBOHBhNzlIZVVleElIeVBCamdnaUl3c1JEU0s1MkdkQVRlZ3d2eWRidm14cVR3c0g0WTlHNnNVeFR5S0t6U2xONThqRFE?oc=5",
+      "fonte": "Sportitalia",
+      "categoria": "🇮🇹 Italia Free TV",
+      "canali": [
+        "Sportitalia"
+      ],
+      "italia": true,
+      "data_str": "02/01/2027",
+      "ora_str": "01:10",
+      "ts": 1798848635,
+      "lingua": "EST"
+    },
+    {
+      "titolo": "02. Jänner - Servus Sport aktuell",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE90V2R3VmgyVEY3dGd3Ny0tNXl5Z3NUQ1FNWjZNVXU4bWFlbXQ5bEtHbWtWcHRNZFFCaXdqQVVqSU1rVloxZVZMUVUtaHRPU0czbS1KN05MOFVPRDRzamdnLUo2bkoycDJJaUdWSlZNdXUtZmNsVnpPbFFSZUFVMUk?oc=5",
+      "fonte": "ServusTV On",
+      "categoria": "🇦🇹 Austria Free TV",
+      "canali": [
+        "ServusTV",
+        "ServusTV On"
+      ],
+      "italia": false,
+      "data_str": "02/01/2027",
+      "ora_str": "01:06",
+      "ts": 1798848409,
+      "lingua": "EST"
+    },
+    {
+      "titolo": "Darts-WM: Kurz nach Littlers Sieg verkündet die PDC eine erwartbare Entscheidung",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMWxsdzJ6TDFoYVR6TzJ5Zll5VktwcnF4bWpYOFJ0a1FRUXhTczZjOEZqWkdGWE1kZzkwSDBZOC0yVm5fSUNXNTd6V2VTNmRjMGttamRxR0JSZ2djTEVTZHAzMFFSbVA3TFphMGVHUldja003UnZTcUFOVjNMRWQtYXF6ZUZJNFlva1V3UXk2Y0Vtb1pqM3ExNHVNZ0E1OHV5WFdEbE5FZ19wZy1rb3F1Q2JmYmhsLUxRR3pIaQ?oc=5",
+      "fonte": "SPORT1",
+      "categoria": "🇩🇪 Germania Free TV",
+      "canali": [
+        "Sport1"
+      ],
+      "italia": false,
+      "data_str": "02/01/2027",
+      "ora_str": "00:18",
+      "ts": 1798845504,
+      "lingua": "DE"
+    },
+    {
+      "titolo": "Cade recomenda que dona da CazéTV deixe de vender direitos do Brasileirão; decisão final fica com Tribunal",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORi1zQmlRT0Y3WUZ2VlE2SGF6b2wwLWI0Tm1OdXZHMHJ4RHAzb0QzdnlrQzg5Zmk5TWRNSkVIZmNJLXVYanpFZThhTTdYcnNsMHVWbWhhMF8zMDVfbFdOdlcydmoxNVJiTm85NUlwVjNKdjBFTzlScDEyMjUzTi1tTUFSdzUtWG9WbkpyMFpncDNUSzhZV1FHSTNWQTI1aEZuWVBTM3Y0NDhUWnNTWkJ4SW05N0JlS3dVWndNcUhZQnV2ak1nWVhuNG9UQlpEUVJTbXc?oc=5",
+      "fonte": "sentidohorario.com.br",
+      "categoria": "🇧🇷 CazéTV / GE TV",
+      "canali": [
+        "CazéTV / GE TV (YT)"
+      ],
+      "italia": false,
+      "data_str": "02/01/2027",
+      "ora_str": "00:01",
+      "ts": 1798844514,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Joko & Klaas gegen ProSieben - Finale: Bekommt die deutsche Handball-Nationalmannschaft ein neues Maskottchen?",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPLTNJRXJrUy1QRFhCN0twZGM0TFliT1JGUzFFVThHYnpZOFBydHlMQkxISENra2o1YXIzNk5OZUw5NnpNaDgxZXF0a0lOUDRaM1hHLUtwS015Z19Vc0hrdWhqVEZxajFIRzlLSDFfSFRqSUYtT05Ebng0Rngybk90cGFMVEtKakJ1aThzR2lQa2NSVFlWOGE2VVpraFJuXzhnTmRfMmM0eEJyOERNeTZkOXNsODBDa2MtanVVSGhyYU0yUWU3TEJabmVxS1I5aTh4emZwazJta0ZVX3FmMUZMTmM5TXZWNEJDelQw?oc=5",
+      "fonte": "Joyn",
+      "categoria": "🇩🇪 Germania Free TV",
+      "canali": [
+        "ProSieben"
+      ],
+      "italia": false,
+      "data_str": "01/01/2027",
+      "ora_str": "23:55",
+      "ts": 1798844159,
+      "lingua": "DE"
+    },
+    {
+      "titolo": "sport 69m Sezon 3, Magazyn \"3. seria\" po konkursie 75. Turnieju Czterech Skoczni w Oberstdorfie",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNk5KSXM1eFc2R0dhM1JLQzdPa0FRbEZYaHFvaGNkX0hpRFVBcEZ3TnZpVjBWRlVXb2JXMkhPaFJqdzVicTdpcXRqNHVXSmszMDlrTDdMWGlmcGpzQ05ZVGQ5VFlyUlI0aVc0RjFOZGFOaFdna1BIM3JjSUhVeFlVYjlZb3hBeFpSNFhxMHpJNjN4bXl1?oc=5",
+      "fonte": "TVP VOD",
+      "categoria": "🇵🇱 Est Europa Free TV",
+      "canali": [
+        "TVP VOD"
+      ],
+      "italia": false,
+      "data_str": "01/01/2027",
+      "ora_str": "23:42",
+      "ts": 1798843378,
+      "lingua": "EST"
+    },
+    {
+      "titolo": "CBC Sports Primetime: FIS Alpine Skiing World Cup - Men's Giant Slalom - Kranjska Gora",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rZGhqUWl4cjhYZHB4Z01JdkhTLWM4YXJNLXl2QmdITlRuNE44X1QwRW10aFZDYlB5THJmTkhGWkpHUUVVWWIyYXA5c0RlWFdDTHdwN1F0b1pXUQ?oc=5",
+      "fonte": "CBC",
+      "categoria": "🇨🇦 USA & CA FAST Free",
+      "canali": [
+        "CBC",
+        "CBC Sports"
+      ],
+      "italia": true,
+      "data_str": "01/01/2027",
+      "ora_str": "23:33",
+      "ts": 1798842823,
+      "lingua": "EST"
+    },
+    {
+      "titolo": "The Highest Stadium In America",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBVeFpOWDV6VnJ3Ym45TjA3LVd4LUFQX2RXaTBoOXRJdm5QRWxUdWxGdzJ4QzZoOFFuTWhyaXNVRWlnSXJ5UkFEMVB6RWFuMzdXTUtmQV93SVlxUnJfbGluY3RwTWg3dktLVGozUTJqcUh1MTRoT3YtaA?oc=5",
+      "fonte": "WorldAtlas",
+      "categoria": "🇺🇸 USA & CA FAST Free",
+      "canali": [
+        "Stadium"
+      ],
+      "italia": false,
+      "data_str": "01/01/2027",
+      "ora_str": "23:30",
+      "ts": 1798842600,
+      "lingua": "EN"
+    },
+    {
+      "titolo": "Darts-WM: Luke Littler im Halbfinale! Gigantenduell perfekt",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPd3lMOGhYQlRwRkF6cEx4TzJKNzUxTGo3em1oN1IxTExvanEwb2lWV2ZNZkVuWXZJb1FEUF9RQVZxNjIxZjRtbTE2cjBLSDItdHpReEFnVU9QYlhWNWowX1BvY2NWV1dOTF9kaDM3UWR5TU5LRkFEQjVYRTc3ZmtDVFE2SXdtMVFYVU1mcGt2UjhGZFB0NTU0TURkVGpkYkxfSXlrYV9RdlNDSTZtOUR0em1DWTVTQndSMHBmZ2lkWmFSemty?oc=5",
+      "fonte": "SPORT1",
+      "categoria": "🇩🇪 Germania Free TV",
+      "canali": [
+        "Sport1"
+      ],
+      "italia": false,
+      "data_str": "01/01/2027",
+      "ora_str": "23:26",
+      "ts": 1798842360,
+      "lingua": "DE"
+    },
+    {
+      "titolo": "Which Wallace and Gromit was on BBC One today? Vengeance Most Fowl, and where to watch it again",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcHdyWmJLV19HUDd0MFZHdk9NNEg3Z05lbHNtVFFiWXl2eDA1WTk1clpVMDN6S1RLa3VmNVlkVnZmOVE4RlY2dzZIbXBtLUFmQUplMk42OEFSNzl1OE9vZGI5cDZTN2JYN19mZENsSl82dld5MVliaDdUaFVWT0tJLTEwV3I0a0lRdzFEZ25uTFZMYUFpdkFtTWNCdmc3c2pyWm5XVnFvTTBUbUUxRGM2cnQxZw?oc=5",
+      "fonte": "Nacionale",
+      "categoria": "🇬🇧 UK & IE Free TV",
+      "canali": [
+        "BBC One"
+      ],
+      "italia": false,
+      "data_str": "01/01/2027",
+      "ora_str": "23:23",
+      "ts": 1798842195,
+      "lingua": "EN"
+    },
+    {
+      "titolo": "Watch 9News Latest Stories - Season 2027 - Reports of thousands of violations",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNajNnbnd4c0oxdW9ycWpIUWpjM2tvWG9MYlV6NnNNeURzV1NmaHp1dS1oZl9RVjdjSXdfMVVSN204R3A5YmRNeXp0Q2lqeGxJMVdnX1A4alY3NTZJN2JGV0tFSkZQOGpHRS1vdnZKbHU1cFlrRGVWNTc2VFkyOEtLMU9DUzdEaFU3WHNBRA?oc=5",
+      "fonte": "9Now",
+      "categoria": "🇦🇺 Oceania Free TV",
+      "canali": [
+        "9Now"
+      ],
+      "italia": false,
+      "data_str": "01/01/2027",
+      "ora_str": "23:19",
+      "ts": 1798841940,
+      "lingua": "EN"
+    },
     {
       "titolo": "Program Pro Arena HD",
       "titolo_orig": "",
@@ -35,6 +472,38 @@
       "lingua": "EN"
     },
     {
+      "titolo": "I går · Blodig nyttårsdag",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBZWGFVMnFmeGQ5ckxvdWZpMmhfU2NVT2dVNk8zMEYzTzBoc2ZGOWFBNzY0akhWbkJyMjA1cF9PN2dZWTRQS3F3Nzk0S084LThqSXJlb183a3ZmSkpabEktMzhXVXZHUQ?oc=5",
+      "fonte": "NRK TV",
+      "categoria": "🇳🇴 Nordici Free TV",
+      "canali": [
+        "NRK TV"
+      ],
+      "italia": false,
+      "data_str": "01/01/2027",
+      "ora_str": "23:01",
+      "ts": 1798840897,
+      "lingua": "EST"
+    },
+    {
+      "titolo": "Sprint kvinner - NRK TV",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1YVTR4bHZhb0dQcXI1aF9wZXNuZ0Qza3ZVOWpUc20zSnR6UlRIWG40N0xSVi1pQ1ZCNTZmMlVkSW1xSllyc0JudWZxUEY4Q1pDQ1FWV0hPQ3RiRHZ4Y3RselRfeXA5dmhvdU9MRGNfN2M1aVhSR2c?oc=5",
+      "fonte": "NRK TV",
+      "categoria": "🇳🇴 Nordici Free TV",
+      "canali": [
+        "NRK TV"
+      ],
+      "italia": false,
+      "data_str": "01/01/2027",
+      "ora_str": "22:57",
+      "ts": 1798840622,
+      "lingua": "EST"
+    },
+    {
       "titolo": "Beaver Stadium renovation: Penn State shows what the final product will look like in 4-minute, 9-second video",
       "titolo_orig": "",
       "riassunto": "",
@@ -51,19 +520,37 @@
       "lingua": "EN"
     },
     {
-      "titolo": "'Indiana Jones' y 'Todos están bien', entre los estrenos que llegan esta semana a RTVE Play",
+      "titolo": "Boomers uitgezonden op NPO 1 tijdens nieuwjaarsdag",
       "titolo_orig": "",
       "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeXdkWG1faHdCbkdIamNGQmNjSEZpcEFOTzlxZFF5MlkyR19aUk81ejFEVThia0ZMN2V6R2tqMlFsb01iY1FTV19aTC1Va21VdFFONHZ6bXVsaTFCaUFmWnJsZ3Ixc1NmZThMcFk3ZWhkekFaMkVIZV9jcWFOZHhGU1dwbmNhZ3I1YWRZY0pKNnBXOFU3bEhrWF9ocjM5WmJhakF5NXRheFp3UQ?oc=5",
-      "fonte": "RTVE.es",
-      "categoria": "🇪🇸 Spagna Free TV",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeEc1ajBXU2U5NHJteHNvWnI1U3I4T2hqUjV2UFc4d3BINGJENWpKdEJvOTM2ejY0ektQci1YTm5XdVBTRGtpT29pektyODNWNkxITjdsVl92ejQyWHVGSlNGWm9RZlZxMEJXXzFNQ25KeHdSbEM5SDZOamxrZHhjdEFMSmtoZnc1YklqdDY2azBwam9h?oc=5",
+      "fonte": "Head Topics",
+      "categoria": "🇳🇱 Benelux Free TV",
       "canali": [
-        "RTVE Play"
+        "NPO 1"
+      ],
+      "italia": false,
+      "data_str": "01/01/2027",
+      "ora_str": "22:37",
+      "ts": 1798839420,
+      "lingua": "EST"
+    },
+    {
+      "titolo": "Watch Bundesliga Live",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWnJwRVk3V3QyR1dqckVMVlk1UF82eVBodWRnU0Fwd0l5NzVocG5VM2ZGYWM3RUJ1WHVDc2IzZEhYMVdVem1pU3pIRldxM0xtWkhQYjUxVWpRQWFUS1NYTTFqSDNYTVJndzk0R0hZcUtPc28tR2Q2SG5yMG91bWlUc3ZFd25URzlfenpPTEstd2hjclZBRUNGcXhrZ2tXc1JvSHV2NDJtVEJlNVZzVUJDb0FHNnpnZnAxR1ZTVDYxZTd1Ui02ckhsaElKXzFLdTQ?oc=5",
+      "fonte": "Kayo Sports",
+      "categoria": "🇬🇧 UK & IE Free TV",
+      "canali": [
+        "Bundesliga (YouTube UK)",
+        "Bundesliga (YouTube IE)",
+        "Bundesliga (YouTube MM)"
       ],
       "italia": false,
       "data_str": "01/01/2027",
       "ora_str": "22:31",
-      "ts": 1798839063,
+      "ts": 1798839071,
       "lingua": "EST"
     },
     {
@@ -83,19 +570,35 @@
       "lingua": "EST"
     },
     {
-      "titolo": "Il la demande en mariage en direct sur France 2 sous les yeux de Stéphane Bern, ému par la scène",
+      "titolo": "Sport Jahresrückblick 2026",
       "titolo_orig": "",
       "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOS2ZoclB4RjdLUTZFMWdkSXBCT2ZwYlQyRDBGMWtRMHJfQUp0T3NFMzhoclhJZHJ4bUo3RFJJY2ZBOFVxbzFTb0ZteTVqcFNwMWNyVmN1aG5kOFZhYzVGOVJobUhra01Uby1VaVhDb21UT09Ub3FLeV8tS3lzZ2t1bzNiS01VOXZuWlZJNzlSWmEycXc2WWdMYkRxMEw?oc=5",
-      "fonte": "Head Topics",
-      "categoria": "🇫🇷 Francia Free TV",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5FOGw2UTRrNHRKMERoMkpNRjQzN3RVRW9NeEpXTll2MWdOQXZkdHViWW1WVDFQWk5vZlFlTnFXTjNockxjQzVaNk1IWldPcDNqMHo5ZVo5VmlEQTg4WVpoaml1cjlfeXhHbktSRg?oc=5",
+      "fonte": "ORF ON",
+      "categoria": "🇦🇹 Austria Free TV",
       "canali": [
-        "France 2"
+        "ORF ON"
       ],
       "italia": false,
       "data_str": "01/01/2027",
-      "ora_str": "22:23",
-      "ts": 1798838580,
+      "ora_str": "22:29",
+      "ts": 1798838998,
+      "lingua": "EST"
+    },
+    {
+      "titolo": "La Ligue 1 version beIN, le développement de RMC Sport, les droits de la Premier League, Roland-Garros... tous les enjeux médias de 2027",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOX2t6WUdrVzQydXd6aE1jR0dFc1VPT1g0UEh4OGp1VlM3NF9OMEYtQkx0VTRoZktxWHlEckVodkktLWlYZUtfanJZdnc4ZU1jYTF4US1JTlQ5azBZRmhzNGlmZ05RV1BrQ25rYTNxMnZqX0pCZVhyQ2tsVVhlOHVxV05hbllqRE9wRTVhZHExM000Rk9DM2VhUjFVRk5BcXAxalRwZXZHaUVkRDgwNVh0RjhibktTMmlCOWhjVGpHMkpiRmF4VFRibHRXa2hWUXlFLV9JczhlTmljYWw0YjlBSDdCME03dGRpWGRjbnZfTG5tdEtEd0JjU2RxTFFrWktkMHQ4QzNhTjlNZw?oc=5",
+      "fonte": "L'Équipe",
+      "categoria": "🇫🇷 Francia Free TV",
+      "canali": [
+        "L'Équipe"
+      ],
+      "italia": false,
+      "data_str": "01/01/2027",
+      "ora_str": "22:26",
+      "ts": 1798838808,
       "lingua": "FR"
     },
     {
@@ -115,19 +618,51 @@
       "lingua": "IT"
     },
     {
-      "titolo": "L'orchestra stonata",
+      "titolo": "Cuatro clubes estrenarán técnico y uno más está en veremos",
       "titolo_orig": "",
       "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNM2xYUlVBdnJxNW9EZUVldFVlYWFCdnZZR3kyOUxCRk83RGhSX2JzdEg2VEU4MG9GUGdic2NyN1lQM0pVM3RiSTNCMlcxaF84aTMtWFhQM2UzN2NZUmUyWE9FTWR1cG9NdTJsZ3FPVl9HbjNQTEdRbXpIeC1qcVZqaDVyaklnNkFvR0dhWkFhbEhXYjFNb2JRd29zcnc?oc=5",
-      "fonte": "RaiPlay",
-      "categoria": "🇮🇹 Italia Free TV",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUmc2VWJzb1VhY29qX3ZfS2hENi0ybVQzbG5yb0k1Mk9MMDJjSWdnSnhOVWRvRk5QaGU4NWY2Nk8yYnlUSDE5MDhRVjdBVzd5ZFNOWEIybzlsRmxUdmFfOHRJSWViMmtvWUlsWjlrUmxZdE1WRkRjZG9GUk1fd1NFSUoyTk15MmF5TkZKazh5WQ?oc=5",
+      "fonte": "CR Hoy",
+      "categoria": "🇪🇸 Spagna Free TV",
       "canali": [
-        "RaiPlay"
+        "Cuatro"
       ],
-      "italia": true,
+      "italia": false,
       "data_str": "01/01/2027",
-      "ora_str": "22:13",
-      "ts": 1798837998,
+      "ora_str": "22:04",
+      "ts": 1798837463,
+      "lingua": "EST"
+    },
+    {
+      "titolo": "« Les boules de Noël » sur TMC: Kad Merad et Valérie Bonneton mènent le casting",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPY0o2MHlEdlBWUTMwRXN5TGcyejU3dWR0ZzFZRmQ3eGFUSGhXZ1VwZk1lazMzeU0zNU05UjZBekc1Vkk2bUJIMWIySmZRQnR0b1lvdjRKdGc1eGJ3VkdXR29XdDlHMERjLXVTZElRRG9QazBXSE9SUGdhNFNJcFowaFZEVDF0N0otSkZNcHBKaHJaTGVNZnlYejJPTGtyVVdQWHFj?oc=5",
+      "fonte": "Stéphane Larue News",
+      "categoria": "🇫🇷 Francia Free TV",
+      "canali": [
+        "TMC"
+      ],
+      "italia": false,
+      "data_str": "01/01/2027",
+      "ora_str": "21:55",
+      "ts": 1798836900,
+      "lingua": "FR"
+    },
+    {
+      "titolo": "El ridículo de Antena 3 y la falta de ideas en la Nochevieja televisiva",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMmFZaWxKTU9JTndjWHdCM1pwVnZDcFU2bFdObVIyeVpObF8wN0ZYUVh0bktETVBmR3pGdnR4TUJackNqOW1qTXJUZG1PX2NrUk44MnlqWnBhMWRvb1Awb3I3Y1FDUHlhakRTUnhjaHoyQU9zMzV3bjRGcUlyVVQ1NGVlWjJPREIyQXZKZVBfODBNcGgxV1MySHY3ZTdZcHRMcDJGUUIydHk5YXhzYjFoTmt0OHZvUlR5UUdwVV81enhBYW03OVNJb2doZlh5a1dtbzE5dllCQ1MtSDRaZEHSAeMBQVVfeXFMTzFaTEx3Sy1kZjNqdUh6clprWG9IR19FZEZYWTRUc25Dc2NEaDZfWEtnSVE4MTM4LVBoNERxN3JhOEJmMnQyUTE5M3VoeWRGM0dyNnB1QWk4VHhkay1vUlU5SlAxbUx0X2wxc21LdlpCWTktZW05Zk50aGx1NDJMeUlhTEJLUHAxRFVxX2c4c2paZGdCT2J0R1p0WU5qdXZ3dC1Ib3AxN2tDMzNMNVlZQTJNRTRzWU8xeGlueTN3TDFCdVBuOFd2bHJRdC0wQWFwelA4TFpsdXZ3eDlhNGRaNTdJWnc?oc=5",
+      "fonte": "HuelvaHoy",
+      "categoria": "🇪🇸 Spagna Free TV",
+      "canali": [
+        "Antena 3"
+      ],
+      "italia": false,
+      "data_str": "01/01/2027",
+      "ora_str": "21:47",
+      "ts": 1798836476,
       "lingua": "EST"
     },
     {
@@ -180,28 +715,10 @@
       "lingua": "DE"
     },
     {
-      "titolo": "Karlsruhe confirm trial for veteran Bundesliga striker Ihlas Bebou (32)",
+      "titolo": "Esclusiva Pedullà: Yildiz, contatto PSG tra stasera e domani. La Juve chiede 100 milioni",
       "titolo_orig": "",
       "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBvdjRIM1NGZnNNS1ZzV0hxdDIzWXlaWVJCcExNSjJLSURIT0RtUEY4YXd3UVR2OFVnOGp3YnRnaWJtLVR4SWNHcXl1Y19tOFBCamctSlE4MDc1TmNYdVlWSjNZWkowaUQxMWV5WnAtTUpNTkRkLXUxbS1FQVI?oc=5",
-      "fonte": "Get German Football News",
-      "categoria": "🇬🇧 UK & IE Free TV",
-      "canali": [
-        "Bundesliga (YouTube UK)",
-        "Bundesliga (YouTube IE)",
-        "Bundesliga (YouTube MM)"
-      ],
-      "italia": false,
-      "data_str": "01/01/2027",
-      "ora_str": "21:26",
-      "ts": 1798835162,
-      "lingua": "EST"
-    },
-    {
-      "titolo": "Calciomercato Parma, Longari: Colpani in definizione, può diventare gialloblu già la prossima settimana. Stasera arrivano Zanotti e Zwarts",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQMzhEOUZ1bXBSSUhnWlg5bmw0UkZrVy1lZW1CeDZianhSTk92ME10STVuZzBzTGFZa3kza2NXcHBPTmRQTjhhbzZpeEpQRnJCQmZQYzdZY09GTF9NTVlOYS12c24yV3kxYnUxVGRHOHRzaHNUZmg3U2VKVG8zc2ZycUlkQnR3b0dJZDJQUzM5YjFaRzN0V3VZakpFX3pXQnNNVGROODg2TFVHLXVvZWFfU0RrOWQzdjlqazlhdWsxQnhuMkF2Y2FId3lNZlNoMmRvYlNORklFc3FDVUtiYjBJWVo3U0xWVENUOW16eTNKZVZtcGk4ejc2OTFaM2F3aHFzcFhN?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOT0FoNWZIamxtMXdqMzVYTlROTWUwd3IwWGJnRkpMeDdsc1A5OF9zN3dodF9ndUhPaUxzQ3FMdjY1RjBVVEsyc0tuZ0FFSkFhOVRRRXFtS1ZJUTRobzNGTkE5T2hXYk9Fdkl5ZVU1NG5sazBIWUFCQ2xfcml5REV3VUl6ZkdoanBhblZRbWllb1ZHT1BVaFdDLVJrekVjb3plZEp3dDlyel83Qm1yMkF2Yy1KYzM4V2sxSmZpenJyZTFydw?oc=5",
       "fonte": "Sportitalia",
       "categoria": "🇮🇹 Italia Free TV",
       "canali": [
@@ -209,303 +726,9 @@
       ],
       "italia": true,
       "data_str": "01/01/2027",
-      "ora_str": "21:15",
-      "ts": 1798834500,
-      "lingua": "EN"
-    },
-    {
-      "titolo": "Davie Selke returns to Bundesliga with Union Berlin",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYnE4S1hndHktNWVyeTZEeUtYZC1oWVI5TlJBbGtpYnh4VnkydTRqdFdmSjkydTBfREIyUVVoOUxIcU1sSjZ6ekdvY29aejNDV3ZmTEdSQ0txMl9DWnR4NFdER0ZVdG5WZ19aM3BBWGRDM2plZWh6S1ZnOWtzaDV2ZkdTZXNYTWp5akN5RWpTTnJRZDVmbDFlSXgwQ0hsRFlUblhPZGlRMjJyQkp0aXJkNzNXMXVnRGww?oc=5",
-      "fonte": "KarloBag.eu",
-      "categoria": "🇬🇧 UK & IE Free TV",
-      "canali": [
-        "Bundesliga (YouTube UK)",
-        "Bundesliga (YouTube IE)",
-        "Bundesliga (YouTube MM)"
-      ],
-      "italia": false,
-      "data_str": "01/01/2027",
-      "ora_str": "21:05",
-      "ts": 1798833900,
-      "lingua": "EN"
-    },
-    {
-      "titolo": "Tea with Judi Dench: Kenneth Branagh",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBwa1FCNEtJMU1SUDBnUnVIWldzeHdINlVHSmxPZFJMeXVlbWh1R0Z0WkdQdDgzZVdHZHo4Ml9ueWZkbnBYbjdibFV3REZfa3h4b1lGNk43MVdSZkNQWTMzM084OC1SNXJmZ1MwWlhIMFE1a00?oc=5",
-      "fonte": "ABC iview",
-      "categoria": "🇦🇺 Oceania Free TV",
-      "canali": [
-        "ABC iview"
-      ],
-      "italia": false,
-      "data_str": "01/01/2027",
-      "ora_str": "21:03",
-      "ts": 1798833809,
-      "lingua": "EN"
-    },
-    {
-      "titolo": "Molly Meldrum: Thanks for the Music",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9CeUxQRVRoNXA4dGx1ZnVCbENvYkpOMmRKUnNnSkJwMTJIU09MWTVNRUZKVU1XZEFLTEZ1QjduM0lJbzRwM2xaUUJmMHdBN2VRYjB5Zm5PNA?oc=5",
-      "fonte": "ABC iview",
-      "categoria": "🇦🇺 Oceania Free TV",
-      "canali": [
-        "ABC iview"
-      ],
-      "italia": false,
-      "data_str": "01/01/2027",
-      "ora_str": "21:03",
-      "ts": 1798833809,
-      "lingua": "EN"
-    },
-    {
-      "titolo": "Rosca de Reyes gratis en Buenos Aires: las cuatro confiterías que participarán del evento este domingo",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPTkh5ZHFJTUU5Nk5sSU1YN2RieVEwRGdHdGtXUmV3QkZPVkdRRTlEY1BJd1dhOWoySVZLLWZ0Z1JZLUxIUkZpZnQyVEp3MjlPNWh4dFBtWklsYnVIdkY0ZDAwZUJBalIwTHZVSmxXMWtEV2FoQ3Y0MWZKNFpHR3B6ck5TQVEtRzFhX2oxOEd0Q2hZWUtDMy1CekNvOUFZMFYwckZDamxhRTR6Z1NvUmM0NXljdjA1T2Q2dnFEa21jX0QwbVpMUDhUVkZjLTgydVV3ZWt3WUQ0YjNpQWctWGc?oc=5",
-      "fonte": "Radio Mitre",
-      "categoria": "🇪🇸 Spagna Free TV",
-      "canali": [
-        "Cuatro"
-      ],
-      "italia": false,
-      "data_str": "01/01/2027",
-      "ora_str": "20:56",
-      "ts": 1798833403,
-      "lingua": "ES"
-    },
-    {
-      "titolo": "The Hot Spot starring Jennifer Connelly is coming to Plex for free",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcTFBamRoY3BDeHI3VVVxWjRuMkoyc3czaURVdFVRU09sU1NhTU5VOEFBRjBtdGJGbnowNTN3alNFNTdWMGJ2RkJtSXAwVWt1VF9tSm94OGlJQUJkQk1zbGhLcm1nb3FPbDlFQjhlN3ZIeXJaX0pRWmFxaEZWdG1Va3YySmZmWXoxUXVDS3RFWGh4aDFPU2VoX2VXdnRUbzNv?oc=5",
-      "fonte": "Softonic",
-      "categoria": "🇺🇸 USA & CA FAST Free",
-      "canali": [
-        "Plex"
-      ],
-      "italia": false,
-      "data_str": "01/01/2027",
-      "ora_str": "20:52",
-      "ts": 1798833150,
-      "lingua": "EN"
-    },
-    {
-      "titolo": "À quoi ressemblera la Team France au All-Star Game?",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQcW94aWsxZjNqQTJSZXEzQkFGNDhTaTRqZ19zZGdUcFhXSmpaVUtqX1gwOE1kZmVOdWJFc2FQRVdQNVo0RHhuVXlxUVJyd2dwOURyV0NwZDhMeDVaajVIY2FHZ3ZTVFFvVHhLeFBNMU45ZkFsOWdGY2RkX3QyUno3SWhPRjBRcmdmVjB5ZzY3MWFxS0RSb294a3Y2Uk1za29yYjE2dTFiVU9mazN0VE5aWmRkanpTSVF1ZkxsQ0tjcFJOM0ZxeFVXLXRBeXdCYW5uSWc3a0VjbkpPNklaQVdNeHVLMGJycEVWRmJVWndaek1mWkx4NmxmNjFkM1lvdDlYUU4wc042SUZzaFV4eUY0d1hR?oc=5",
-      "fonte": "L'Équipe",
-      "categoria": "🇫🇷 Francia Free TV",
-      "canali": [
-        "L'Équipe"
-      ],
-      "italia": false,
-      "data_str": "01/01/2027",
-      "ora_str": "20:49",
-      "ts": 1798832964,
-      "lingua": "EN"
-    },
-    {
-      "titolo": "La Rochelle - Pau, Top 14 2026-2027, match en direct le 02-01-2027",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYUlqcm5UTUlfbVlfTGVLb19XNTU3RXIyNEI4MkxycmZsRmkxd3Q1Z3o1MHhOUnBKaDFhYnRoSDNHaTFfSXNTR0h2Z1BUYjZENlpGTDYtSEZadUQtZG5tUEJtY2dwYkViNm9jejFHeVdJeWNFMXV1bnJ6bjRuZG03cXd2WWQ2YnRYRm8tOXpB?oc=5",
-      "fonte": "L'Équipe",
-      "categoria": "🇫🇷 Francia Free TV",
-      "canali": [
-        "L'Équipe"
-      ],
-      "italia": false,
-      "data_str": "01/01/2027",
-      "ora_str": "20:48",
-      "ts": 1798832915,
-      "lingua": "EST"
-    },
-    {
-      "titolo": "United Cup, Cobolli: “Italia affiatata, indossare questa maglia è speciale”",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPV3FmZktfQmc3dWxFemhOUFpSTm9UMEV3clhPTU4tZHAxYlNaRHJFVVJHQ25UbjJ4M21IWUNwM1d2a2tsUHJsT0FMR25BS0FNVDEwVkFrTVR1MHlSSzk4TUR1TFBDWlVYNTFlTmJYYlVHRlBVbldTVXN5MjNQWVVLdW82RkdFaDY3dndzTDZKd2lGWnV0S1R3WGY0OHRpMUs5UnRtSk5wYmdLTWxDd1VmeA?oc=5",
-      "fonte": "SportFace",
-      "categoria": "🇮🇹 Italia Free TV",
-      "canali": [
-        "Sportface TV"
-      ],
-      "italia": true,
-      "data_str": "01/01/2027",
-      "ora_str": "20:45",
-      "ts": 1798832715,
-      "lingua": "EST"
-    },
-    {
-      "titolo": "Brisante Selke-Rückkehr in die Bundesliga: Union Berlin holt Ex-Herthaner",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRU1EU3VBQ1lwTzh1YlBNMjhxbGwzR0RBUFBPNjl5Z05YT0l6d2dvMUNvUzl2UVM4RGxEcGkxWGdzajZqc3diRi03QlF3YlBhcFNWXzJjdVZpUkdLSzJtQllvc1VwUnoyc3JOSjhacUZoeFE4RWVobVdZVWFrQ1NQd2pqSjUxQVFlNU43NnRkamwzUjI5czg2QWJ2N2J5WjZTbnlaWXZfRFhKN1h5TDN4eTZMVW11UHdLaTNTS3RpdExfZ3IwT3lJ?oc=5",
-      "fonte": "SPORT1",
-      "categoria": "🇩🇪 Germania Free TV",
-      "canali": [
-        "Sport1",
-        "Bundesliga (YouTube UK)",
-        "Bundesliga (YouTube IE)",
-        "Bundesliga (YouTube MM)"
-      ],
-      "italia": false,
-      "data_str": "01/01/2027",
-      "ora_str": "20:40",
-      "ts": 1798832400,
-      "lingua": "DE"
-    },
-    {
-      "titolo": "The Flintstones Remains on Tubi After Expiration Warning Quietly Disappears",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdU5MUHVHdGJvSENUM0NJVmZVUnFiTzE2NHkyb1JZVzBsb1F5MGlncTIyZkZ5WjdqeTJuYkN0VFppSTF4Zmt1YVdZeDJpQjRFWFNpbHBwbVB3UElJa0tHSzZOUld2SF9BczRORkFTU1EyNDk2M3NSNHcya1pwTVFGUFVva1Q1d09zN1dJc1dVaXp3U1pzUUg0VG9ETlVaTGVIbjlyNjBvRdIBrwFBVV95cUxQQmVfa0hnQWNWX3I5MkJuUUZ3M3BsNUpSTTlXSTJ0S2JNNV9Mb1BDWDZlbHNqNFN5ekdVcGhwSmFOeEZaV1FfWEl6SHVKU3pRZTJJNzNKM3YtTXkwYnhNZVpfSFdVS3NNckQxYWcxRDVoSlRRRHpmeTZNQTZrdXhka1ByQTlfd0s4aHMyMEtwS1RXZkVQa1dxLXlNVnc1Nld1ZXhuaEJFVVlSS0duY25Z?oc=5",
-      "fonte": "| Cord Cutters News",
-      "categoria": "🇺🇸 USA & CA FAST Free",
-      "canali": [
-        "Tubi (FOX FAST)"
-      ],
-      "italia": false,
-      "data_str": "01/01/2027",
-      "ora_str": "20:30",
-      "ts": 1798831847,
-      "lingua": "EN"
-    },
-    {
-      "titolo": "Reinbacher trifft erstmals in der NHL",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOU0diUHRTaE0xN0VoVDhNLUpqcG9mbHF4Tkt4dWpCckpMaVB2ek1MdTNDZjJSRm5VLVY5dVNkX0Q0SlJfZDZHQ3ozNDlHNkM3Q2M1RGg5c0NlRnV3bFZxNUtSdHRoa0pvY210OS1UdE9oOEdla2hSX1VqWGdzb2wtdWdjVkdJUQ?oc=5",
-      "fonte": "ORF ON",
-      "categoria": "🇦🇹 Austria Free TV",
-      "canali": [
-        "ORF ON"
-      ],
-      "italia": false,
-      "data_str": "01/01/2027",
-      "ora_str": "20:15",
-      "ts": 1798830958,
-      "lingua": "EN"
-    },
-    {
-      "titolo": "Deschwanden holt Garmisch-Sieg bei Tournee",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPb3NyS1dhbUc3Y01ISjhWNGZIVVJMQ3ZPV1I4YW1rYzQ0Mzh5LURXNUE0SUdTX2FnYWhzX3hTSy1RLVpxSl9pVWFqc2N2eHdjb2pqZHMwSVhBTDM5aTdaZXN1cWdRM3BOak56MFZQVVJvYUxXSklRSV9WRHBzTXVRNEdYQUVwRmZ3cGdRMA?oc=5",
-      "fonte": "ORF ON",
-      "categoria": "🇦🇹 Austria Free TV",
-      "canali": [
-        "ORF ON"
-      ],
-      "italia": false,
-      "data_str": "01/01/2027",
-      "ora_str": "20:15",
-      "ts": 1798830958,
-      "lingua": "EST"
-    },
-    {
-      "titolo": "\"C’est extraordinaire!\": Stéphane Bern gagné par l’émotion face à une scène inattendue lors du réveillon sur France 2",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPb21WMkQtQUxEQmJrcVN6VXBZTTI5RVlqU1FBYXppWENiYzdZU0syNmpYemRSQnpwREMzZXBGVXloWUxtd2U3empYbTNjRXJqWElQTFMycEVXaWVLeWhXLWFsYUJrbk50YjkyR1VVOVU1TEFwbktGcjBISTNvNk1NbVZCellGcktMRTJmcjg5RnNNNmJORVhDa09XNlVCUUIwdWhYcy15cVpjWjMxSkJ6akVFZTdQWllDMm9scGNFWjh0VE1QWmZyRUgtZlpLQnlaZnppOWxVaEhjY2oxZFY0NzNwX3dzZw?oc=5",
-      "fonte": "Télé Star",
-      "categoria": "🇫🇷 Francia Free TV",
-      "canali": [
-        "France 2"
-      ],
-      "italia": false,
-      "data_str": "01/01/2027",
-      "ora_str": "20:00",
-      "ts": 1798830027,
-      "lingua": "EST"
-    },
-    {
-      "titolo": "Idrettsgalla: Før Idrettsgallaen",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9xTjRFOTZVN2Zaam5wdEZzQ2l4ckFYZFRxdWV5amthTVlXSEJuUGdRWTBMbENmRVEtWHBxUThOR3ZaUDVKc292TnVnNnR0YTBoZGxCV3FhRXNrWEZKcXV2VDZtYVA2aUJ0N0wwLWhZUWVKVTA3UHBDOA?oc=5",
-      "fonte": "NRK TV",
-      "categoria": "🇳🇴 Nordici Free TV",
-      "canali": [
-        "NRK TV"
-      ],
-      "italia": false,
-      "data_str": "01/01/2027",
-      "ora_str": "19:56",
-      "ts": 1798829809,
-      "lingua": "EST"
-    },
-    {
-      "titolo": "United Cup: Bencic e Paul lanciano la Svizzera, Polonia ko 2-1",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOTFwLXRyOVBGRFNSXzZUWXE5bE92a1MtS2lnNmItVEVHNTRrVWtpMm0yWGFzRmZoSklIb0NyYXd6TWpnSEYwTmNYbDF1WWlMUm5kNl9PYVZNR0ZTZW1pbDBGVmxJeVI2NTh4Q0Q1b2hHUURaS0lyWVpRd0JSdzZiTk8tYkp6NlpGOW53bF9IMA?oc=5",
-      "fonte": "SuperTennis",
-      "categoria": "🇮🇹 Italia Free TV",
-      "canali": [
-        "SuperTennis"
-      ],
-      "italia": true,
-      "data_str": "01/01/2027",
-      "ora_str": "19:42",
-      "ts": 1798828956,
-      "lingua": "EST"
-    },
-    {
-      "titolo": "Cyril Hanouna: après son carton sur M6, une nouvelle émission en direct dès janvier 2027",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNN3FlczZJelJIRmxuQzNwcDFFd0trMEhCVGR2UGRYckxMdmtKTWJrcm91MnVNeTdTNDJwTzNNMWZqaDUxT2VPUGZZZ3ljZGJIT3VKTVB6dTNpd0liUzJibE5MMjBkeE52N1M0OU1jX2hSajF1dTUtVkZvVW9GSzY1WmJ6NnV1UGFmYU5yOXltNDBPWU93OFRpWkQydHptSmRUR1p6TWt6NzlmRnBWWGliQjEyWFFjRTFwdGhIQ1d6RjMwVGlzbWtucA?oc=5",
-      "fonte": "Toutelatele",
-      "categoria": "🇫🇷 Francia Free TV",
-      "canali": [
-        "M6"
-      ],
-      "italia": false,
-      "data_str": "01/01/2027",
-      "ora_str": "19:25",
-      "ts": 1798827900,
-      "lingua": "FR"
-    },
-    {
-      "titolo": "01. Jänner - Servus Sport aktuell",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBfMUJ0QmtOanlTQUlVTENLeVZKa1NyMHZEY2hHcHNsYXhGSDdSbTgzREliM2ZhT2swZDNEalhNd2lMQ3ZLUWJVZGhCaTVwME9mV21VWV92Uk0tUkZESXV3UTc0T0tpS29FSFY3SElXZjVId3ZhMUZfeHJhdW5NbHc?oc=5",
-      "fonte": "ServusTV On",
-      "categoria": "🇦🇹 Austria Free TV",
-      "canali": [
-        "ServusTV",
-        "ServusTV On"
-      ],
-      "italia": false,
-      "data_str": "01/01/2027",
-      "ora_str": "19:19",
-      "ts": 1798827570,
-      "lingua": "EST"
-    },
-    {
-      "titolo": "Το δωρεάν Netflix της Ελλάδας (Ertflix) και το SporFM TV και άλλες δωρεάν λύσεις δημιουργούν ένα πολύ ιδανικό πακέτο",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcXVKNDZjbzBaamRRZHNYdmY1WjFKWDdIR2cyTUxqU3RKRXhjMFhMMllpbTN6clNXZ3B2OWtOVkl2WjhxbGNOeHBzaEhVa0diOFhTeWtKeEVsRUNjNUNNNWNyeVQ4MjZMaC05Vm5nM0hmSFl6ZzJWeVZmUEViQmwtdWlSdkVKNEk3TTFEQTBabVdxamNzdVNJNTNuMzJuc1JGS1Y4cFk0blRnSlNzNFBKRkhfZ2pPaWdaeklRdkRGcVNONmJad0FBOVFSN09lODEzVm4xcg?oc=5",
-      "fonte": "Techmaniacs.gr",
-      "categoria": "🇬🇷 Grecia Free TV",
-      "canali": [
-        "ERTFLIX"
-      ],
-      "italia": false,
-      "data_str": "01/01/2027",
-      "ora_str": "19:12",
-      "ts": 1798827144,
-      "lingua": "EST"
+      "ora_str": "19:58",
+      "ts": 1798829883,
+      "lingua": "IT"
     },
     {
       "titolo": "ASSE: un club de Premier League surveille toujours Zuriko Davitashvili",
@@ -524,137 +747,6 @@
       "lingua": "FR"
     },
     {
-      "titolo": "Talk: Sparen am falschen Ort beim Sport - Ist der Nachwuchs in Gefahr?",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMC1JbngzcnlSX3Jvb3ZqQVFvblNpX1d2WnhIbFUyWlNpQm9GMzh2S3psMm5tQTF2LW4zeV9CTzhYbUExY21NR01yMVhTRHdMeFBuX1c5R0M2U085dXI5LXB0RkNRUnVyVUJoVUV0N21NQUl4amIxM1M3SUtJX2VnZnJlVE5UTHUxQnU4NU9LTDZGVEN2czhpQ1luZldISXZP?oc=5",
-      "fonte": "ORF ON",
-      "categoria": "🇦🇹 Austria Free TV",
-      "canali": [
-        "ORF ON"
-      ],
-      "italia": false,
-      "data_str": "01/01/2027",
-      "ora_str": "19:02",
-      "ts": 1798826551,
-      "lingua": "EN"
-    },
-    {
-      "titolo": "ZDF heute Sendung vom 01. Januar 2027",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSFota1BqMy1UYUh6NWswWER3Uzh4aWJERDJCdVRaZnZPWnJ4bUtrWnQ3UVd3SkdKQkp0V2U4ZGdUVnVMX3A5Y1pwUGd5N2VZSzFDRHBMQUhtOGV2X09RYW92Vm9yZVNlTXV5RXZTUnJpaDRzX0c5VDVhMlpSSmwxQi1IVFY0S1g5M0tvbW9zM3l1dw?oc=5",
-      "fonte": "ZDFheute",
-      "categoria": "🇩🇪 Germania Free TV",
-      "canali": [
-        "ZDF"
-      ],
-      "italia": false,
-      "data_str": "01/01/2027",
-      "ora_str": "19:00",
-      "ts": 1798826400,
-      "lingua": "EST"
-    },
-    {
-      "titolo": "Succes remarcabil de Revelion: TVR 1, pe locul al patrulea inclusiv pe publicul comercial",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNWtPb0ZSVTBEN0pBWVJwOVBIZ1dyODBua21qTV9CV1pSckNxdEVlczZPWnN5SUFxcjNQb2FraHdMVFFsUUV3b1pCU3N0SE8zUUxLSnlDVU5WVkc5MFl2V0ZEWnFXM19IUHdGa0luVlNCZXBDdmQ3N2E3N3FFQkwzNi1vSVBtWDdNUVprQkJmTWJkZk5nR0I1OEVvQk1GX1BLdHZHajFuMVA1SlI1bXBaX2g5aWZuNXppTjRpbE1ZNmllY01OY0cwV3pEeUFnTVhURngwNNIB2gFBVV95cUxQT3VnUGdSRDJIZnRlUTZlUGFkSUtSeHhtRVIzdWU3am03UlFXc0x3MzY5am1laWxCX2xTQXBqUWV1SUx1endsWVQ5WDJYQ0hGdUkxb0tiazRjLTZ3bDlzXzh6eUxEcnRQaTZpNldUM0tfeVp1dExFbzVHNk13Nm9HWE5EUWM0Vnc3YjBjZEpic3FXNExKTUtWSjNyZXVGZFhlQ2N4T1dnNWJmU3h4NC01MTYxZWs4WW8xdXdNVldiRWxRTUV2VlphbmZ3Q3hTUjVScHE3eEVsM2gxdw?oc=5",
-      "fonte": "Gândul",
-      "categoria": "🇷🇴 Est Europa Free TV",
-      "canali": [
-        "TVR 1"
-      ],
-      "italia": false,
-      "data_str": "01/01/2027",
-      "ora_str": "18:57",
-      "ts": 1798826259,
-      "lingua": "EST"
-    },
-    {
-      "titolo": "Les tubes d’une vie: les plus grands hits des années 80 et 90 reviennent sur W9!",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWGZ3Y0NOTTI4anZnSFM0cWY0VUJmM1ltcVdfLXEzS01PMTIwYlhDZGRabXRFS0JaTzZsdVV6bVY4VWNRR3NxUHFvN1JVU05jTUFSdFVsTnA2czE3cHBhcjlONkN5SFVFbERBMDVacjFZemxTUEpCVzltRDdBSGZUTHJpZl80T0NTR0pQaHdCQUxYS1dYck5UQVZLUmRHTllnSjJBTmMwUGlTOUEtak5WZw?oc=5",
-      "fonte": "M6+ ACTU",
-      "categoria": "🇫🇷 Francia Free TV",
-      "canali": [
-        "M6",
-        "W9"
-      ],
-      "italia": false,
-      "data_str": "01/01/2027",
-      "ora_str": "18:49",
-      "ts": 1798825740,
-      "lingua": "FR"
-    },
-    {
-      "titolo": "Almería conquista Kansas: cuatro almerienses triunfan en el fútbol de Estados Unidos",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYkZlLXNCenlmcVo0azI2ZnVCQmxGZ19HSERzUHE3WUtOVTkwUXFYRjJZVTBIZGRUc3hjcEJzcl9GMXVJWHNwc2dfdzBPUVV2R2VUYW9lM2RCclREVWtMZlJfeDRQZUtfOTdFRXVKQV9yQW9MSXRtbXhHU0Z3TVFIRkxMdTkwNzJUV0hLaUh3a0M1QTVyNENxT1NuWDYzR3htb0ZV?oc=5",
-      "fonte": "Diario de Almería",
-      "categoria": "🇪🇸 Spagna Free TV",
-      "canali": [
-        "Cuatro"
-      ],
-      "italia": false,
-      "data_str": "01/01/2027",
-      "ora_str": "18:05",
-      "ts": 1798823144,
-      "lingua": "EST"
-    },
-    {
-      "titolo": "BFW Winter Special: Biggest Bundesliga Surprise",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPT29nZkowcjNkUnF6ZkZtUTZKTjdNYjNoS20tb0VvSnF0VUg2cDBXWkJuTGNSSHR3ZW9HTDJSWDlvVE5jM3cxRHBBX0FyNlBZTEZlLVo5bFBXcjVCU2l2TTFuRTdXMVpvU0d1OThVOWZDYmFfUVZnOVNhYnliUGpNeVdEbW9PODgtNWxDQXpVUWl6ZFpmOTVWU255UTJXMklEVE5NNVBqN0lNMGN1Y1UyQWhmMHZ5TWc?oc=5",
-      "fonte": "Bavarian Football Works",
-      "categoria": "🇬🇧 UK & IE Free TV",
-      "canali": [
-        "Bundesliga (YouTube UK)",
-        "Bundesliga (YouTube IE)",
-        "Bundesliga (YouTube MM)"
-      ],
-      "italia": false,
-      "data_str": "01/01/2027",
-      "ora_str": "18:00",
-      "ts": 1798822800,
-      "lingua": "EST"
-    },
-    {
-      "titolo": "Silvester 2026 im ZDF: Programm und Sendezeiten",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoSlZrdXpaSm5YQkJMTUpTN2NLSWJkYTJObThjd015R1B1STB5ODg5UUV1OTNpTGVOUGJMWDlaOHVFTHROaGJoMldpY0VYeUJXRFRvNndvczB3blk?oc=5",
-      "fonte": "Trendlupe",
-      "categoria": "🇩🇪 Germania Free TV",
-      "canali": [
-        "ZDF"
-      ],
-      "italia": false,
-      "data_str": "01/01/2027",
-      "ora_str": "17:59",
-      "ts": 1798822769,
-      "lingua": "DE"
-    },
-    {
-      "titolo": "Watch United Cup - Season 2027 - Poland v Switzerland: Martyna Kubka & Jan Zieliński v Belinda Bencic & Jakub Paul",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZ3N1ZlpVd2hPTW1XMkRSWnFXZjlFTWlwZ2pRYXBHZldUeTlPSEYtaUlZODNJOGZvRkVwNlIwNnRaa3VlUWlyakNseGkzMkJpQ2FXUnAzUGRpS0dMZW42Q055cWJHUWpCM1hfREs0MWpNVm9fR3pxSlNHOWpiX1hLQzk0WEp4cmNDNW1abQ?oc=5",
-      "fonte": "9Now",
-      "categoria": "🇦🇺 Oceania Free TV",
-      "canali": [
-        "9Now"
-      ],
-      "italia": false,
-      "data_str": "01/01/2027",
-      "ora_str": "17:44",
-      "ts": 1798821863,
-      "lingua": "EN"
-    },
-    {
       "titolo": "Sci freestyle, Flora Tabanelli torna in gara a Kreischberg dopo l’operazione al ginocchio: convocato anche il leader Miro",
       "titolo_orig": "",
       "riassunto": "",
@@ -669,71 +761,6 @@
       "ora_str": "17:30",
       "ts": 1798821004,
       "lingua": "IT"
-    },
-    {
-      "titolo": "Biathlon – Puchar Świata, Pokljuka – sprint mężczyzn. Transmisja w TVP SPORT i tvpsport.pl (3.01.2027)",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcExhaUJVQ3J5eGFsOWo2NTJja3RvcUxVTzdzQ3l6SDJpQjdVM3BaUGZqNVZQck9Sc2IyalM4ZGFtcDhBNmVqZy1xcjBBTmw4cmhZZXQ3cnJjY0lvdWxlbmI1UG5kRmpmR3gwU3NtTTBXUVlzOWk3b29RNkV4WE5pSDBkRkM4dVU2Mlk0MHFhdFU3RlRxNDhhYmxkb29oaWFkT2x2QURkM2d4ZnVjS2pWVHo3Z1d0dG5LSEswTnVScWjSAcYBQVVfeXFMT3lUYlljUmxLMUlSWUhCTnRDSHdRcG1ERGN2bkhaOVo4bG44X3FkRHhmaXVHWm52MFJPcTkxU0hMSGdORy01UlZxendYOUtkZzFMbGJ6WTEyQ1l6ZVc5QWYydlZxOERQTTJrOEdzeFRWR2lQdDNQYm1WQTZxUmRJTjliWVp0VVpwdDVkSWY4a182eDhMQllHdVBOY3ZFOHNianAtdkZjU0ZTd3dXSXJMajVXYWpraXh2cEpJODkwaFBYX2NCNzln?oc=5",
-      "fonte": "sport.tvp.pl",
-      "categoria": "🇵🇱 Est Europa Free TV",
-      "canali": [
-        "TVP Sport"
-      ],
-      "italia": false,
-      "data_str": "01/01/2027",
-      "ora_str": "17:19",
-      "ts": 1798820360,
-      "lingua": "EST"
-    },
-    {
-      "titolo": "Calciomercato LIVE: tutte le trattative da Yildiz a Scamacca",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTjh4enI5VTFielg1OHhycDNTUm9kSDQtSXUySG5nckswX0dQd2VNeVJVNVJBY2JlVFQ3Q0hFUERqUUxydmRVZE5mQUNfUFFnMUYxN0dDR0gwblJJZFpBOHBhNzlIZVVleElIeVBCamdnaUl3c1JEU0s1MkdkQVRlZ3d2eWRidm14cVR3c0g0WTlHNnNVeFR5S0t6U2xONThqRFE?oc=5",
-      "fonte": "Sportitalia",
-      "categoria": "🇮🇹 Italia Free TV",
-      "canali": [
-        "Sportitalia"
-      ],
-      "italia": true,
-      "data_str": "01/01/2027",
-      "ora_str": "17:10",
-      "ts": 1798819820,
-      "lingua": "EST"
-    },
-    {
-      "titolo": "CBC Sports Primetime: FIS Alpine Skiing World Cup - Men's Giant Slalom - Kranjska Gora",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rZGhqUWl4cjhYZHB4Z01JdkhTLWM4YXJNLXl2QmdITlRuNE44X1QwRW10aFZDYlB5THJmTkhGWkpHUUVVWWIyYXA5c0RlWFdDTHdwN1F0b1pXUQ?oc=5",
-      "fonte": "CBC",
-      "categoria": "🇨🇦 USA & CA FAST Free",
-      "canali": [
-        "CBC",
-        "CBC Sports"
-      ],
-      "italia": true,
-      "data_str": "01/01/2027",
-      "ora_str": "17:02",
-      "ts": 1798819356,
-      "lingua": "EST"
-    },
-    {
-      "titolo": "Darts-WM heute LIVE im Free-TV, Stream & Ticker: Viertelfinale mit Littler und Humphries",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNREY1YmpkWHNSVlp1TVVSSnZGTmlhV0FGWUl2cEc2RXQyM19WSmx1R0V2dFptaUJWdDVoZ1FoMlJVZWRFQjhtSk5YNEtDbFIxQm12Zm1XeGZLWVJuQ2k2S29vdUtXZzZZam1CcmNicXRYUVVjSDlOalF5akZVU2ZRNDN5NmZuVzRDSkQ5Wl82S3pHWXVfMEx5aWZoRS1MVDRIODdZY3pvNFdyNnlZbkZnc1F0NXBMYkNGVjN1d2p6UHNZLVBNbTZjRm5rakNEWTVCT1NEaDh6T0dMVmNxZVU4RE44NWtIZmRF?oc=5",
-      "fonte": "SPORT1",
-      "categoria": "🇩🇪 Germania Free TV",
-      "canali": [
-        "Sport1"
-      ],
-      "italia": false,
-      "data_str": "01/01/2027",
-      "ora_str": "17:00",
-      "ts": 1798819235,
-      "lingua": "DE"
     },
     {
       "titolo": "Il 2027 si apre all’insegna del grande calcio internazionale! 🇹🇷⚽ Grandi campioni, rivalità storiche e un trofeo da conquistare: la Supercoppa turca vi aspetta in diretta, gratuitamente e in esclusiva sul canale YouTube del Corriere dello Sport! 🏆 Ecco tutti gli appuntamenti da non perdere: 📅 4 gennaio, ore 18:30 – Galatasaray-Konyaspor 📅 5 gennaio, ore 18:30 – Trabzonspor-Fenerbahçe 📅 9 gennaio, ore 18:30 – Finale Iniziamo insieme un nuovo anno ricco di emozioni, spettacolo e grande calcio! 📲 Vi aspettiamo sul nostro canale YouTube per vivere insieme tutte le emozioni della Supercoppa turca! #supercoppaturca #galatasaray #konyaspor #trabzonspor #fenerbahce",
@@ -752,22 +779,6 @@
       "lingua": "IT"
     },
     {
-      "titolo": "Bárbara, una monitora de 90 años que da clases de gimnasia gratis en la playa de Barcelona: \"Hago lo que quiero\"",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNX0E0cmxsNzU2eDlUN1pVNVJBTzdsMnJrakRSTlVLWDVnN1NuMi1FZ3JhaXJtVHprWmNrN08ydW5LY1JFV01qS0M5QkhYUVZiM3NjTVlSeGFsNkF5N3lhMXI2NUdQcGlPRk9vWFI3NVNoZnRkUlVMOF9IUmcybjZjU0RYN05fdmI0dS00X1NXSlhNS2ZOXzVHbkZqUmlVUGpvZmxRa2VhZ3FSMmt4OWZuNmFfVmpaY3F6TU1Od0ljSmtGdHJSTWQweVZ1OA?oc=5",
-      "fonte": "Telecinco",
-      "categoria": "🇪🇸 Spagna Free TV",
-      "canali": [
-        "Telecinco"
-      ],
-      "italia": false,
-      "data_str": "01/01/2027",
-      "ora_str": "17:00",
-      "ts": 1798819205,
-      "lingua": "EST"
-    },
-    {
       "titolo": "PSG: « Nous continuerons à repousser les limites » clame Nasser Al-Khelaïfi pour 2027",
       "titolo_orig": "",
       "riassunto": "Nasser Al-Khelaïfi a présenté ses vœux 2027 aux supporters parisiens ce jeudi. Le PSG a décroché une deuxième Ligue des champions de suite en mai 2026. Paris a conservé la Supercoupe d’Europe et remporté la Coupe intercontinentale.",
@@ -784,103 +795,6 @@
       "lingua": "FR"
     },
     {
-      "titolo": "Northern Ireland Sport: BBC Sport NI's A to Z guide for 2027",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9iUk01eHRQSUtOYUxIQ2FseS1OTXZlRGk5ckdQWGJxQkdFbTdZYzh6WlJlQUNCUkhkazZId0U4eUo0T0hvN0paRmwtVzdDWUYwbEJkd1IzaDdRN3Zn?oc=5",
-      "fonte": "BBC",
-      "categoria": "🇬🇧 UK & IE Free TV",
-      "canali": [
-        "BBC Sport"
-      ],
-      "italia": false,
-      "data_str": "01/01/2027",
-      "ora_str": "16:56",
-      "ts": 1798819018,
-      "lingua": "EN"
-    },
-    {
-      "titolo": "Stecklein scores winner as Frost beat Havoc for 4th straight win",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTVhXTEcxTU02cnBkd1pHS3FWNGNLNml6Y2hqUjZXVjF4cURvVmRzejRmUXFSTkNkMnlMSThNLWczU1BkdnJ4dmNuemFlZUJzQWZqZnoyMnZ0TGRmM2tLWUZuM0dVSS11N3BuWFg5M3Y1dkpzVl96UmhhbGlwMGpLaDBFVHpMbHhpX0hrSnl5bw?oc=5",
-      "fonte": "CBC",
-      "categoria": "🇨🇦 USA & CA FAST Free",
-      "canali": [
-        "CBC"
-      ],
-      "italia": false,
-      "data_str": "01/01/2027",
-      "ora_str": "16:47",
-      "ts": 1798818434,
-      "lingua": "EN"
-    },
-    {
-      "titolo": "Das i-Tüpfelchen der Gala gegen Anderson",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPM2pFWE5oQ1VfMjZ5U0FOc1NEUEljRHRvUWEwYU5tdWlrQU1ibUJNMXdMamJmczBDTTdBUmo3bGgtSGNMSlRXVS1kZXNHV0xEdURwM2FZNlRGNC1PZHlYcm5hLVl0ZEppSVRvRDFDYUVjNDFTT0pxckMxU3dEVnFzWGRoOXdCckQtc1k3aFJUREN1OUZlUlNaekhDQWxuRDZWbVlXMS1hbVRLR0lPT3NFbUo5TUJyN21DRFgxR0pIYVlmc1pGaEQyZXNsdk1SZnFXMU52WA?oc=5",
-      "fonte": "SPORT1",
-      "categoria": "🇩🇪 Germania Free TV",
-      "canali": [
-        "Sport1"
-      ],
-      "italia": false,
-      "data_str": "01/01/2027",
-      "ora_str": "16:47",
-      "ts": 1798818420,
-      "lingua": "DE"
-    },
-    {
-      "titolo": "MEGABOX, È STATO UN 2026 MERAVIGLIOSO",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ITFY5Q0ppZEZ4RkxYQlM0Wi1ielU2RkVIcmQtb21JZ2NsU19rQkJNcHhZNE9xbkM4UFdUcDhuNHJKNlZPNkMxU2NEbER3c1dWcDl4X0xxNDdMdGcxaUVYNWVMNUdkbTN2TF9BQlZNOHlkRTZzQ0VnWkhsd28?oc=5",
-      "fonte": "Lega Volley Femminile",
-      "categoria": "🇮🇹 Italia Free TV",
-      "canali": [
-        "Lega Volley Femminile (YouTube IT)",
-        "Lega Volley Femminile (YouTube Mondo)"
-      ],
-      "italia": true,
-      "data_str": "01/01/2027",
-      "ora_str": "16:45",
-      "ts": 1798818342,
-      "lingua": "EST"
-    },
-    {
-      "titolo": "Real Madrid and Apple are building an ‘Infinite Bernabéu’ - a virtual stadium with room for millions",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUjhGeUVQVHU3R3ltb29aSW4zMl9HeVM3Yk50enhwZWhHUVdidmdWenlOY1FfSUZqRXBZbzlIMnI5VTlJdFFXWnpNdHhCZ09FQnVkNUNtaFVfbmZ2YjdYRDZQbG1VQTFFWFpFc0s3OFMzOHMzSVZXcTZ3V2FQOXFna3U1TWtIb0s0YzhXckgwTEJJc25mdzdxWGtta1oyRGx4TWlTMUxidlFyWjNVWWhncTdCQ0NYUmJ4MGJlbkFKc3VKYjFUcDR2c3V1eFLSAeABQVVfeXFMTk1JUGRyLXVoQ0wxWGNFb2I0VlJQdHFHVEVXZTJWb1hkbnI3NHh6VXNuS3M0ZWhKZkQ4ZThzb3Y5NHhtWlVXeEJEN21LT0MzV2RQc2NPZV8tR3BEOXZTMkNlNndFekFmUEl0aEtWcXVPbkRqZnlLRW1WaXZxd0FZTjhjM1BQTUQteURiZ29LcTZrc2VtaG9SOFZobl9EakZwSERXc2lBV2dhRXFrY21HbEVsdUxKazVQSWl5d2J5dWFtWmt3UXotSEo1ZksxZzFjLVhSNzhneEtmLTF5NTlrcEU?oc=5",
-      "fonte": "Diario AS",
-      "categoria": "🇺🇸 USA & CA FAST Free",
-      "canali": [
-        "Stadium"
-      ],
-      "italia": false,
-      "data_str": "01/01/2027",
-      "ora_str": "16:41",
-      "ts": 1798818101,
-      "lingua": "EN"
-    },
-    {
-      "titolo": "Is Fair City on tonight, New Year's Day? Yes, at 7pm on RTÉ One",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRXIzVnhTcDcyMXpVX1IxWEZXVm5iQ01VNUdxMTdHRWVGa29pY1VTaDRVcWhZN3lmaDBjU01ienZuYkd3YVQzV3VsYjFHUTRNc3hRZW9Wd3hCVXRVV1Z6NlkyenotRjlLWUhwWlVNMXB1YUpjeXFyNnNVYUl3eW5wVHdTU3JkQ1BTWkhoSzdwczdkd2VoMnlvNw?oc=5",
-      "fonte": "Nacionale",
-      "categoria": "🇬🇧 UK & IE Free TV",
-      "canali": [
-        "RTÉ One"
-      ],
-      "italia": false,
-      "data_str": "01/01/2027",
-      "ora_str": "16:25",
-      "ts": 1798817146,
-      "lingua": "EST"
-    },
-    {
       "titolo": "Sport paralimpici e vivaio, le sfide del 2027: perché i giovani e l’inclusione restano il motore del movimento azzurro",
       "titolo_orig": "",
       "riassunto": "",
@@ -895,22 +809,6 @@
       "ora_str": "16:15",
       "ts": 1798816511,
       "lingua": "IT"
-    },
-    {
-      "titolo": "\"Merci\": CF Montreal oficializó la salida de Alexis Sánchez cuatro meses después de su arribo",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNN1ZUWmV4OFNJVGNKS2l1YUNaeHBZT2VfQUQtenFIa2cxSFFweHJuc3Q3Y2wxSEVOaEZHemxfUV80Z3RzY0ZsM1ZGSmYyYXNUWWpwVFEtZl9yUGdoSGpVRFVCX2pLeEpRYXN5NFlEMlJDeGRScm05LXJlSWFNUnFULW1jSVhMUS1HUEUxM3d4OUZfb2RsaUZDTFJHUWdFRWVTdlhRMXRDRlZ1U0E4ZDBrZFBkMF80czUxZG9OaDZsZUN0VG9iZU5QV1QtNUJnX3VId3loRF9NMC1uOVl6X19pcWVFMFJuOE9RWWI0YmxzcFlTNFFVWlhadWFQVUk1S29hbExVSVVaWUJ5ZHpWT3FWeG51Zk1sY1g2dTc3dGRYMGdLaDg?oc=5",
-      "fonte": "BioBioChile",
-      "categoria": "🇪🇸 Spagna Free TV",
-      "canali": [
-        "Cuatro"
-      ],
-      "italia": false,
-      "data_str": "01/01/2027",
-      "ora_str": "16:09",
-      "ts": 1798816142,
-      "lingua": "EST"
     },
     {
       "titolo": "RAI 2 * \"TG2 STORIE\" - 02/01(00.00): «LE STORIE DELL'ANNO, SOLIDARIETÀ E DIRITTI / LAVORO IN ITALIA E NEL MONDO» (VEDI-SEGUI DIRETTA VIDEO - LINK / RIVEDI STREAMING)",
@@ -1105,6 +1003,23 @@
       "lingua": "IT"
     },
     {
+      "titolo": "L'Anno che Verrà - S2026 - L'Anno che Verrà - 31/12/2026 - in diretta su Rai 1 31/12/2026 alle 21:00",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZWpNNEhXdDVVVnJJZ3pQYUstV0JPUUpsaGM2cWpyOGwtQ1o3aWJ5eXZ0Vi0tanp0dzR0ZjlWaUVDSkNDWjRDMUdzWGdzQ2VlZWdKeVNoV2prWndqOElvcjJKM1ZNNkV0b1dacDZadUpHdDRBdG84MF96Q2RIaTMtSks2NVJzcHVsY2oxWkYtX1NRZjk3X1kxNFNDU2hnWnFITFQ2UWdyWQ?oc=5",
+      "fonte": "RaiPlay",
+      "categoria": "🇮🇹 Italia Free TV",
+      "canali": [
+        "Rai 1",
+        "RaiPlay"
+      ],
+      "italia": true,
+      "data_str": "01/01/2027",
+      "ora_str": "09:32",
+      "ts": 1798792339,
+      "lingua": "IT"
+    },
+    {
       "titolo": "PSG, Stade Rennais – Mercato: Lucas Chevalier enfin de retour dans les cages, cinq clubs de Ligue 1 sur les rangs",
       "titolo_orig": "",
       "riassunto": "Lucas Chevalier n’a disputé qu’un seul match cette saison avec le PSG, le 19 décembre. Face à Milizac en Coupe de France, il a gardé sa cage inviolée lors du 6-0 parisien. Matvey Safonov le bloque en Ligue 1 et en Ligue des champions, sans aucune apparition.",
@@ -1135,6 +1050,39 @@
       "ora_str": "08:01",
       "ts": 1798786860,
       "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "Tennis italiano, un 2027 tutto da scrivere: il ritorno di Sinner, la rinascita di Musetti e la consacrazione di Cobolli",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNM1J1d2pnY0xKYnYwdk51WUpHZkJ2NDBUQmdRSW55MDBfRnNqaXlhLUI2QkdjUUhfSWJtWmoxcUR6VWRqb0VoT0VsNWRmM0lNSzlMRWtPaUpHTl96bUs2Sno4eWpOcUxqbFA3c2NHY0xPdEtSc2pncUlyV2hMVnFQV0ZoSWJ4eUxsVzc2ek9pT19MZWlqQ1VuRW05aVk1bUZlNjg1SnY0d0dob0FJYl9VWDkzTXExYkdiWjNOTU5hMlNOdTY4UlhGaERaa1RoTFVUa1NRNVNGaU9GQkt1ZWxTOVhuMkZoWlNmZ0VWbjVn?oc=5",
+      "fonte": "SportFace",
+      "categoria": "🇮🇹 Italia Free TV",
+      "canali": [
+        "Sportface TV"
+      ],
+      "italia": true,
+      "data_str": "01/01/2027",
+      "ora_str": "08:00",
+      "ts": 1798786854,
+      "lingua": "IT"
+    },
+    {
+      "titolo": "Messa in tv 1 gennaio 2027, dove vedere su Rai 1 e Canale 5: orari, luogo, streaming - TPI",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRGhEQ3RJM2hPZThMUnZBbTE0a0ZwdjlCVjAwSV9FTmZoeEVfM093bHpXal85RHE5MWJzN3lKVzQ4TS1RRXVqMU9GakNCY3BCaUFjT3p6M0lyRHloQ0g2aWJRUDBucm9XNkczeDNsSGNZcWpRSE5MVk42YTZ5NHFndXpYa25JaXdsTl92b1o4Ui1pMkZTbTd6OWhNbkJUTU9ERFVyMG5pUUdmVFFpUkNnWVpodEZCYTRINDdjY0pTRDRVUknSAcgBQVVfeXFMTS0yRmpnOXF2Q204UnVCUy05SU5HSElqVmxBRVhIdUdFZERtVjdET0pqdFVaeURSVkRGd1RLMDlMMjBqdUFzRVRGYTlfeG1KSXhzVjUtejBBWkV4YzFONndiSUFJUDhua1gzOXRGSllweFJJemM3SWtkV3ozNmx5aGV4VnA5b1hwYVp5MTQ1bUdza2ZpaUxOU2JuR2VtNVliQ0ZYZzlzNGVySzU3LS1hVVNhMkpWMVNzdzlFcXlzdW9nUTJHVzJYczI?oc=5",
+      "fonte": "TPI - The Post Internazionale",
+      "categoria": "🇮🇹 Italia Free TV",
+      "canali": [
+        "Rai 1",
+        "Canale 5"
+      ],
+      "italia": true,
+      "data_str": "01/01/2027",
+      "ora_str": "07:47",
+      "ts": 1798786041,
+      "lingua": "IT"
     },
     {
       "titolo": "OM – Mercato: Genesio conditionne les arrivées à des départs",
@@ -1183,6 +1131,22 @@
       "ora_str": "23:10",
       "ts": 1798755058,
       "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "OL: Mercato: l’OL avance sur un crack du Barça",
+      "titolo_orig": "",
+      "riassunto": "L’OL serait sur le point d’enrôler un jeune crack du FC Barcelone. Le Bayern Munich verrouille Michael Olise et bloque les approches du PSG et du Real Madrid. Faitout Maouassa sans club depuis six mois, va rebondir en Ligue 1. Le dossier Hamza Abdelkarim avance pour l’OL.",
+      "url": "https://www.mediasportif.fr/2026/12/31/ol-mercato-lol-avance-sur-un-crack-du-barca/",
+      "fonte": "🇫🇷 Francia Free TV",
+      "categoria": "🇫🇷 Francia Free TV",
+      "canali": [
+        "TV in chiaro Francia"
+      ],
+      "italia": false,
+      "data_str": "31/12/2026",
+      "ora_str": "21:20",
+      "ts": 1798748400,
+      "lingua": "FR"
     },
     {
       "titolo": "Copinha 2027: programação e onde assistir a cada jogo",
@@ -1294,22 +1258,6 @@
       "data_str": "30/12/2026",
       "ora_str": "13:15",
       "ts": 1798632900,
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Dónde ver EN VIVO Crystal Palace vs. Bournemouth por la jornada 18 de la Premier League: TV y streaming online",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWjN6ZjNJRk8tSlh3eTNSWTdTcHhCd1AwbVptVzN0Ti1TSFA4Z3VFTmY2c1FSSkpaUEpSdS1ROThrT2dsQ1E3bGt2enNvR05pZjFHLVdPVVdNeDMzNFhNLV93YVhwUkhTdmhpUDBrLXVzSUZaaktxdGs1c0cyNHdjRTgxS0xrYlgzZGdOUTBsUXJya0R5WVNlY3otdkNRRTQ0enpVMklDNTd1R1J4N3BjWkxEVWVuT3VTT3B1ZnF6N0prMVBDZ3Y4WFM5R3RqTlJjUDRFeDFxTk1GS2fSAeABQVVfeXFMUGJ6aHR3YVZ1WURSLUxHb0lZS1NWWmtocjdJTVZ6NUl2OGhRcVZYS2l5alk2Zk1zZEdIQWFOVGxSbE1BQzJtYTZqTHFjdTNNR3ZmMUlhblZxelhHYzhNakc5b0RqY0RLNGRHUElHTjh4b0JCbXJJYVdBSGVxM1JEUXRVajc0QlVCUTk3cXBmSHVmNDJUb0VmODVYb0psM1pJdE51ZW5YVlJhUXBJaDhVbHdPNHBCT2JrX3B5bnFvckU2MmRFcXpUN0l2R1FxaXJDOU1tVmRZUDNFMGxqT1F3ZE8?oc=5",
-      "fonte": "Bolavip",
-      "categoria": "🇲🇽 FOX en Tubi MX",
-      "canali": [
-        "FOX (Tubi MX)"
-      ],
-      "italia": false,
-      "data_str": "30/12/2026",
-      "ora_str": "12:44",
-      "ts": 1798631049,
       "lingua": "Tradotta IT"
     },
     {
@@ -1457,6 +1405,22 @@
       "lingua": "Tradotta IT"
     },
     {
+      "titolo": "Dónde ver EN VIVO a Cristiano Ronaldo en Al-Nassr vs. Al-Wasl por la Champions League de Asia: TV y streaming",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxONGVhYTdPTm9OcGxSZWJHdzhMSnRuWUo0VU5jYnppWlVVWWNiTTd0MlIwcktTbmVTb1RNdmQ2WlFJcl9MME9pc2Q4TnNudmM0Wk1pN3BBY2YxVUNWY2ZxNlR0cWVVQ3k2RzdJOTRSWFdkbHgtR09ob1hjMThrRmxpaHdscnRWQ0lIRUgzWGdWV3Y2ekFHZ1hmVlBMRHQzY05MYTZqVlFoanlKMDVhZGthMXAtaVZ5dnhValNrMlVxVGFxbHJsR0wwbS00STdXc3lZaERlTUNGZTBPeW5iLWhIb3ZxVnF6d9IB6wFBVV95cUxPai1kVVFvQkVuRTE2aDhWRy03YkdYWm1qV3BiZ1ladTVxZmk2anM3bFd2OUpWTjRxUWdKWlhSSEo0UzdJOWJHMFEyZDNaUkhUTjZCdHZaMk5lRnlGTDE5bmNtQ2xZcG1vR0tULTEweVR6bmlFMVRNS3FHMmFhV25aWll4LUNCYWJmR3VpM1c1TkpsM0pHVUlMeFplVS1KdnplczUxUXUtTnRyUWdGd0JFa29TS0VHQ3hKUWFDUDRWM1UxRVhtYVQ0WUpOQzV0MC1iVE5OcUtsRl9ucDBFeks4dDdJeDl5ZWQxYmQ4?oc=5",
+      "fonte": "Bolavip México",
+      "categoria": "🌎 FAST LatAm",
+      "canali": [
+        "FAST Sud/Centro AM"
+      ],
+      "italia": false,
+      "data_str": "27/12/2026",
+      "ora_str": "13:51",
+      "ts": 1798375885,
+      "lingua": "Tradotta IT"
+    },
+    {
       "titolo": "SportyNet fecha 2026 em ritmo recorde, ampliando seu alcance e fortalecendo sua presença no mercado brasileiro",
       "titolo_orig": "",
       "riassunto": "",
@@ -1502,22 +1466,6 @@
       "data_str": "26/12/2026",
       "ora_str": "21:31",
       "ts": 1798317102,
-      "lingua": "Tradotta IT"
-    },
-    {
-      "titolo": "Com Record e CazéTV juntas, FPF fecha pacotão de jogos da fase de grupos da Copinha 2027",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNOGJtNVN4X0paVGp4VEswU1lSeUFON3JFaERFY0pqMVBDSVhBTUJXcUVXcF9Zd2wxYnRyc0ZibjRoZEVNTFAtQWhjd2hTTDBTMlhoajlqc0U1Ukh1RWJrQ2hKbXc5dHBWVFI2X250QTBnY0FzZHVGNERoTXhjOWVfNGlQSjZ0bmVCVVFMd0Q4a2FLUElLYjhaRVhxWExVU3lRQjJoU3VpQUM2S0tMVEsyVnp6dEtJa3Y3R3o1NEJ3VzNBSUVwUkN4SHgzOC12Ty1VNnEtaDFRa1dOV1kwUXkxa3lXdzNhc2pQd0VCclBIMDB6UEd6ZUd2ZDFjTQ?oc=5",
-      "fonte": "Terra",
-      "categoria": "🇧🇷 Xsports / GOAT / SportyNet",
-      "canali": [
-        "YouTube Brasile"
-      ],
-      "italia": false,
-      "data_str": "26/12/2026",
-      "ora_str": "18:04",
-      "ts": 1798304640,
       "lingua": "Tradotta IT"
     },
     {
@@ -1862,9 +1810,9 @@
       "riassunto": "",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMU5pQmRQNU90a1J5NnNJMkJ4ZHpBdHZ6RVU1NGRTVWh3NFBXRE1xNmFvYzEySXdZbi1BRF9SOVpMQWZSLVBYNElSblJ2aF9RZzVUanRLUlJnYWJuaXktM3MwdzNtaU1OSUFQNVR2dGFOeTNCMVJpMTJuRzUwWlFSaTNlM2dfNU9WSmZDRlNVLTF5Rm9CTHduOWd1WThJTm40Y2tMdkY3V0xZY3RoNlFzT2o3N1ZnZw?oc=5",
       "fonte": "TELA VIVA News",
-      "categoria": "🇧🇷 CazéTV / GE TV",
+      "categoria": "🇧🇷 Brasile YT • Sport Vari",
       "canali": [
-        "CazéTV / GE TV (YT)"
+        "YouTube Brasile"
       ],
       "italia": false,
       "data_str": "16/12/2026",
@@ -1937,22 +1885,6 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "SportyNet transmite jogos decisivos da Copa da Itália e confrontos de peso das ligas europeias nesta semana",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOM3pjRVVLdVNZLUpIZVVNZ2s3Yjk3RmRTajhVWkN0WWF5dGVaTlVueks2NzQ1bW9fS2x2c3FPOTBqQnRqMDdRVXdZTjFxandxblp6QjU2aV83dTdyd2swMXltdlpjMW5TLTI5SHZKRlV4OEhMd1lzUmhkWWZNaXZhQXJ5eTZ6T0hO?oc=5",
-      "fonte": "O Universo da TV",
-      "categoria": "🇧🇷 Xsports / GOAT / SportyNet",
-      "canali": [
-        "YouTube Brasile"
-      ],
-      "italia": false,
-      "data_str": "15/12/2026",
-      "ora_str": "09:00",
-      "ts": 1797321600,
-      "lingua": "Tradotta IT"
-    },
-    {
       "titolo": "GE TV transmite final do Mundial de Clubes entre PSG e Mamelodi Sundowns; veja como assistir de graça",
       "titolo_orig": "",
       "riassunto": "",
@@ -1961,6 +1893,22 @@
       "categoria": "🇧🇷 CazéTV / GE TV",
       "canali": [
         "CazéTV / GE TV (YT)"
+      ],
+      "italia": false,
+      "data_str": "15/12/2026",
+      "ora_str": "09:00",
+      "ts": 1797321600,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "SportyNet transmite jogos decisivos da Copa da Itália e confrontos de peso das ligas europeias nesta semana",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOM3pjRVVLdVNZLUpIZVVNZ2s3Yjk3RmRTajhVWkN0WWF5dGVaTlVueks2NzQ1bW9fS2x2c3FPOTBqQnRqMDdRVXdZTjFxandxblp6QjU2aV83dTdyd2swMXltdlpjMW5TLTI5SHZKRlV4OEhMd1lzUmhkWWZNaXZhQXJ5eTZ6T0hO?oc=5",
+      "fonte": "O Universo da TV",
+      "categoria": "🇧🇷 Xsports / GOAT / SportyNet",
+      "canali": [
+        "YouTube Brasile"
       ],
       "italia": false,
       "data_str": "15/12/2026",
@@ -2193,22 +2141,6 @@
       "lingua": "Tradotta IT"
     },
     {
-      "titolo": "SportyNet transmite final do Campeonato Mexicano e duelo entre Atlético de Madrid e Valencia nesta semana",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPV204UldtVVZjdnIwQTF5Mk9ZRlBrT0Q4bkgtZC16blNGeWZvOWVQTE03QzhOMkVpWGlPR0JKbUVIdDdQVDJmdGxKOUVOdzUyNm4za0cyM1FqU1M0d3hhWWx5N2R1eXdVcXlXSE82RGNXSjFISWVza2xfX1N6VXgxUkxrV1hGSUpZSUE?oc=5",
-      "fonte": "O Universo da TV",
-      "categoria": "🇧🇷 Xsports / GOAT / SportyNet",
-      "canali": [
-        "YouTube Brasile"
-      ],
-      "italia": false,
-      "data_str": "08/12/2026",
-      "ora_str": "09:00",
-      "ts": 1796716800,
-      "lingua": "Tradotta IT"
-    },
-    {
       "titolo": "CazéTV transmite Alcaraz x Guto Miguel e Naná Silva x Venus neste sábado",
       "titolo_orig": "",
       "riassunto": "",
@@ -2217,6 +2149,22 @@
       "categoria": "🇧🇷 CazéTV / GE TV",
       "canali": [
         "CazéTV / GE TV (YT)"
+      ],
+      "italia": false,
+      "data_str": "08/12/2026",
+      "ora_str": "09:00",
+      "ts": 1796716800,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "SportyNet transmite final do Campeonato Mexicano e duelo entre Atlético de Madrid e Valencia nesta semana",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPV204UldtVVZjdnIwQTF5Mk9ZRlBrT0Q4bkgtZC16blNGeWZvOWVQTE03QzhOMkVpWGlPR0JKbUVIdDdQVDJmdGxKOUVOdzUyNm4za0cyM1FqU1M0d3hhWWx5N2R1eXdVcXlXSE82RGNXSjFISWVza2xfX1N6VXgxUkxrV1hGSUpZSUE?oc=5",
+      "fonte": "O Universo da TV",
+      "categoria": "🇧🇷 Xsports / GOAT / SportyNet",
+      "canali": [
+        "YouTube Brasile"
       ],
       "italia": false,
       "data_str": "08/12/2026",
@@ -2254,6 +2202,22 @@
       "data_str": "07/12/2026",
       "ora_str": "09:00",
       "ts": 1796630400,
+      "lingua": "Tradotta IT"
+    },
+    {
+      "titolo": "CBF renova com SportyNet, que transmitirá 279 jogos; veja os torneios",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOR29MZ1liUjdjUFd6aVc5SXNEa09ra1h2M0Fuajh2RDhYdTV1R1poYmxLMG1CNHdGY2drbkhRMHVRelZXUExRSWFHVm92eWs4akhtVThTOFExSUQwNi00d3N4YVlCVzlKMEkxWDNBaU5vdDBEaE1ONFRfQWYzbGFTVkRucGVoeGlZQXNMZi1wZnBWYzZXUmEyMnBzWlVLODFFSXpuRmd3Q0R6VmZpQjhuQTYwdkNyTTTSAb8BQVVfeXFMTklYNVpLLWVmd3JrdS1aY0xNTWlOdlpQYjlCNE9tVWczTUI5dURKX19SNWZFSDFObndqbWNhVFptOGFuTTF5STgyN1ctV0pyVFhlY2JGX1lTQ1owYTBOSTJCLWk0U0poMzduY1hFbVY2RjlNc2E3YlV1SnNxc2FRdTB6MjlfQTZMRGdQbW13eHotZjhSNnE3YTJSamtpbkxUMHllbllRNmZYbHFMbUVRYmc3REtNbTVESGdrS3J2TUU?oc=5",
+      "fonte": "DOL",
+      "categoria": "🇧🇷 Xsports / GOAT / SportyNet",
+      "canali": [
+        "YouTube Brasile"
+      ],
+      "italia": false,
+      "data_str": "05/12/2026",
+      "ora_str": "09:00",
+      "ts": 1796457600,
       "lingua": "Tradotta IT"
     },
     {

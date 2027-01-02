@@ -1,2256 +1,9 @@
 {
-  "generated_at_utc": "2027-01-01T22:21:57.230266Z",
+  "generated_at_utc": "2027-01-02T02:47:44.389621Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 210,
+  "count": 207,
   "events": [
-    {
-      "id": "hockey_su_ghiaccio:2027-01-01:canada-repubblicaceca",
-      "start_utc": "2026-12-31T23:00:00Z",
-      "end_utc_est": "2027-01-01T01:35:00Z",
-      "date_rome": "2027-01-01",
-      "time_rome": "00:00",
-      "sport": "Hockey su ghiaccio",
-      "competition": "Mondiali Hockey U20 • Girone B",
-      "title": "Repubblica Ceca - Canada",
-      "home": "Repubblica Ceca",
-      "away": "Canada",
-      "venue": "Rogers Place, Edmonton",
-      "note": "Campionato Mondiale IIHF Under 20 • Alberta (Canada) • Impianto: Rogers Place, Edmonton",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "canada_tsn_1",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "rep_ceca_ct_sport_plus_ivysilani",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "usa_nhl_network",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
-      "id": "hockey_su_ghiaccio:2027-01-01:coloradoavalanche-utahmammoth",
-      "start_utc": "2026-12-31T23:00:00Z",
-      "end_utc_est": "2027-01-01T01:35:00Z",
-      "date_rome": "2027-01-01",
-      "time_rome": "00:00",
-      "sport": "Hockey su ghiaccio",
-      "competition": "NHL • Regular Season",
-      "title": "Utah Mammoth - Colorado Avalanche",
-      "home": "Utah Mammoth",
-      "away": "Colorado Avalanche",
-      "venue": "Rice-Eccles Stadium",
-      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio • In Italia su Disney+ • NHL Winter Classic • Record: Utah Mammoth (22-15-5) vs Colorado Avalanche (23-11-5) • Impianto: Rice-Eccles Stadium (Salt Lake City)",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "canada_sportsnet_ontario",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "canada_tva_sports",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "italia_disney_plus_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "usa_tnt",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
-      "id": "nba:2027-01-01:brooklynnets-sacramentokings",
-      "start_utc": "2026-12-31T23:00:00Z",
-      "end_utc_est": "2027-01-01T01:35:00Z",
-      "date_rome": "2027-01-01",
-      "time_rome": "00:00",
-      "sport": "NBA",
-      "competition": "NBA • Regular Season",
-      "title": "Sacramento Kings - Brooklyn Nets",
-      "home": "Sacramento Kings",
-      "away": "Brooklyn Nets",
-      "venue": "Golden 1 Center",
-      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Sacramento Kings (4-28) vs Brooklyn Nets (13-21) • Impianto: Golden 1 Center (Sacramento)",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "italia_nba_league_pass",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
-      "id": "football_americano:2027-01-01:baylorbears-missouritigers",
-      "start_utc": "2027-01-01T00:30:00Z",
-      "end_utc_est": "2027-01-01T03:50:00Z",
-      "date_rome": "2027-01-01",
-      "time_rome": "01:30",
-      "sport": "Football Americano",
-      "competition": "NCAA Football • Bowl / Playoff",
-      "title": "Missouri Tigers - Baylor Bears",
-      "home": "Missouri Tigers",
-      "away": "Baylor Bears",
-      "venue": "Reliant Stadium",
-      "note": "Football americano universitario USA • Bowl e Playoff CFP • Bowl/Playoff: Kinder's Texas Bowl • Record: Missouri Tigers (8-5) vs Baylor Bears (6-7) • Impianto: Reliant Stadium (Houston)",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "italia_disney_plus_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "olanda_espn_4_nl",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "usa_espn",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
-      "id": "hockey_su_ghiaccio:2027-01-01:calgaryflames-winnipegjets",
-      "start_utc": "2027-01-01T01:00:00Z",
-      "end_utc_est": "2027-01-01T03:35:00Z",
-      "date_rome": "2027-01-01",
-      "time_rome": "02:00",
-      "sport": "Hockey su ghiaccio",
-      "competition": "NHL • Regular Season",
-      "title": "Calgary Flames - Winnipeg Jets",
-      "home": "Calgary Flames",
-      "away": "Winnipeg Jets",
-      "venue": "Scotiabank Saddledome",
-      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio • In Italia su Disney+ • Record: Calgary Flames (17-20-4) vs Winnipeg Jets (20-17-5) • Impianto: Scotiabank Saddledome (Calgary)",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "canada_sportsnet_west",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "italia_disney_plus_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "usa_espn_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
-      "id": "nba:2027-01-01:losangeleslakers-neworleanspelicans",
-      "start_utc": "2027-01-01T01:00:00Z",
-      "end_utc_est": "2027-01-01T03:35:00Z",
-      "date_rome": "2027-01-01",
-      "time_rome": "02:00",
-      "sport": "NBA",
-      "competition": "NBA • Regular Season",
-      "title": "New Orleans Pelicans - Los Angeles Lakers",
-      "home": "New Orleans Pelicans",
-      "away": "Los Angeles Lakers",
-      "venue": "Smoothie King Center",
-      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: New Orleans Pelicans (8-28) vs Los Angeles Lakers (26-8) • Impianto: Smoothie King Center (New Orleans)",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "italia_nba_league_pass",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
-      "id": "nba:2027-01-01:miamiheat-oklahomathunder",
-      "start_utc": "2027-01-01T01:00:00Z",
-      "end_utc_est": "2027-01-01T03:35:00Z",
-      "date_rome": "2027-01-01",
-      "time_rome": "02:00",
-      "sport": "NBA",
-      "competition": "NBA • Regular Season",
-      "title": "Oklahoma City Thunder - Miami Heat",
-      "home": "Oklahoma City Thunder",
-      "away": "Miami Heat",
-      "venue": "Paycom Center",
-      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Oklahoma City Thunder (20-14) vs Miami Heat (20-14) • Impianto: Paycom Center (Oklahoma City)",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "italia_nba_league_pass",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
-      "id": "football_americano:2027-01-01:baltimoreravens-cincinnatibengals",
-      "start_utc": "2027-01-01T01:15:00Z",
-      "end_utc_est": "2027-01-01T04:35:00Z",
-      "date_rome": "2027-01-01",
-      "time_rome": "02:15",
-      "sport": "Football Americano",
-      "competition": "NFL • Week 17",
-      "title": "Cincinnati Bengals - Baltimore Ravens",
-      "home": "Cincinnati Bengals",
-      "away": "Baltimore Ravens",
-      "venue": "Paycor Stadium",
-      "note": "Campionato professionistico USA di football americano • Record: Cincinnati Bengals (11-5) vs Baltimore Ravens (5-10-1) • Impianto: Paycor Stadium (Cincinnati)",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "francia_dazn_1_fr",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "germania_rtl",
-          "tier": "free",
-          "pre_game_min": 5,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "germania_sky_sport_top_event",
-          "tier": "pay",
-          "pre_game_min": 5,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "italia_dazn_nfl_game_pass",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "olanda_espn_1_nl",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "portogallo_dazn_1_pt",
-          "tier": "pay",
-          "pre_game_min": 5,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "serbia_arena_premium_2_rs",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "spagna_dazn_2_es",
-          "tier": "pay",
-          "pre_game_min": 4,
-          "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
-      "id": "hockey_su_ghiaccio:2027-01-01:statiuniti-svezia",
-      "start_utc": "2027-01-01T01:30:00Z",
-      "end_utc_est": "2027-01-01T04:05:00Z",
-      "date_rome": "2027-01-01",
-      "time_rome": "02:30",
-      "sport": "Hockey su ghiaccio",
-      "competition": "Mondiali Hockey U20 • Girone A",
-      "title": "Stati Uniti - Svezia",
-      "home": "Stati Uniti",
-      "away": "Svezia",
-      "venue": "Marchant Crane Centrium, Red Deer",
-      "note": "Campionato Mondiale IIHF Under 20 • Alberta (Canada) • Impianto: Marchant Crane Centrium, Red Deer",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "canada_tsn_1",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "rep_ceca_ct_sport_plus_ivysilani",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "usa_nhl_network",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
-      "id": "hockey_su_ghiaccio:2027-01-01:dallasstars-newyorkrangers",
-      "start_utc": "2027-01-01T02:00:00Z",
-      "end_utc_est": "2027-01-01T04:35:00Z",
-      "date_rome": "2027-01-01",
-      "time_rome": "03:00",
-      "sport": "Hockey su ghiaccio",
-      "competition": "NHL • Regular Season",
-      "title": "Dallas Stars - New York Rangers",
-      "home": "Dallas Stars",
-      "away": "New York Rangers",
-      "venue": "American Airlines Center",
-      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio • In Italia su Disney+ • Record: Dallas Stars (22-14-3) vs New York Rangers (22-16-3) • Impianto: American Airlines Center (Dallas)",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "canada_sportsnet_ontario",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "germania_sky_sport_mix_de",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "italia_disney_plus_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "usa_espn_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
-      "id": "nba:2027-01-01:newyorkknicks-phoenixsuns",
-      "start_utc": "2027-01-01T02:00:00Z",
-      "end_utc_est": "2027-01-01T04:35:00Z",
-      "date_rome": "2027-01-01",
-      "time_rome": "03:00",
-      "sport": "NBA",
-      "competition": "NBA • Regular Season",
-      "title": "Phoenix Suns - New York Knicks",
-      "home": "Phoenix Suns",
-      "away": "New York Knicks",
-      "venue": "Mortgage Matchup Center",
-      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Phoenix Suns (18-16) vs New York Knicks (17-17) • Impianto: Mortgage Matchup Center (Phoenix)",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "italia_nba_league_pass",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "usa_nba_tv",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
-      "id": "tennis:2027-01-01:uc_croazia-kazakistan",
-      "start_utc": "2027-01-01T02:00:00Z",
-      "end_utc_est": "2027-01-01T05:30:00Z",
-      "date_rome": "2027-01-01",
-      "time_rome": "03:00",
-      "sport": "Tennis",
-      "competition": "United Cup • Gruppo A",
-      "title": "Croazia - Kazakistan",
-      "home": "Croazia",
-      "away": "Kazakistan",
-      "venue": "RAC Arena, Perth",
-      "note": "Torneo misto a squadre ATP/WTA di apertura stagione • Perth & Sydney • Gratis su SuperTennis • Impianto: RAC Arena, Perth • In chiaro in Italia su SuperTennis",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "bulgaria_max_sport_2",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "canada_tsn_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "francia_bein_sports_2_fr",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "germania_sky_sport_tennis_de",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "inghilterra_sky_sports_main_event",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "inghilterra_sky_sports_tennis",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "israele_sport_5_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "italia_supertennis",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "nuova_zelanda_sky_sport_2_nz",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "polonia_eleven_sports_2_pl",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "romania_digi_sport_2",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "usa_tennis_channel",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
-      "id": "cricket:2027-01-01:melbournerenegades-sydneysixers",
-      "start_utc": "2027-01-01T05:00:00Z",
-      "end_utc_est": "2027-01-01T10:00:00Z",
-      "date_rome": "2027-01-01",
-      "time_rome": "06:00",
-      "sport": "Cricket",
-      "competition": "Big Bash League",
-      "title": "Melbourne Renegades - Sydney Sixers",
-      "home": "Melbourne Renegades",
-      "away": "Sydney Sixers",
-      "venue": "Melbourne Cricket Ground",
-      "note": "Principale campionato australiano di cricket in formato rapido T20 • Impianto: Melbourne Cricket Ground",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "inghilterra_sky_sports_cricket",
-          "tier": "pay",
-          "pre_game_min": 5,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "usa_willow_tv",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        }
-      ]
-    },
-    {
-      "id": "cricket:2027-01-01:brisbaneheat-hobarthurricanes",
-      "start_utc": "2027-01-01T08:15:00Z",
-      "end_utc_est": "2027-01-01T13:15:00Z",
-      "date_rome": "2027-01-01",
-      "time_rome": "09:15",
-      "sport": "Cricket",
-      "competition": "Big Bash League",
-      "title": "Brisbane Heat - Hobart Hurricanes",
-      "home": "Brisbane Heat",
-      "away": "Hobart Hurricanes",
-      "venue": "Brisbane Cricket Ground, Woolloongabba, Brisbane",
-      "note": "Principale campionato australiano di cricket in formato rapido T20 • Impianto: Brisbane Cricket Ground, Woolloongabba, Brisbane",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "inghilterra_sky_sports_cricket",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "inghilterra_sky_sports_plus",
-          "tier": "pay",
-          "pre_game_min": 5,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "usa_willow_tv",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        }
-      ]
-    },
-    {
-      "id": "tennis:2027-01-01:uc_polonia-svizzera",
-      "start_utc": "2027-01-01T09:00:00Z",
-      "end_utc_est": "2027-01-01T12:30:00Z",
-      "date_rome": "2027-01-01",
-      "time_rome": "10:00",
-      "sport": "Tennis",
-      "competition": "United Cup • Gruppo E",
-      "title": "Polonia - Svizzera",
-      "home": "Polonia",
-      "away": "Svizzera",
-      "venue": "RAC Arena, Perth",
-      "note": "Torneo misto a squadre ATP/WTA di apertura stagione • Perth & Sydney • Gratis su SuperTennis • Impianto: RAC Arena, Perth • In chiaro in Italia su SuperTennis",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "bulgaria_max_sport_2",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "canada_tsn_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "danimarca_tv_2_sport_dk",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "francia_bein_sports_2_fr",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "germania_sky_sport_tennis_de",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "germania_sky_sport_top_event",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "inghilterra_sky_sports_main_event",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "inghilterra_sky_sports_tennis",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "israele_sport_5_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "italia_supertennis",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "nuova_zelanda_sky_sport_2_nz",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "polonia_eleven_sports_2_pl",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "romania_digi_sport_2",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "usa_tennis_channel",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
-      "id": "sci_di_fondo:2027-01-01:tour_de_ski_sprint_qualificazioni_cl_les_rousses_qual",
-      "start_utc": "2027-01-01T10:45:00Z",
-      "end_utc_est": "2027-01-01T12:15:00Z",
-      "date_rome": "2027-01-01",
-      "time_rome": "11:45",
-      "sport": "Sci di Fondo",
-      "competition": "Tour de Ski • Les Rousses",
-      "title": "Tour de Ski: Sprint Qualificazioni (CL) - Les Rousses",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Corsa a tappe di Coppa del Mondo FIS di sci di fondo",
-      "validation": "calendar_venue",
-      "broadcasts": [
-        {
-          "channel_id": "finlandia_viaplay_3_urheilu",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "germania_eurosport_1_de",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "inghilterra_tnt_sports_3",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "italia_dazn_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
-          "channel_id": "italia_discovery_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
-          "channel_id": "italia_eurosport_1_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
-          "channel_id": "italia_hbo_max_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
-          "channel_id": "italia_rai_sport",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
-          "channel_id": "italia_raiplay",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
-          "channel_id": "polonia_eurosport_1_pl",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "portogallo_eurosport_1_pt",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "romania_eurosport_1_ro",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "slovacchia_eurosport_1_sk",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "spagna_eurosport_1_es",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
-      "id": "calcio:2027-01-01:millwall-wolverhampton",
-      "start_utc": "2027-01-01T12:30:00Z",
-      "end_utc_est": "2027-01-01T14:30:00Z",
-      "date_rome": "2027-01-01",
-      "time_rome": "13:30",
-      "sport": "Calcio",
-      "competition": "EFL Championship",
-      "title": "Millwall - Wolverhampton",
-      "home": "Millwall",
-      "away": "Wolverhampton",
-      "venue": "The Den",
-      "note": "Seconda divisione inglese (24 squadre, 46 giornate + playoff promozione a Wembley) • Classifica: Millwall 14ª (33 pt, -1) vs Wolverhampton 4ª (44 pt, +12) • Impianto: The Den (London)",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "croazia_arena_sport_1_hr",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "danimarca_tv3_max_dk",
-          "tier": "pay",
-          "pre_game_min": 5,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "germania_sky_sport_premier_league",
-          "tier": "pay",
-          "pre_game_min": 5,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "germania_sky_sport_top_event",
-          "tier": "pay",
-          "pre_game_min": 5,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "inghilterra_sky_sports_football",
-          "tier": "pay",
-          "pre_game_min": 30,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "polonia_tvp_sport",
-          "tier": "free",
-          "pre_game_min": 5,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "portogallo_sport_tv_3",
-          "tier": "pay",
-          "pre_game_min": 6,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "serbia_arena_premium_1_rs",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
-      "id": "snooker_darts:2027-01-01:mondiali_pdc_darts_aft",
-      "start_utc": "2027-01-01T12:30:00Z",
-      "end_utc_est": "2027-01-01T16:00:00Z",
-      "date_rome": "2027-01-01",
-      "time_rome": "13:30",
-      "sport": "Snooker & Darts",
-      "competition": "Mondiali PDC Darts",
-      "title": "Mondiali PDC • Sessione Pomeridiana",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Campionato Mondiale PDC di freccette • Alexandra Palace, Londra",
-      "validation": "calendar_venue",
-      "broadcasts": [
-        {
-          "channel_id": "belgio_vtm_2",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "dazn_free_italia_dazn_app_gratis_it",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
-          "channel_id": "germania_dazn_2_de",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "germania_sport1",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "inghilterra_sky_sports_main_event",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "italia_dazn_1_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "italia_dazn_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
-          "channel_id": "polonia_canal_plus_sport_5_pl",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "rep_ceca_nova_sport_2_cz",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "ungheria_sport_1_hu",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
-      "id": "ciclismo:2027-01-01:ciclocross_x2o_trofee_gp_sven_nys_baal_w",
-      "start_utc": "2027-01-01T12:45:00Z",
-      "end_utc_est": "2027-01-01T15:15:00Z",
-      "date_rome": "2027-01-01",
-      "time_rome": "13:45",
-      "sport": "Ciclismo",
-      "competition": "Ciclocross • X2O Trofee GP Sven Nys • Baal",
-      "title": "Ciclocross Donne Élite - Baal",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Trofeo belga di ciclocross a tempo cumulativo",
-      "validation": "calendar_venue",
-      "broadcasts": [
-        {
-          "channel_id": "austria_eurosport_2_at",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "belgio_rtl_play",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "danimarca_eurosport_2_dk",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "inghilterra_tnt_sports_1",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "italia_dazn_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
-          "channel_id": "italia_discovery_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
-          "channel_id": "italia_eurosport_2_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
-          "channel_id": "italia_hbo_max_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
-          "channel_id": "italia_rai_sport",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "norvegia_eurosport_n_no",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "olanda_eurosport_1_nl",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "polonia_eurosport_2_pl",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "portogallo_eurosport_2_pt",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "romania_eurosport_2_ro",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "slovacchia_eurosport_2_sk",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "ungheria_eurosport_2_hu",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
-      "id": "calcio:2027-01-01:abha-alfateh",
-      "start_utc": "2027-01-01T12:50:00Z",
-      "end_utc_est": "2027-01-01T14:50:00Z",
-      "date_rome": "2027-01-01",
-      "time_rome": "13:50",
-      "sport": "Calcio",
-      "competition": "Saudi Pro League",
-      "title": "Abha - Al-Fateh",
-      "home": "Abha",
-      "away": "Al-Fateh",
-      "venue": "Prince Sultan bin Abdulaziz Sports City Stadium",
-      "note": "Roshn Saudi League: massima serie saudita di calcio • Gratis in Arabia Saudita su Thmanyah • Classifica: Abha 18ª (8 pt, -13) vs Al-Fateh 17ª (9 pt, -20) • Scontro salvezza • Impianto: Prince Sultan bin Abdulaziz Sports City Stadium (Abha)",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "arabia_saudita_thmanyah",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "turchia_tv8_5",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        }
-      ]
-    },
-    {
-      "id": "sci_di_fondo:2027-01-01:tour_de_ski_sprint_finali_cl_les_rousses_fin",
-      "start_utc": "2027-01-01T13:15:00Z",
-      "end_utc_est": "2027-01-01T14:45:00Z",
-      "date_rome": "2027-01-01",
-      "time_rome": "14:15",
-      "sport": "Sci di Fondo",
-      "competition": "Tour de Ski • Les Rousses",
-      "title": "Tour de Ski: Sprint Finali (CL) - Les Rousses",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Corsa a tappe di Coppa del Mondo FIS di sci di fondo",
-      "validation": "calendar_venue",
-      "broadcasts": [
-        {
-          "channel_id": "austria_orf_sport_plus",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "finlandia_viaplay_3_urheilu",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "germania_eurosport_1_de",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "inghilterra_tnt_sports_3",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "italia_eurosport_1_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "italia_rai_sport",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "olanda_eurosport_2_nl",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "polonia_eurosport_1_pl",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "portogallo_eurosport_1_pt",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "slovacchia_joj_sport",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "spagna_eurosport_1_es",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "svizzera_rsi_la_2",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "svizzera_rts_2",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "svizzera_srf_2",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
-      "id": "calcio:2027-01-01:alahli-neom",
-      "start_utc": "2027-01-01T14:00:00Z",
-      "end_utc_est": "2027-01-01T16:00:00Z",
-      "date_rome": "2027-01-01",
-      "time_rome": "15:00",
-      "sport": "Calcio",
-      "competition": "Saudi Pro League",
-      "title": "Neom SC - Al-Ahli",
-      "home": "Neom SC",
-      "away": "Al-Ahli",
-      "venue": "King Khalid Sport City Stadium",
-      "note": "Roshn Saudi League: massima serie saudita di calcio • Gratis in Arabia Saudita su Thmanyah • Classifica: Neom SC 8ª (24 pt, +3) vs Al-Ahli 4ª (35 pt, +16) • Impianto: King Khalid Sport City Stadium (Tabuk)",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "arabia_saudita_thmanyah",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "germania_sportdigital",
-          "tier": "pay",
-          "pre_game_min": 5,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "portogallo_sport_tv_1",
-          "tier": "pay",
-          "pre_game_min": 6,
-          "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
-      "id": "ciclismo:2027-01-01:ciclocross_x2o_trofee_gp_sven_nys_baal_m",
-      "start_utc": "2027-01-01T14:00:00Z",
-      "end_utc_est": "2027-01-01T16:30:00Z",
-      "date_rome": "2027-01-01",
-      "time_rome": "15:00",
-      "sport": "Ciclismo",
-      "competition": "Ciclocross • X2O Trofee GP Sven Nys • Baal",
-      "title": "Ciclocross Uomini Élite - Baal",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Trofeo belga di ciclocross a tempo cumulativo",
-      "validation": "calendar_venue",
-      "broadcasts": [
-        {
-          "channel_id": "austria_eurosport_2_at",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "belgio_rtl_play",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "danimarca_eurosport_2_dk",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "inghilterra_tnt_sports_1",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "italia_dazn_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
-          "channel_id": "italia_discovery_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
-          "channel_id": "italia_eurosport_2_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
-          "channel_id": "italia_hbo_max_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
-          "channel_id": "italia_rai_sport",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "norvegia_eurosport_n_no",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "olanda_eurosport_1_nl",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "polonia_eurosport_2_pl",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "portogallo_eurosport_2_pt",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "romania_eurosport_2_ro",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "slovacchia_eurosport_2_sk",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "svezia_eurosport_2_se",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "ungheria_eurosport_2_hu",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
-      "id": "calcio:2027-01-01:birmingham-portsmouth",
-      "start_utc": "2027-01-01T15:00:00Z",
-      "end_utc_est": "2027-01-01T17:00:00Z",
-      "date_rome": "2027-01-01",
-      "time_rome": "16:00",
-      "sport": "Calcio",
-      "competition": "EFL Championship",
-      "title": "Birmingham City - Portsmouth",
-      "home": "Birmingham City",
-      "away": "Portsmouth",
-      "venue": "St. Andrew's Stadium",
-      "note": "Seconda divisione inglese (24 squadre, 46 giornate + playoff promozione a Wembley) • Classifica: Birmingham City 5ª (42 pt, +13) vs Portsmouth 17ª (30 pt, -4) • Impianto: St. Andrew's Stadium (Birmingham)",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "inghilterra_sky_sports_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "pakistan_a_sports",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        }
-      ]
-    },
-    {
-      "id": "calcio:2027-01-01:bristolcity-westham",
-      "start_utc": "2027-01-01T15:00:00Z",
-      "end_utc_est": "2027-01-01T17:00:00Z",
-      "date_rome": "2027-01-01",
-      "time_rome": "16:00",
-      "sport": "Calcio",
-      "competition": "EFL Championship",
-      "title": "Bristol City - West Ham United",
-      "home": "Bristol City",
-      "away": "West Ham United",
-      "venue": "Ashton Gate",
-      "note": "Seconda divisione inglese (24 squadre, 46 giornate + playoff promozione a Wembley) • Classifica: Bristol City 23ª (20 pt, -25) vs West Ham United 6ª (41 pt, +20) • Impianto: Ashton Gate (Bristol)",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "danimarca_tv3_max_dk",
-          "tier": "pay",
-          "pre_game_min": 5,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "inghilterra_sky_sports_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        }
-      ]
-    },
-    {
-      "id": "calcio:2027-01-01:blackburn-derbycounty",
-      "start_utc": "2027-01-01T15:00:00Z",
-      "end_utc_est": "2027-01-01T17:00:00Z",
-      "date_rome": "2027-01-01",
-      "time_rome": "16:00",
-      "sport": "Calcio",
-      "competition": "EFL Championship",
-      "title": "Derby County - Blackburn Rovers",
-      "home": "Derby County",
-      "away": "Blackburn Rovers",
-      "venue": "Pride Park",
-      "note": "Seconda divisione inglese (24 squadre, 46 giornate + playoff promozione a Wembley) • Classifica: Derby County 21ª (22 pt, -17) vs Blackburn Rovers 15ª (33 pt, -4) • Impianto: Pride Park (Derby)",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "inghilterra_sky_sports_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        }
-      ]
-    },
-    {
-      "id": "calcio:2027-01-01:middlesbrough-prestonnorthend",
-      "start_utc": "2027-01-01T15:00:00Z",
-      "end_utc_est": "2027-01-01T17:00:00Z",
-      "date_rome": "2027-01-01",
-      "time_rome": "16:00",
-      "sport": "Calcio",
-      "competition": "EFL Championship",
-      "title": "Middlesbrough - Preston North End",
-      "home": "Middlesbrough",
-      "away": "Preston North End",
-      "venue": "Riverside Stadium",
-      "note": "Seconda divisione inglese (24 squadre, 46 giornate + playoff promozione a Wembley) • Classifica: Middlesbrough 1ª (51 pt, +23) vs Preston North End 24ª (19 pt, -16) • Impianto: Riverside Stadium (Middlesbrough)",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "inghilterra_sky_sports_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        }
-      ]
-    },
-    {
-      "id": "calcio:2027-01-01:lincoln-norwich",
-      "start_utc": "2027-01-01T15:00:00Z",
-      "end_utc_est": "2027-01-01T17:00:00Z",
-      "date_rome": "2027-01-01",
-      "time_rome": "16:00",
-      "sport": "Calcio",
-      "competition": "EFL Championship",
-      "title": "Norwich City - Lincoln City",
-      "home": "Norwich City",
-      "away": "Lincoln City",
-      "venue": "Carrow Road",
-      "note": "Seconda divisione inglese (24 squadre, 46 giornate + playoff promozione a Wembley) • Classifica: Norwich City 8ª (39 pt, +15) vs Lincoln City 22ª (22 pt, -19) • Impianto: Carrow Road (Norwich)",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "inghilterra_sky_sports_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        }
-      ]
-    },
-    {
-      "id": "calcio:2027-01-01:cardiffcity-southampton",
-      "start_utc": "2027-01-01T15:00:00Z",
-      "end_utc_est": "2027-01-01T17:00:00Z",
-      "date_rome": "2027-01-01",
-      "time_rome": "16:00",
-      "sport": "Calcio",
-      "competition": "EFL Championship",
-      "title": "Southampton - Cardiff City",
-      "home": "Southampton",
-      "away": "Cardiff City",
-      "venue": "St. Mary's Stadium",
-      "note": "Seconda divisione inglese (24 squadre, 46 giornate + playoff promozione a Wembley) • Classifica: Southampton 9ª (38 pt, +10) vs Cardiff City 16ª (31 pt, -2) • Impianto: St. Mary's Stadium (Southampton)",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "inghilterra_sky_sports_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "pakistan_a_sports",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        }
-      ]
-    },
-    {
-      "id": "calcio:2027-01-01:charltonathletic-swansea",
-      "start_utc": "2027-01-01T15:00:00Z",
-      "end_utc_est": "2027-01-01T17:00:00Z",
-      "date_rome": "2027-01-01",
-      "time_rome": "16:00",
-      "sport": "Calcio",
-      "competition": "EFL Championship",
-      "title": "Swansea City - Charlton Athletic",
-      "home": "Swansea City",
-      "away": "Charlton Athletic",
-      "venue": "Swansea.com Stadium",
-      "note": "Seconda divisione inglese (24 squadre, 46 giornate + playoff promozione a Wembley) • Classifica: Swansea City 7ª (40 pt, +9) vs Charlton Athletic 18ª (28 pt, -11) • Impianto: Swansea.com Stadium",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "inghilterra_sky_sports_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        }
-      ]
-    },
-    {
-      "id": "calcio:2027-01-01:queensparkrangers-watford",
-      "start_utc": "2027-01-01T15:00:00Z",
-      "end_utc_est": "2027-01-01T17:00:00Z",
-      "date_rome": "2027-01-01",
-      "time_rome": "16:00",
-      "sport": "Calcio",
-      "competition": "EFL Championship",
-      "title": "Watford - Queens Park Rangers",
-      "home": "Watford",
-      "away": "Queens Park Rangers",
-      "venue": "Vicarage Road",
-      "note": "Seconda divisione inglese (24 squadre, 46 giornate + playoff promozione a Wembley) • Classifica: Watford 20ª (22 pt, -17) vs Queens Park Rangers 10ª (37 pt, +6) • Impianto: Vicarage Road (Watford)",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "inghilterra_sky_sports_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        }
-      ]
-    },
-    {
-      "id": "calcio:2027-01-01:stoke-westbromwichalbion",
-      "start_utc": "2027-01-01T15:00:00Z",
-      "end_utc_est": "2027-01-01T17:00:00Z",
-      "date_rome": "2027-01-01",
-      "time_rome": "16:00",
-      "sport": "Calcio",
-      "competition": "EFL Championship",
-      "title": "West Bromwich Albion - Stoke City",
-      "home": "West Bromwich Albion",
-      "away": "Stoke City",
-      "venue": "The Hawthorns",
-      "note": "Seconda divisione inglese (24 squadre, 46 giornate + playoff promozione a Wembley) • Classifica: West Bromwich Albion 2ª (46 pt, +9) vs Stoke City 3ª (45 pt, +8) • Sfida di vertice • Impianto: The Hawthorns (West Bromwich)",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "inghilterra_sky_sports_plus",
-          "tier": "pay",
-          "pre_game_min": 10,
-          "source_kind": "tv_agg"
-        }
-      ]
-    },
-    {
-      "id": "calcio:2027-01-01:bolton-wrexham",
-      "start_utc": "2027-01-01T15:00:00Z",
-      "end_utc_est": "2027-01-01T17:00:00Z",
-      "date_rome": "2027-01-01",
-      "time_rome": "16:00",
-      "sport": "Calcio",
-      "competition": "EFL Championship",
-      "title": "Wrexham - Bolton Wanderers",
-      "home": "Wrexham",
-      "away": "Bolton Wanderers",
-      "venue": "STōK Cae Ras",
-      "note": "Seconda divisione inglese (24 squadre, 46 giornate + playoff promozione a Wembley) • Classifica: Wrexham 13ª (35 pt, +1) vs Bolton Wanderers 12ª (36 pt, -5) • Scontro diretto • Impianto: STōK Cae Ras (Wrexham)",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "croazia_arena_sport_1_hr",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "germania_sky_sport_premier_league",
-          "tier": "pay",
-          "pre_game_min": 5,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "germania_sky_sport_top_event",
-          "tier": "pay",
-          "pre_game_min": 5,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "inghilterra_sky_sports_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "pakistan_a_sports",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
-          "channel_id": "polonia_tvp_sport",
-          "tier": "free",
-          "pre_game_min": 5,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "portogallo_sport_tv_3",
-          "tier": "pay",
-          "pre_game_min": 6,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "serbia_arena_premium_1_rs",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
-      "id": "salto_con_gli_sci:2027-01-01:4_trampolini_gara_maschile_hs142_garmisch_m",
-      "start_utc": "2027-01-01T15:30:00Z",
-      "end_utc_est": "2027-01-01T17:10:00Z",
-      "date_rome": "2027-01-01",
-      "time_rome": "16:30",
-      "sport": "Salto con gli Sci",
-      "competition": "4 Trampolini • Garmisch-Partenkirchen",
-      "title": "4 Trampolini: Gara Maschile HS142 - Garmisch",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "75° Torneo dei 4 Trampolini (Vierschanzentournee) • Große Olympiaschanze HS142, Garmisch-Partenkirchen (Germania).",
-      "validation": "calendar_venue",
-      "broadcasts": [
-        {
-          "channel_id": "austria_eurosport_1_at",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "germania_das_erste",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "germania_eurosport_1_de",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "inghilterra_tnt_sports_1",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "inghilterra_tnt_sports_2",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "italia_eurosport_1_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
-          "channel_id": "italia_rai_sport",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
-          "channel_id": "rep_ceca_ct_sport",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "slovacchia_eurosport_1_sk",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "svizzera_rsi_la_2",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "svizzera_rts_2",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "svizzera_srf_2",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
-      "id": "calcio:2027-01-01:alhilal-alnassr",
-      "start_utc": "2027-01-01T16:30:00Z",
-      "end_utc_est": "2027-01-01T18:30:00Z",
-      "date_rome": "2027-01-01",
-      "time_rome": "17:30",
-      "sport": "Calcio",
-      "competition": "Saudi Pro League",
-      "title": "Al Nassr - Al Hilal",
-      "home": "Al Nassr",
-      "away": "Al Hilal",
-      "venue": "Al-Awwal Park",
-      "note": "Roshn Saudi League: massima serie saudita di calcio • Gratis in Arabia Saudita su Thmanyah • Derby di Riyadh: la rivalità principale del calcio saudita. • Classifica: Al Nassr 2ª (40 pt, +19) vs Al Hilal 1ª (46 pt, +34) • Sfida di vertice • Impianto: Al-Awwal Park (King Fahd International Stadium)",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "arabia_saudita_thmanyah",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "brasile_sbt",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
-          "channel_id": "germania_sportdigital",
-          "tier": "pay",
-          "pre_game_min": 5,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "portogallo_sport_tv_1",
-          "tier": "pay",
-          "pre_game_min": 6,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "turchia_ht_spor",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        }
-      ]
-    },
-    {
-      "id": "football_americano:2027-01-01:iowahawkeyes-notredamefightingirish",
-      "start_utc": "2027-01-01T17:00:00Z",
-      "end_utc_est": "2027-01-01T20:20:00Z",
-      "date_rome": "2027-01-01",
-      "time_rome": "18:00",
-      "sport": "Football Americano",
-      "competition": "NCAA Football • Bowl / Playoff",
-      "title": "Notre Dame Fighting Irish - Iowa Hawkeyes",
-      "home": "Notre Dame Fighting Irish",
-      "away": "Iowa Hawkeyes",
-      "venue": "AT&T Stadium",
-      "note": "Football americano universitario USA • Bowl e Playoff CFP • Bowl/Playoff: College Football Playoff Quarterfinal at the Goodyear Cotton Bowl Classic • Record: #3 Notre Dame Fighting Irish (12-1) vs #11 Iowa Hawkeyes (11-3) • Impianto: AT&T Stadium (Arlington)",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "olanda_espn_4_nl",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "usa_tnt",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
-      "id": "calcio:2027-01-01:burnley-sheffieldutd",
-      "start_utc": "2027-01-01T17:30:00Z",
-      "end_utc_est": "2027-01-01T19:30:00Z",
-      "date_rome": "2027-01-01",
-      "time_rome": "18:30",
-      "sport": "Calcio",
-      "competition": "EFL Championship",
-      "title": "Burnley - Sheffield United",
-      "home": "Burnley",
-      "away": "Sheffield United",
-      "venue": "Turf Moor",
-      "note": "Seconda divisione inglese (24 squadre, 46 giornate + playoff promozione a Wembley) • Classifica: Burnley 19ª (23 pt, -11) vs Sheffield United 11ª (36 pt, +6) • Impianto: Turf Moor (Burnley)",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "croazia_arena_sport_1_hr",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "danimarca_tv3_max_dk",
-          "tier": "pay",
-          "pre_game_min": 5,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "germania_sky_sport_premier_league",
-          "tier": "pay",
-          "pre_game_min": 5,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "germania_sky_sport_top_event",
-          "tier": "pay",
-          "pre_game_min": 5,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "indonesia_vidio",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "inghilterra_sky_sports_football",
-          "tier": "pay",
-          "pre_game_min": 15,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "inghilterra_sky_sports_main_event",
-          "tier": "pay",
-          "pre_game_min": 15,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "portogallo_sport_tv_2",
-          "tier": "pay",
-          "pre_game_min": 6,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "serbia_arena_premium_1_rs",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
-      "id": "hockey_su_ghiaccio:2027-01-01:floridapanthers-nashvillepredators",
-      "start_utc": "2027-01-01T19:00:00Z",
-      "end_utc_est": "2027-01-01T21:35:00Z",
-      "date_rome": "2027-01-01",
-      "time_rome": "20:00",
-      "sport": "Hockey su ghiaccio",
-      "competition": "NHL • Regular Season",
-      "title": "Nashville Predators - Florida Panthers",
-      "home": "Nashville Predators",
-      "away": "Florida Panthers",
-      "venue": "Bridgestone Arena",
-      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio • In Italia su Disney+ • Record: Nashville Predators (22-10-9) vs Florida Panthers (24-11-6) • Impianto: Bridgestone Arena (Nashville)",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "germania_sky_sport_mix_de",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "italia_disney_plus_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "lettonia_go3_sport_3",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "portogallo_sport_tv_1",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "rep_ceca_nova_sport_1_cz",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "usa_espn_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
-      "id": "snooker_darts:2027-01-01:mondiali_pdc_darts_eve",
-      "start_utc": "2027-01-01T19:00:00Z",
-      "end_utc_est": "2027-01-01T22:30:00Z",
-      "date_rome": "2027-01-01",
-      "time_rome": "20:00",
-      "sport": "Snooker & Darts",
-      "competition": "Mondiali PDC Darts",
-      "title": "Mondiali PDC • Sessione Serale",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Campionato Mondiale PDC di freccette • Alexandra Palace, Londra",
-      "validation": "calendar_venue",
-      "broadcasts": [
-        {
-          "channel_id": "belgio_vtm_2",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "dazn_free_italia_dazn_app_gratis_it",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
-          "channel_id": "germania_dazn_2_de",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "germania_sport1",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "inghilterra_sky_sports_darts",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
-          "channel_id": "inghilterra_sky_sports_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
-          "channel_id": "italia_dazn_1_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "italia_dazn_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
-          "channel_id": "polonia_canal_plus_sport_5_pl",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "rep_ceca_nova_sport_2_cz",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "ungheria_eurosport_1_hu",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
-      "id": "calcio:2027-01-01:everton-leeds",
-      "start_utc": "2027-01-01T20:00:00Z",
-      "end_utc_est": "2027-01-01T22:00:00Z",
-      "date_rome": "2027-01-01",
-      "time_rome": "21:00",
-      "sport": "Calcio",
-      "competition": "Premier League • Giornata 19",
-      "title": "Leeds United - Everton",
-      "home": "Leeds United",
-      "away": "Everton",
-      "venue": "Elland Road",
-      "note": "Massimo campionato inglese di calcio (20 squadre) • In Italia su Sky Sport / NOW • Classifica: Leeds United 4ª (33 pt, +15) vs Everton 14ª (19 pt, -9) • Impianto: Elland Road (Leeds)",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "brasile_sbt",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        },
-        {
-          "channel_id": "croazia_arena_sport_1_hr",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "danimarca_tv3_max_dk",
-          "tier": "pay",
-          "pre_game_min": 5,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "francia_canal_plus_foot",
-          "tier": "pay",
-          "pre_game_min": 5,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "francia_canal_plus_live_1",
-          "tier": "pay",
-          "pre_game_min": 5,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "germania_sky_sport_premier_league",
-          "tier": "pay",
-          "pre_game_min": 10,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "germania_sky_sport_top_event",
-          "tier": "pay",
-          "pre_game_min": 10,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "inghilterra_sky_sports_main_event",
-          "tier": "pay",
-          "pre_game_min": 30,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "inghilterra_sky_sports_premier_league",
-          "tier": "pay",
-          "pre_game_min": 30,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "italia_sky_sport_4k",
-          "tier": "pay",
-          "pre_game_min": 5,
-          "source_kind": "editorial"
-        },
-        {
-          "channel_id": "italia_sky_sport_calcio",
-          "tier": "pay",
-          "pre_game_min": 5,
-          "source_kind": "editorial"
-        },
-        {
-          "channel_id": "italia_sky_sport_uno",
-          "tier": "pay",
-          "pre_game_min": 5,
-          "source_kind": "editorial"
-        },
-        {
-          "channel_id": "portogallo_dazn_1_pt",
-          "tier": "pay",
-          "pre_game_min": 10,
-          "source_kind": "editorial"
-        },
-        {
-          "channel_id": "serbia_arena_premium_1_rs",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
-      "id": "hockey_su_ghiaccio:2027-01-01:bostonbruins-chicagoblackhawks",
-      "start_utc": "2027-01-01T20:00:00Z",
-      "end_utc_est": "2027-01-01T22:35:00Z",
-      "date_rome": "2027-01-01",
-      "time_rome": "21:00",
-      "sport": "Hockey su ghiaccio",
-      "competition": "NHL • Regular Season",
-      "title": "Chicago Blackhawks - Boston Bruins",
-      "home": "Chicago Blackhawks",
-      "away": "Boston Bruins",
-      "venue": "United Center",
-      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio • In Italia su Disney+ • Record: Chicago Blackhawks (14-22-2) vs Boston Bruins (21-18-1) • Impianto: United Center (Chicago)",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "canada_sportsnet_ontario",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "canada_tva_sports",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "danimarca_tv3_sport_dk",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "italia_disney_plus_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "rep_ceca_prima_sport",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "usa_espn_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
-      "id": "football_americano:2027-01-01:byucougars-georgiabulldogs",
-      "start_utc": "2027-01-01T21:00:00Z",
-      "end_utc_est": "2027-01-02T00:20:00Z",
-      "date_rome": "2027-01-01",
-      "time_rome": "22:00",
-      "sport": "Football Americano",
-      "competition": "NCAA Football • Bowl / Playoff",
-      "title": "Georgia Bulldogs - BYU Cougars",
-      "home": "Georgia Bulldogs",
-      "away": "BYU Cougars",
-      "venue": "Mercedes-Benz Stadium",
-      "note": "Football americano universitario USA • Bowl e Playoff CFP • Bowl/Playoff: College Football Playoff Quarterfinal at the Chick-fil-A Peach Bowl • Record: #1 Georgia Bulldogs (12-1) vs #8 BYU Cougars (11-2) • Impianto: Mercedes-Benz Stadium (Atlanta)",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "italia_disney_plus_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "olanda_espn_4_nl",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "usa_abc",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "usa_espn",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
-      "id": "hockey_su_ghiaccio:2027-01-01:anaheimducks-newjerseydevils",
-      "start_utc": "2027-01-01T21:00:00Z",
-      "end_utc_est": "2027-01-01T23:35:00Z",
-      "date_rome": "2027-01-01",
-      "time_rome": "22:00",
-      "sport": "Hockey su ghiaccio",
-      "competition": "NHL • Regular Season",
-      "title": "Anaheim Ducks - New Jersey Devils",
-      "home": "Anaheim Ducks",
-      "away": "New Jersey Devils",
-      "venue": "Honda Center",
-      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio • In Italia su Disney+ • Record: Anaheim Ducks (19-19-3) vs New Jersey Devils (27-14-0) • Impianto: Honda Center (Anaheim)",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "irlanda_premier_sports_2_ie",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "italia_disney_plus_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "usa_espn_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
-      "id": "hockey_su_ghiaccio:2027-01-01:philadelphiaflyers-sanjosesharks",
-      "start_utc": "2027-01-01T21:00:00Z",
-      "end_utc_est": "2027-01-01T23:35:00Z",
-      "date_rome": "2027-01-01",
-      "time_rome": "22:00",
-      "sport": "Hockey su ghiaccio",
-      "competition": "NHL • Regular Season",
-      "title": "San Jose Sharks - Philadelphia Flyers",
-      "home": "San Jose Sharks",
-      "away": "Philadelphia Flyers",
-      "venue": "SAP Center at San Jose",
-      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio • In Italia su Disney+ • Record: San Jose Sharks (21-19-3) vs Philadelphia Flyers (15-19-7) • Impianto: SAP Center at San Jose",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "italia_disney_plus_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "usa_espn_plus",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
-      "id": "nba:2027-01-01:sanantoniospurs-washingtonwizards",
-      "start_utc": "2027-01-01T22:00:00Z",
-      "end_utc_est": "2027-01-02T00:35:00Z",
-      "date_rome": "2027-01-01",
-      "time_rome": "23:00",
-      "sport": "NBA",
-      "competition": "NBA • Regular Season",
-      "title": "Washington Wizards - San Antonio Spurs",
-      "home": "Washington Wizards",
-      "away": "San Antonio Spurs",
-      "venue": "Capital One Arena",
-      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Washington Wizards (12-22) vs San Antonio Spurs (30-6) • Impianto: Capital One Arena (Washington)",
-      "validation": "fixture_exact",
-      "broadcasts": [
-        {
-          "channel_id": "canada_sportsnet_one",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "grecia_magenta_sport_4",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "italia_nba_league_pass",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        },
-        {
-          "channel_id": "portogallo_sport_tv_1",
-          "tier": "pay",
-          "pre_game_min": 2,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "usa_nba_tv",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "fixture_api"
-        }
-      ]
-    },
     {
       "id": "hockey_su_ghiaccio:2027-01-02:minnesotawild-pittsburghpenguins",
       "start_utc": "2027-01-01T23:00:00Z",
@@ -2263,7 +16,7 @@
       "home": "Pittsburgh Penguins",
       "away": "Minnesota Wild",
       "venue": "PPG Paints Arena",
-      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio • In Italia su Disney+ • Record: Pittsburgh Penguins (15-22-3) vs Minnesota Wild (25-9-7) • Impianto: PPG Paints Arena (Pittsburgh)",
+      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio • In Italia su Disney+ • Record: Pittsburgh Penguins (15-23-3) vs Minnesota Wild (26-9-7) • Impianto: PPG Paints Arena (Pittsburgh)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -2407,6 +160,18 @@
       "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Toronto Raptors (14-19) vs Los Angeles Clippers (6-27) • Impianto: Scotiabank Arena (Toronto)",
       "validation": "fixture_exact",
       "broadcasts": [
+        {
+          "channel_id": "canada_tsn_1",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "canada_tsn_3",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
         {
           "channel_id": "canada_tsn_4",
           "tier": "pay",
@@ -2752,7 +517,7 @@
           "channel_id": "inghilterra_sky_sports_cricket",
           "tier": "pay",
           "pre_game_min": 5,
-          "source_kind": "epg_live"
+          "source_kind": "editorial"
         },
         {
           "channel_id": "usa_willow_tv",
@@ -2793,7 +558,7 @@
           "channel_id": "inghilterra_tnt_sports_2",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "epg_live"
+          "source_kind": "editorial"
         },
         {
           "channel_id": "italia_eurosport_1_it",
@@ -3019,7 +784,7 @@
           "channel_id": "inghilterra_tnt_sports_3",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "epg_live"
+          "source_kind": "editorial"
         },
         {
           "channel_id": "italia_eurosport_2_it",
@@ -3091,10 +856,10 @@
     },
     {
       "id": "biathlon:2027-01-02:coppa_del_mondo_pokljuka",
-      "start_utc": "2027-01-02T10:15:00Z",
-      "end_utc_est": "2027-01-02T11:45:00Z",
+      "start_utc": "2027-01-02T10:30:00Z",
+      "end_utc_est": "2027-01-02T12:00:00Z",
       "date_rome": "2027-01-02",
-      "time_rome": "11:15",
+      "time_rome": "11:30",
       "sport": "Biathlon",
       "competition": "Coppa del Mondo • Pokljuka",
       "title": "Biathlon - Pokljuka",
@@ -3138,7 +903,7 @@
           "channel_id": "inghilterra_tnt_sports_4",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "epg_live"
+          "source_kind": "editorial"
         },
         {
           "channel_id": "italia_eurosport_1_it",
@@ -3203,12 +968,6 @@
         {
           "channel_id": "spagna_eurosport_2_es",
           "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "svizzera_rts_2",
-          "tier": "free",
           "pre_game_min": 0,
           "source_kind": "epg_live"
         },
@@ -3304,7 +1063,7 @@
         {
           "channel_id": "italia_dazn_1_it",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 30,
           "source_kind": "epg_live"
         },
         {
@@ -3447,8 +1206,20 @@
         {
           "channel_id": "francia_canal_plus",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 5,
           "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "francia_canal_plus_foot",
+          "tier": "pay",
+          "pre_game_min": 5,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "francia_canal_plus_live_5",
+          "tier": "pay",
+          "pre_game_min": 5,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "germania_sky_sport_premier_league",
@@ -3626,6 +1397,29 @@
       ]
     },
     {
+      "id": "ciclismo:2027-01-02:ucicyclocross_w",
+      "start_utc": "2027-01-02T12:30:00Z",
+      "end_utc_est": "2027-01-02T15:00:00Z",
+      "date_rome": "2027-01-02",
+      "time_rome": "13:30",
+      "sport": "Ciclismo",
+      "competition": "Ciclismo",
+      "title": "UCI Cyclo-Cross",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "inghilterra_tnt_sports_3",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
       "id": "salto_con_gli_sci:2027-01-02:4_trampolini_qualificazioni_femminili_hs128_innsbruck_w_qual",
       "start_utc": "2027-01-02T12:30:00Z",
       "end_utc_est": "2027-01-02T14:10:00Z",
@@ -3710,6 +1504,12 @@
           "tier": "pay",
           "pre_game_min": 10,
           "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "francia_dazn_1_fr",
+          "tier": "pay",
+          "pre_game_min": 15,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "italia_dazn_it",
@@ -3816,6 +1616,35 @@
       ]
     },
     {
+      "id": "biathlon:2027-01-02:coppa_del_mondo_biathlon_pokljuka_w",
+      "start_utc": "2027-01-02T13:10:00Z",
+      "end_utc_est": "2027-01-02T14:40:00Z",
+      "date_rome": "2027-01-02",
+      "time_rome": "14:10",
+      "sport": "Biathlon",
+      "competition": "Coppa del Mondo Biathlon • Pokljuka",
+      "title": "Biathlon Pokljuka: Women 4x6km Relay",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Tappa ufficiale di Coppa del Mondo IBU di biathlon",
+      "validation": "calendar_venue",
+      "broadcasts": [
+        {
+          "channel_id": "francia_eurosport_1_fr",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "francia_l_equipe",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
       "id": "calcio:2027-01-02:albidda-lusail",
       "start_utc": "2027-01-02T13:15:00Z",
       "end_utc_est": "2027-01-02T15:15:00Z",
@@ -3875,7 +1704,7 @@
           "channel_id": "inghilterra_tnt_sports_2",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "epg_live"
+          "source_kind": "editorial"
         },
         {
           "channel_id": "italia_eurosport_2_it",
@@ -3959,12 +1788,35 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
+        }
+      ]
+    },
+    {
+      "id": "rugby:2027-01-02:larochelle-pau",
+      "start_utc": "2027-01-02T13:30:00Z",
+      "end_utc_est": "2027-01-02T15:25:00Z",
+      "date_rome": "2027-01-02",
+      "time_rome": "14:30",
+      "sport": "Rugby",
+      "competition": "Top 14",
+      "title": "La Rochelle - Pau",
+      "home": "La Rochelle",
+      "away": "Pau",
+      "venue": "Stade Marcel-Deflandre",
+      "note": "Massimo campionato francese di rugby a 15 • Forma: La Rochelle (LLWLW) vs Pau (WWLWL) • Impianto: Stade Marcel-Deflandre (La Rochelle)",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "francia_canal_plus_live_1",
+          "tier": "pay",
+          "pre_game_min": 10,
+          "source_kind": "epg_live"
         },
         {
-          "channel_id": "turchia_tv8_5",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
+          "channel_id": "francia_canal_plus_sport",
+          "tier": "pay",
+          "pre_game_min": 10,
+          "source_kind": "epg_live"
         }
       ]
     },
@@ -4046,7 +1898,7 @@
         {
           "channel_id": "italia_dazn_1_it",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 30,
           "source_kind": "epg_live"
         },
         {
@@ -4255,25 +2107,25 @@
       ]
     },
     {
-      "id": "hockey_su_ghiaccio:2027-01-02:shl_djurgardensif-ifmalmoredhawks",
-      "start_utc": "2027-01-02T14:15:00Z",
-      "end_utc_est": "2027-01-02T16:50:00Z",
+      "id": "ciclismo:2027-01-02:ucicyclocross_m",
+      "start_utc": "2027-01-02T14:00:00Z",
+      "end_utc_est": "2027-01-02T16:30:00Z",
       "date_rome": "2027-01-02",
-      "time_rome": "15:15",
-      "sport": "Hockey su ghiaccio",
-      "competition": "SHL",
-      "title": "Djurgårdens IF - IF Malmö Redhawks",
-      "home": "Djurgårdens IF",
-      "away": "IF Malmö Redhawks",
-      "venue": "Hovet, Johanneshov",
-      "note": "Svenska Hockeyligan: massimo campionato svedese di hockey su ghiaccio • Impianto: Hovet, Johanneshov",
-      "validation": "fixture_exact",
+      "time_rome": "15:00",
+      "sport": "Ciclismo",
+      "competition": "Ciclismo",
+      "title": "UCI Cyclo-Cross",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "editorial_live",
       "broadcasts": [
         {
-          "channel_id": "svezia_tv4_play",
+          "channel_id": "inghilterra_tnt_sports_3",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "fixture_api"
+          "source_kind": "editorial"
         }
       ]
     },
@@ -4314,7 +2166,7 @@
           "channel_id": "inghilterra_tnt_sports_2",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "epg_live"
+          "source_kind": "editorial"
         },
         {
           "channel_id": "italia_eurosport_1_it",
@@ -4465,9 +2317,15 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "francia_canal_plus_live_6",
+          "tier": "pay",
+          "pre_game_min": 6,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "francia_canal_plus_sport_360",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 5,
           "source_kind": "tv_agg"
         },
         {
@@ -4634,7 +2492,7 @@
         {
           "channel_id": "francia_canal_plus_live_7",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 5,
           "source_kind": "tv_agg"
         },
         {
@@ -4813,7 +2671,7 @@
         {
           "channel_id": "francia_canal_plus_live_8",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 5,
           "source_kind": "tv_agg"
         },
         {
@@ -5010,7 +2868,7 @@
         {
           "channel_id": "francia_canal_plus_live_9",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 5,
           "source_kind": "tv_agg"
         },
         {
@@ -5027,6 +2885,12 @@
         },
         {
           "channel_id": "indonesia_vidio",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "islanda_syn_sport_1",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -5063,6 +2927,12 @@
         },
         {
           "channel_id": "rep_ceca_canal_plus_sport_7_cz",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "rep_ceca_canal_plus_sport_cz",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -5141,7 +3011,7 @@
         {
           "channel_id": "francia_canal_plus_live_10",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 5,
           "source_kind": "tv_agg"
         },
         {
@@ -5194,6 +3064,12 @@
         },
         {
           "channel_id": "rep_ceca_canal_plus_sport_8_cz",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "rep_ceca_canal_plus_sport_cz",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -5508,6 +3384,81 @@
       ]
     },
     {
+      "id": "rugby:2027-01-02:bordeauxbegles-perpignan",
+      "start_utc": "2027-01-02T15:35:00Z",
+      "end_utc_est": "2027-01-02T17:30:00Z",
+      "date_rome": "2027-01-02",
+      "time_rome": "16:35",
+      "sport": "Rugby",
+      "competition": "Top 14",
+      "title": "Bordeaux-Bègles - Perpignan",
+      "home": "Bordeaux-Bègles",
+      "away": "Perpignan",
+      "venue": "Stade Chaban-Delmas",
+      "note": "Massimo campionato francese di rugby a 15 • Forma: Bordeaux-Bègles (WLWLW) vs Perpignan (WLWLL) • Impianto: Stade Chaban-Delmas (Bordeaux)",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "francia_canal_plus_live_4",
+          "tier": "pay",
+          "pre_game_min": 5,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "rugby:2027-01-02:clermont-vannes",
+      "start_utc": "2027-01-02T15:35:00Z",
+      "end_utc_est": "2027-01-02T17:30:00Z",
+      "date_rome": "2027-01-02",
+      "time_rome": "16:35",
+      "sport": "Rugby",
+      "competition": "Top 14",
+      "title": "Clermont - Vannes",
+      "home": "Clermont",
+      "away": "Vannes",
+      "venue": "Stade Marcel Michelin",
+      "note": "Massimo campionato francese di rugby a 15 • Forma: Clermont (LWLWW) vs Vannes (WLWWT) • Impianto: Stade Marcel Michelin (Clermont-Ferrand)",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "francia_canal_plus_live_2",
+          "tier": "pay",
+          "pre_game_min": 5,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "rugby:2027-01-02:lourugby-racing92",
+      "start_utc": "2027-01-02T15:35:00Z",
+      "end_utc_est": "2027-01-02T17:30:00Z",
+      "date_rome": "2027-01-02",
+      "time_rome": "16:35",
+      "sport": "Rugby",
+      "competition": "Top 14",
+      "title": "Lione - Racing 92",
+      "home": "Lione",
+      "away": "Racing 92",
+      "venue": "Matmut Stadium de Gerland",
+      "note": "Massimo campionato francese di rugby a 15 • Forma: Lione (LWLWW) vs Racing 92 (LWWLW) • Impianto: Matmut Stadium de Gerland (Lyon)",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "francia_canal_plus_live_1",
+          "tier": "pay",
+          "pre_game_min": 8,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "francia_canal_plus_sport",
+          "tier": "pay",
+          "pre_game_min": 8,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
       "id": "basket:2027-01-02:olimpiamilano-varese",
       "start_utc": "2027-01-02T16:00:00Z",
       "end_utc_est": "2027-01-02T18:05:00Z",
@@ -5591,6 +3542,12 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "francia_dazn_1_fr",
+          "tier": "pay",
+          "pre_game_min": 15,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "francia_ligue_1_plus",
@@ -5749,7 +3706,7 @@
           "channel_id": "inghilterra_tnt_sports_2",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "epg_live"
+          "source_kind": "editorial"
         },
         {
           "channel_id": "italia_eurosport_1_it",
@@ -5869,12 +3826,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "italia_dazn_1_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
         },
         {
           "channel_id": "italia_dazn_it",
@@ -6104,8 +4055,14 @@
         {
           "channel_id": "francia_canal_plus_foot",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 5,
           "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "francia_canal_plus_live_5",
+          "tier": "pay",
+          "pre_game_min": 5,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "germania_sky_sport_premier_league",
@@ -6463,6 +4420,12 @@
           "source_kind": "fixture_api"
         },
         {
+          "channel_id": "francia_bein_sports_max_9",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "germania_sky_sport_mix_de",
           "tier": "pay",
           "pre_game_min": 0,
@@ -6633,6 +4596,12 @@
           "source_kind": "editorial"
         },
         {
+          "channel_id": "francia_l_equipe",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "germania_dazn_2_de",
           "tier": "pay",
           "pre_game_min": 0,
@@ -6645,10 +4614,16 @@
           "source_kind": "epg_live"
         },
         {
+          "channel_id": "inghilterra_sky_sports_darts",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
           "channel_id": "inghilterra_sky_sports_main_event",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "epg_live"
+          "source_kind": "editorial"
         },
         {
           "channel_id": "polonia_canal_plus_sport_5_pl",
@@ -7187,7 +5162,7 @@
         {
           "channel_id": "italia_dazn_1_it",
           "tier": "pay",
-          "pre_game_min": 15,
+          "pre_game_min": 8,
           "source_kind": "epg_live"
         },
         {
@@ -7659,12 +5634,6 @@
           "source_kind": "tv_agg"
         },
         {
-          "channel_id": "francia_bein_sports_max_4",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "germania_sportdigital",
           "tier": "pay",
           "pre_game_min": 0,
@@ -7855,7 +5824,7 @@
         {
           "channel_id": "inghilterra_sky_sports_nfl",
           "tier": "pay",
-          "pre_game_min": 5,
+          "pre_game_min": 30,
           "source_kind": "epg_live"
         },
         {
@@ -8049,7 +6018,7 @@
       "home": "Columbus Blue Jackets",
       "away": "Boston Bruins",
       "venue": "Nationwide Arena",
-      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio • In Italia su Disney+ • Record: Columbus Blue Jackets (19-19-2) vs Boston Bruins (21-18-1) • Impianto: Nationwide Arena (Columbus)",
+      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio • In Italia su Disney+ • Record: Columbus Blue Jackets (19-19-2) vs Boston Bruins (21-19-1) • Impianto: Nationwide Arena (Columbus)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -8096,7 +6065,7 @@
       "home": "Minnesota Wild",
       "away": "St. Louis Blues",
       "venue": "Grand Casino Arena",
-      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio • In Italia su Disney+ • Record: Minnesota Wild (25-9-7) vs St. Louis Blues (22-16-4) • Impianto: Grand Casino Arena (Saint Paul)",
+      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio • In Italia su Disney+ • Record: Minnesota Wild (26-9-7) vs St. Louis Blues (22-16-4) • Impianto: Grand Casino Arena (Saint Paul)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -8125,7 +6094,7 @@
       "home": "San Jose Sharks",
       "away": "Toronto Maple Leafs",
       "venue": "SAP Center at San Jose",
-      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio • In Italia su Disney+ • Record: San Jose Sharks (21-19-3) vs Toronto Maple Leafs (13-22-7) • Impianto: SAP Center at San Jose",
+      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio • In Italia su Disney+ • Record: San Jose Sharks (21-20-3) vs Toronto Maple Leafs (13-22-7) • Impianto: SAP Center at San Jose",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -8404,7 +6373,7 @@
       "home": "Dallas Stars",
       "away": "Chicago Blackhawks",
       "venue": "American Airlines Center",
-      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio • In Italia su Disney+ • Record: Dallas Stars (22-14-3) vs Chicago Blackhawks (14-22-2) • Impianto: American Airlines Center (Dallas)",
+      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio • In Italia su Disney+ • Record: Dallas Stars (22-14-3) vs Chicago Blackhawks (15-22-2) • Impianto: American Airlines Center (Dallas)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -8502,7 +6471,7 @@
       "home": "Los Angeles Kings",
       "away": "New Jersey Devils",
       "venue": "Crypto.com Arena",
-      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio • In Italia su Disney+ • Record: Los Angeles Kings (18-17-3) vs New Jersey Devils (27-14-0) • Impianto: crypto.com Arena (Los Angeles)",
+      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio • In Italia su Disney+ • Record: Los Angeles Kings (18-17-3) vs New Jersey Devils (27-15-0) • Impianto: crypto.com Arena (Los Angeles)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -9134,6 +7103,107 @@
       ]
     },
     {
+      "id": "biathlon:2027-01-03:coppa_del_mondo_pokljuka",
+      "start_utc": "2027-01-03T10:20:00Z",
+      "end_utc_est": "2027-01-03T11:50:00Z",
+      "date_rome": "2027-01-03",
+      "time_rome": "11:20",
+      "sport": "Biathlon",
+      "competition": "Coppa del Mondo • Pokljuka",
+      "title": "Biathlon - Pokljuka",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Coppa del Mondo IBU di Biathlon • Pokljuka (Slovenia)",
+      "validation": "calendar_venue",
+      "broadcasts": [
+        {
+          "channel_id": "austria_orf_1",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "estonia_etv",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "germania_eurosport_1_de",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "germania_eurosport_2_de",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_tnt_sports_2",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_tnt_sports_3",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_tnt_sports_4",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_eurosport_1_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_eurosport_2_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "olanda_eurosport_2_nl",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "portogallo_eurosport_1_pt",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "portogallo_eurosport_2_pt",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "slovacchia_eurosport_2_sk",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "spagna_eurosport_2_es",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
       "id": "biathlon:2027-01-03:coppa_del_mondo_biathlon_pokljuka_m_spri",
       "start_utc": "2027-01-03T10:35:00Z",
       "end_utc_est": "2027-01-03T12:05:00Z",
@@ -9148,6 +7218,12 @@
       "note": "Tappa ufficiale di Coppa del Mondo IBU di biathlon",
       "validation": "calendar_venue",
       "broadcasts": [
+        {
+          "channel_id": "francia_eurosport_1_fr",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
         {
           "channel_id": "rep_ceca_ct_sport",
           "tier": "free",
@@ -9257,7 +7333,7 @@
         {
           "channel_id": "estonia_go3_sport_2_ee",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 10,
           "source_kind": "tv_agg"
         },
         {
@@ -9305,7 +7381,7 @@
         {
           "channel_id": "italia_dazn_1_it",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 45,
           "source_kind": "epg_live"
         },
         {
@@ -9424,7 +7500,7 @@
         {
           "channel_id": "estonia_go3_sport_1_ee",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 5,
           "source_kind": "tv_agg"
         },
         {
@@ -9738,101 +7814,6 @@
       ]
     },
     {
-      "id": "biathlon:2027-01-03:coppa_del_mondo_pokljuka",
-      "start_utc": "2027-01-03T13:00:00Z",
-      "end_utc_est": "2027-01-03T14:30:00Z",
-      "date_rome": "2027-01-03",
-      "time_rome": "14:00",
-      "sport": "Biathlon",
-      "competition": "Coppa del Mondo • Pokljuka",
-      "title": "Biathlon - Pokljuka",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Coppa del Mondo IBU di Biathlon • Pokljuka (Slovenia)",
-      "validation": "calendar_venue",
-      "broadcasts": [
-        {
-          "channel_id": "austria_orf_1",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "germania_eurosport_1_de",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "germania_eurosport_2_de",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "inghilterra_tnt_sports_2",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "inghilterra_tnt_sports_3",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "inghilterra_tnt_sports_4",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "italia_eurosport_1_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "italia_eurosport_2_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "olanda_eurosport_2_nl",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "portogallo_eurosport_1_pt",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "portogallo_eurosport_2_pt",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "slovacchia_eurosport_2_sk",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "spagna_eurosport_2_es",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
       "id": "calcio:2027-01-03:siviglia-villarreal",
       "start_utc": "2027-01-03T13:00:00Z",
       "end_utc_est": "2027-01-03T15:00:00Z",
@@ -9888,6 +7869,12 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "inghilterra_premier_sports_2",
+          "tier": "pay",
+          "pre_game_min": 5,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "israele_sport_5_stars",
@@ -9991,6 +7978,12 @@
       "validation": "calendar_venue",
       "broadcasts": [
         {
+          "channel_id": "francia_eurosport_1_fr",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "svizzera_srf_2",
           "tier": "free",
           "pre_game_min": 0,
@@ -10076,8 +8069,14 @@
         {
           "channel_id": "francia_canal_plus_foot",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 5,
           "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "francia_canal_plus_live_2",
+          "tier": "pay",
+          "pre_game_min": 5,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "germania_sky_sport_premier_league",
@@ -10273,7 +8272,7 @@
         {
           "channel_id": "italia_dazn_1_it",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 30,
           "source_kind": "epg_live"
         },
         {
@@ -10505,7 +8504,7 @@
         {
           "channel_id": "italia_dazn_2_it",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 15,
           "source_kind": "epg_live"
         },
         {
@@ -10839,12 +8838,6 @@
           "tier": "pay",
           "pre_game_min": 5,
           "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "spagna_m_plus_deportes_1",
-          "tier": "pay",
-          "pre_game_min": 5,
-          "source_kind": "epg_live"
         }
       ]
     },
@@ -10908,8 +8901,14 @@
         {
           "channel_id": "estonia_go3_sport_1_ee",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 10,
           "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "inghilterra_premier_sports_2",
+          "tier": "pay",
+          "pre_game_min": 5,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "israele_sport_5_stars",
@@ -11210,10 +9209,10 @@
     },
     {
       "id": "pallavolo:2027-01-03:cisterna-padova",
-      "start_utc": "2027-01-03T15:50:00Z",
-      "end_utc_est": "2027-01-03T17:50:00Z",
+      "start_utc": "2027-01-03T15:57:00Z",
+      "end_utc_est": "2027-01-03T17:57:00Z",
       "date_rome": "2027-01-03",
-      "time_rome": "16:50",
+      "time_rome": "16:57",
       "sport": "Pallavolo",
       "competition": "CEV Champions League",
       "title": "Padova - Cisterna",
@@ -11609,8 +9608,14 @@
         {
           "channel_id": "francia_canal_plus_foot",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 21,
           "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "francia_canal_plus_live_2",
+          "tier": "pay",
+          "pre_game_min": 21,
+          "source_kind": "epg_live"
         },
         {
           "channel_id": "germania_sky_sport_premier_league",
@@ -12791,7 +10796,7 @@
         {
           "channel_id": "estonia_go3_sport_1_ee",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 10,
           "source_kind": "tv_agg"
         },
         {
@@ -12829,12 +10834,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "italia_dazn_1_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
         },
         {
           "channel_id": "italia_dazn_it",
@@ -12982,7 +10981,7 @@
         {
           "channel_id": "estonia_go3_sport_2_ee",
           "tier": "pay",
-          "pre_game_min": 0,
+          "pre_game_min": 10,
           "source_kind": "tv_agg"
         },
         {
@@ -13285,7 +11284,7 @@
       "home": "Pittsburgh Penguins",
       "away": "Edmonton Oilers",
       "venue": "PPG Paints Arena",
-      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio • In Italia su Disney+ • Record: Pittsburgh Penguins (15-22-3) vs Edmonton Oilers (29-9-4) • Impianto: PPG Paints Arena (Pittsburgh)",
+      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio • In Italia su Disney+ • Record: Pittsburgh Penguins (15-23-3) vs Edmonton Oilers (29-9-4) • Impianto: PPG Paints Arena (Pittsburgh)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -13554,6 +11553,12 @@
           "source_kind": "fixture_api"
         },
         {
+          "channel_id": "spagna_dazn_3_es",
+          "tier": "pay",
+          "pre_game_min": 4,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "usa_fox",
           "tier": "free",
           "pre_game_min": 0,
@@ -13599,6 +11604,12 @@
       "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Denver Nuggets (19-13) vs Detroit Pistons (20-13) • Impianto: Ball Arena (Denver)",
       "validation": "fixture_exact",
       "broadcasts": [
+        {
+          "channel_id": "estonia_go3_sport_1_ee",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
         {
           "channel_id": "grecia_magenta_sport_4",
           "tier": "pay",
@@ -13657,6 +11668,1566 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "hockey_su_ghiaccio:2027-01-04:columbusbluejackets-newyorkrangers",
+      "start_utc": "2027-01-03T23:00:00Z",
+      "end_utc_est": "2027-01-04T01:35:00Z",
+      "date_rome": "2027-01-04",
+      "time_rome": "00:00",
+      "sport": "Hockey su ghiaccio",
+      "competition": "NHL • Regular Season",
+      "title": "New York Rangers - Columbus Blue Jackets",
+      "home": "New York Rangers",
+      "away": "Columbus Blue Jackets",
+      "venue": "Madison Square Garden",
+      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio • In Italia su Disney+ • Record: New York Rangers (22-16-3) vs Columbus Blue Jackets (19-19-2) • Impianto: Madison Square Garden (New York)",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "canada_tva_sports",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "irlanda_premier_sports_2_ie",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_disney_plus_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "rep_ceca_nova_sport_1_cz",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "usa_espn_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "nba:2027-01-04:memphisgrizzlies-orlandomagic",
+      "start_utc": "2027-01-03T23:00:00Z",
+      "end_utc_est": "2027-01-04T01:35:00Z",
+      "date_rome": "2027-01-04",
+      "time_rome": "00:00",
+      "sport": "NBA",
+      "competition": "NBA • Regular Season",
+      "title": "Orlando Magic - Memphis Grizzlies",
+      "home": "Orlando Magic",
+      "away": "Memphis Grizzlies",
+      "venue": "Kia Center",
+      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Orlando Magic (18-15) vs Memphis Grizzlies (22-13) • Impianto: Kia Center (Orlando)",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_nba_league_pass",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "tennis:2027-01-04:uc_repubblicaceca-ungheria",
+      "start_utc": "2027-01-03T23:30:00Z",
+      "end_utc_est": "2027-01-04T03:00:00Z",
+      "date_rome": "2027-01-04",
+      "time_rome": "00:30",
+      "sport": "Tennis",
+      "competition": "United Cup • Gruppo B",
+      "title": "Repubblica Ceca - Ungheria",
+      "home": "Repubblica Ceca",
+      "away": "Ungheria",
+      "venue": "Ken Rosewall Arena, Sydney",
+      "note": "Torneo misto a squadre ATP/WTA di apertura stagione • Perth & Sydney • Gratis su SuperTennis • Impianto: Ken Rosewall Arena, Sydney • In chiaro in Italia su SuperTennis",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "bulgaria_max_sport_2",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "canada_tsn_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "francia_bein_sports_2_fr",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_main_event",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_tennis",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "israele_sport_5_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "italia_supertennis",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "nuova_zelanda_sky_sport_2_nz",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "polonia_eleven_sports_2_pl",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "romania_digi_sport_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "usa_tennis_channel",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "hockey_su_ghiaccio:2027-01-04:calgaryflames-stlouisblues",
+      "start_utc": "2027-01-04T00:00:00Z",
+      "end_utc_est": "2027-01-04T02:35:00Z",
+      "date_rome": "2027-01-04",
+      "time_rome": "01:00",
+      "sport": "Hockey su ghiaccio",
+      "competition": "NHL • Regular Season",
+      "title": "St. Louis Blues - Calgary Flames",
+      "home": "St. Louis Blues",
+      "away": "Calgary Flames",
+      "venue": "Enterprise Center",
+      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio • In Italia su Disney+ • Record: St. Louis Blues (22-16-4) vs Calgary Flames (17-20-4) • Impianto: Enterprise Center (St. Louis)",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "canada_sportsnet_west",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "italia_disney_plus_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "usa_espn_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "nba:2027-01-04:clevelandcavaliers-houstonrockets",
+      "start_utc": "2027-01-04T00:00:00Z",
+      "end_utc_est": "2027-01-04T02:35:00Z",
+      "date_rome": "2027-01-04",
+      "time_rome": "01:00",
+      "sport": "NBA",
+      "competition": "NBA • Regular Season",
+      "title": "Houston Rockets - Cleveland Cavaliers",
+      "home": "Houston Rockets",
+      "away": "Cleveland Cavaliers",
+      "venue": "Toyota Center (Houston)",
+      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Houston Rockets (22-11) vs Cleveland Cavaliers (16-18) • Impianto: Toyota Center (Houston)",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_nba_league_pass",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "nba:2027-01-04:minnesotatimberwolves-sanantoniospurs",
+      "start_utc": "2027-01-04T00:00:00Z",
+      "end_utc_est": "2027-01-04T02:35:00Z",
+      "date_rome": "2027-01-04",
+      "time_rome": "01:00",
+      "sport": "NBA",
+      "competition": "NBA • Regular Season",
+      "title": "Minnesota Timberwolves - San Antonio Spurs",
+      "home": "Minnesota Timberwolves",
+      "away": "San Antonio Spurs",
+      "venue": "Target Center",
+      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Minnesota Timberwolves (22-13) vs San Antonio Spurs (31-6) • Impianto: Target Center (Minneapolis)",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "canada_tsn_2",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "italia_nba_league_pass",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "usa_nba_tv",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "nba:2027-01-04:losangeleslakers-torontoraptors",
+      "start_utc": "2027-01-04T00:00:00Z",
+      "end_utc_est": "2027-01-04T02:35:00Z",
+      "date_rome": "2027-01-04",
+      "time_rome": "01:00",
+      "sport": "NBA",
+      "competition": "NBA • Regular Season",
+      "title": "Toronto Raptors - Los Angeles Lakers",
+      "home": "Toronto Raptors",
+      "away": "Los Angeles Lakers",
+      "venue": "Scotiabank Arena",
+      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Toronto Raptors (14-19) vs Los Angeles Lakers (26-8) • Impianto: Scotiabank Arena (Toronto)",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "canada_sportsnet_one",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "italia_nba_league_pass",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "portogallo_sport_tv_1",
+          "tier": "pay",
+          "pre_game_min": 2,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "nba:2027-01-04:losangelesclippers-washingtonwizards",
+      "start_utc": "2027-01-04T00:00:00Z",
+      "end_utc_est": "2027-01-04T02:35:00Z",
+      "date_rome": "2027-01-04",
+      "time_rome": "01:00",
+      "sport": "NBA",
+      "competition": "NBA • Regular Season",
+      "title": "Washington Wizards - Los Angeles Clippers",
+      "home": "Washington Wizards",
+      "away": "Los Angeles Clippers",
+      "venue": "Capital One Arena",
+      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Washington Wizards (12-23) vs Los Angeles Clippers (6-27) • Impianto: Capital One Arena (Washington)",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_nba_league_pass",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "basket:2027-01-04:breogan-ucammurcia",
+      "start_utc": "2027-01-04T00:30:00Z",
+      "end_utc_est": "2027-01-04T02:35:00Z",
+      "date_rome": "2027-01-04",
+      "time_rome": "01:30",
+      "sport": "Basket",
+      "competition": "Liga Endesa ACB",
+      "title": "Breogán - UCAM Murcia",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "ACB Liga Endesa: il campionato nazionale più competitivo d'Europa • 4 quarti da 10 minuti",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "dazn_free_portogallo_dazn_app_gratis_pt",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "estonia_go3_sport_1_ee",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "lettonia_go3_sport_1",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "hockey_su_ghiaccio:2027-01-04:anaheimducks-philadelphiaflyers",
+      "start_utc": "2027-01-04T01:00:00Z",
+      "end_utc_est": "2027-01-04T03:35:00Z",
+      "date_rome": "2027-01-04",
+      "time_rome": "02:00",
+      "sport": "Hockey su ghiaccio",
+      "competition": "NHL • Regular Season",
+      "title": "Anaheim Ducks - Philadelphia Flyers",
+      "home": "Anaheim Ducks",
+      "away": "Philadelphia Flyers",
+      "venue": "Honda Center",
+      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio • In Italia su Disney+ • Record: Anaheim Ducks (20-19-3) vs Philadelphia Flyers (16-19-7) • Impianto: Honda Center (Anaheim)",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_disney_plus_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "usa_espn_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "hockey_su_ghiaccio:2027-01-04:seattlekraken-vancouvercanucks",
+      "start_utc": "2027-01-04T01:00:00Z",
+      "end_utc_est": "2027-01-04T03:35:00Z",
+      "date_rome": "2027-01-04",
+      "time_rome": "02:00",
+      "sport": "Hockey su ghiaccio",
+      "competition": "NHL • Regular Season",
+      "title": "Seattle Kraken - Vancouver Canucks",
+      "home": "Seattle Kraken",
+      "away": "Vancouver Canucks",
+      "venue": "Climate Pledge Arena",
+      "note": "National Hockey League: massimo campionato nordamericano di hockey su ghiaccio • In Italia su Disney+ • Record: Seattle Kraken (16-15-7) vs Vancouver Canucks (9-31-2) • Impianto: Climate Pledge Arena (Seattle)",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "canada_sportsnet_ontario",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "italia_disney_plus_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "usa_espn_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "nba:2027-01-04:oklahomathunder-sacramentokings",
+      "start_utc": "2027-01-04T01:00:00Z",
+      "end_utc_est": "2027-01-04T03:35:00Z",
+      "date_rome": "2027-01-04",
+      "time_rome": "02:00",
+      "sport": "NBA",
+      "competition": "NBA • Regular Season",
+      "title": "Oklahoma City Thunder - Sacramento Kings",
+      "home": "Oklahoma City Thunder",
+      "away": "Sacramento Kings",
+      "venue": "Paycom Center",
+      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Oklahoma City Thunder (20-14) vs Sacramento Kings (4-28) • Impianto: Paycom Center (Oklahoma City)",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_nba_league_pass",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "football_americano:2027-01-04:denverbroncos-newenglandpatriots",
+      "start_utc": "2027-01-04T01:20:00Z",
+      "end_utc_est": "2027-01-04T04:40:00Z",
+      "date_rome": "2027-01-04",
+      "time_rome": "02:20",
+      "sport": "Football Americano",
+      "competition": "NFL • Week 17",
+      "title": "New England Patriots - Denver Broncos",
+      "home": "New England Patriots",
+      "away": "Denver Broncos",
+      "venue": "Gillette Stadium",
+      "note": "Campionato professionistico USA di football americano • Record: New England Patriots (8-7) vs Denver Broncos (11-4) • Impianto: Gillette Stadium (Foxborough)",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "germania_rtl",
+          "tier": "free",
+          "pre_game_min": 20,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "germania_sky_sport_top_event",
+          "tier": "pay",
+          "pre_game_min": 15,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_action",
+          "tier": "pay",
+          "pre_game_min": 10,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_main_event",
+          "tier": "pay",
+          "pre_game_min": 10,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_nfl",
+          "tier": "pay",
+          "pre_game_min": 10,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_dazn_nfl_game_pass",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "olanda_espn_3_nl",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "portogallo_dazn_1_pt",
+          "tier": "pay",
+          "pre_game_min": 5,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "rep_ceca_nova_sport_2_cz",
+          "tier": "pay",
+          "pre_game_min": 5,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "serbia_arena_premium_1_rs",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "spagna_cuatro",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "spagna_dazn_2_es",
+          "tier": "pay",
+          "pre_game_min": 4,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "usa_nbc",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "tennis:2027-01-04:uc_germania-polonia",
+      "start_utc": "2027-01-04T02:00:00Z",
+      "end_utc_est": "2027-01-04T05:30:00Z",
+      "date_rome": "2027-01-04",
+      "time_rome": "03:00",
+      "sport": "Tennis",
+      "competition": "United Cup • Gruppo E",
+      "title": "Polonia - Germania",
+      "home": "Polonia",
+      "away": "Germania",
+      "venue": "RAC Arena, Perth",
+      "note": "Torneo misto a squadre ATP/WTA di apertura stagione • Perth & Sydney • Gratis su SuperTennis • Impianto: RAC Arena, Perth • In chiaro in Italia su SuperTennis",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "bulgaria_max_sport_2",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "canada_tsn_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "francia_bein_sports_2_fr",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "germania_sky_sport_tennis_de",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_main_event",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_tennis",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "israele_sport_5_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "italia_supertennis",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "nuova_zelanda_sky_sport_2_nz",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "polonia_eleven_sports_2_pl",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "romania_digi_sport_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "usa_tennis_channel",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "tennis:2027-01-04:bank_of_china_hong_kong_tennis_open",
+      "start_utc": "2027-01-04T05:00:00Z",
+      "end_utc_est": "2027-01-04T08:00:00Z",
+      "date_rome": "2027-01-04",
+      "time_rome": "06:00",
+      "sport": "Tennis",
+      "competition": "Bank of China Hong Kong Tennis Open",
+      "title": "Bank of China Hong Kong Tennis Open",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "calendar_venue",
+      "broadcasts": [
+        {
+          "channel_id": "olanda_ziggo_sport_1",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "olanda_ziggo_sport_4",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "tennis:2027-01-04:uc_argentina-spagna",
+      "start_utc": "2027-01-04T06:30:00Z",
+      "end_utc_est": "2027-01-04T10:00:00Z",
+      "date_rome": "2027-01-04",
+      "time_rome": "07:30",
+      "sport": "Tennis",
+      "competition": "United Cup • Gruppo F",
+      "title": "Spagna - Argentina",
+      "home": "Spagna",
+      "away": "Argentina",
+      "venue": "Ken Rosewall Arena, Sydney",
+      "note": "Torneo misto a squadre ATP/WTA di apertura stagione • Perth & Sydney • Gratis su SuperTennis • Impianto: Ken Rosewall Arena, Sydney • In chiaro in Italia su SuperTennis",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "bulgaria_max_sport_2",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "canada_tsn_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "francia_bein_sports_2_fr",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_main_event",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_tennis",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "israele_sport_5_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "italia_supertennis",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "nuova_zelanda_sky_sport_2_nz",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "polonia_eleven_sports_2_pl",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "romania_digi_sport_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "usa_tennis_channel",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "cricket:2027-01-04:melbournerenegades-melbournestars",
+      "start_utc": "2027-01-04T07:05:00Z",
+      "end_utc_est": "2027-01-04T12:05:00Z",
+      "date_rome": "2027-01-04",
+      "time_rome": "08:05",
+      "sport": "Cricket",
+      "competition": "Big Bash League",
+      "title": "Melbourne Stars - Melbourne Renegades",
+      "home": "Melbourne Stars",
+      "away": "Melbourne Renegades",
+      "venue": "Melbourne Cricket Ground",
+      "note": "Principale campionato australiano di cricket in formato rapido T20 • Impianto: Melbourne Cricket Ground",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "australia_7mate",
+          "tier": "free",
+          "pre_game_min": 6,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 5,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "usa_willow_tv",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "tennis:2027-01-04:uc_croazia-statiuniti",
+      "start_utc": "2027-01-04T09:00:00Z",
+      "end_utc_est": "2027-01-04T12:30:00Z",
+      "date_rome": "2027-01-04",
+      "time_rome": "10:00",
+      "sport": "Tennis",
+      "competition": "United Cup • Gruppo A",
+      "title": "Stati Uniti - Croazia",
+      "home": "Stati Uniti",
+      "away": "Croazia",
+      "venue": "RAC Arena, Perth",
+      "note": "Torneo misto a squadre ATP/WTA di apertura stagione • Perth & Sydney • Gratis su SuperTennis • Impianto: RAC Arena, Perth • In chiaro in Italia su SuperTennis",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "bulgaria_max_sport_2",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "canada_tsn_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "danimarca_tv_2_sport_dk",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "francia_bein_sports_2_fr",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_main_event",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "inghilterra_sky_sports_tennis",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "israele_sport_5_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "italia_supertennis",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "nuova_zelanda_sky_sport_2_nz",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "polonia_eleven_sports_2_pl",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "romania_digi_sport_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "usa_tennis_channel",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "cricket:2027-01-04:brisbaneheat-perthscorchers",
+      "start_utc": "2027-01-04T10:15:00Z",
+      "end_utc_est": "2027-01-04T15:15:00Z",
+      "date_rome": "2027-01-04",
+      "time_rome": "11:15",
+      "sport": "Cricket",
+      "competition": "Big Bash League",
+      "title": "Perth Scorchers - Brisbane Heat",
+      "home": "Perth Scorchers",
+      "away": "Brisbane Heat",
+      "venue": "Perth Stadium",
+      "note": "Principale campionato australiano di cricket in formato rapido T20 • Impianto: Perth Stadium",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "inghilterra_sky_sports_plus",
+          "tier": "pay",
+          "pre_game_min": 5,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "usa_willow_tv",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "calcio:2027-01-04:alorobah-alraed",
+      "start_utc": "2027-01-04T12:25:00Z",
+      "end_utc_est": "2027-01-04T14:25:00Z",
+      "date_rome": "2027-01-04",
+      "time_rome": "13:25",
+      "sport": "Calcio",
+      "competition": "Saudi Pro League",
+      "title": "Al-Raed - Al-Orobah FC",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Roshn Saudi League: massima serie saudita di calcio • Gratis in Arabia Saudita su Thmanyah",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "arabia_saudita_thmanyah",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        }
+      ]
+    },
+    {
+      "id": "calcio:2027-01-04:aljandal-alnajma",
+      "start_utc": "2027-01-04T12:35:00Z",
+      "end_utc_est": "2027-01-04T14:35:00Z",
+      "date_rome": "2027-01-04",
+      "time_rome": "13:35",
+      "sport": "Calcio",
+      "competition": "Saudi Pro League",
+      "title": "Al-Jandal - Al Najma",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Roshn Saudi League: massima serie saudita di calcio • Gratis in Arabia Saudita su Thmanyah",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "arabia_saudita_thmanyah",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        }
+      ]
+    },
+    {
+      "id": "calcio:2027-01-04:alakhdoud-altaee",
+      "start_utc": "2027-01-04T12:50:00Z",
+      "end_utc_est": "2027-01-04T14:50:00Z",
+      "date_rome": "2027-01-04",
+      "time_rome": "13:50",
+      "sport": "Calcio",
+      "competition": "Saudi First Division",
+      "title": "Al Akhdoud - Al Taee",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "arabia_saudita_thmanyah",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        }
+      ]
+    },
+    {
+      "id": "calcio:2027-01-04:austrialustenau-stoccarda",
+      "start_utc": "2027-01-04T13:00:00Z",
+      "end_utc_est": "2027-01-04T15:00:00Z",
+      "date_rome": "2027-01-04",
+      "time_rome": "14:00",
+      "sport": "Calcio",
+      "competition": "Club Friendlies",
+      "title": "Stoccarda - Austria Lustenau",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "austria_sky_sport_austria_1",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        }
+      ]
+    },
+    {
+      "id": "basket:2027-01-04:westasiasuperleague",
+      "start_utc": "2027-01-04T13:15:00Z",
+      "end_utc_est": "2027-01-04T15:20:00Z",
+      "date_rome": "2027-01-04",
+      "time_rome": "14:15",
+      "sport": "Basket",
+      "competition": "Basket",
+      "title": "West Asia Super League",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "egitto_zamalek_tv",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "qatar_alkass_one",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "basket:2027-01-04:kidsmanresab-valenciabasketb",
+      "start_utc": "2027-01-04T15:00:00Z",
+      "end_utc_est": "2027-01-04T17:05:00Z",
+      "date_rome": "2027-01-04",
+      "time_rome": "16:00",
+      "sport": "Basket",
+      "competition": "Liga Endesa ACB",
+      "title": "Kids&Us Manresa B - Valencia Basket B",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "ACB Liga Endesa: il campionato nazionale più competitivo d'Europa • 4 quarti da 10 minuti",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "dazn_free_portogallo_dazn_app_gratis_pt",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "basket:2027-01-04:argespitesti-dinamo",
+      "start_utc": "2027-01-04T16:00:00Z",
+      "end_utc_est": "2027-01-04T18:05:00Z",
+      "date_rome": "2027-01-04",
+      "time_rome": "17:00",
+      "sport": "Basket",
+      "competition": "Basket",
+      "title": "MECI Basket LIGA NATIONALA",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "romania_prima_sport_3",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "sci_alpino:2027-01-04:coppa_del_mondo_flachau",
+      "start_utc": "2027-01-04T16:45:00Z",
+      "end_utc_est": "2027-01-04T18:15:00Z",
+      "date_rome": "2027-01-04",
+      "time_rome": "17:45",
+      "sport": "Sci Alpino",
+      "competition": "Coppa del Mondo • Flachau",
+      "title": "Sci Alpino - Flachau",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Deutsche Eishockey Liga: massimo campionato tedesco di hockey su ghiaccio",
+      "validation": "calendar_venue",
+      "broadcasts": [
+        {
+          "channel_id": "austria_eurosport_1_at",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "canada_cbc_gem",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "germania_eurosport_1_de",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "inghilterra_tnt_sports_1",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_eurosport_1_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_rai_sport",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "portogallo_eurosport_1_pt",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "romania_eurosport_1_ro",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "slovacchia_eurosport_1_sk",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "slovacchia_eurosport_2_sk",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "spagna_eurosport_1_es",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "svizzera_rsi_la_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "svizzera_rts_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "svizzera_srf_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "usa_peacock",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "basket:2027-01-04:amaralleida-bilbaobasketb",
+      "start_utc": "2027-01-04T17:00:00Z",
+      "end_utc_est": "2027-01-04T19:05:00Z",
+      "date_rome": "2027-01-04",
+      "time_rome": "18:00",
+      "sport": "Basket",
+      "competition": "Liga Endesa ACB",
+      "title": "Bilbao Basket B - Amara Lleida",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "ACB Liga Endesa: il campionato nazionale più competitivo d'Europa • 4 quarti da 10 minuti",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "dazn_free_portogallo_dazn_app_gratis_pt",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "dazn_free_spagna_dazn_app_gratis_es",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "calcio:2027-01-04:galatasaray-konyaspor",
+      "start_utc": "2027-01-04T17:30:00Z",
+      "end_utc_est": "2027-01-04T19:30:00Z",
+      "date_rome": "2027-01-04",
+      "time_rome": "18:30",
+      "sport": "Calcio",
+      "competition": "Super Cup",
+      "title": "Galatasaray - Konyaspor",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "germania_sportdigital",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "israele_sport_5_stars",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "olanda_ziggo_sport_1",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "slovenia_arena_sport_2_si",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "slovenia_sportklub_3_si",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        }
+      ]
+    },
+    {
+      "id": "basket:2027-01-04:csmcoronabrasov-csmcsuoradea",
+      "start_utc": "2027-01-04T18:00:00Z",
+      "end_utc_est": "2027-01-04T20:05:00Z",
+      "date_rome": "2027-01-04",
+      "time_rome": "19:00",
+      "sport": "Basket",
+      "competition": "Basket",
+      "title": "MECI Basket LIGA NATIONALA",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "romania_prima_sport_3",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "curling:2027-01-04:cmd_coreadelsud-italia",
+      "start_utc": "2027-01-04T18:00:00Z",
+      "end_utc_est": "2027-01-04T21:00:00Z",
+      "date_rome": "2027-01-04",
+      "time_rome": "19:00",
+      "sport": "Curling",
+      "competition": "Mondiali Curling Doppio Misto • Round Robin",
+      "title": "Italia - Corea del Sud",
+      "home": "Italia",
+      "away": "Corea del Sud",
+      "venue": "Kisakallio Sports Institute, Lohja",
+      "note": "Campionato Mondiale di curling doppio misto • Lohja (Finlandia) • Mosaner & Constantini • Round Robin • Mosaner & Constantini • Impianto: Kisakallio Sports Institute, Lohja",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_rai_sport",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "sci_di_fondo:2027-01-04:coppa_del_mondo_fis_tour_de_ski",
+      "start_utc": "2027-01-04T18:00:00Z",
+      "end_utc_est": "2027-01-04T19:30:00Z",
+      "date_rome": "2027-01-04",
+      "time_rome": "19:00",
+      "sport": "Sci di Fondo",
+      "competition": "Coppa del Mondo • FIS Tour de Ski",
+      "title": "Sci di Fondo - FIS Tour de Ski",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Corsa a tappe di Coppa del Mondo FIS di sci di fondo",
+      "validation": "calendar_venue",
+      "broadcasts": [
+        {
+          "channel_id": "finlandia_v_sport_vinter_fi",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "polonia_eurosport_2_pl",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "basket:2027-01-04:realmadrid-valencia",
+      "start_utc": "2027-01-04T18:55:00Z",
+      "end_utc_est": "2027-01-04T21:00:00Z",
+      "date_rome": "2027-01-04",
+      "time_rome": "19:55",
+      "sport": "Basket",
+      "competition": "Liga Endesa ACB",
+      "title": "ACB league. 2026/2027",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "ACB Liga Endesa: il campionato nazionale più competitivo d'Europa • 4 quarti da 10 minuti",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "dazn_free_portogallo_dazn_app_gratis_pt",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "lettonia_go3_sport_1",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "portogallo_dazn_3_pt",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "basket:2027-01-04:realmadrid-valenthia",
+      "start_utc": "2027-01-04T19:00:00Z",
+      "end_utc_est": "2027-01-04T21:05:00Z",
+      "date_rome": "2027-01-04",
+      "time_rome": "20:00",
+      "sport": "Basket",
+      "competition": "Liga Endesa ACB",
+      "title": "Valenthia - Real Madrid",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "ACB Liga Endesa: il campionato nazionale più competitivo d'Europa • 4 quarti da 10 minuti",
+      "validation": "quorum_live",
+      "broadcasts": [
+        {
+          "channel_id": "dazn_free_portogallo_dazn_app_gratis_pt",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "grecia_magenta_sport_5",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "calcio:2027-01-04:alaves-betissiviglia",
+      "start_utc": "2027-01-04T20:00:00Z",
+      "end_utc_est": "2027-01-04T22:00:00Z",
+      "date_rome": "2027-01-04",
+      "time_rome": "21:00",
+      "sport": "Calcio",
+      "competition": "LaLiga",
+      "title": "Betis Siviglia - Alavés",
+      "home": "Betis Siviglia",
+      "away": "Alavés",
+      "venue": "Estadio La Cartuja",
+      "note": "Massimo campionato spagnolo di calcio (20 squadre) • In Italia su DAZN • Classifica: Betis Siviglia 4ª (31 pt, +4) vs Alavés 9ª (24 pt, +3) • Impianto: Estadio La Cartuja (Sevilla)",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "albania_supersport_2",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "bielorussia_belarus_5",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "bosnia_arena_premium_3_ba",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "brasile_cazetv_youtube",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "bulgaria_max_sport_4",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "canada_tsn_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "inghilterra_premier_sports_1",
+          "tier": "pay",
+          "pre_game_min": 5,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "israele_sport_1_il",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "italia_dazn_1_it",
+          "tier": "pay",
+          "pre_game_min": 15,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_dazn_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "mena_bein_sports_1_mena",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "olanda_ziggo_sport_1",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "olanda_ziggo_sport_2",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "portogallo_dazn_1_pt",
+          "tier": "pay",
+          "pre_game_min": 10,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "rep_ceca_nova_sport_4_cz",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "romania_digi_sport_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "romania_prima_sport_1",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "russia_match_tv",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "serbia_arena_premium_1_rs",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "slovenia_sportklub_1_si",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "spagna_dazn_laliga",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "turchia_s_sport",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "usa_espn_deportes",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "usa_espn_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "calcio:2027-01-04:estoril-maritimo",
+      "start_utc": "2027-01-04T20:15:00Z",
+      "end_utc_est": "2027-01-04T22:15:00Z",
+      "date_rome": "2027-01-04",
+      "time_rome": "21:15",
+      "sport": "Calcio",
+      "competition": "Liga Portugal",
+      "title": "Estoril - Marítimo",
+      "home": "Estoril",
+      "away": "Marítimo",
+      "venue": "Estádio António Coimbra da Mota",
+      "note": "Massimo campionato portoghese di calcio (18 squadre) • In Italia su DAZN • Classifica: Estoril 18ª (7 pt, -17) vs Marítimo 17ª (9 pt, -17) • Scontro salvezza • Impianto: Estádio António Coimbra da Mota (Estoril)",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "portogallo_sport_tv_1",
+          "tier": "pay",
+          "pre_game_min": 12,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "portogallo_sport_tv_2",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
         }
       ]
     }
