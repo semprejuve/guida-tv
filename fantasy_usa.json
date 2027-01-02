@@ -1,19 +1,19 @@
 {
-  "aggiornato": "02/01/2027 03:50",
-  "totale": 45,
+  "aggiornato": "02/01/2027 12:41",
+  "totale": 46,
   "notizie": [
     {
-      "titolo": "🏀 NBA Top Fantasy della notte: Dylan Harper (50,8 FP) · Top scorer Victor Wembanyama (24 PT)",
+      "titolo": "🏀 NBA Top Fantasy della notte: Collin Murray-Boyles (64,0 FP) · Top scorer Tyler Herro (35 PT)",
       "titolo_orig": "",
-      "riassunto": "1) Dylan Harper (SA): 21 PT, 9 REB, 12 AST — 50,8 FP (Doppia Doppia) · 2) Victor Wembanyama (SA): 24 PT, 10 REB, 1 AST, 2 STL, 2 BLK — 46,5 FP (Doppia Doppia) · 3) AJ Dybantsa (WSH): 23 PT, 8 REB, 4 AST — 37,6 FP · 4) Bilal Coulibaly (WSH): 16 PT, 5 REB, 3 AST, 2 STL, 2 BLK — 37,5 FP · 5) Trae Young (WSH): 14 PT, 3 REB, 8 AST, 2 STL — 31,6 FP",
-      "url": "https://www.espn.com/nba/boxscore/_/gameId/401910235",
+      "riassunto": "1) Collin Murray-Boyles (TOR): 28 PT, 5 REB, 2 AST, 9 STL — 64,0 FP · 2) Derrick White (BOS): 28 PT, 9 REB, 7 AST — 51,3 FP · 3) Dylan Harper (SA): 21 PT, 9 REB, 12 AST — 50,8 FP (Doppia Doppia) · 4) Paul George (BOS): 33 PT, 8 REB, 4 AST — 49,6 FP · 5) Tyrese Maxey (PHI): 28 PT, 4 REB, 5 AST, 2 STL — 49,3 FP",
+      "url": "https://www.espn.com/nba/boxscore/_/gameId/401910237",
       "fonte": "Boxscore ESPN • NBA",
       "categoria": "🏀 Fantasy NBA",
       "tipo_fantasy": "Top Performer",
       "italia": false,
-      "data_str": "01/01/2027",
-      "ora_str": "22:00",
-      "ts": 1798858199,
+      "data_str": "02/01/2027",
+      "ora_str": "00:30",
+      "ts": 1798890056,
       "lingua": "IT"
     },
     {
@@ -27,7 +27,7 @@
       "italia": false,
       "data_str": "01/01/2027",
       "ora_str": "01:15",
-      "ts": 1798858189,
+      "ts": 1798890046,
       "lingua": "IT"
     },
     {
@@ -41,13 +41,13 @@
       "italia": false,
       "data_str": "01/01/2027",
       "ora_str": "01:15",
-      "ts": 1798858179,
+      "ts": 1798890036,
       "lingua": "IT"
     },
     {
       "titolo": "🏒 NHL Top Fantasy della notte: Quinn Hughes (2G 1A)",
       "titolo_orig": "",
-      "riassunto": "1) Quinn Hughes (MIN): 2G 1A (8,0 FP) · 2) Oliver Moore (CHI): 2G 0A (6,0 FP) · 3) Matthew Tkachuk (FLA): 1G 1A (5,0 FP) · 4) Carter Verhaeghe (FLA): 1G 1A (5,0 FP) · Top Portiere: Justus Annunen (NSH) — 35/38 parate (92.1%)",
+      "riassunto": "1) Quinn Hughes (MIN): 2G 1A (8,0 FP) · 2) Oliver Moore (CHI): 2G 0A (6,0 FP) · 3) Jared Spurgeon (MIN): 1G 1A (5,0 FP) · 4) Atley Calvert (PIT): 1G 1A (5,0 FP) · Top Portiere: Justus Annunen (NSH) — 35/38 parate (92.1%)",
       "url": "https://www.espn.com/nhl/boxscore/_/gameId/401893046",
       "fonte": "Boxscore ESPN • NHL",
       "categoria": "🏒 Fantasy NHL",
@@ -55,8 +55,22 @@
       "italia": false,
       "data_str": "01/01/2027",
       "ora_str": "23:00",
-      "ts": 1798858169,
+      "ts": 1798890026,
       "lingua": "IT"
+    },
+    {
+      "titolo": "How the Toronto Blue Jays' Projected Rotation Stacks Up Against the Division Favorite",
+      "titolo_orig": "",
+      "riassunto": "",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNDBIVXlobW1MUFhIcmxPc0MtTW9QOUl0bzZLZDNaQWxMZjRTaHFLSnp1bTVxSGVNeDJmQzF6NnB4NE5DMzhPcTNzRXVLSDYtSlkzWXlCNnpwNlRrSDJ6U0MwelM0YjI0Z2FISUo0cl9lY2tWdkljazhXVWY1SWdYbU1tNnRSNXhqVlRjMw?oc=5",
+      "fonte": "Yahoo",
+      "categoria": "⚾ Fantasy MLB",
+      "tipo_fantasy": "Statistiche & Analisi",
+      "italia": false,
+      "data_str": "02/01/2027",
+      "ora_str": "00:00",
+      "ts": 1798844402,
+      "lingua": "EN"
     },
     {
       "titolo": "NFL Injury Report, Week 17: Latest news, updates as Christian McCaffrey ruled out, CeeDee Lamb expected to miss fantasy football championship week, Jahmyr Gibbs 'good to go'",
@@ -64,7 +78,7 @@
       "riassunto": "",
       "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOWmg5Q3Fuek9jeU1ZODVNYXBYUWpvWlFTbk9yOTVWQ0ZvMDVTWXE1S3A1SmR4QlhKZWJpUm5NSjk0OW9UNjU4WFBSOC10cjZPdEhxZHVNTmZOYkhPajc0MHJoOXZ1MlFLbmJzdmhBRG8yckJaQUN2ZGJ1M08xQk13S2tQcVdWWHFuRGhGNzVyemZ3U0ZjSnA4X3BsUHpjQ0g1RHAtRzE1UGo2emNzTlJEMEdMSy16X1NzVHU0VUtqVGw1SVdYTTQwZXFVTHBVSHR4SjhkUVVSWHE4V3I5QkZMZm5oaDU5T0RiTXVOMmVGWVFQSkw2cFpsWUtDdFVUaWNYcTZELVNxU3VObXlQa3JIOUExNU42bDZvU3pTMnhOSHlWUVdGaWxOamtFWkFJeE5iRl94cmxfaFF3NFI5Z2Y4U0hXSFA?oc=5",
       "fonte": "Yahoo Sports",
-      "categoria": "🏀 Fantasy NBA",
+      "categoria": "🏒 Fantasy NHL",
       "tipo_fantasy": "Infortuni & Lineup",
       "italia": false,
       "data_str": "01/01/2027",
@@ -199,20 +213,6 @@
       "lingua": "EN"
     },
     {
-      "titolo": "Maple Leafs Provide Injury Updates On Nick Paul, And Three Others Missed Friday's Practice",
-      "titolo_orig": "",
-      "riassunto": "",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWUFJRWJVbmJ4UzRWTnRXUDFlVGo1eVAwREZrT0dsdG92Nl9DcEJIQ2hXRkdwcjFMT09nTzdadUQzZUEwckNfN0JoLU5RRy1hMTF2bkJIMWc0THhlVHUzM0Fpek9jS05uVm4zeUpEakFfTjFwUEx5SlNLeUFFMXhuWktOSTRfQQ?oc=5",
-      "fonte": "Yahoo",
-      "categoria": "🏒 Fantasy NHL",
-      "tipo_fantasy": "Infortuni & Lineup",
-      "italia": false,
-      "data_str": "01/01/2027",
-      "ora_str": "22:14",
-      "ts": 1798838099,
-      "lingua": "EN"
-    },
-    {
       "titolo": "Devils’ Luke Hughes returns to lineup after one-game absence",
       "titolo_orig": "",
       "riassunto": "The New Jersey Devils will get a boost to their blue line Saturday afternoon against the Anaheim Ducks. Luke Hughes will return to the lineup after missing Tuesday’s 5-2 loss to the Utah Mammoth with a lower-body injury. Hughes back in the lineup?",
@@ -297,17 +297,73 @@
       "lingua": "EN"
     },
     {
-      "titolo": "Collin Murray-Boyles: Exits to locker room Friday",
+      "titolo": "Lauri Markkanen: Connects on three triples in loss",
       "titolo_orig": "",
-      "riassunto": "Murray-Boyles exited to the locker room due to a right hand injury during Friday's game against the Clippers, per Zulfi Sheikh of Sportsnet.",
-      "url": "https://www.rotowire.com//basketball/player/collin-murray-boyles-6585",
+      "riassunto": "Markkanen recorded 12 points (4-13 FG, 3-11 3Pt, 1-1 FT), two assists, two rebounds and one steal over 34 minutes during Utah's 121-107 loss to Boston on Friday.",
+      "url": "https://www.rotowire.com//basketball/player/lauri-markkanen-4119",
       "fonte": "RotoWire • NBA",
       "categoria": "🏀 Fantasy NBA",
       "tipo_fantasy": "Statistiche & Analisi",
       "italia": false,
       "data_str": "01/01/2027",
-      "ora_str": "07:28",
-      "ts": 1798784880,
+      "ora_str": "10:49",
+      "ts": 1798796940,
+      "lingua": "EN"
+    },
+    {
+      "titolo": "Derrick White: Shines in win over Utah",
+      "titolo_orig": "",
+      "riassunto": "White finished with 28 points (9-20 FG, 3-9 FT, 7-7 FT), nine rebounds, seven assists, one steal and one block across 37 minutes in Friday's 121-107 win over Utah.",
+      "url": "https://www.rotowire.com//basketball/player/derrick-white-4195",
+      "fonte": "RotoWire • NBA",
+      "categoria": "🏀 Fantasy NBA",
+      "tipo_fantasy": "Statistiche & Analisi",
+      "italia": false,
+      "data_str": "01/01/2027",
+      "ora_str": "10:16",
+      "ts": 1798794960,
+      "lingua": "EN"
+    },
+    {
+      "titolo": "Paul George: Does not return Friday",
+      "titolo_orig": "",
+      "riassunto": "George (arm) did not return to Friday's 121-107 win over the Jazz. He finished with 33 points (10-16 FG, 4-9 3Pt, 9-10 FT), eight rebounds, four assists and one steal across 35 minutes.",
+      "url": "https://www.rotowire.com//basketball/player/paul-george-3114",
+      "fonte": "RotoWire • NBA",
+      "categoria": "🏀 Fantasy NBA",
+      "tipo_fantasy": "Statistiche & Analisi",
+      "italia": false,
+      "data_str": "01/01/2027",
+      "ora_str": "10:04",
+      "ts": 1798794240,
+      "lingua": "EN"
+    },
+    {
+      "titolo": "Alperen Sengun: Scores team-high 21 points",
+      "titolo_orig": "",
+      "riassunto": "Sengun finished with 21 points (9-18 FG, 0-1 3Pt, 3-4 FT), seven rebounds, three assists and one block across 34 minutes in Friday's 114-104 loss to Dallas.",
+      "url": "https://www.rotowire.com//basketball/player/alperen-sengun-5404",
+      "fonte": "RotoWire • NBA",
+      "categoria": "🏀 Fantasy NBA",
+      "tipo_fantasy": "Statistiche & Analisi",
+      "italia": false,
+      "data_str": "01/01/2027",
+      "ora_str": "09:33",
+      "ts": 1798792380,
+      "lingua": "EN"
+    },
+    {
+      "titolo": "Kaelon Black: San Francisco's RB1 for Week 17",
+      "titolo_orig": "",
+      "riassunto": "Black will be the 49ers' starting running back against the Eagles on Sunday after Christian McCaffrey (kidney) was ruled out, Adam Schefter of ESPN reports.",
+      "url": "https://www.rotowire.com//football/player/kaelon-black-19607",
+      "fonte": "RotoWire • NFL",
+      "categoria": "🏈 Fantasy NFL",
+      "tipo_fantasy": "Infortuni & Lineup",
+      "italia": false,
+      "data_str": "01/01/2027",
+      "ora_str": "07:42",
+      "ts": 1798785720,
       "lingua": "EN"
     },
     {
@@ -339,20 +395,6 @@
       "lingua": "EN"
     },
     {
-      "titolo": "Stephen Curry: Expected to play Saturday",
-      "titolo_orig": "",
-      "riassunto": "Head coach Steve Kerr said Friday that Curry \"should play\" in Saturday's game against the Nets, Luca Evans of the San Francisco Chronicle reports.",
-      "url": "https://www.rotowire.com//basketball/player/stephen-curry-3014",
-      "fonte": "RotoWire • NBA",
-      "categoria": "🏀 Fantasy NBA",
-      "tipo_fantasy": "Statistiche & Analisi",
-      "italia": false,
-      "data_str": "01/01/2027",
-      "ora_str": "06:24",
-      "ts": 1798781040,
-      "lingua": "EN"
-    },
-    {
       "titolo": "Oliver Moore: Pots two goals against Boston",
       "titolo_orig": "",
       "riassunto": "Moore scored two goals, one the game-winner, in Friday's 3-2 victory over the Bruins.",
@@ -364,20 +406,6 @@
       "data_str": "01/01/2027",
       "ora_str": "06:04",
       "ts": 1798779840,
-      "lingua": "EN"
-    },
-    {
-      "titolo": "Dejounte Murray: Off injury report for Saturday",
-      "titolo_orig": "",
-      "riassunto": "Murray (illness) is not listed on the injury report for Saturday's game against the Kings.",
-      "url": "https://www.rotowire.com//basketball/player/dejounte-murray-3856",
-      "fonte": "RotoWire • NBA",
-      "categoria": "🏀 Fantasy NBA",
-      "tipo_fantasy": "Infortuni & Lineup",
-      "italia": false,
-      "data_str": "01/01/2027",
-      "ora_str": "05:36",
-      "ts": 1798778160,
       "lingua": "EN"
     },
     {
@@ -423,20 +451,6 @@
       "lingua": "EN"
     },
     {
-      "titolo": "Christian McCaffrey: Ruled out for Sunday",
-      "titolo_orig": "",
-      "riassunto": "McCaffrey (kidney) has been ruled out for Sunday's game against the Eagles, Cam Inman of The San Jose Mercury News reports.",
-      "url": "https://www.rotowire.com//football/player/christian-mccaffrey-11690",
-      "fonte": "RotoWire • NFL",
-      "categoria": "🏈 Fantasy NFL",
-      "tipo_fantasy": "Infortuni & Lineup",
-      "italia": false,
-      "data_str": "01/01/2027",
-      "ora_str": "03:06",
-      "ts": 1798769160,
-      "lingua": "EN"
-    },
-    {
       "titolo": "Jalen Duren is not listed on tomorrow's injury report vs the Magic",
       "titolo_orig": "",
       "riassunto": "",
@@ -475,7 +489,7 @@
       "italia": false,
       "data_str": "31/12/2026",
       "ora_str": "18:35",
-      "ts": 1798738519,
+      "ts": 1798738520,
       "lingua": "EN"
     },
     {

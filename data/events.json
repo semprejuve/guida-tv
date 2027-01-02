@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2027-01-02T02:47:44.389621Z",
+  "generated_at_utc": "2027-01-02T11:38:37.762538Z",
   "display_timezone": "Europe/Rome",
   "window_days": 3,
-  "count": 207,
+  "count": 244,
   "events": [
     {
       "id": "hockey_su_ghiaccio:2027-01-02:minnesotawild-pittsburghpenguins",
@@ -134,7 +134,7 @@
       "home": "Detroit Pistons",
       "away": "Orlando Magic",
       "venue": "Little Caesars Arena",
-      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Detroit Pistons (20-13) vs Orlando Magic (18-15) • Impianto: Little Caesars Arena (Detroit)",
+      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Detroit Pistons (21-13) vs Orlando Magic (18-16) • Impianto: Little Caesars Arena (Detroit)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -157,33 +157,9 @@
       "home": "Toronto Raptors",
       "away": "Los Angeles Clippers",
       "venue": "Scotiabank Arena",
-      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Toronto Raptors (14-19) vs Los Angeles Clippers (6-27) • Impianto: Scotiabank Arena (Toronto)",
+      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Toronto Raptors (15-19) vs Los Angeles Clippers (6-28) • Impianto: Scotiabank Arena (Toronto)",
       "validation": "fixture_exact",
       "broadcasts": [
-        {
-          "channel_id": "canada_tsn_1",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "canada_tsn_3",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "canada_tsn_4",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
-          "channel_id": "canada_tsn_5",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
         {
           "channel_id": "italia_nba_league_pass",
           "tier": "pay",
@@ -204,7 +180,7 @@
       "home": "Milwaukee Bucks",
       "away": "Philadelphia 76ers",
       "venue": "Fiserv Forum",
-      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Milwaukee Bucks (5-30) vs Philadelphia 76ers (22-12) • Impianto: Fiserv Forum (Milwaukee)",
+      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Milwaukee Bucks (5-31) vs Philadelphia 76ers (23-12) • Impianto: Fiserv Forum (Milwaukee)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -233,7 +209,7 @@
       "home": "Houston Rockets",
       "away": "Dallas Mavericks",
       "venue": "Toyota Center (Houston)",
-      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Houston Rockets (22-11) vs Dallas Mavericks (20-11) • Impianto: Toyota Center (Houston)",
+      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Houston Rockets (22-12) vs Dallas Mavericks (21-11) • Impianto: Toyota Center (Houston)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -302,12 +278,6 @@
           "source_kind": "fixture_api"
         },
         {
-          "channel_id": "danimarca_tv_2_sport_dk",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
           "channel_id": "francia_bein_sports_2_fr",
           "tier": "pay",
           "pre_game_min": 0,
@@ -356,12 +326,6 @@
           "source_kind": "fixture_api"
         },
         {
-          "channel_id": "usa_t2_tennis_channel_2",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "tv_agg"
-        },
-        {
           "channel_id": "usa_tennis_channel",
           "tier": "pay",
           "pre_game_min": 0,
@@ -381,7 +345,7 @@
       "home": "Utah Jazz",
       "away": "Boston Celtics",
       "venue": "Delta Center",
-      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Utah Jazz (9-25) vs Boston Celtics (25-8) • Impianto: Delta Center (Salt Lake City)",
+      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Utah Jazz (9-26) vs Boston Celtics (26-8) • Impianto: Delta Center (Salt Lake City)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -389,29 +353,6 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
-        }
-      ]
-    },
-    {
-      "id": "cricket:2027-01-02:new_zealand_domestic_twenty20",
-      "start_utc": "2027-01-02T03:15:00Z",
-      "end_utc_est": "2027-01-02T08:15:00Z",
-      "date_rome": "2027-01-02",
-      "time_rome": "04:15",
-      "sport": "Cricket",
-      "competition": "New Zealand Domestic Twenty20",
-      "title": "Wellington - Otago",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "calendar_venue",
-      "broadcasts": [
-        {
-          "channel_id": "nuova_zelanda_tvnz_duke",
-          "tier": "free",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
         }
       ]
     },
@@ -561,10 +502,22 @@
           "source_kind": "editorial"
         },
         {
+          "channel_id": "italia_dazn_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_discovery_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
           "channel_id": "italia_eurosport_1_it",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "epg_live"
+          "source_kind": "editorial"
         },
         {
           "channel_id": "italia_eurosport_2_it",
@@ -573,16 +526,28 @@
           "source_kind": "epg_live"
         },
         {
+          "channel_id": "italia_hbo_max_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
           "channel_id": "italia_rai_2",
           "tier": "free",
           "pre_game_min": 0,
-          "source_kind": "epg_live"
+          "source_kind": "editorial"
         },
         {
           "channel_id": "italia_rai_sport",
           "tier": "free",
           "pre_game_min": 0,
-          "source_kind": "epg_live"
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_raiplay",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         },
         {
           "channel_id": "portogallo_eurosport_1_pt",
@@ -787,16 +752,40 @@
           "source_kind": "editorial"
         },
         {
+          "channel_id": "italia_dazn_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_discovery_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
           "channel_id": "italia_eurosport_2_it",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "epg_live"
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_hbo_max_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         },
         {
           "channel_id": "italia_rai_sport",
           "tier": "free",
           "pre_game_min": 0,
-          "source_kind": "epg_live"
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_raiplay",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         },
         {
           "channel_id": "olanda_eurosport_2_nl",
@@ -856,10 +845,10 @@
     },
     {
       "id": "biathlon:2027-01-02:coppa_del_mondo_pokljuka",
-      "start_utc": "2027-01-02T10:30:00Z",
-      "end_utc_est": "2027-01-02T12:00:00Z",
+      "start_utc": "2027-01-02T10:25:00Z",
+      "end_utc_est": "2027-01-02T11:55:00Z",
       "date_rome": "2027-01-02",
-      "time_rome": "11:30",
+      "time_rome": "11:25",
       "sport": "Biathlon",
       "competition": "Coppa del Mondo • Pokljuka",
       "title": "Biathlon - Pokljuka",
@@ -906,10 +895,22 @@
           "source_kind": "editorial"
         },
         {
+          "channel_id": "italia_dazn_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_discovery_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
           "channel_id": "italia_eurosport_1_it",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "epg_live"
+          "source_kind": "editorial"
         },
         {
           "channel_id": "italia_eurosport_2_it",
@@ -918,16 +919,10 @@
           "source_kind": "epg_live"
         },
         {
-          "channel_id": "olanda_eurosport_1_nl",
+          "channel_id": "italia_hbo_max_it",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "olanda_eurosport_2_nl",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
+          "source_kind": "editorial"
         },
         {
           "channel_id": "portogallo_eurosport_1_pt",
@@ -1397,29 +1392,6 @@
       ]
     },
     {
-      "id": "ciclismo:2027-01-02:ucicyclocross_w",
-      "start_utc": "2027-01-02T12:30:00Z",
-      "end_utc_est": "2027-01-02T15:00:00Z",
-      "date_rome": "2027-01-02",
-      "time_rome": "13:30",
-      "sport": "Ciclismo",
-      "competition": "Ciclismo",
-      "title": "UCI Cyclo-Cross",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "",
-      "validation": "editorial_live",
-      "broadcasts": [
-        {
-          "channel_id": "inghilterra_tnt_sports_3",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "editorial"
-        }
-      ]
-    },
-    {
       "id": "salto_con_gli_sci:2027-01-02:4_trampolini_qualificazioni_femminili_hs128_innsbruck_w_qual",
       "start_utc": "2027-01-02T12:30:00Z",
       "end_utc_est": "2027-01-02T14:10:00Z",
@@ -1435,10 +1407,51 @@
       "validation": "calendar_venue",
       "broadcasts": [
         {
+          "channel_id": "italia_discovery_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_hbo_max_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
           "channel_id": "polonia_eurosport_1_pl",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "ciclismo:2027-01-02:ciclocrosssuperprestigegarafemminileagulle_w",
+      "start_utc": "2027-01-02T12:40:00Z",
+      "end_utc_est": "2027-01-02T15:10:00Z",
+      "date_rome": "2027-01-02",
+      "time_rome": "13:40",
+      "sport": "Ciclismo",
+      "competition": "Ciclismo",
+      "title": "CICLOCROSS (Superprestige) – Gara femminile a Gullegem",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Storico circuito belga di ciclocross a punti",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "italia_discovery_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_hbo_max_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         }
       ]
     },
@@ -1460,6 +1473,12 @@
         {
           "channel_id": "albania_supersport_2",
           "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "bangladesh_t_sports_youtube",
+          "tier": "free",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
         },
@@ -1641,6 +1660,30 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_dazn_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_discovery_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_eurosport_1_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_hbo_max_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         }
       ]
     },
@@ -1707,16 +1750,40 @@
           "source_kind": "editorial"
         },
         {
+          "channel_id": "italia_dazn_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_discovery_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
           "channel_id": "italia_eurosport_2_it",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "epg_live"
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_hbo_max_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         },
         {
           "channel_id": "italia_rai_sport",
           "tier": "free",
           "pre_game_min": 0,
-          "source_kind": "epg_live"
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_raiplay",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         },
         {
           "channel_id": "polonia_eurosport_2_pl",
@@ -1978,6 +2045,12 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "usa_cbs_sports_golazo",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
         }
       ]
     },
@@ -2054,7 +2127,7 @@
           "channel_id": "italia_sky_sport_calcio",
           "tier": "pay",
           "pre_game_min": 5,
-          "source_kind": "epg_live"
+          "source_kind": "editorial"
         },
         {
           "channel_id": "lettonia_go3_sport_2",
@@ -2107,22 +2180,34 @@
       ]
     },
     {
-      "id": "ciclismo:2027-01-02:ucicyclocross_m",
-      "start_utc": "2027-01-02T14:00:00Z",
-      "end_utc_est": "2027-01-02T16:30:00Z",
+      "id": "ciclismo:2027-01-02:ciclocrosssuperprestigegaramaschileagulleg_m",
+      "start_utc": "2027-01-02T14:10:00Z",
+      "end_utc_est": "2027-01-02T16:40:00Z",
       "date_rome": "2027-01-02",
-      "time_rome": "15:00",
+      "time_rome": "15:10",
       "sport": "Ciclismo",
       "competition": "Ciclismo",
-      "title": "UCI Cyclo-Cross",
+      "title": "CICLOCROSS (Superprestige) – Gara maschile a Gullegem",
       "home": "",
       "away": "",
       "venue": "",
-      "note": "",
+      "note": "Storico circuito belga di ciclocross a punti",
       "validation": "editorial_live",
       "broadcasts": [
         {
-          "channel_id": "inghilterra_tnt_sports_3",
+          "channel_id": "italia_dazn_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_discovery_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_hbo_max_it",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "editorial"
@@ -2169,10 +2254,28 @@
           "source_kind": "editorial"
         },
         {
+          "channel_id": "italia_dazn_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_discovery_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
           "channel_id": "italia_eurosport_1_it",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "epg_live"
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_hbo_max_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         },
         {
           "channel_id": "olanda_eurosport_1_nl",
@@ -2541,7 +2644,7 @@
           "channel_id": "italia_sky_sport_mix",
           "tier": "pay",
           "pre_game_min": 5,
-          "source_kind": "epg_live"
+          "source_kind": "editorial"
         },
         {
           "channel_id": "mena_bein_sports_4_mena",
@@ -2732,7 +2835,7 @@
           "channel_id": "italia_sky_sport_max",
           "tier": "pay",
           "pre_game_min": 5,
-          "source_kind": "epg_live"
+          "source_kind": "editorial"
         },
         {
           "channel_id": "mena_bein_sports_2_english",
@@ -2891,6 +2994,12 @@
         },
         {
           "channel_id": "islanda_syn_sport_1",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "israele_sport_4_il",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -3183,7 +3292,7 @@
           "channel_id": "italia_sky_sport_arena",
           "tier": "pay",
           "pre_game_min": 5,
-          "source_kind": "epg_live"
+          "source_kind": "editorial"
         }
       ]
     },
@@ -3234,6 +3343,12 @@
         {
           "channel_id": "albania_supersport_2",
           "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "bangladesh_t_sports_youtube",
+          "tier": "free",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
         },
@@ -3403,6 +3518,12 @@
           "tier": "pay",
           "pre_game_min": 5,
           "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_dazn_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         }
       ]
     },
@@ -3709,10 +3830,28 @@
           "source_kind": "editorial"
         },
         {
+          "channel_id": "italia_dazn_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_discovery_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
           "channel_id": "italia_eurosport_1_it",
           "tier": "pay",
           "pre_game_min": 0,
-          "source_kind": "epg_live"
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_hbo_max_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         },
         {
           "channel_id": "olanda_eurosport_1_nl",
@@ -3725,6 +3864,35 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "basket:2027-01-02:basketligaacbspagnolaobradoirovalencia",
+      "start_utc": "2027-01-02T17:00:00Z",
+      "end_utc_est": "2027-01-02T19:05:00Z",
+      "date_rome": "2027-01-02",
+      "time_rome": "18:00",
+      "sport": "Basket",
+      "competition": "Liga Endesa ACB",
+      "title": "(Liga ACB spagnola) - Obradoiro-Valencia",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "ACB Liga Endesa: il campionato nazionale più competitivo d'Europa • 4 quarti da 10 minuti",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "dazn_free_portogallo_dazn_app_gratis_pt",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_dazn_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         }
       ]
     },
@@ -3949,6 +4117,52 @@
         {
           "channel_id": "usa_abc",
           "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "pallavolo:2027-01-02:volleyseriea2palmilagonegro",
+      "start_utc": "2027-01-02T17:00:00Z",
+      "end_utc_est": "2027-01-02T19:00:00Z",
+      "date_rome": "2027-01-02",
+      "time_rome": "18:00",
+      "sport": "Pallavolo",
+      "competition": "Pallavolo",
+      "title": "(Serie A2) - Palmi-Lagonegro",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "Massimo campionato italiano di calcio • 20 squadre, girone all'italiana • Dirette in Italia su DAZN (3 gare/turno in co-esclusiva Sky)",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "italia_dazn_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "pallavolo:2027-01-02:rinascitalagonegro-svilupposudpalmi",
+      "start_utc": "2027-01-02T17:00:00Z",
+      "end_utc_est": "2027-01-02T19:05:00Z",
+      "date_rome": "2027-01-02",
+      "time_rome": "18:00",
+      "sport": "Pallavolo",
+      "competition": "SuperLega",
+      "title": "Sviluppo Sud Palmi - Rinascita Lagonegro",
+      "home": "Sviluppo Sud Palmi",
+      "away": "Rinascita Lagonegro",
+      "venue": "",
+      "note": "Massimo campionato italiano di pallavolo maschile • VBTV / Rai Sport / DAZN • SuperLega Credem Banca: tutte su VBTV, selezioni su Rai Sport e DAZN.",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_vbtv",
+          "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
         }
@@ -4196,6 +4410,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "bangladesh_t_sports_youtube",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "bielorussia_belarus_5",
           "tier": "free",
           "pre_game_min": 0,
@@ -4311,6 +4531,64 @@
         },
         {
           "channel_id": "usa_espn_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "pallavolo:2027-01-02:consarravenna-unionnapoli",
+      "start_utc": "2027-01-02T17:30:00Z",
+      "end_utc_est": "2027-01-02T19:35:00Z",
+      "date_rome": "2027-01-02",
+      "time_rome": "18:30",
+      "sport": "Pallavolo",
+      "competition": "SuperLega",
+      "title": "Union Napoli - Consar Ravenna",
+      "home": "Union Napoli",
+      "away": "Consar Ravenna",
+      "venue": "",
+      "note": "Massimo campionato italiano di pallavolo maschile • VBTV / Rai Sport / DAZN • SuperLega Credem Banca: tutte su VBTV, selezioni su Rai Sport e DAZN.",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_dazn_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_vbtv",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "pallavolo:2027-01-02:dazn-variazioneimpianto",
+      "start_utc": "2027-01-02T17:30:00Z",
+      "end_utc_est": "2027-01-02T19:35:00Z",
+      "date_rome": "2027-01-02",
+      "time_rome": "18:30",
+      "sport": "Pallavolo",
+      "competition": "SuperLega",
+      "title": "Variazione Impianto - Diretta DAZN",
+      "home": "Variazione Impianto",
+      "away": "Diretta DAZN",
+      "venue": "",
+      "note": "Massimo campionato italiano di pallavolo maschile • VBTV / Rai Sport / DAZN • SuperLega Credem Banca: tutte su VBTV, selezioni su Rai Sport e DAZN.",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_dazn_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "italia_vbtv",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
@@ -4517,6 +4795,35 @@
       ]
     },
     {
+      "id": "basket:2027-01-02:basketligaacbspagnolaunicajamalagabilbao",
+      "start_utc": "2027-01-02T18:30:00Z",
+      "end_utc_est": "2027-01-02T20:35:00Z",
+      "date_rome": "2027-01-02",
+      "time_rome": "19:30",
+      "sport": "Basket",
+      "competition": "Liga Endesa ACB",
+      "title": "(Liga ACB spagnola) - Unicaja Malaga-Bilbao",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "ACB Liga Endesa: il campionato nazionale più competitivo d'Europa • 4 quarti da 10 minuti",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "dazn_free_portogallo_dazn_app_gratis_pt",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_dazn_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
       "id": "basket:2027-01-02:bcroma-reggioemilia",
       "start_utc": "2027-01-02T19:00:00Z",
       "end_utc_est": "2027-01-02T21:05:00Z",
@@ -4541,7 +4848,7 @@
           "channel_id": "italia_sky_sport_basket",
           "tier": "pay",
           "pre_game_min": 10,
-          "source_kind": "epg_live"
+          "source_kind": "editorial"
         }
       ]
     },
@@ -4626,6 +4933,12 @@
           "source_kind": "editorial"
         },
         {
+          "channel_id": "italia_dazn_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
           "channel_id": "polonia_canal_plus_sport_5_pl",
           "tier": "pay",
           "pre_game_min": 0,
@@ -4671,6 +4984,76 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "pallavolo:2027-01-02:dazn-vbtv",
+      "start_utc": "2027-01-02T19:30:00Z",
+      "end_utc_est": "2027-01-02T21:35:00Z",
+      "date_rome": "2027-01-02",
+      "time_rome": "20:30",
+      "sport": "Pallavolo",
+      "competition": "SuperLega",
+      "title": "DAZN - VBTV",
+      "home": "DAZN",
+      "away": "VBTV",
+      "venue": "",
+      "note": "Massimo campionato italiano di pallavolo maschile • VBTV / Rai Sport / DAZN • SuperLega Credem Banca: tutte su VBTV, selezioni su Rai Sport e DAZN.",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_dazn_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "italia_vbtv",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "pallavolo:2027-01-02:milanovolley-perugia",
+      "start_utc": "2027-01-02T19:30:00Z",
+      "end_utc_est": "2027-01-02T21:35:00Z",
+      "date_rome": "2027-01-02",
+      "time_rome": "20:30",
+      "sport": "Pallavolo",
+      "competition": "SuperLega",
+      "title": "Perugia - Milano",
+      "home": "Perugia",
+      "away": "Milano",
+      "venue": "",
+      "note": "Massimo campionato italiano di pallavolo maschile • VBTV / Rai Sport / DAZN • SuperLega Credem Banca: tutte su VBTV, selezioni su Rai Sport e DAZN.",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "albania_supersport_4",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_dazn_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "italia_vbtv",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "serbia_arena_sport_4_rs",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
         }
       ]
     },
@@ -4801,13 +5184,13 @@
           "channel_id": "italia_sky_sport_calcio",
           "tier": "pay",
           "pre_game_min": 5,
-          "source_kind": "epg_live"
+          "source_kind": "editorial"
         },
         {
           "channel_id": "italia_sky_sport_uno",
           "tier": "pay",
           "pre_game_min": 5,
-          "source_kind": "epg_live"
+          "source_kind": "editorial"
         },
         {
           "channel_id": "lettonia_go3_sport_2",
@@ -4914,10 +5297,10 @@
     },
     {
       "id": "basket:2027-01-02:realmadrid-tenerife",
-      "start_utc": "2027-01-02T19:55:00Z",
-      "end_utc_est": "2027-01-02T22:00:00Z",
+      "start_utc": "2027-01-02T20:00:00Z",
+      "end_utc_est": "2027-01-02T22:05:00Z",
       "date_rome": "2027-01-02",
-      "time_rome": "20:55",
+      "time_rome": "21:00",
       "sport": "Basket",
       "competition": "Liga Endesa ACB",
       "title": "Real Madrid - Tenerife",
@@ -4925,7 +5308,7 @@
       "away": "",
       "venue": "",
       "note": "ACB Liga Endesa: il campionato nazionale più competitivo d'Europa • 4 quarti da 10 minuti",
-      "validation": "quorum_live",
+      "validation": "editorial_live",
       "broadcasts": [
         {
           "channel_id": "dazn_free_portogallo_dazn_app_gratis_pt",
@@ -4938,6 +5321,12 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_dazn_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         },
         {
           "channel_id": "portogallo_dazn_3_pt",
@@ -5102,6 +5491,12 @@
         {
           "channel_id": "albania_supersport_2",
           "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "bangladesh_t_sports_youtube",
+          "tier": "free",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
         },
@@ -5528,6 +5923,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "israele_sport_5_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "mena_bein_sports_6_mena",
           "tier": "pay",
           "pre_game_min": 0,
@@ -5832,6 +6233,12 @@
           "tier": "pay",
           "pre_game_min": 5,
           "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_dazn_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
         },
         {
           "channel_id": "italia_dazn_nfl_game_pass",
@@ -6315,7 +6722,7 @@
       "home": "Atlanta Hawks",
       "away": "Dallas Mavericks",
       "venue": "State Farm Arena",
-      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Atlanta Hawks (20-13) vs Dallas Mavericks (20-11) • Impianto: State Farm Arena (Atlanta)",
+      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Atlanta Hawks (20-13) vs Dallas Mavericks (21-11) • Impianto: State Farm Arena (Atlanta)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -6425,7 +6832,7 @@
       "home": "Oklahoma City Thunder",
       "away": "Utah Jazz",
       "venue": "Paycom Center",
-      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Oklahoma City Thunder (20-14) vs Utah Jazz (9-25) • Impianto: Paycom Center (Oklahoma City)",
+      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Oklahoma City Thunder (20-14) vs Utah Jazz (9-26) • Impianto: Paycom Center (Oklahoma City)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -6729,7 +7136,7 @@
       "home": "Portland Trail Blazers",
       "away": "Boston Celtics",
       "venue": "Moda Center",
-      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Portland Trail Blazers (18-15) vs Boston Celtics (25-8) • Impianto: Moda Center (Portland)",
+      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Portland Trail Blazers (18-15) vs Boston Celtics (26-8) • Impianto: Moda Center (Portland)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -6976,6 +7383,12 @@
           "source_kind": "epg_live"
         },
         {
+          "channel_id": "slovenia_tv_slo_2",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        },
+        {
           "channel_id": "spagna_eurosport_1_es",
           "tier": "pay",
           "pre_game_min": 0,
@@ -7167,12 +7580,6 @@
         },
         {
           "channel_id": "italia_eurosport_2_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        },
-        {
-          "channel_id": "olanda_eurosport_2_nl",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
@@ -8819,6 +9226,52 @@
       ]
     },
     {
+      "id": "pallavolo:2027-01-03:belluno-domotekreggiocalabria",
+      "start_utc": "2027-01-03T15:00:00Z",
+      "end_utc_est": "2027-01-03T17:05:00Z",
+      "date_rome": "2027-01-03",
+      "time_rome": "16:00",
+      "sport": "Pallavolo",
+      "competition": "SuperLega",
+      "title": "Belluno - Domotek Reggio Calabria",
+      "home": "Belluno",
+      "away": "Domotek Reggio Calabria",
+      "venue": "",
+      "note": "Massimo campionato italiano di pallavolo maschile • VBTV / Rai Sport / DAZN • SuperLega Credem Banca: tutte su VBTV, selezioni su Rai Sport e DAZN.",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_vbtv",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "pallavolo:2027-01-03:consolisfercbrescia-gruppofisiomedalemaenergymacerata",
+      "start_utc": "2027-01-03T15:00:00Z",
+      "end_utc_est": "2027-01-03T17:05:00Z",
+      "date_rome": "2027-01-03",
+      "time_rome": "16:00",
+      "sport": "Pallavolo",
+      "competition": "SuperLega",
+      "title": "Gruppo Fisiomed Alema Energy Macerata - Consoli Sferc Brescia",
+      "home": "Gruppo Fisiomed Alema Energy Macerata",
+      "away": "Consoli Sferc Brescia",
+      "venue": "",
+      "note": "Massimo campionato italiano di pallavolo maschile • VBTV / Rai Sport / DAZN • SuperLega Credem Banca: tutte su VBTV, selezioni su Rai Sport e DAZN.",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_vbtv",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
       "id": "rugby:2027-01-03:northamptonsaints-salesharks",
       "start_utc": "2027-01-03T15:00:00Z",
       "end_utc_est": "2027-01-03T16:55:00Z",
@@ -9208,29 +9661,6 @@
       ]
     },
     {
-      "id": "pallavolo:2027-01-03:cisterna-padova",
-      "start_utc": "2027-01-03T15:57:00Z",
-      "end_utc_est": "2027-01-03T17:57:00Z",
-      "date_rome": "2027-01-03",
-      "time_rome": "16:57",
-      "sport": "Pallavolo",
-      "competition": "CEV Champions League",
-      "title": "Padova - Cisterna",
-      "home": "",
-      "away": "",
-      "venue": "",
-      "note": "Massima competizione europea per club di pallavolo",
-      "validation": "quorum_live",
-      "broadcasts": [
-        {
-          "channel_id": "italia_dazn_1_it",
-          "tier": "pay",
-          "pre_game_min": 0,
-          "source_kind": "epg_live"
-        }
-      ]
-    },
-    {
       "id": "basket:2027-01-03:derthonatortona-trieste",
       "start_utc": "2027-01-03T16:00:00Z",
       "end_utc_est": "2027-01-03T18:05:00Z",
@@ -9308,6 +9738,225 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
+        }
+      ]
+    },
+    {
+      "id": "pallavolo:2027-01-03:40puntiai100-alessandrozanchi",
+      "start_utc": "2027-01-03T16:00:00Z",
+      "end_utc_est": "2027-01-03T18:05:00Z",
+      "date_rome": "2027-01-03",
+      "time_rome": "17:00",
+      "sport": "Pallavolo",
+      "competition": "SuperLega",
+      "title": "Alessandro Zanchi - 40 punti ai 100",
+      "home": "Alessandro Zanchi",
+      "away": "40 punti ai 100",
+      "venue": "",
+      "note": "Massimo campionato italiano di pallavolo maschile • VBTV / Rai Sport / DAZN • SuperLega Credem Banca: tutte su VBTV, selezioni su Rai Sport e DAZN.",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_vbtv",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "pallavolo:2027-01-03:dazn-vbtv",
+      "start_utc": "2027-01-03T16:00:00Z",
+      "end_utc_est": "2027-01-03T18:05:00Z",
+      "date_rome": "2027-01-03",
+      "time_rome": "17:00",
+      "sport": "Pallavolo",
+      "competition": "SuperLega",
+      "title": "DAZN - VBTV",
+      "home": "DAZN",
+      "away": "VBTV",
+      "venue": "",
+      "note": "Massimo campionato italiano di pallavolo maschile • VBTV / Rai Sport / DAZN • SuperLega Credem Banca: tutte su VBTV, selezioni su Rai Sport e DAZN.",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_dazn_it",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "italia_vbtv",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "pallavolo:2027-01-03:2attacchivincentiai100-davidesignorini",
+      "start_utc": "2027-01-03T16:00:00Z",
+      "end_utc_est": "2027-01-03T18:05:00Z",
+      "date_rome": "2027-01-03",
+      "time_rome": "17:00",
+      "sport": "Pallavolo",
+      "competition": "SuperLega",
+      "title": "Davide Signorini - 2 attacchi vincenti ai 100",
+      "home": "Davide Signorini",
+      "away": "2 attacchi vincenti ai 100",
+      "venue": "",
+      "note": "Massimo campionato italiano di pallavolo maschile • VBTV / Rai Sport / DAZN • SuperLega Credem Banca: tutte su VBTV, selezioni su Rai Sport e DAZN.",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_vbtv",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "pallavolo:2027-01-03:4attacchivincentiai100-diegobussolari",
+      "start_utc": "2027-01-03T16:00:00Z",
+      "end_utc_est": "2027-01-03T18:05:00Z",
+      "date_rome": "2027-01-03",
+      "time_rome": "17:00",
+      "sport": "Pallavolo",
+      "competition": "SuperLega",
+      "title": "Diego Bussolari - 4 attacchi vincenti ai 100",
+      "home": "Diego Bussolari",
+      "away": "4 attacchi vincenti ai 100",
+      "venue": "",
+      "note": "Massimo campionato italiano di pallavolo maschile • VBTV / Rai Sport / DAZN • SuperLega Credem Banca: tutte su VBTV, selezioni su Rai Sport e DAZN.",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_vbtv",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "pallavolo:2027-01-03:20puntiai100-leonardoschianchi",
+      "start_utc": "2027-01-03T16:00:00Z",
+      "end_utc_est": "2027-01-03T18:05:00Z",
+      "date_rome": "2027-01-03",
+      "time_rome": "17:00",
+      "sport": "Pallavolo",
+      "competition": "SuperLega",
+      "title": "Leonardo Schianchi - 20 punti ai 100",
+      "home": "Leonardo Schianchi",
+      "away": "20 punti ai 100",
+      "venue": "",
+      "note": "Massimo campionato italiano di pallavolo maschile • VBTV / Rai Sport / DAZN • SuperLega Credem Banca: tutte su VBTV, selezioni su Rai Sport e DAZN.",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_vbtv",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "pallavolo:2027-01-03:24puntiai100-lucavirtopeanu",
+      "start_utc": "2027-01-03T16:00:00Z",
+      "end_utc_est": "2027-01-03T18:05:00Z",
+      "date_rome": "2027-01-03",
+      "time_rome": "17:00",
+      "sport": "Pallavolo",
+      "competition": "SuperLega",
+      "title": "Luca Virtopeanu - 24 punti ai 100",
+      "home": "Luca Virtopeanu",
+      "away": "24 punti ai 100",
+      "venue": "",
+      "note": "Massimo campionato italiano di pallavolo maschile • VBTV / Rai Sport / DAZN • SuperLega Credem Banca: tutte su VBTV, selezioni su Rai Sport e DAZN.",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_vbtv",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "pallavolo:2027-01-03:cisterna-padova",
+      "start_utc": "2027-01-03T16:00:00Z",
+      "end_utc_est": "2027-01-03T18:05:00Z",
+      "date_rome": "2027-01-03",
+      "time_rome": "17:00",
+      "sport": "Pallavolo",
+      "competition": "SuperLega",
+      "title": "Padova - Cisterna",
+      "home": "Padova",
+      "away": "Cisterna",
+      "venue": "",
+      "note": "Massimo campionato italiano di pallavolo maschile • VBTV / Rai Sport / DAZN • SuperLega Credem Banca: tutte su VBTV, selezioni su Rai Sport e DAZN.",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_dazn_1_it",
+          "tier": "pay",
+          "pre_game_min": 3,
+          "source_kind": "epg_live"
+        },
+        {
+          "channel_id": "italia_vbtv",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "pallavolo:2027-01-03:arbitbrugherio-personaltimesandonadipiave",
+      "start_utc": "2027-01-03T16:00:00Z",
+      "end_utc_est": "2027-01-03T18:05:00Z",
+      "date_rome": "2027-01-03",
+      "time_rome": "17:00",
+      "sport": "Pallavolo",
+      "competition": "SuperLega",
+      "title": "Personal Time San Donà di Piave - Allianz Arbit Brugherio",
+      "home": "Personal Time San Donà di Piave",
+      "away": "Allianz Arbit Brugherio",
+      "venue": "",
+      "note": "Massimo campionato italiano di pallavolo maschile • VBTV / Rai Sport / DAZN • SuperLega Credem Banca: tutte su VBTV, selezioni su Rai Sport e DAZN.",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_vbtv",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "pallavolo:2027-01-03:mongegerbaudosavigliano-savtrebaseleghe",
+      "start_utc": "2027-01-03T16:00:00Z",
+      "end_utc_est": "2027-01-03T18:05:00Z",
+      "date_rome": "2027-01-03",
+      "time_rome": "17:00",
+      "sport": "Pallavolo",
+      "competition": "SuperLega",
+      "title": "Sav Trebaseleghe - Monge Gerbaudo Savigliano",
+      "home": "Sav Trebaseleghe",
+      "away": "Monge Gerbaudo Savigliano",
+      "venue": "",
+      "note": "Massimo campionato italiano di pallavolo maschile • VBTV / Rai Sport / DAZN • SuperLega Credem Banca: tutte su VBTV, selezioni su Rai Sport e DAZN.",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_vbtv",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
         }
       ]
     },
@@ -9728,6 +10377,29 @@
       ]
     },
     {
+      "id": "pallavolo:2027-01-03:conadreggioemilia-essencehotelsfano",
+      "start_utc": "2027-01-03T16:30:00Z",
+      "end_utc_est": "2027-01-03T18:35:00Z",
+      "date_rome": "2027-01-03",
+      "time_rome": "17:30",
+      "sport": "Pallavolo",
+      "competition": "SuperLega",
+      "title": "Essence Hotels Fano - Conad Reggio Emilia",
+      "home": "Essence Hotels Fano",
+      "away": "Conad Reggio Emilia",
+      "venue": "",
+      "note": "Massimo campionato italiano di pallavolo maschile • VBTV / Rai Sport / DAZN • SuperLega Credem Banca: tutte su VBTV, selezioni su Rai Sport e DAZN.",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_vbtv",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
       "id": "basket:2027-01-03:udine-venezia",
       "start_utc": "2027-01-03T17:00:00Z",
       "end_utc_est": "2027-01-03T19:05:00Z",
@@ -9944,6 +10616,259 @@
           "tier": "free",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
+        }
+      ]
+    },
+    {
+      "id": "pallavolo:2027-01-03:abbapineto-alvainoxportoviro",
+      "start_utc": "2027-01-03T17:00:00Z",
+      "end_utc_est": "2027-01-03T19:05:00Z",
+      "date_rome": "2027-01-03",
+      "time_rome": "18:00",
+      "sport": "Pallavolo",
+      "competition": "SuperLega",
+      "title": "Alva Inox Porto Viro - Abba Pineto",
+      "home": "Alva Inox Porto Viro",
+      "away": "Abba Pineto",
+      "venue": "",
+      "note": "Massimo campionato italiano di pallavolo maschile • VBTV / Rai Sport / DAZN • SuperLega Credem Banca: tutte su VBTV, selezioni su Rai Sport e DAZN.",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_vbtv",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "pallavolo:2027-01-03:avimecmodica-bcctecbuscastellanagrotte",
+      "start_utc": "2027-01-03T17:00:00Z",
+      "end_utc_est": "2027-01-03T19:05:00Z",
+      "date_rome": "2027-01-03",
+      "time_rome": "18:00",
+      "sport": "Pallavolo",
+      "competition": "SuperLega",
+      "title": "Avimec Modica - BCC Tecbus Castellana Grotte",
+      "home": "Avimec Modica",
+      "away": "BCC Tecbus Castellana Grotte",
+      "venue": "",
+      "note": "Massimo campionato italiano di pallavolo maschile • VBTV / Rai Sport / DAZN • SuperLega Credem Banca: tutte su VBTV, selezioni su Rai Sport e DAZN.",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_vbtv",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "pallavolo:2027-01-03:bptermosanitaricirie-sarluxsarroch",
+      "start_utc": "2027-01-03T17:00:00Z",
+      "end_utc_est": "2027-01-03T19:05:00Z",
+      "date_rome": "2027-01-03",
+      "time_rome": "18:00",
+      "sport": "Pallavolo",
+      "competition": "SuperLega",
+      "title": "BP Termosanitari Ciriè - Sarlux Sarroch",
+      "home": "BP Termosanitari Ciriè",
+      "away": "Sarlux Sarroch",
+      "venue": "",
+      "note": "Massimo campionato italiano di pallavolo maschile • VBTV / Rai Sport / DAZN • SuperLega Credem Banca: tutte su VBTV, selezioni su Rai Sport e DAZN.",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_vbtv",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "pallavolo:2027-01-03:cuscagliari-kerakollsassuolo",
+      "start_utc": "2027-01-03T17:00:00Z",
+      "end_utc_est": "2027-01-03T19:05:00Z",
+      "date_rome": "2027-01-03",
+      "time_rome": "18:00",
+      "sport": "Pallavolo",
+      "competition": "SuperLega",
+      "title": "CUS Cagliari - Kerakoll Sassuolo",
+      "home": "CUS Cagliari",
+      "away": "Kerakoll Sassuolo",
+      "venue": "",
+      "note": "Massimo campionato italiano di pallavolo maschile • VBTV / Rai Sport / DAZN • SuperLega Credem Banca: tutte su VBTV, selezioni su Rai Sport e DAZN.",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_vbtv",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "pallavolo:2027-01-03:civitanova-cuneo",
+      "start_utc": "2027-01-03T17:00:00Z",
+      "end_utc_est": "2027-01-03T19:05:00Z",
+      "date_rome": "2027-01-03",
+      "time_rome": "18:00",
+      "sport": "Pallavolo",
+      "competition": "SuperLega",
+      "title": "Civitanova - Cuneo",
+      "home": "Civitanova",
+      "away": "Cuneo",
+      "venue": "",
+      "note": "Massimo campionato italiano di pallavolo maschile • VBTV / Rai Sport / DAZN • SuperLega Credem Banca: tutte su VBTV, selezioni su Rai Sport e DAZN.",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_vbtv",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "pallavolo:2027-01-03:grottazzolina-jvgioiadelcolle",
+      "start_utc": "2027-01-03T17:00:00Z",
+      "end_utc_est": "2027-01-03T19:05:00Z",
+      "date_rome": "2027-01-03",
+      "time_rome": "18:00",
+      "sport": "Pallavolo",
+      "competition": "SuperLega",
+      "title": "JV Gioia Del Colle - Grottazzolina",
+      "home": "JV Gioia Del Colle",
+      "away": "Grottazzolina",
+      "venue": "",
+      "note": "Massimo campionato italiano di pallavolo maschile • VBTV / Rai Sport / DAZN • SuperLega Credem Banca: tutte su VBTV, selezioni su Rai Sport e DAZN.",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_vbtv",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "pallavolo:2027-01-03:monza-pratadipordenone",
+      "start_utc": "2027-01-03T17:00:00Z",
+      "end_utc_est": "2027-01-03T19:05:00Z",
+      "date_rome": "2027-01-03",
+      "time_rome": "18:00",
+      "sport": "Pallavolo",
+      "competition": "SuperLega",
+      "title": "Monza - Prata di Pordenone",
+      "home": "Monza",
+      "away": "Prata di Pordenone",
+      "venue": "",
+      "note": "Massimo campionato italiano di pallavolo maschile • VBTV / Rai Sport / DAZN • SuperLega Credem Banca: tutte su VBTV, selezioni su Rai Sport e DAZN.",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_vbtv",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "pallavolo:2027-01-03:ermgroupaltotevere-negrinicteacquiterme",
+      "start_utc": "2027-01-03T17:00:00Z",
+      "end_utc_est": "2027-01-03T19:05:00Z",
+      "date_rome": "2027-01-03",
+      "time_rome": "18:00",
+      "sport": "Pallavolo",
+      "competition": "SuperLega",
+      "title": "Negrini CTE Acqui Terme - ErmGroup Altotevere",
+      "home": "Negrini CTE Acqui Terme",
+      "away": "ErmGroup Altotevere",
+      "venue": "",
+      "note": "Massimo campionato italiano di pallavolo maschile • VBTV / Rai Sport / DAZN • SuperLega Credem Banca: tutte su VBTV, selezioni su Rai Sport e DAZN.",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_vbtv",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "pallavolo:2027-01-03:energytimecampobasso-pagtaviano",
+      "start_utc": "2027-01-03T17:00:00Z",
+      "end_utc_est": "2027-01-03T19:05:00Z",
+      "date_rome": "2027-01-03",
+      "time_rome": "18:00",
+      "sport": "Pallavolo",
+      "competition": "SuperLega",
+      "title": "PAG Taviano - EnergyTime Campobasso",
+      "home": "PAG Taviano",
+      "away": "EnergyTime Campobasso",
+      "venue": "",
+      "note": "Massimo campionato italiano di pallavolo maschile • VBTV / Rai Sport / DAZN • SuperLega Credem Banca: tutte su VBTV, selezioni su Rai Sport e DAZN.",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_vbtv",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "pallavolo:2027-01-03:romeosorrento-terniacademy",
+      "start_utc": "2027-01-03T17:00:00Z",
+      "end_utc_est": "2027-01-03T19:05:00Z",
+      "date_rome": "2027-01-03",
+      "time_rome": "18:00",
+      "sport": "Pallavolo",
+      "competition": "SuperLega",
+      "title": "Terni Academy - Romeo Sorrento",
+      "home": "Terni Academy",
+      "away": "Romeo Sorrento",
+      "venue": "",
+      "note": "Massimo campionato italiano di pallavolo maschile • VBTV / Rai Sport / DAZN • SuperLega Credem Banca: tutte su VBTV, selezioni su Rai Sport e DAZN.",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_vbtv",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "pallavolo:2027-01-03:tonnocallipovibovalentia-viridexagropontino",
+      "start_utc": "2027-01-03T17:00:00Z",
+      "end_utc_est": "2027-01-03T19:05:00Z",
+      "date_rome": "2027-01-03",
+      "time_rome": "18:00",
+      "sport": "Pallavolo",
+      "competition": "SuperLega",
+      "title": "Tonno Callipo Vibo Valentia - Viridex Agro Pontino",
+      "home": "Tonno Callipo Vibo Valentia",
+      "away": "Viridex Agro Pontino",
+      "venue": "",
+      "note": "Massimo campionato italiano di pallavolo maschile • VBTV / Rai Sport / DAZN • SuperLega Credem Banca: tutte su VBTV, selezioni su Rai Sport e DAZN.",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_vbtv",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
         }
       ]
     },
@@ -10259,6 +11184,29 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "pallavolo:2027-01-03:trento-verona",
+      "start_utc": "2027-01-03T17:30:00Z",
+      "end_utc_est": "2027-01-03T19:35:00Z",
+      "date_rome": "2027-01-03",
+      "time_rome": "18:30",
+      "sport": "Pallavolo",
+      "competition": "SuperLega",
+      "title": "Trento - Verona",
+      "home": "Trento",
+      "away": "Verona",
+      "venue": "",
+      "note": "Massimo campionato italiano di pallavolo maschile • VBTV / Rai Sport / DAZN • SuperLega Credem Banca: tutte su VBTV, selezioni su Rai Sport e DAZN.",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_vbtv",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
         }
       ]
     },
@@ -10666,6 +11614,127 @@
         {
           "channel_id": "usa_cbs",
           "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "pallavolo:2027-01-03:campirealicantu-gabbianofarmamedmantova",
+      "start_utc": "2027-01-03T18:00:00Z",
+      "end_utc_est": "2027-01-03T20:05:00Z",
+      "date_rome": "2027-01-03",
+      "time_rome": "19:00",
+      "sport": "Pallavolo",
+      "competition": "SuperLega",
+      "title": "Campi Reali Cantù - Gabbiano FarmaMed Mantova",
+      "home": "Campi Reali Cantù",
+      "away": "Gabbiano FarmaMed Mantova",
+      "venue": "",
+      "note": "Massimo campionato italiano di pallavolo maschile • VBTV / Rai Sport / DAZN • SuperLega Credem Banca: tutte su VBTV, selezioni su Rai Sport e DAZN.",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_vbtv",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "pallavolo:2027-01-03:classificaseriea3credembanca-gironebianco",
+      "start_utc": "2027-01-03T18:00:00Z",
+      "end_utc_est": "2027-01-03T20:05:00Z",
+      "date_rome": "2027-01-03",
+      "time_rome": "19:00",
+      "sport": "Pallavolo",
+      "competition": "SuperLega",
+      "title": "Classifica Serie A3 Credem Banca - Girone Bianco",
+      "home": "Classifica Serie A3 Credem Banca",
+      "away": "Girone Bianco",
+      "venue": "",
+      "note": "Massimo campionato italiano di pallavolo maschile • VBTV / Rai Sport / DAZN • SuperLega Credem Banca: tutte su VBTV, selezioni su Rai Sport e DAZN.",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_vbtv",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "pallavolo:2027-01-03:greengalatone-maricorcorigliano",
+      "start_utc": "2027-01-03T18:00:00Z",
+      "end_utc_est": "2027-01-03T20:05:00Z",
+      "date_rome": "2027-01-03",
+      "time_rome": "19:00",
+      "sport": "Pallavolo",
+      "competition": "SuperLega",
+      "title": "Maricor Corigliano - Green Galatone",
+      "home": "Maricor Corigliano",
+      "away": "Green Galatone",
+      "venue": "",
+      "note": "Massimo campionato italiano di pallavolo maschile • VBTV / Rai Sport / DAZN • SuperLega Credem Banca: tutte su VBTV, selezioni su Rai Sport e DAZN.",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_vbtv",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        }
+      ]
+    },
+    {
+      "id": "pallavolo:2027-01-03:modena-piacenza",
+      "start_utc": "2027-01-03T18:00:00Z",
+      "end_utc_est": "2027-01-03T20:05:00Z",
+      "date_rome": "2027-01-03",
+      "time_rome": "19:00",
+      "sport": "Pallavolo",
+      "competition": "SuperLega",
+      "title": "Modena - Piacenza",
+      "home": "Modena",
+      "away": "Piacenza",
+      "venue": "",
+      "note": "Massimo campionato italiano di pallavolo maschile • VBTV / Rai Sport / DAZN • SuperLega Credem Banca: tutte su VBTV, selezioni su Rai Sport e DAZN.",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_vbtv",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
+        },
+        {
+          "channel_id": "serbia_arena_sport_4_rs",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "epg_live"
+        }
+      ]
+    },
+    {
+      "id": "pallavolo:2027-01-03:gironeblu-tornodellaregularseasonseriea3credembanca",
+      "start_utc": "2027-01-03T18:00:00Z",
+      "end_utc_est": "2027-01-03T20:05:00Z",
+      "date_rome": "2027-01-03",
+      "time_rome": "19:00",
+      "sport": "Pallavolo",
+      "competition": "SuperLega",
+      "title": "torno della Regular Season Serie A3 Credem Banca - Girone Blu",
+      "home": "torno della Regular Season Serie A3 Credem Banca",
+      "away": "Girone Blu",
+      "venue": "",
+      "note": "Massimo campionato italiano di pallavolo maschile • VBTV / Rai Sport / DAZN • SuperLega Credem Banca: tutte su VBTV, selezioni su Rai Sport e DAZN.",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_vbtv",
+          "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "fixture_api"
         }
@@ -11601,7 +12670,7 @@
       "home": "Denver Nuggets",
       "away": "Detroit Pistons",
       "venue": "Ball Arena",
-      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Denver Nuggets (19-13) vs Detroit Pistons (20-13) • Impianto: Ball Arena (Denver)",
+      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Denver Nuggets (19-13) vs Detroit Pistons (21-13) • Impianto: Ball Arena (Denver)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -11660,7 +12729,7 @@
       "home": "Milwaukee Bucks",
       "away": "Charlotte Hornets",
       "venue": "Fiserv Forum",
-      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Milwaukee Bucks (5-30) vs Charlotte Hornets (14-19) • Impianto: Fiserv Forum (Milwaukee)",
+      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Milwaukee Bucks (5-31) vs Charlotte Hornets (14-19) • Impianto: Fiserv Forum (Milwaukee)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -11730,7 +12799,7 @@
       "home": "Orlando Magic",
       "away": "Memphis Grizzlies",
       "venue": "Kia Center",
-      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Orlando Magic (18-15) vs Memphis Grizzlies (22-13) • Impianto: Kia Center (Orlando)",
+      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Orlando Magic (18-16) vs Memphis Grizzlies (22-13) • Impianto: Kia Center (Orlando)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -11871,7 +12940,7 @@
       "home": "Houston Rockets",
       "away": "Cleveland Cavaliers",
       "venue": "Toyota Center (Houston)",
-      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Houston Rockets (22-11) vs Cleveland Cavaliers (16-18) • Impianto: Toyota Center (Houston)",
+      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Houston Rockets (22-12) vs Cleveland Cavaliers (16-18) • Impianto: Toyota Center (Houston)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -11929,7 +12998,7 @@
       "home": "Toronto Raptors",
       "away": "Los Angeles Lakers",
       "venue": "Scotiabank Arena",
-      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Toronto Raptors (14-19) vs Los Angeles Lakers (26-8) • Impianto: Scotiabank Arena (Toronto)",
+      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Toronto Raptors (15-19) vs Los Angeles Lakers (26-8) • Impianto: Scotiabank Arena (Toronto)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -11964,7 +13033,7 @@
       "home": "Washington Wizards",
       "away": "Los Angeles Clippers",
       "venue": "Capital One Arena",
-      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Washington Wizards (12-23) vs Los Angeles Clippers (6-27) • Impianto: Capital One Arena (Washington)",
+      "note": "Regular Season del massimo campionato nordamericano di basket • 82 gare, 4 quarti da 12 minuti • Record: Washington Wizards (12-23) vs Los Angeles Clippers (6-28) • Impianto: Capital One Arena (Washington)",
       "validation": "fixture_exact",
       "broadcasts": [
         {
@@ -12282,31 +13351,31 @@
       ]
     },
     {
-      "id": "tennis:2027-01-04:bank_of_china_hong_kong_tennis_open",
-      "start_utc": "2027-01-04T05:00:00Z",
-      "end_utc_est": "2027-01-04T08:00:00Z",
+      "id": "tennis:2027-01-04:pbadosa-ssierra_",
+      "start_utc": "2027-01-04T06:30:00Z",
+      "end_utc_est": "2027-01-04T09:30:00Z",
       "date_rome": "2027-01-04",
-      "time_rome": "06:00",
+      "time_rome": "07:30",
       "sport": "Tennis",
-      "competition": "Bank of China Hong Kong Tennis Open",
-      "title": "Bank of China Hong Kong Tennis Open",
+      "competition": "Tennis",
+      "title": "P. Badosa - S. Sierra",
       "home": "",
       "away": "",
       "venue": "",
       "note": "",
-      "validation": "calendar_venue",
+      "validation": "editorial_live",
       "broadcasts": [
         {
-          "channel_id": "olanda_ziggo_sport_1",
-          "tier": "pay",
+          "channel_id": "spagna_rtve_play",
+          "tier": "free",
           "pre_game_min": 0,
-          "source_kind": "epg_live"
+          "source_kind": "editorial"
         },
         {
-          "channel_id": "olanda_ziggo_sport_4",
-          "tier": "pay",
+          "channel_id": "spagna_teledeporte",
+          "tier": "free",
           "pre_game_min": 0,
-          "source_kind": "epg_live"
+          "source_kind": "editorial"
         }
       ]
     },
@@ -12423,6 +13492,35 @@
         {
           "channel_id": "usa_willow_tv",
           "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        }
+      ]
+    },
+    {
+      "id": "tennis:2027-01-04:rjodar-tmetcheverry_",
+      "start_utc": "2027-01-04T08:00:00Z",
+      "end_utc_est": "2027-01-04T11:00:00Z",
+      "date_rome": "2027-01-04",
+      "time_rome": "09:00",
+      "sport": "Tennis",
+      "competition": "Tennis",
+      "title": "R. Jódar - TM. Etcheverry",
+      "home": "",
+      "away": "",
+      "venue": "",
+      "note": "",
+      "validation": "editorial_live",
+      "broadcasts": [
+        {
+          "channel_id": "spagna_rtve_play",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "editorial"
+        },
+        {
+          "channel_id": "spagna_teledeporte",
+          "tier": "free",
           "pre_game_min": 0,
           "source_kind": "editorial"
         }
@@ -12877,6 +13975,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "israele_sport_2_il",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "israele_sport_5_stars",
           "tier": "pay",
           "pre_game_min": 0,
@@ -12896,6 +14000,12 @@
         },
         {
           "channel_id": "slovenia_sportklub_3_si",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "turchia_bein_sports_1_tr",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -13081,6 +14191,12 @@
           "source_kind": "tv_agg"
         },
         {
+          "channel_id": "brasile_sportynet_youtube",
+          "tier": "free",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
           "channel_id": "bulgaria_max_sport_4",
           "tier": "pay",
           "pre_game_min": 0,
@@ -13088,6 +14204,12 @@
         },
         {
           "channel_id": "canada_tsn_plus",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "tv_agg"
+        },
+        {
+          "channel_id": "croazia_sportklub_1_hr",
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
@@ -13228,6 +14350,29 @@
           "tier": "pay",
           "pre_game_min": 0,
           "source_kind": "tv_agg"
+        }
+      ]
+    },
+    {
+      "id": "pallavolo:2027-01-04:surttr-tvpartnerditrentino",
+      "start_utc": "2027-01-04T20:45:00Z",
+      "end_utc_est": "2027-01-04T22:50:00Z",
+      "date_rome": "2027-01-04",
+      "time_rome": "21:45",
+      "sport": "Pallavolo",
+      "competition": "SuperLega",
+      "title": "su RTTR - tv partner di Trentino",
+      "home": "su RTTR",
+      "away": "tv partner di Trentino",
+      "venue": "",
+      "note": "Massimo campionato italiano di pallavolo maschile • VBTV / Rai Sport / DAZN • SuperLega Credem Banca: tutte su VBTV, selezioni su Rai Sport e DAZN.",
+      "validation": "fixture_exact",
+      "broadcasts": [
+        {
+          "channel_id": "italia_vbtv",
+          "tier": "pay",
+          "pre_game_min": 0,
+          "source_kind": "fixture_api"
         }
       ]
     }

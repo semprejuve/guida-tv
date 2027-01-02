@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2027-01-02T02:47:44.389621Z",
+  "updated_at_utc": "2027-01-02T11:38:37.762538Z",
   "retention_days": 30,
-  "count": 1039,
+  "count": 1068,
   "entries": [
     {
       "sig": "hockey su ghiaccio|canada-svizzera|",
@@ -3089,6 +3089,10 @@
     },
     {
       "sig": "biathlon|biathlonpokljuka|",
+      "start_utc": "2027-01-02T10:25:00Z"
+    },
+    {
+      "sig": "biathlon|biathlonpokljuka|",
       "start_utc": "2027-01-02T10:30:00Z"
     },
     {
@@ -3130,6 +3134,10 @@
     {
       "sig": "snooker & darts|mondialipdcsessionepomeridiana|aft",
       "start_utc": "2027-01-02T12:30:00Z"
+    },
+    {
+      "sig": "ciclismo|ciclocrosssuperprestigegarafemminileagulle|w",
+      "start_utc": "2027-01-02T12:40:00Z"
     },
     {
       "sig": "calcio|ajman-aldhafra|",
@@ -3198,6 +3206,10 @@
     {
       "sig": "ciclismo|ucicyclocross|",
       "start_utc": "2027-01-02T14:00:00Z"
+    },
+    {
+      "sig": "ciclismo|ciclocrosssuperprestigegaramaschileagulleg|m",
+      "start_utc": "2027-01-02T14:10:00Z"
     },
     {
       "sig": "hockey su ghiaccio|djurgardensif-ifmalmoredhawks|",
@@ -3332,6 +3344,10 @@
       "start_utc": "2027-01-02T17:00:00Z"
     },
     {
+      "sig": "basket|ligaacbspagnolaobradoirovalencia|",
+      "start_utc": "2027-01-02T17:00:00Z"
+    },
+    {
       "sig": "calcio|frosinone-roma|",
       "start_utc": "2027-01-02T17:00:00Z"
     },
@@ -3364,6 +3380,10 @@
       "start_utc": "2027-01-02T17:00:00Z"
     },
     {
+      "sig": "pallavolo|seriea2palmilagonegro|",
+      "start_utc": "2027-01-02T17:00:00Z"
+    },
+    {
       "sig": "rugby|connacht-munster|",
       "start_utc": "2027-01-02T17:15:00Z"
     },
@@ -3381,6 +3401,10 @@
     },
     {
       "sig": "pallavolo|consarravenna-unionnapoli|",
+      "start_utc": "2027-01-02T17:30:00Z"
+    },
+    {
+      "sig": "pallavolo|dazn-variazioneimpianto|",
       "start_utc": "2027-01-02T17:30:00Z"
     },
     {
@@ -3425,6 +3449,10 @@
     },
     {
       "sig": "basket|kansasjayhawks-westvirginiamountaineers|",
+      "start_utc": "2027-01-02T18:30:00Z"
+    },
+    {
+      "sig": "basket|ligaacbspagnolaunicajamalagabilbao|",
       "start_utc": "2027-01-02T18:30:00Z"
     },
     {
@@ -3502,6 +3530,10 @@
     {
       "sig": "basket|realmadrid-tenerife|",
       "start_utc": "2027-01-02T19:55:00Z"
+    },
+    {
+      "sig": "basket|realmadrid-tenerife|",
+      "start_utc": "2027-01-02T20:00:00Z"
     },
     {
       "sig": "calcio|ajauxerre-lorient|",
@@ -3832,11 +3864,39 @@
       "start_utc": "2027-01-03T16:00:00Z"
     },
     {
+      "sig": "pallavolo|20puntiai100-leonardoschianchi|",
+      "start_utc": "2027-01-03T16:00:00Z"
+    },
+    {
+      "sig": "pallavolo|24puntiai100-lucavirtopeanu|",
+      "start_utc": "2027-01-03T16:00:00Z"
+    },
+    {
+      "sig": "pallavolo|2attacchivincentiai100-davidesignorini|",
+      "start_utc": "2027-01-03T16:00:00Z"
+    },
+    {
+      "sig": "pallavolo|40puntiai100-alessandrozanchi|",
+      "start_utc": "2027-01-03T16:00:00Z"
+    },
+    {
+      "sig": "pallavolo|4attacchivincentiai100-diegobussolari|",
+      "start_utc": "2027-01-03T16:00:00Z"
+    },
+    {
+      "sig": "pallavolo|arbitbrugherio-personaltimesandonadipiave|",
+      "start_utc": "2027-01-03T16:00:00Z"
+    },
+    {
       "sig": "pallavolo|cisterna-padova|",
       "start_utc": "2027-01-03T16:00:00Z"
     },
     {
       "sig": "pallavolo|dazn-vbtv|",
+      "start_utc": "2027-01-03T16:00:00Z"
+    },
+    {
+      "sig": "pallavolo|mongegerbaudosavigliano-savtrebaseleghe|",
       "start_utc": "2027-01-03T16:00:00Z"
     },
     {
@@ -3876,7 +3936,27 @@
       "start_utc": "2027-01-03T17:00:00Z"
     },
     {
+      "sig": "pallavolo|avimecmodica-bcctecbuscastellanagrotte|",
+      "start_utc": "2027-01-03T17:00:00Z"
+    },
+    {
+      "sig": "pallavolo|bptermosanitaricirie-sarluxsarroch|",
+      "start_utc": "2027-01-03T17:00:00Z"
+    },
+    {
       "sig": "pallavolo|civitanova-cuneo|",
+      "start_utc": "2027-01-03T17:00:00Z"
+    },
+    {
+      "sig": "pallavolo|cuscagliari-kerakollsassuolo|",
+      "start_utc": "2027-01-03T17:00:00Z"
+    },
+    {
+      "sig": "pallavolo|energytimecampobasso-pagtaviano|",
+      "start_utc": "2027-01-03T17:00:00Z"
+    },
+    {
+      "sig": "pallavolo|ermgroupaltotevere-negrinicteacquiterme|",
       "start_utc": "2027-01-03T17:00:00Z"
     },
     {
@@ -3885,6 +3965,14 @@
     },
     {
       "sig": "pallavolo|monza-pratadipordenone|",
+      "start_utc": "2027-01-03T17:00:00Z"
+    },
+    {
+      "sig": "pallavolo|romeosorrento-terniacademy|",
+      "start_utc": "2027-01-03T17:00:00Z"
+    },
+    {
+      "sig": "pallavolo|tonnocallipovibovalentia-viridexagropontino|",
       "start_utc": "2027-01-03T17:00:00Z"
     },
     {
@@ -3956,7 +4044,23 @@
       "start_utc": "2027-01-03T18:00:00Z"
     },
     {
+      "sig": "pallavolo|campirealicantu-gabbianofarmamedmantova|",
+      "start_utc": "2027-01-03T18:00:00Z"
+    },
+    {
+      "sig": "pallavolo|classificaseriea3credembanca-gironebianco|",
+      "start_utc": "2027-01-03T18:00:00Z"
+    },
+    {
+      "sig": "pallavolo|greengalatone-maricorcorigliano|",
+      "start_utc": "2027-01-03T18:00:00Z"
+    },
+    {
       "sig": "pallavolo|modena-piacenza|",
+      "start_utc": "2027-01-03T18:00:00Z"
+    },
+    {
+      "sig": "pallavolo|tornodellaregularseasonseriea3credembancag|",
       "start_utc": "2027-01-03T18:00:00Z"
     },
     {
@@ -4080,8 +4184,16 @@
       "start_utc": "2027-01-04T06:30:00Z"
     },
     {
+      "sig": "tennis|pbadosa-ssierra|",
+      "start_utc": "2027-01-04T06:30:00Z"
+    },
+    {
       "sig": "cricket|melbournerenegades-melbournestars|",
       "start_utc": "2027-01-04T07:05:00Z"
+    },
+    {
+      "sig": "tennis|rjodar-tmetcheverry|",
+      "start_utc": "2027-01-04T08:00:00Z"
     },
     {
       "sig": "tennis|croazia-statiuniti|",
@@ -4158,6 +4270,10 @@
     {
       "sig": "calcio|estoril-maritimo|",
       "start_utc": "2027-01-04T20:15:00Z"
+    },
+    {
+      "sig": "pallavolo|surttr-tvpartnerditrentino|",
+      "start_utc": "2027-01-04T20:45:00Z"
     }
   ]
 }
