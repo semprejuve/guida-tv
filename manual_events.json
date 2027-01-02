@@ -165,6 +165,12 @@
       "data": "2027-01-02",
       "sport": "Calcio",
       "evento": "Renaissance Club Zemamra - MAT Tetouan"
+    },
+    {
+      "id": "ciclismo:2027-01-02:ucicyclocross_w",
+      "data": "2027-01-02",
+      "sport": "Ciclismo",
+      "evento": "UCI Cyclo-Cross"
     }
   ]
 }
